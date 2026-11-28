@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1436baf930641ee6791610f7bfd611668ed34920`
+> generated from `catalog.csv@a39dbd8417a0c952e75cc71c4763800a1b8bdc1a`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -18,6 +18,7 @@
 | [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/helter-skelter/helter-skelter.zip) | 2026-11-29 |
 | [Castle Round Tower](https://polyfork.dev/asset/castle-round-tower-cde2e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/castle-round-tower/castle-round-tower.zip) | 2026-11-28 |
 | [cicada sounds](https://opengameart.org/content/cicada-sounds) | `sfx` | syncopika | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/cicada-sounds/cicada-sounds.zip) | 2026-11-28 |
+| [Dark Adventure](https://opengameart.org/content/dark-adventure) | `music` | hellovn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/dark-adventure/dark-adventure.zip) | 2026-11-28 |
 | [Fairground Lamp Post](https://polyfork.dev/asset/fairground-lamp-post-8961cf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairground-lamp-post/fairground-lamp-post.zip) | 2026-11-28 |
 | [Goodbye, I Hope We Meet Again](https://opengameart.org/content/goodbye-i-hope-we-meet-again) | `music` | purrplecat | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip) | 2026-11-28 |
 | [Gunshot sound effect](https://opengameart.org/content/gunshot-sound-effect) | `sfx` | hingydunyas | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/gunshot-sound-effect/gunshot-sound-effect.zip) | 2026-11-28 |
@@ -27,10 +28,12 @@
 | [Ride Queue Rail](https://polyfork.dev/asset/ride-queue-rail-650936) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ride-queue-rail/ride-queue-rail.zip) | 2026-11-28 |
 | [Rooftop Water Tank](https://polyfork.dev/asset/rooftop-water-tank-5c6c16) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rooftop-water-tank/rooftop-water-tank.zip) | 2026-11-28 |
 | [Sci-fi SFX](https://opengameart.org/content/sci-fi-sfx) | `sfx` | Colodical | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/sci-fi-sfx/sci-fi-sfx.zip) | 2026-11-28 |
+| [SkeletonSFXShortPack](https://opengameart.org/content/skeletonsfxshortpack) | `sfx` | Colodical | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/skeletonsfxshortpack/skeletonsfxshortpack.zip) | 2026-11-28 |
 | [Stepped Lane Run](https://polyfork.dev/asset/stepped-lane-run-6b5fe6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stepped-lane-run/stepped-lane-run.zip) | 2026-11-28 |
 | [Terrace Retaining Wall Run](https://polyfork.dev/asset/terrace-retaining-wall-run-cc5695) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/terrace-retaining-wall-run/terrace-retaining-wall-run.zip) | 2026-11-28 |
 | [Visitor with a camera](https://polyfork.dev/asset/visitor-with-a-camera-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/visitor-with-a-camera/visitor-with-a-camera.zip) | 2026-11-28 |
 | [Waterfront Taverna](https://polyfork.dev/asset/waterfront-taverna-4e63bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/waterfront-taverna/waterfront-taverna.zip) | 2026-11-28 |
+| [ZombiePackSFX 2](https://opengameart.org/content/zombiepacksfx-2) | `sfx` | Colodical | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/zombiepacksfx-2/zombiepacksfx-2.zip) | 2026-11-28 |
 | [256x Oversampling](https://opengameart.org/content/256x-oversampling) | `music` | sdacfn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-256x-oversampling/256x-oversampling.zip) | 2026-11-27 |
 | [ambientCG Bark 016](https://ambientcg.com/a/Bark016) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bark016/ambientcg-bark016.zip) | 2026-11-27 |
 | [ambientCG Bricks 113 B](https://ambientcg.com/a/Bricks113B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bricks113b/ambientcg-bricks113b.zip) | 2026-11-27 |
@@ -110,6 +113,3 @@
 | [Vertical Cardboard Baler](https://polyfork.dev/asset/vertical-cardboard-baler-4881e5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/vertical-cardboard-baler/vertical-cardboard-baler.zip) | 2026-11-27 |
 | [52 CC0 drums and synths](https://opengameart.org/content/52-cc0-drums-and-synths) | `music` | fvcalderan | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/52-cc0-drums-and-synths/52-cc0-drums-and-synths.zip) | 2026-11-26 |
 | [ambientCG Fabric 087](https://ambientcg.com/a/Fabric087) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-fabric087/ambientcg-fabric087.zip) | 2026-11-26 |
-| [ambientCG Paving Stones 152](https://ambientcg.com/a/PavingStones152) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip) | 2026-11-26 |
-| [ambientCG Paving Stones 153](https://ambientcg.com/a/PavingStones153) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip) | 2026-11-26 |
-| [Bubble](https://opengameart.org/content/bubble-2) | `music` | Guy G. Gamerson | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/bubble-2/bubble-2.zip) | 2026-11-26 |

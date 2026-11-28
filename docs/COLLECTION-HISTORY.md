@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261129-07 자동 수집 등록 (3팩, 2026-11-29 07:45 KST)
+
+- 팩: Dark Adventure (slug dark-adventure), 라이선스: CC0, 제작자: hellovn
+- 출처: https://opengameart.org/content/dark-adventure
+- 저장: assets-3d-lowpoly-2 dark-adventure/dark-adventure.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2541→2544, 기존 행 불변 확인
+- 팩: SkeletonSFXShortPack (slug skeletonsfxshortpack), 라이선스: CC0, 제작자: Colodical
+- 출처: https://opengameart.org/content/skeletonsfxshortpack
+- 저장: assets-3d-lowpoly-2 skeletonsfxshortpack/skeletonsfxshortpack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2541→2544, 기존 행 불변 확인
+- 팩: ZombiePackSFX 2 (slug zombiepacksfx-2), 라이선스: CC-BY 3.0, 제작자: Colodical
+- 출처: https://opengameart.org/content/zombiepacksfx-2
+- 저장: assets-3d-lowpoly-2 zombiepacksfx-2/zombiepacksfx-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2541→2544, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261129-03 자동 수집 등록 (3팩, 2026-11-29 03:29 KST)
 
 - 팩: Chinese Octagonal Pagoda (slug chinese-octagonal-pagoda), 라이선스: CC-BY 4.0, 제작자: Polyfork

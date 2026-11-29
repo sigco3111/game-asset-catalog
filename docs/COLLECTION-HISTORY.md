@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261129-12 자동 수집 등록 (3팩, 2026-11-29 12:19 KST)
+
+- 팩: Rusty valve sfx pack (slug rusty-valve-sfx-pack), 라이선스: CC-BY 4.0, 제작자: Axelated
+- 출처: https://opengameart.org/content/rusty-valve-sfx-pack
+- 저장: assets-3d-lowpoly-2 rusty-valve-sfx-pack/rusty-valve-sfx-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2547→2550, 기존 행 불변 확인
+- 팩: typing soundeffect (slug typing-soundeffect), 라이선스: CC0, 제작자: johndekale
+- 출처: https://opengameart.org/content/typing-soundeffect
+- 저장: assets-3d-lowpoly-2 typing-soundeffect/typing-soundeffect.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2547→2550, 기존 행 불변 확인
+- 팩: ZombiePackSFX (slug zombiepacksfx), 라이선스: CC-BY 3.0, 제작자: Colodical
+- 출처: https://opengameart.org/content/zombiepacksfx
+- 저장: assets-3d-lowpoly-2 zombiepacksfx/zombiepacksfx.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2547→2550, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261129-09 자동 수집 등록 (3팩, 2026-11-29 09:02 KST)
 
 - 팩: Chinese Zigzag Bridge (slug chinese-zigzag-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork

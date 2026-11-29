@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@09b560b52d8cd41f40f2a0c1dc2b5b3a6890ccf0`
+> generated from `catalog.csv@b3b82312c189586291f90822c561b64f897227c2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -30,12 +30,15 @@
 | [PlayerTalkingSFX Pack](https://opengameart.org/content/playertalkingsfx-pack) | `sfx` | Colodical | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/playertalkingsfx-pack/playertalkingsfx-pack.zip) | 2026-11-28 |
 | [Ride Queue Rail](https://polyfork.dev/asset/ride-queue-rail-650936) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ride-queue-rail/ride-queue-rail.zip) | 2026-11-28 |
 | [Rooftop Water Tank](https://polyfork.dev/asset/rooftop-water-tank-5c6c16) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rooftop-water-tank/rooftop-water-tank.zip) | 2026-11-28 |
+| [Rusty valve sfx pack](https://opengameart.org/content/rusty-valve-sfx-pack) | `sfx` | Axelated | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/rusty-valve-sfx-pack/rusty-valve-sfx-pack.zip) | 2026-11-28 |
 | [Sci-fi SFX](https://opengameart.org/content/sci-fi-sfx) | `sfx` | Colodical | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/sci-fi-sfx/sci-fi-sfx.zip) | 2026-11-28 |
 | [SkeletonSFXShortPack](https://opengameart.org/content/skeletonsfxshortpack) | `sfx` | Colodical | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/skeletonsfxshortpack/skeletonsfxshortpack.zip) | 2026-11-28 |
 | [Stepped Lane Run](https://polyfork.dev/asset/stepped-lane-run-6b5fe6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stepped-lane-run/stepped-lane-run.zip) | 2026-11-28 |
 | [Terrace Retaining Wall Run](https://polyfork.dev/asset/terrace-retaining-wall-run-cc5695) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/terrace-retaining-wall-run/terrace-retaining-wall-run.zip) | 2026-11-28 |
+| [typing soundeffect](https://opengameart.org/content/typing-soundeffect) | `sfx` | johndekale | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/typing-soundeffect/typing-soundeffect.zip) | 2026-11-28 |
 | [Visitor with a camera](https://polyfork.dev/asset/visitor-with-a-camera-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/visitor-with-a-camera/visitor-with-a-camera.zip) | 2026-11-28 |
 | [Waterfront Taverna](https://polyfork.dev/asset/waterfront-taverna-4e63bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/waterfront-taverna/waterfront-taverna.zip) | 2026-11-28 |
+| [ZombiePackSFX](https://opengameart.org/content/zombiepacksfx) | `sfx` | Colodical | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/zombiepacksfx/zombiepacksfx.zip) | 2026-11-28 |
 | [ZombiePackSFX 2](https://opengameart.org/content/zombiepacksfx-2) | `sfx` | Colodical | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/zombiepacksfx-2/zombiepacksfx-2.zip) | 2026-11-28 |
 | [256x Oversampling](https://opengameart.org/content/256x-oversampling) | `music` | sdacfn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-256x-oversampling/256x-oversampling.zip) | 2026-11-27 |
 | [ambientCG Bark 016](https://ambientcg.com/a/Bark016) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bark016/ambientcg-bark016.zip) | 2026-11-27 |
@@ -110,6 +113,3 @@
 | [Timberfall 배경음악 (music bed, AI 생성·CC0 dedication)](https://patch.gg/games/blendi/timberfall) | `music` | Patch (@blendi) | CC0 1.0 (AI 생성, 원작자 dedication) | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/timberfall-music-bed/timberfall-music-bed.zip) | 2026-11-27 |
 | [Timberfall 자연 모델 2종: 관목·이끼 낀 바위 (glTF, CC0, 미리보기는 텍스처 맵)](https://patch.gg/games/blendi/timberfall) | `model-3d` | Patch (@blendi) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/timberfall-nature-models/timberfall-nature-models.zip) | 2026-11-27 |
 | [Timberfall 재해 시스템 코드 (토네이도·화재·지진·날씨, MIT)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/timberfall-disasters/timberfall-disasters.zip) | 2026-11-27 |
-| [Timberfall 하늘·입자 효과 코드 (three.js, MIT)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/timberfall-sky-particles/timberfall-sky-particles.zip) | 2026-11-27 |
-| [Timberfall 합성 사운드 엔진 (WebAudio, MIT)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/timberfall-audio-synth/timberfall-audio-synth.zip) | 2026-11-27 |
-| [Timberfall 환경 PBR 텍스처 10종·잎사귀 카드·하늘 HDR (CC0)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-timberfall-env-textures/timberfall-env-textures.zip) | 2026-11-27 |

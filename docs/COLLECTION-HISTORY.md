@@ -1,5 +1,17 @@
 # 수집 이력 (라운드별 상세)
 
+### ringfall (patch.gg/rehan/ringfall) 에셋 수집 (1팩, 2026-11-30 KST)
+
+사용자가 ringfall(https://patch.gg/games/rehan/ringfall, 소스 https://git.patch.gg/rehan/ringfall.git, 커밋 64e8ace)의 에셋 수집·저장소 추가를 요청했습니다. 이 게임의 코드·아트 라이선스는 LicenseRef-Patch로, Patch 약관(2026-11-26 갱신)이 "Patch 밖으로 가져가는 것은 제작자 허락 없이 금지"를 명시하므로 게임 자체 코드와 에셋은 수집하지 않았습니다. 제3자 자산인 SIL OFL 폰트만 수집했습니다.
+
+| 팩 | 저장소 | 제작 | 라이선스 | 비고 |
+| --- | --- | --- | --- | --- |
+| [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono)](https://github.com/sigco3111/assets-ui-icons/tree/main/ringfall-fonts) | assets-ui-icons | The Funnel Project Authors (Dicotype) / The Red Hat Project Authors | OFL-1.1 | woff2 3종+OFL 전문; 라틴 전용(한글 없음), 서브셋 가능성 |
+
+제외: 게임 코드 전량(src/·tools/, LicenseRef-Patch), ElevenLabs 생성 효과음·음악 375개(mp3, 원작자 작업물로 LicenseRef-Patch 적용 + 생성 서비스 권리 불명), Patch Pixel 폰트(Patch 자체 서체), three.js(MIT 외부 라이브러리, 비동봉).
+
+포털 등록: catalog.csv 2565→2566, 기존 행 불변 확인.
+
 ### 사용자 요청 등록: Patch The Blue Hour (3팩, 2026-11-30 KST)
 
 - 팩: The Blue Hour 1920s Characters (slug blue-hour-1920s-characters), 라이선스: CC0, 제작자: Patch (blendi)

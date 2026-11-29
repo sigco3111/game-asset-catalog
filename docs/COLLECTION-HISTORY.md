@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261130-01 자동 수집 등록 (3팩, 2026-11-30 01:31 KST)
+
+- 팩: Cotton Candy Cart (slug cotton-candy-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cotton-candy-cart-b6ab7d
+- 저장: assets-3d-polyfork cotton-candy-cart/cotton-candy-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2556→2559, 기존 행 불변 확인
+- 팩: Open Stable (slug open-stable), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/open-stable-dbf2d5
+- 저장: assets-3d-polyfork open-stable/open-stable.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2556→2559, 기존 행 불변 확인
+- 팩: Toy Town Hospital (slug toy-town-hospital), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/toy-town-hospital-81dd0c
+- 저장: assets-3d-polyfork toy-town-hospital/toy-town-hospital.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2556→2559, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261129-21 자동 수집 등록 (3팩, 2026-11-29 21:18 KST)
 
 - 팩: Chips Bag Sounds (slug chips-bag-sounds), 라이선스: CC0, 제작자: JumboSizedFish

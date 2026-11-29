@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261130-07 자동 수집 등록 (3팩, 2026-11-30 07:54 KST)
+
+- 팩: Covered Wooden Bridge (slug covered-wooden-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/covered-wooden-bridge-eaca64
+- 저장: assets-3d-polyfork covered-wooden-bridge/covered-wooden-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2567→2570, 기존 행 불변 확인
+- 팩: Finger-Drawn Sand Furrow Decal (slug finger-drawn-sand-furrow-decal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/finger-drawn-sand-furrow-81d264
+- 저장: assets-3d-polyfork finger-drawn-sand-furrow-decal/finger-drawn-sand-furrow-decal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2567→2570, 기존 행 불변 확인
+- 팩: Roller Coaster Car (slug roller-coaster-car), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/roller-coaster-car-0ab591
+- 저장: assets-3d-polyfork roller-coaster-car/roller-coaster-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2567→2570, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### level-0-survive (animenzzz128/level-0-survive) 에셋 수집 (1팩, 2026-11-30 KST)
 
 사용자가 https://github.com/animenzzz128/level-0-survive 의 에셋 수집을 요청했습니다. 저장소 CREDITS.md 기준 아트·3D 모델·텍스처·오디오는 CC BY-SA 3.0, 코드는 GPL-3.0 이상입니다.

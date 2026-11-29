@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@714920058cf1b7387778acd3658cb53fe9493b43`
+> generated from `catalog.csv@4dd217bc3562fab62cbb0dcde51de098a5b383bb`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,8 +13,11 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/covered-wooden-bridge/covered-wooden-bridge.zip) | 2026-11-30 |
+| [Finger-Drawn Sand Furrow Decal](https://polyfork.dev/asset/finger-drawn-sand-furrow-81d264) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/finger-drawn-sand-furrow-decal/finger-drawn-sand-furrow-decal.zip) | 2026-11-30 |
 | [Level 0 Survive Props](https://github.com/animenzzz128/level-0-survive) | `model-3d` | Jacky Yao (animenzzz128) | CC BY-SA 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/level-0-survive-props/level-0-survive-props.zip) | 2026-11-30 |
 | [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | `font` | The Funnel Project Authors (Dicotype) / The Red Hat Project Authors | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/ringfall-fonts/ringfall-fonts.zip) | 2026-11-30 |
+| [Roller Coaster Car](https://polyfork.dev/asset/roller-coaster-car-0ab591) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/roller-coaster-car/roller-coaster-car.zip) | 2026-11-30 |
 | [The Blue Hour 1920s Characters](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip) | 2026-11-30 |
 | [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-hour-artdeco-props/blue-hour-artdeco-props.zip) | 2026-11-30 |
 | [The Blue Hour Footsteps & Lighter SFX](https://patch.gg/games/blendi/the-blue-hour) | `sfx` | allrealsound, magnuscarlssen (Freesound), 편집: Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/blue-hour-foley-sfx/blue-hour-foley-sfx.zip) | 2026-11-30 |
@@ -110,6 +113,3 @@
 | [Poly Haven Portable Searchlight](https://polyhaven.com/a/portable_searchlight) | `model-3d` | Elijah Cragg | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-portable-searchlight/polyhaven-portable-searchlight.zip) | 2026-11-27 |
 | [Poly Haven Raw Wooden Floor 01](https://polyhaven.com/a/raw_wooden_floor_01) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-raw-wooden-floor-01/polyhaven-raw-wooden-floor-01.zip) | 2026-11-27 |
 | [Poly Haven Ribbed Block Wall](https://polyhaven.com/a/ribbed_block_wall) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-ribbed-block-wall/polyhaven-ribbed-block-wall.zip) | 2026-11-27 |
-| [Poly Haven Square Pavers](https://polyhaven.com/a/square_pavers) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-square-pavers/polyhaven-square-pavers.zip) | 2026-11-27 |
-| [Poly Haven White Stucco 02](https://polyhaven.com/a/white_stucco_02) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-white-stucco-02/polyhaven-white-stucco-02.zip) | 2026-11-27 |
-| [Rooftop Terrace Parapet Run](https://polyfork.dev/asset/rooftop-terrace-parapet-run-0f173f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rooftop-terrace-parapet-run/rooftop-terrace-parapet-run.zip) | 2026-11-27 |

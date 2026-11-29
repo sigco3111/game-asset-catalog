@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@714920058cf1b7387778acd3658cb53fe9493b43`
+> generated from `catalog.csv@4dd217bc3562fab62cbb0dcde51de098a5b383bb`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **870개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **873개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 870개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 873개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Low poly cave assets](https://opengameart.org/content/low-poly-cave-assets) | `model-3d` | agdg reject | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-cave-assets/low-poly-cave-assets.zip) | 2026-11-16 |
+| [Low Poly RPG Pack](https://opengameart.org/content/low-poly-rpg-pack) | `model-3d` | quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/v1.0/ultimate_rpg_items_pack_by_quaternius_0.zip) | 2026-11-16 |
+| [Low-Poly Halloween Kit](https://opengameart.org/content/low-poly-halloween-kit) | `model-3d` | AssetQuest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/v1.0/free_halloween_kit_assetquest.zip) | 2026-11-16 |
 | [LowPoly Survival Pack](https://opengameart.org/content/lowpoly-survival-pack) | `model-3d` | quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/v1.0/survival_pack_-_sept_2020.zip) | 2026-11-16 |
 | [Office/campus buildings and restaurant](https://opengameart.org/content/officecampus-buildings-and-restaurant) | `model-3d` | 32kda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip) | 2026-11-16 |
 | [Sewer Tunnels](https://opengameart.org/content/sewer-tunnels) | `model-3d` | tenacious whirlpool | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-sewer-tunnels/sewer-tunnels.zip) | 2026-11-16 |
@@ -414,6 +417,3 @@
 | [Fantasy Props MegaKit](https://opengameart.org/content/fantasy-props-megakit) | `model-3d` | Quaternius | CC0 | X | X | 7개 분할 | 2026-10-28 |
 | [Fantasy Torch Pack 1](https://opengameart.org/content/fantasy-torch-pack-1) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.1/fantasy-torch-pack-1.zip) | 2026-10-28 |
 | [Fantasy Torch Pack 2](https://opengameart.org/content/fantasy-torch-pack-2) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.1/fantasy-torch-pack-2.zip) | 2026-10-28 |
-| [Fantasy Torch Pack 3](https://opengameart.org/content/fantasy-torch-pack-3) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.1/fantasy-torch-pack-3.zip) | 2026-10-28 |
-| [Fantasy Torch Pack 4](https://opengameart.org/content/fantasy-torch-pack-4) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.1/fantasy-torch-pack-4.zip) | 2026-10-28 |
-| [Fantasy Town Kit 1.0](https://kenney.nl/assets/fantasy-town-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v1.0/fantasy-town-kit-1.0.zip) | 2026-10-28 |

@@ -1,5 +1,16 @@
 # 수집 이력 (라운드별 상세)
 
+### level-0-survive (animenzzz128/level-0-survive) 에셋 수집 (1팩, 2026-11-30 KST)
+
+사용자가 https://github.com/animenzzz128/level-0-survive 의 에셋 수집을 요청했습니다. 저장소 CREDITS.md 기준 아트·3D 모델·텍스처·오디오는 CC BY-SA 3.0, 코드는 GPL-3.0 이상입니다.
+
+| 팩 | 저장소 | 제작 | 라이선스 | 비고 |
+| --- | --- | --- | --- | --- |
+| [Level 0 Survive Props](https://github.com/sigco3111/assets-3d-lowpoly/tree/main/level-0-survive-props) | assets-3d-lowpoly | Jacky Yao (animenzzz128) | CC BY-SA 3.0 | props.glb 원본 무수정, 표기·동일조건 필수, 미리보기는 제작자 렌더 |
+
+제외: 괴물 모델 3종(Hunyuan3D-2mv 메시 기반, 해당 라이선스가 대한민국에 적용되지 않는다고 제작자 문서가 명시), 1인칭 권총 모델(형태 검증 보류), AI 생성 컨셉 이미지·블루프린트(생성 도구·약관 미기록), 게임 코드·Blender 스크립트(GPL-3.0, 에셋 요청 범위 밖).
+포털 등록: catalog.csv 2566→2567, 기존 행 불변 확인.
+
 ### ringfall (patch.gg/rehan/ringfall) 에셋 수집 (1팩, 2026-11-30 KST)
 
 사용자가 ringfall(https://patch.gg/games/rehan/ringfall, 소스 https://git.patch.gg/rehan/ringfall.git, 커밋 64e8ace)의 에셋 수집·저장소 추가를 요청했습니다. 이 게임의 코드·아트 라이선스는 LicenseRef-Patch로, Patch 약관(2026-11-26 갱신)이 "Patch 밖으로 가져가는 것은 제작자 허락 없이 금지"를 명시하므로 게임 자체 코드와 에셋은 수집하지 않았습니다. 제3자 자산인 SIL OFL 폰트만 수집했습니다.

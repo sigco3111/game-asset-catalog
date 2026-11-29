@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261130-05 자동 수집 등록 (3팩, 2026-11-30 05:45 KST)
+
+- 팩: Fresh Meat (slug fresh-meat), 라이선스: CC0, 제작자: Paul Wortmann
+- 출처: https://opengameart.org/content/fresh-meat
+- 저장: assets-3d-lowpoly-2 fresh-meat/fresh-meat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2559→2562, 기존 행 불변 확인
+- 팩: shadow (slug shadow-3), 라이선스: CC0, 제작자: hellovn
+- 출처: https://opengameart.org/content/shadow-3
+- 저장: assets-3d-lowpoly-2 release:pack-shadow-3/shadow-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2559→2562, 기존 행 불변 확인
+- 팩: Walking Outside & Rethinking Life (slug walking-outside-rethinking-life), 라이선스: CC0, 제작자: hellovn
+- 출처: https://opengameart.org/content/walking-outside-rethinking-life
+- 저장: assets-3d-lowpoly-2 walking-outside-rethinking-life/walking-outside-rethinking-life.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2559→2562, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261130-01 자동 수집 등록 (3팩, 2026-11-30 01:31 KST)
 
 - 팩: Cotton Candy Cart (slug cotton-candy-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork

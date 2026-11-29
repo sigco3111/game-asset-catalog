@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f8bb5bbbf6b7e60b222fbdebff1a6d65e003012b`
+> generated from `catalog.csv@0254f3bea1168121edf063289ccb2ada02336b40`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -22,11 +22,14 @@
 | [Drop Tower Ride](https://polyfork.dev/asset/drop-tower-ride-9e616a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/drop-tower-ride/drop-tower-ride.zip) | 2026-11-29 |
 | [Fairy-Tale Castle Wall](https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-castle-wall/fairy-tale-castle-wall.zip) | 2026-11-29 |
 | [Fairy-Tale Palace Keep](https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-palace-keep/fairy-tale-palace-keep.zip) | 2026-11-29 |
+| [Fresh Meat](https://opengameart.org/content/fresh-meat) | `sfx` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/fresh-meat/fresh-meat.zip) | 2026-11-29 |
 | [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/helter-skelter/helter-skelter.zip) | 2026-11-29 |
 | [Open Stable](https://polyfork.dev/asset/open-stable-dbf2d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/open-stable/open-stable.zip) | 2026-11-29 |
 | [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | `music` | hellovn | OGA-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/peaceful-adventure/peaceful-adventure.zip) | 2026-11-29 |
 | [Russian swears male voice pack](https://opengameart.org/content/russian-swears-male-voice-pack) | `sfx` | Reactorcore | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/russian-swears-male-voice-pack/russian-swears-male-voice-pack.zip) | 2026-11-29 |
+| [shadow](https://opengameart.org/content/shadow-3) | `music` | hellovn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-shadow-3/shadow-3.zip) | 2026-11-29 |
 | [Toy Town Hospital](https://polyfork.dev/asset/toy-town-hospital-81dd0c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/toy-town-hospital/toy-town-hospital.zip) | 2026-11-29 |
+| [Walking Outside & Rethinking Life](https://opengameart.org/content/walking-outside-rethinking-life) | `music` | hellovn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/walking-outside-rethinking-life/walking-outside-rethinking-life.zip) | 2026-11-29 |
 | [Young father](https://polyfork.dev/asset/young-father-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/young-father/young-father.zip) | 2026-11-29 |
 | [Castle Round Tower](https://polyfork.dev/asset/castle-round-tower-cde2e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/castle-round-tower/castle-round-tower.zip) | 2026-11-28 |
 | [cicada sounds](https://opengameart.org/content/cicada-sounds) | `sfx` | syncopika | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/cicada-sounds/cicada-sounds.zip) | 2026-11-28 |
@@ -110,6 +113,3 @@
 | [Small Magic 주문 VFX·초원 월드 코드 (Three.js)](https://patch.gg/games/blendi/small-magic) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/small-magic-spell-vfx/small-magic-spell-vfx.zip) | 2026-11-27 |
 | [Small Magic 타이틀 음악 3곡 (Kevin MacLeod)](https://patch.gg/games/blendi/small-magic) | `music` | Kevin MacLeod (incompetech.com) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/small-magic-music/small-magic-music.zip) | 2026-11-27 |
 | [Small Magic 파괴 물리 코드 (three-avbd·구조물 분해)](https://patch.gg/games/blendi/small-magic) | `other` | Patch (@blendi), Steven Bobyn (three-avbd) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/small-magic-destruction/small-magic-destruction.zip) | 2026-11-27 |
-| [Small Magic 풀밭 발소리 5종 (Kenney)](https://patch.gg/games/blendi/small-magic) | `sfx` | Kenney (kenney.nl) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/small-magic-footsteps/small-magic-footsteps.zip) | 2026-11-27 |
-| [Small Magic 합성 사운드 엔진 (주문·불·발소리·환경음 전량 코드 합성)](https://patch.gg/games/blendi/small-magic) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/small-magic-sound-synth/small-magic-sound-synth.zip) | 2026-11-27 |
-| [Solar 나무 우주선 모델 (GLB·라이트맵·Blender 빌드 스크립트)](https://patch.gg/games/blendi/solar) | `model-3d` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/solar-ship/solar-ship.zip) | 2026-11-27 |

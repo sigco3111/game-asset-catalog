@@ -1,5 +1,19 @@
 # 수집 이력 (라운드별 상세)
 
+### 사용자 요청 등록: Patch The Blue Hour (3팩, 2026-11-30 KST)
+
+- 팩: The Blue Hour 1920s Characters (slug blue-hour-1920s-characters), 라이선스: CC0, 제작자: Patch (blendi)
+- 출처: https://patch.gg/games/blendi/the-blue-hour (repo https://git.patch.gg/blendi/the-blue-hour.git, LICENSE-ART·ASSETS.md 확인)
+- 저장: assets-3d-lowpoly-2 release:pack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip
+- 팩: The Blue Hour Art Deco Props (slug blue-hour-artdeco-props), 라이선스: CC-BY 4.0, 제작자: farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch)
+- 출처: 위와 동일 (ASSETS.md에 Sketchfab 원본 링크 5건)
+- 저장: assets-3d-lowpoly-2 blue-hour-artdeco-props/blue-hour-artdeco-props.zip
+- 팩: The Blue Hour Footsteps & Lighter SFX (slug blue-hour-foley-sfx), 라이선스: CC0, 제작자: allrealsound, magnuscarlssen (Freesound), 편집: Patch
+- 출처: Freesound #161756, #700894
+- 저장: assets-audio blue-hour-foley-sfx/blue-hour-foley-sfx.zip
+- 포털 등록: catalog.csv 2562→2565, 기존 행 불변 확인
+- 규칙 메모: Mixamo 클립(재배포 불가)과 Sonniss 음원(게임 전용 라이선스)은 원본 저장소에도 없고 수집 제외; 재즈 4곡 팩(blue-hour-jazz-1923-1924)은 미국 PD 근거만으로는 한국 관할 권리가 미확인(작곡가 사후 70년 미경과 곡 포함)이라 실파일 게시 보류, 권리 확인 후 별도 등록; 사용자 iMessage 요청(11-30)으로 수동 수집
+
 ### AUTO-20261130-05 자동 수집 등록 (3팩, 2026-11-30 05:45 KST)
 
 - 팩: Fresh Meat (slug fresh-meat), 라이선스: CC0, 제작자: Paul Wortmann

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0254f3bea1168121edf063289ccb2ada02336b40`
+> generated from `catalog.csv@bfe68c9c17bf6883b03d47c0d11cda8999d71bc2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [The Blue Hour 1920s Characters](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip) | 2026-11-30 |
+| [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-hour-artdeco-props/blue-hour-artdeco-props.zip) | 2026-11-30 |
+| [The Blue Hour Footsteps & Lighter SFX](https://patch.gg/games/blendi/the-blue-hour) | `sfx` | allrealsound, magnuscarlssen (Freesound), 편집: Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/blue-hour-foley-sfx/blue-hour-foley-sfx.zip) | 2026-11-30 |
 | [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-garden-wall/chinese-garden-wall.zip) | 2026-11-29 |
 | [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-octagonal-pagoda/chinese-octagonal-pagoda.zip) | 2026-11-29 |
 | [Chinese Paifang Archway](https://polyfork.dev/asset/chinese-paifang-archway-8a9e41) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-paifang-archway/chinese-paifang-archway.zip) | 2026-11-29 |
@@ -110,6 +113,3 @@
 | [Rooftop Terrace Parapet Run](https://polyfork.dev/asset/rooftop-terrace-parapet-run-0f173f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rooftop-terrace-parapet-run/rooftop-terrace-parapet-run.zip) | 2026-11-27 |
 | [Slime Hero](https://opengameart.org/content/slime-hero) | `music` | Louswan | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/slime-hero/slime-hero.zip) | 2026-11-27 |
 | [Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩)](https://patch.gg/games/blendi/small-magic) | `ui` | Patch (@blendi) | 알 수 없음 | O | O | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/small-magic-ui-art/small-magic-ui-art.zip) | 2026-11-27 |
-| [Small Magic 주문 VFX·초원 월드 코드 (Three.js)](https://patch.gg/games/blendi/small-magic) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/small-magic-spell-vfx/small-magic-spell-vfx.zip) | 2026-11-27 |
-| [Small Magic 타이틀 음악 3곡 (Kevin MacLeod)](https://patch.gg/games/blendi/small-magic) | `music` | Kevin MacLeod (incompetech.com) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/small-magic-music/small-magic-music.zip) | 2026-11-27 |
-| [Small Magic 파괴 물리 코드 (three-avbd·구조물 분해)](https://patch.gg/games/blendi/small-magic) | `other` | Patch (@blendi), Steven Bobyn (three-avbd) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/small-magic-destruction/small-magic-destruction.zip) | 2026-11-27 |

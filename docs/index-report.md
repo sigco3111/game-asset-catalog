@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@0254f3bea1168121edf063289ccb2ada02336b40`
-- 데이터 행 수: **2562**
+- 원본: `catalog.csv@bfe68c9c17bf6883b03d47c0d11cda8999d71bc2`
+- 데이터 행 수: **2565**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 3,871,216 bytes, `assets-index.min.json` 3,132,529 bytes
+- 파일 크기: `assets-index.json` 3,876,397 bytes, `assets-index.min.json` 3,136,789 bytes
 
 ## 2. 집계
 
@@ -17,9 +17,9 @@
 | repo | 개수 |
 |---|---|
 | assets-2d-pixel | 732 |
-| assets-audio | 587 |
+| assets-audio | 588 |
 | assets-3d-lowpoly | 508 |
-| assets-3d-lowpoly-2 | 293 |
+| assets-3d-lowpoly-2 | 295 |
 | assets-ui-icons | 261 |
 | assets-3d-polyfork | 141 |
 | assets-code | 37 |
@@ -29,9 +29,9 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 867 |
+| model-3d | 869 |
 | music | 320 |
-| sfx | 262 |
+| sfx | 263 |
 | ui | 235 |
 | other | 177 |
 | sprite-2d | 173 |
@@ -54,9 +54,9 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 555 |
+| 3D 모델 | model-3d | 557 |
 | 음악 | music | 298 |
-| 효과음 | sfx | 262 |
+| 효과음 | sfx | 263 |
 | 3D | model-3d | 237 |
 | UI·아이콘 | ui | 216 |
 | 2D 스프라이트 | sprite-2d | 129 |
@@ -138,8 +138,8 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 2048 |
-| cc-by | 410 |
+| cc0 | 2050 |
+| cc-by | 411 |
 | mit | 54 |
 | other | 39 |
 | gpl | 11 |
@@ -148,8 +148,8 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license | 개수 |
 |---|---|
-| CC0 | 2038 |
-| CC-BY 4.0 | 265 |
+| CC0 | 2040 |
+| CC-BY 4.0 | 266 |
 | CC-BY 3.0 | 126 |
 | MIT | 54 |
 | 알 수 없음 | 15 |
@@ -205,28 +205,29 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-11-27 | 77 |
 | 2026-11-28 | 21 |
 | 2026-11-29 | 18 |
+| 2026-11-30 | 3 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 646 |
+| 3d | 648 |
 | lowpoly | 299 |
 | opengameart | 289 |
 | 2d | 278 |
-| sfx | 256 |
+| sfx | 257 |
 | music | 237 |
 | ui·아이콘 | 182 |
 | rpg | 151 |
 | polyfork | 147 |
 | pixel | 135 |
 | fantasy | 126 |
-| audio | 110 |
+| audio | 111 |
 | icons | 109 |
 | platformer | 107 |
 | texture | 105 |
 | ui | 100 |
-| character | 90 |
+| character | 91 |
 | cc0 | 87 |
 | effect | 85 |
 | animated | 83 |
@@ -261,16 +262,16 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 27 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 288 / 2562
+- effect_kind가 하나 이상인 에셋: 288 / 2565
 
-- attribution_required=true: 510, ai_generated=true: 47, preview 있음: 1992, 분할(split) 행: 151
+- attribution_required=true: 511, ai_generated=true: 48, preview 있음: 1994, 분할(split) 행: 151
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
 ### 3.1 필수 필드가 빈 행: 0건
 
 
-### 3.2 source_url 중복: 33개 URL에 걸쳐 103행 (한 페이지에서 여러 팩을 만든 경우 포함)
+### 3.2 source_url 중복: 34개 URL에 걸쳐 106행 (한 페이지에서 여러 팩을 만든 경우 포함)
 
 | source_url | 행 수 | id 예시 |
 |---|---|---|
@@ -312,7 +313,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 2505행
+- 허용 목록과 정확히 일치: 2508행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 18행 (10종)
 - 허용 목록에 해당하지 않음: **39행** (8종)
 
@@ -356,7 +357,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 286건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 13건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56)
-- 참고: attribution_required=true인 행 510건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 511건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 6건
 
@@ -369,15 +370,15 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 1928 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
 | 1932 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1591행, 저장소 트리 경로 971행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1591행, 저장소 트리 경로 974행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 151행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 2471, .part01 47, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .hdr 2, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 2474, .part01 47, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .hdr 2, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
 - category가 `other`인 행: 177 (원본 type 분포: 2D 120, 코드 모듈 (3D) 22, 코드 모듈 (음향) 5, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 텍스처 3, 코드 모듈 (렌더링) 3, 코드 모듈 (오디오) 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
-- notes에 `AI 생성` 문자열이 있는 행 184건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 45건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 47건.
+- notes에 `AI 생성` 문자열이 있는 행 185건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 46건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 48건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
 | CSV 줄 | name | repo | 근거 |
@@ -429,9 +430,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2420 | 마문 전당포 UI 아이콘 55 | assets-ui-icons | notes `AI 생성` |
 | 2477 | Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) | assets-ui-icons | notes `AI 생성` |
 | 2478 | Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2564 | The Blue Hour 1920s Characters | assets-3d-lowpoly-2 | notes `AI 생성` |
 
 - notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 10건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
-- preview가 없는 행: 570건
+- preview가 없는 행: 571건
 
 ## 4. 샘플 링크 점검 (전수 점검 아님, 표본)
 
@@ -537,7 +539,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | UI Sounds | assets-audio | 714, 1543 | releases/download/v6.5/ui-sounds.zip; ui-sounds/ui-sounds.zip |
 | Weapon Slash - Effect | assets-2d-pixel | 897, 1827 | releases/download/v8.26/weapon-slash-effect.zip; weapon-slash-effect/weapon-slash-everything.zip |
 
-- source_url이 같은 값 33개(103행):
+- source_url이 같은 값 34개(106행):
 
 | source_url | CSV 줄 | name |
 |---|---|---|
@@ -572,6 +574,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | https://patch.gg/games/blendi/dont-look-away | 2478, 2479, 2480, 2481, 2482 | Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성); Don't Look Away 석재·목재 PBR 텍스처 (Poly Haven CC0); Don't Look Away 석조 예배당·천사 시야 판정 코드 (Three.js·TypeScript); Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명); Don't Look Away 웹폰트 (Cormorant Garamond·Manrope, OFL) |
 | https://patch.gg/games/blendi/small-magic | 2472, 2473, 2474, 2475, 2476, 2477 | Small Magic 주문 VFX·초원 월드 코드 (Three.js); Small Magic 파괴 물리 코드 (three-avbd·구조물 분해); Small Magic 합성 사운드 엔진 (주문·불·발소리·환경음 전량 코드 합성); Small Magic 타이틀 음악 3곡 (Kevin MacLeod); Small Magic 풀밭 발소리 5종 (Kenney); Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) |
 | https://patch.gg/games/blendi/solar | 2483, 2484, 2485, 2486, 2487, 2488 | Solar 나무 우주선 모델 (GLB·라이트맵·Blender 빌드 스크립트); Solar 절차적 행성 월드 코드 (대기·하늘·지형·풀·나무·호수·달); Solar 우주선 비행·자동조종·조종석 코드 (Three.js); Solar 펜 스트로크 레터링·인쇄 코드 (폰트 파일 없이); Solar 합성 사운드 엔진 (WebAudio 전량 코드 합성); Solar 배경음악 2곡 (Kevin MacLeod) |
+| https://patch.gg/games/blendi/the-blue-hour | 2564, 2565, 2566 | The Blue Hour 1920s Characters; The Blue Hour Art Deco Props; The Blue Hour Footsteps & Lighter SFX |
 | https://patch.gg/games/blendi/timberfall | 2510, 2511, 2512, 2513, 2514, 2515 | Timberfall 환경 PBR 텍스처 10종·잎사귀 카드·하늘 HDR (CC0); Timberfall 자연 모델 2종: 관목·이끼 낀 바위 (glTF, CC0, 미리보기는 텍스처 맵); Timberfall 배경음악 (music bed, AI 생성·CC0 dedication); Timberfall 하늘·입자 효과 코드 (three.js, MIT); Timberfall 합성 사운드 엔진 (WebAudio, MIT); Timberfall 재해 시스템 코드 (토네이도·화재·지진·날씨, MIT) |
 | https://polyhaven.com | 2339, 2340 | Long Wind Poly Haven 스캔 텍스처 14종 (PBR 1K/2K); Long Wind Poly Haven 바위 모델 9종 (glTF 1K) |
 

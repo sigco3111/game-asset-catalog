@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@de1e8625b8e7e9162710b1d402f73750443ffc9c`
+> generated from `catalog.csv@81962616f2f99714d937b853e248bffc0e6b020b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -17,10 +17,13 @@
 | [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-octagonal-pagoda/chinese-octagonal-pagoda.zip) | 2026-11-29 |
 | [Chinese Paifang Archway](https://polyfork.dev/asset/chinese-paifang-archway-8a9e41) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-paifang-archway/chinese-paifang-archway.zip) | 2026-11-29 |
 | [Chinese Zigzag Bridge](https://polyfork.dev/asset/chinese-zigzag-bridge-d8519e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-zigzag-bridge/chinese-zigzag-bridge.zip) | 2026-11-29 |
+| [Chips Bag Sounds](https://opengameart.org/content/chips-bag-sounds) | `sfx` | JumboSizedFish | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/chips-bag-sounds/chips-bag-sounds.zip) | 2026-11-29 |
 | [Drop Tower Ride](https://polyfork.dev/asset/drop-tower-ride-9e616a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/drop-tower-ride/drop-tower-ride.zip) | 2026-11-29 |
 | [Fairy-Tale Castle Wall](https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-castle-wall/fairy-tale-castle-wall.zip) | 2026-11-29 |
 | [Fairy-Tale Palace Keep](https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-palace-keep/fairy-tale-palace-keep.zip) | 2026-11-29 |
 | [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/helter-skelter/helter-skelter.zip) | 2026-11-29 |
+| [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | `music` | hellovn | OGA-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/peaceful-adventure/peaceful-adventure.zip) | 2026-11-29 |
+| [Russian swears male voice pack](https://opengameart.org/content/russian-swears-male-voice-pack) | `sfx` | Reactorcore | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/russian-swears-male-voice-pack/russian-swears-male-voice-pack.zip) | 2026-11-29 |
 | [Young father](https://polyfork.dev/asset/young-father-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/young-father/young-father.zip) | 2026-11-29 |
 | [Castle Round Tower](https://polyfork.dev/asset/castle-round-tower-cde2e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/castle-round-tower/castle-round-tower.zip) | 2026-11-28 |
 | [cicada sounds](https://opengameart.org/content/cicada-sounds) | `sfx` | syncopika | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/cicada-sounds/cicada-sounds.zip) | 2026-11-28 |
@@ -110,6 +113,3 @@
 | [Solar 배경음악 2곡 (Kevin MacLeod)](https://patch.gg/games/blendi/solar) | `music` | Kevin MacLeod (incompetech.com) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/solar-music/solar-music.zip) | 2026-11-27 |
 | [Solar 우주선 비행·자동조종·조종석 코드 (Three.js)](https://patch.gg/games/blendi/solar) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/solar-ship-flight/solar-ship-flight.zip) | 2026-11-27 |
 | [Solar 절차적 행성 월드 코드 (대기·하늘·지형·풀·나무·호수·달)](https://patch.gg/games/blendi/solar) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/solar-painted-world/solar-painted-world.zip) | 2026-11-27 |
-| [Solar 펜 스트로크 레터링·인쇄 코드 (폰트 파일 없이)](https://patch.gg/games/blendi/solar) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/solar-hand-lettering/solar-hand-lettering.zip) | 2026-11-27 |
-| [Solar 합성 사운드 엔진 (WebAudio 전량 코드 합성)](https://patch.gg/games/blendi/solar) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/solar-sound-engine/solar-sound-engine.zip) | 2026-11-27 |
-| [Taverna waiter](https://polyfork.dev/asset/taverna-waiter-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/taverna-waiter/taverna-waiter.zip) | 2026-11-27 |

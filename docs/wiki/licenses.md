@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@de1e8625b8e7e9162710b1d402f73750443ffc9c`
+> generated from `catalog.csv@81962616f2f99714d937b853e248bffc0e6b020b`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2553개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2556개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,11 +16,11 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 2043 | 0 | 예 |
+| cc0 | CC0 | 2045 | 0 | 예 |
 | cc-by | CC-BY | 407 | 407 | 예 |
 | mit | MIT | 54 | 53 | 예 |
 | gpl | GPL 2.0/3.0 | 11 | 11 | 예 |
-| other | 기타(허용 목록 밖) | 38 | 35 | 아니오 |
+| other | 기타(허용 목록 밖) | 39 | 36 | 아니오 |
 
 ## 라이선스 문구(license)별 개수
 
@@ -28,7 +28,7 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 2033 |
+| CC0 | cc0 | X | 2035 |
 | CC-BY 4.0 | cc-by | O | 262 |
 | CC-BY 3.0 | cc-by | O | 126 |
 | MIT | mit | O | 53 |
@@ -36,7 +36,7 @@
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
 | CC0 1.0 | cc0 | X | 7 |
-| OGA-BY 3.0 | other | O | 6 |
+| OGA-BY 3.0 | other | O | 7 |
 | Apache-2.0 | other | O | 4 |
 | OFL-1.1 | other | O | 4 |
 | CC BY 4.0 | other | O | 3 |
@@ -56,7 +56,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 506개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 507개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -68,6 +68,7 @@
 | [Fairy-Tale Castle Wall](https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f) | Polyfork | CC-BY 4.0 | Fairy-Tale Castle Wall by Polyfork (https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f), CC BY 4.0 | 2026-11-29 |
 | [Fairy-Tale Palace Keep](https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165) | Polyfork | CC-BY 4.0 | Fairy-Tale Palace Keep by Polyfork (https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165), CC BY 4.0 | 2026-11-29 |
 | [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | Polyfork | CC-BY 4.0 | Helter Skelter by Polyfork (https://polyfork.dev/asset/helter-skelter-013f44), CC BY 4.0 | 2026-11-29 |
+| [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | hellovn | OGA-BY 3.0 | 필수: hellovn (opengameart.org), OGA-BY 3.0 | 2026-11-29 |
 | [Young father](https://polyfork.dev/asset/young-father-base) | Polyfork | CC-BY 4.0 | Young father by Polyfork (https://polyfork.dev/asset/young-father-base), CC BY 4.0 | 2026-11-29 |
 | [Castle Round Tower](https://polyfork.dev/asset/castle-round-tower-cde2e6) | Polyfork | CC-BY 4.0 | Castle Round Tower by Polyfork (https://polyfork.dev/asset/castle-round-tower-cde2e6), CC BY 4.0 | 2026-11-28 |
 | [Fairground Lamp Post](https://polyfork.dev/asset/fairground-lamp-post-8961cf) | Polyfork | CC-BY 4.0 | Fairground Lamp Post by Polyfork (https://polyfork.dev/asset/fairground-lamp-post-8961cf), CC BY 4.0 | 2026-11-28 |
@@ -594,10 +595,11 @@
 
 ## 허용 목록 밖 에셋 (확인 없이 쓰지 마세요)
 
-license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 38개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
+license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 39개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
 
 | 이름 | license_family | 라이선스 | 표기 필요 | AI 생성 | 추가일 |
 |---|---|---|---|---|---|
+| [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | other | OGA-BY 3.0 | O | X | 2026-11-29 |
 | [Don't Look Away 웹폰트 (Cormorant Garamond·Manrope, OFL)](https://patch.gg/games/blendi/dont-look-away) | other | OFL-1.1 | O | X | 2026-11-27 |
 | [Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명)](https://patch.gg/games/blendi/dont-look-away) | other | 알 수 없음 | O | X | 2026-11-27 |
 | [Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩)](https://patch.gg/games/blendi/small-magic) | other | 알 수 없음 | O | O | 2026-11-27 |

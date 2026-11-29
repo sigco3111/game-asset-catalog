@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261129-21 자동 수집 등록 (3팩, 2026-11-29 21:18 KST)
+
+- 팩: Chips Bag Sounds (slug chips-bag-sounds), 라이선스: CC0, 제작자: JumboSizedFish
+- 출처: https://opengameart.org/content/chips-bag-sounds
+- 저장: assets-3d-lowpoly-2 chips-bag-sounds/chips-bag-sounds.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2553→2556, 기존 행 불변 확인
+- 팩: Peaceful Adventure (slug peaceful-adventure), 라이선스: OGA-BY 3.0, 제작자: hellovn
+- 출처: https://opengameart.org/content/peaceful-adventure
+- 저장: assets-3d-lowpoly-2 peaceful-adventure/peaceful-adventure.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2553→2556, 기존 행 불변 확인
+- 팩: Russian swears male voice pack (slug russian-swears-male-voice-pack), 라이선스: CC0, 제작자: Reactorcore
+- 출처: https://opengameart.org/content/russian-swears-male-voice-pack
+- 저장: assets-3d-lowpoly-2 russian-swears-male-voice-pack/russian-swears-male-voice-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2553→2556, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261129-16 자동 수집 등록 (3팩, 2026-11-29 16:26 KST)
 
 - 팩: Chinese Garden Wall (slug chinese-garden-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork

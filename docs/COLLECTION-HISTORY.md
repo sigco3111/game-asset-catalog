@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261129-16 자동 수집 등록 (3팩, 2026-11-29 16:26 KST)
+
+- 팩: Chinese Garden Wall (slug chinese-garden-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chinese-garden-wall-d2f1a1
+- 저장: assets-3d-polyfork chinese-garden-wall/chinese-garden-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2550→2553, 기존 행 불변 확인
+- 팩: Fairy-Tale Palace Keep (slug fairy-tale-palace-keep), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165
+- 저장: assets-3d-polyfork fairy-tale-palace-keep/fairy-tale-palace-keep.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2550→2553, 기존 행 불변 확인
+- 팩: Young father (slug young-father), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/young-father-base
+- 저장: assets-3d-polyfork young-father/young-father.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2550→2553, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261129-12 자동 수집 등록 (3팩, 2026-11-29 12:19 KST)
 
 - 팩: Rusty valve sfx pack (slug rusty-valve-sfx-pack), 라이선스: CC-BY 4.0, 제작자: Axelated

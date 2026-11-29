@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261129-09 자동 수집 등록 (3팩, 2026-11-29 09:02 KST)
+
+- 팩: Chinese Zigzag Bridge (slug chinese-zigzag-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chinese-zigzag-bridge-d8519e
+- 저장: assets-3d-polyfork chinese-zigzag-bridge/chinese-zigzag-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2544→2547, 기존 행 불변 확인
+- 팩: Drop Tower Ride (slug drop-tower-ride), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/drop-tower-ride-9e616a
+- 저장: assets-3d-polyfork drop-tower-ride/drop-tower-ride.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2544→2547, 기존 행 불변 확인
+- 팩: Fairy-Tale Castle Wall (slug fairy-tale-castle-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f
+- 저장: assets-3d-polyfork fairy-tale-castle-wall/fairy-tale-castle-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2544→2547, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261129-07 자동 수집 등록 (3팩, 2026-11-29 07:45 KST)
 
 - 팩: Dark Adventure (slug dark-adventure), 라이선스: CC0, 제작자: hellovn

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a39dbd8417a0c952e75cc71c4763800a1b8bdc1a`
+> generated from `catalog.csv@09b560b52d8cd41f40f2a0c1dc2b5b3a6890ccf0`
 
 # 치유 이펙트 모음
 

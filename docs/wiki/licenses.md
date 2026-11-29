@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9d75bf8788adb9ee7491ad7c79d919a566803c24`
+> generated from `catalog.csv@54c3e413c88d227dc14f1ae64142374e5485c203`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2565개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2566개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -20,7 +20,7 @@
 | cc-by | CC-BY | 411 | 411 | 예 |
 | mit | MIT | 54 | 53 | 예 |
 | gpl | GPL 2.0/3.0 | 11 | 11 | 예 |
-| other | 기타(허용 목록 밖) | 39 | 36 | 아니오 |
+| other | 기타(허용 목록 밖) | 40 | 37 | 아니오 |
 
 ## 라이선스 문구(license)별 개수
 
@@ -37,8 +37,8 @@
 | GPL 3.0 | gpl | O | 11 |
 | CC0 1.0 | cc0 | X | 7 |
 | OGA-BY 3.0 | other | O | 7 |
+| OFL-1.1 | other | O | 5 |
 | Apache-2.0 | other | O | 4 |
-| OFL-1.1 | other | O | 4 |
 | CC BY 4.0 | other | O | 3 |
 | CC-BY 3.0 / GPL 2.0 (원본 페이지 이중 표기, 둘 다 허용 라이선스; CC-BY 3.0 선택) | cc-by | O | 3 |
 | OGA-BY 4.0 | other | O | 3 |
@@ -56,10 +56,11 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 511개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 512개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | The Funnel Project Authors (Dicotype) / The Red Hat Project Authors | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-30 |
 | [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | 필수: 각 모델의 Sketchfab 제작자(farhad.Guli, shakiller, AllQuad, eccwng, Saandy) + 수정자 Patch, CC BY 4.0 (CREDITS.txt 참조) | 2026-11-30 |
 | [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | Polyfork | CC-BY 4.0 | Chinese Garden Wall by Polyfork (https://polyfork.dev/asset/chinese-garden-wall-d2f1a1), CC BY 4.0 | 2026-11-29 |
 | [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | Polyfork | CC-BY 4.0 | Chinese Octagonal Pagoda by Polyfork (https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa), CC BY 4.0 | 2026-11-29 |
@@ -599,10 +600,11 @@
 
 ## 허용 목록 밖 에셋 (확인 없이 쓰지 마세요)
 
-license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 39개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
+license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 40개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
 
 | 이름 | license_family | 라이선스 | 표기 필요 | AI 생성 | 추가일 |
 |---|---|---|---|---|---|
+| [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | other | OFL-1.1 | O | X | 2026-11-30 |
 | [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | other | OGA-BY 3.0 | O | X | 2026-11-29 |
 | [Don't Look Away 웹폰트 (Cormorant Garamond·Manrope, OFL)](https://patch.gg/games/blendi/dont-look-away) | other | OFL-1.1 | O | X | 2026-11-27 |
 | [Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명)](https://patch.gg/games/blendi/dont-look-away) | other | 알 수 없음 | O | X | 2026-11-27 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b3b82312c189586291f90822c561b64f897227c2`
+> generated from `catalog.csv@7ed99243d4d6583a2d2200f418343a0ed6167c53`
 
 # 3D 건물 모음
 

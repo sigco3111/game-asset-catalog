@@ -140,3 +140,4 @@
 - 2026-11-20 pixelfx 이펙트 244종 추가(assets-2d-pixel, MIT, 제작자 Patch)
 - 2026-11-24 Cold Smoke 프로젝트 코드 3팩 추가(assets-code, MIT, 제작자 Huisky): 절차적 인체 생성(Human)·WebAudio 음악·효과음 합성·SDF 메쉬 생성. 모캡 데이터·폰트는 권리 확인 보류로 제외. 포털 2345팩
 - 2026-11-30 Friendlies·Cold Embers 수동 수집 (5팩, 사용자 요청): friendlies-favela-houses(3D, CC0, AI 생성), friendlies-players(3D, CC0, AI 생성), friendlies-paintings(2D 텍스처, CC0, AI 생성), friendlies-kevin-macleod-music(음악 5곡, CC-BY 4.0 표기 필수), cold-embers-icons(SVG 307개, GPL-3.0-or-later, CC0 아님). Friendlies 효과음 30개는 Sonniss 약관(파일 재배포 금지)으로 제외. catalog.csv 2573→2578
+- 2026-11-30 Dead Summer 수동 수집 (2팩, 사용자 요청): dead-summer-characters(3D, Sketchfab 캐릭터 6종, CC BY 4.0 표기 필수, 원작자 수정본), dead-summer-fonts(폰트, OFL-1.1, 한글 서브셋 포함). 건물·차량·텍스처·코드는 코드 생성물이며 원작 LICENSE가 없어 제외, Quaternius Ultimate Animated Character Pack은 기존 등록분이라 중복 제외. catalog.csv 2578→2580

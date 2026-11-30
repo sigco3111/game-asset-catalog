@@ -1,5 +1,15 @@
 # 수집 이력 (라운드별 상세)
 
+### Bastionfall 한글화 후 코드 에셋 등록 (3팩, 2026-11-30 KST)
+
+- 팩: Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT) (slug bastionfall-audio-synth), 라이선스: MIT, 제작자: Chris Edwards
+- 팩: Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT) (slug bastionfall-tower-monster-models), 라이선스: MIT, 제작자: Chris Edwards
+- 팩: Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT) (slug bastionfall-world-terrain-fx), 라이선스: MIT, 제작자: Chris Edwards
+- 출처: https://github.com/ChrisEdwards/bastionfall (MIT, 원작 영문 소스 커밋 7c6dd22)
+- 저장: assets-code (커밋 3fba7d0)
+- 포털 등록: catalog.csv 2580→2583, 기존 행 불변 확인
+- 규칙 메모: 모든 에셋이 코드 생성이라 외부 모델·음원 파일 없음. 구문 검사만 통과, 단독 실행 미검증
+
 ### AUTO-20261130-11 자동 수집 등록 (3팩, 2026-11-30 11:14 KST)
 
 - 팩: 5 Blip UI sound effects! (slug 5-blip-ui-sound-effects), 라이선스: CC0, 제작자: FunnyDude

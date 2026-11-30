@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7e158a3a72ddcba6b0606ef753c6df4074b748fe`
+> generated from `catalog.csv@85e248db48e96274406ba479561e3f3eedd56a9c`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-tower-monster-models/bastionfall-tower-monster-models.zip) | 2026-11-30 |
+| [Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip) | 2026-11-30 |
+| [Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-audio-synth/bastionfall-audio-synth.zip) | 2026-11-30 |
 | [Cold Embers SVG 아이콘 (307개, GPL)](https://github.com/worldv4nquisher-cyber/Cold-Embers) | `icon` | worldv4nquisher-cyber (Cold Embers 寒烬北行) | GPL 3.0 (GPL-3.0-or-later) | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/cold-embers-icons/cold-embers-icons.zip) | 2026-11-30 |
 | [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/covered-wooden-bridge/covered-wooden-bridge.zip) | 2026-11-30 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | `font` | Black Han Sans Project Authors / Google·Adobe (Noto Sans KR) / Dharma Type (Bebas Neue) / Oswald Project Authors | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/dead-summer-fonts/dead-summer-fonts.zip) | 2026-11-30 |
@@ -110,6 +113,3 @@
 | [Poly Haven Glasshouse Sunset](https://polyhaven.com/a/glasshouse_sunset) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-glasshouse-sunset/glasshouse_sunset_1k.hdr) | 2026-11-27 |
 | [Poly Haven Gravel Embedded Concrete 02](https://polyhaven.com/a/gravel_embedded_concrete_02) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-gravel-embedded-concrete-02/polyhaven-gravel-embedded-concrete-02.zip) | 2026-11-27 |
 | [Poly Haven Herringbone Concrete Tile 03](https://polyhaven.com/a/herringbone_concrete_tile_03) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-herringbone-concrete-tile-03/polyhaven-herringbone-concrete-tile-03.zip) | 2026-11-27 |
-| [Poly Haven Long Life Food](https://polyhaven.com/a/long_life_food) | `model-3d` | Mia Pecina Zorko | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-long-life-food/polyhaven-long-life-food.zip) | 2026-11-27 |
-| [Poly Haven Medical Tape](https://polyhaven.com/a/medical_tape) | `model-3d` | Miroslav Turura | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-medical-tape/polyhaven-medical-tape.zip) | 2026-11-27 |
-| [Poly Haven Multicolored Pebble Floor](https://polyhaven.com/a/multicolored_pebble_floor) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-multicolored-pebble-floor/polyhaven-multicolored-pebble-floor.zip) | 2026-11-27 |

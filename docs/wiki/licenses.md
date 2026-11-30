@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7e158a3a72ddcba6b0606ef753c6df4074b748fe`
+> generated from `catalog.csv@85e248db48e96274406ba479561e3f3eedd56a9c`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2580개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2583개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 2055 | 0 | 예 |
 | cc-by | CC-BY | 417 | 417 | 예 |
-| mit | MIT | 54 | 53 | 예 |
+| mit | MIT | 57 | 56 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
 
@@ -31,7 +31,7 @@
 | CC0 | cc0 | X | 2045 |
 | CC-BY 4.0 | cc-by | O | 271 |
 | CC-BY 3.0 | cc-by | O | 127 |
-| MIT | mit | O | 53 |
+| MIT | mit | O | 56 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -58,10 +58,13 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 521개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 524개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | Chris Edwards | MIT | required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지 | 2026-11-30 |
+| [Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | Chris Edwards | MIT | required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지 | 2026-11-30 |
+| [Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT)](https://github.com/ChrisEdwards/bastionfall) | Chris Edwards | MIT | required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지 | 2026-11-30 |
 | [Cold Embers SVG 아이콘 (307개, GPL)](https://github.com/worldv4nquisher-cyber/Cold-Embers) | worldv4nquisher-cyber (Cold Embers 寒烬北行) | GPL 3.0 (GPL-3.0-or-later) | 필수(GPL-3.0-or-later): 원작자 worldv4nquisher-cyber 표기, GPL 전문과 저작권 고지 유지, 이를 포함한 결과물은 GPL 조건 적용(게임 통합 시 범위 별도 검토) | 2026-11-30 |
 | [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | Polyfork | CC-BY 4.0 | Covered Wooden Bridge by Polyfork (https://polyfork.dev/asset/covered-wooden-bridge-eaca64), CC BY 4.0 | 2026-11-30 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | Black Han Sans Project Authors / Google·Adobe (Noto Sans KR) / Dharma Type (Bebas Neue) / Oswald Project Authors | OFL-1.1 | required (OFL-1.1): OFL 전문 유지(fonts/LICENSES.txt), 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-30 |

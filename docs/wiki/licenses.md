@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5315b3936f15cfcce2e0b5842f190ae92f7653e8`
+> generated from `catalog.csv@908a10069415f759833952d0e52867581ad57406`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2586개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2592개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 2056 | 0 | 예 |
-| cc-by | CC-BY | 419 | 419 | 예 |
+| cc-by | CC-BY | 425 | 425 | 예 |
 | mit | MIT | 57 | 56 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 2046 |
-| CC-BY 4.0 | cc-by | O | 273 |
+| CC-BY 4.0 | cc-by | O | 279 |
 | CC-BY 3.0 | cc-by | O | 127 |
 | MIT | mit | O | 56 |
 | 알 수 없음 | other | O | 15 |
@@ -58,23 +58,29 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 526개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 532개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | Chris Edwards | MIT | required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지 | 2026-11-30 |
 | [Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | Chris Edwards | MIT | required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지 | 2026-11-30 |
 | [Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT)](https://github.com/ChrisEdwards/bastionfall) | Chris Edwards | MIT | required (MIT): Copyright (c) 2026 Chris Edwards — 저작권·허가 고지 유지 | 2026-11-30 |
+| [Cantilever Rack](https://polyfork.dev/asset/cantilever-rack-7923a7) | Polyfork | CC-BY 4.0 | Cantilever Rack by Polyfork (https://polyfork.dev/asset/cantilever-rack-7923a7), CC BY 4.0 | 2026-11-30 |
 | [Cold Embers SVG 아이콘 (307개, GPL)](https://github.com/worldv4nquisher-cyber/Cold-Embers) | worldv4nquisher-cyber (Cold Embers 寒烬北行) | GPL 3.0 (GPL-3.0-or-later) | 필수(GPL-3.0-or-later): 원작자 worldv4nquisher-cyber 표기, GPL 전문과 저작권 고지 유지, 이를 포함한 결과물은 GPL 조건 적용(게임 통합 시 범위 별도 검토) | 2026-11-30 |
 | [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | Polyfork | CC-BY 4.0 | Covered Wooden Bridge by Polyfork (https://polyfork.dev/asset/covered-wooden-bridge-eaca64), CC BY 4.0 | 2026-11-30 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | Black Han Sans Project Authors / Google·Adobe (Noto Sans KR) / Dharma Type (Bebas Neue) / Oswald Project Authors | OFL-1.1 | required (OFL-1.1): OFL 전문 유지(fonts/LICENSES.txt), 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-30 |
 | [Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0)](https://github.com/sigco3111/dead-summer) | ardhanaputra, oscar\_creativo, pxltiger, LxNazarov, jungle\_jim, LasquetiSpice (Sketchfab) | CC-BY 4.0 | 필수 (CC BY 4.0): 모델마다 제목·작가·출처 링크 표기, 변경 사실 표기. 목록은 zip 안 CREDITS.txt | 2026-11-30 |
+| [Dock Traffic Light](https://polyfork.dev/asset/dock-traffic-light-7ccd77) | Polyfork | CC-BY 4.0 | Dock Traffic Light by Polyfork (https://polyfork.dev/asset/dock-traffic-light-7ccd77), CC BY 4.0 | 2026-11-30 |
+| [Electric Pallet Stacker](https://polyfork.dev/asset/electric-pallet-stacker-5d9e8a) | Polyfork | CC-BY 4.0 | Electric Pallet Stacker by Polyfork (https://polyfork.dev/asset/electric-pallet-stacker-5d9e8a), CC BY 4.0 | 2026-11-30 |
 | [Finger-Drawn Sand Furrow Decal](https://polyfork.dev/asset/finger-drawn-sand-furrow-81d264) | Polyfork | CC-BY 4.0 | Finger-Drawn Sand Furrow Decal by Polyfork (https://polyfork.dev/asset/finger-drawn-sand-furrow-81d264), CC BY 4.0 | 2026-11-30 |
 | [Friendlies 음악 5곡 (Kevin MacLeod)](https://incompetech.com/music/royalty-free/) | Kevin MacLeod (incompetech.com) | CC-BY 4.0 | 필수: "Casa Bossa Nova", "BossaBossa", "Beachfront Celebration", "Samba Isobel", "Blobby Samba" by Kevin MacLeod (incompetech.com), CC BY 4.0; 변경: MP3→Ogg Vorbis 변환(Patch) | 2026-11-30 |
+| [Ice-Ray Paving Slab](https://polyfork.dev/asset/ice-ray-paving-slab-5ad5d8) | Polyfork | CC-BY 4.0 | Ice-Ray Paving Slab by Polyfork (https://polyfork.dev/asset/ice-ray-paving-slab-5ad5d8), CC BY 4.0 | 2026-11-30 |
 | [Level 0 Survive Props](https://github.com/animenzzz128/level-0-survive) | Jacky Yao (animenzzz128) | CC BY-SA 3.0 | 필수: "Level 0: Survive" Jacky Yao + Backrooms Wiki 개념(Level 0 "Threshold": DivineAtlas, DrAkimoto, RobertGoerman), CC BY-SA 3.0; 동일조건 공유(수정본도 CC BY-SA 3.0 또는 호환) | 2026-11-30 |
 | [Metal hit](https://opengameart.org/content/metal-hit-0) | ycake | CC-BY 4.0 | 필수: ycake (opengameart.org), CC-BY 4.0 | 2026-11-30 |
 | [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | The Funnel Project Authors (Dicotype) / The Red Hat Project Authors | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-30 |
+| [River Embankment Wall](https://polyfork.dev/asset/river-embankment-wall-1182d4) | Polyfork | CC-BY 4.0 | River Embankment Wall by Polyfork (https://polyfork.dev/asset/river-embankment-wall-1182d4), CC BY 4.0 | 2026-11-30 |
 | [Roller Coaster Car](https://polyfork.dev/asset/roller-coaster-car-0ab591) | Polyfork | CC-BY 4.0 | Roller Coaster Car by Polyfork (https://polyfork.dev/asset/roller-coaster-car-0ab591), CC BY 4.0 | 2026-11-30 |
+| [Sandplay Glass Nugget](https://polyfork.dev/asset/sandplay-glass-nugget-49d2c9) | Polyfork | CC-BY 4.0 | Sandplay Glass Nugget by Polyfork (https://polyfork.dev/asset/sandplay-glass-nugget-49d2c9), CC BY 4.0 | 2026-11-30 |
 | [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | 필수: 각 모델의 Sketchfab 제작자(farhad.Guli, shakiller, AllQuad, eccwng, Saandy) + 수정자 Patch, CC BY 4.0 (CREDITS.txt 참조) | 2026-11-30 |
 | [Zombie Noises](https://opengameart.org/content/zombie-noises) | DonkeyMan | CC-BY 4.0 | 필수: DonkeyMan (opengameart.org), CC-BY 4.0 | 2026-11-30 |
 | [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | Polyfork | CC-BY 4.0 | Chinese Garden Wall by Polyfork (https://polyfork.dev/asset/chinese-garden-wall-d2f1a1), CC BY 4.0 | 2026-11-29 |

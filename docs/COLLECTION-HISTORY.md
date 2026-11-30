@@ -1,5 +1,33 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261201-01 자동 수집 등록 (6팩, 2026-12-01 01:14 KST)
+
+- 팩: Cantilever Rack (slug cantilever-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cantilever-rack-7923a7
+- 저장: assets-3d-polyfork cantilever-rack/cantilever-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2586→2592, 기존 행 불변 확인
+- 팩: Dock Traffic Light (slug dock-traffic-light), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dock-traffic-light-7ccd77
+- 저장: assets-3d-polyfork dock-traffic-light/dock-traffic-light.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2586→2592, 기존 행 불변 확인
+- 팩: Electric Pallet Stacker (slug electric-pallet-stacker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/electric-pallet-stacker-5d9e8a
+- 저장: assets-3d-polyfork electric-pallet-stacker/electric-pallet-stacker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2586→2592, 기존 행 불변 확인
+- 팩: Ice-Ray Paving Slab (slug ice-ray-paving-slab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ice-ray-paving-slab-5ad5d8
+- 저장: assets-3d-polyfork ice-ray-paving-slab/ice-ray-paving-slab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2586→2592, 기존 행 불변 확인
+- 팩: River Embankment Wall (slug river-embankment-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/river-embankment-wall-1182d4
+- 저장: assets-3d-polyfork river-embankment-wall/river-embankment-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2586→2592, 기존 행 불변 확인
+- 팩: Sandplay Glass Nugget (slug sandplay-glass-nugget), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sandplay-glass-nugget-49d2c9
+- 저장: assets-3d-polyfork sandplay-glass-nugget/sandplay-glass-nugget.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2586→2592, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261130-20 자동 수집 등록 (3팩, 2026-11-30 20:35 KST)
 
 - 팩: Alert/Notification Sound (slug alertnotification-sound), 라이선스: CC0, 제작자: frosty ham

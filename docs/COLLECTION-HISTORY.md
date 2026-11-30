@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261130-11 자동 수집 등록 (3팩, 2026-11-30 11:14 KST)
+
+- 팩: 5 Blip UI sound effects! (slug 5-blip-ui-sound-effects), 라이선스: CC0, 제작자: FunnyDude
+- 출처: https://opengameart.org/content/5-blip-ui-sound-effects
+- 저장: assets-3d-lowpoly-2 5-blip-ui-sound-effects/5-blip-ui-sound-effects.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2570→2573, 기존 행 불변 확인
+- 팩: Middle Mouse Click (slug middle-mouse-click), 라이선스: CC0, 제작자: 1j01
+- 출처: https://opengameart.org/content/middle-mouse-click
+- 저장: assets-3d-lowpoly-2 middle-mouse-click/middle-mouse-click.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2570→2573, 기존 행 불변 확인
+- 팩: Monster Scream (slug monster-scream), 라이선스: CC-BY 3.0, 제작자: SneidXK
+- 출처: https://opengameart.org/content/monster-scream
+- 저장: assets-3d-lowpoly-2 monster-scream/monster-scream.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2570→2573, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261130-07 자동 수집 등록 (3팩, 2026-11-30 07:54 KST)
 
 - 팩: Covered Wooden Bridge (slug covered-wooden-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4dd217bc3562fab62cbb0dcde51de098a5b383bb`
+> generated from `catalog.csv@94c2ebc666d0df4c657a6299f468e1e22413068a`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -21,6 +21,7 @@
 | [The Blue Hour 1920s Characters](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip) | 2026-11-30 |
 | [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-hour-artdeco-props/blue-hour-artdeco-props.zip) | 2026-11-30 |
 | [The Blue Hour Footsteps & Lighter SFX](https://patch.gg/games/blendi/the-blue-hour) | `sfx` | allrealsound, magnuscarlssen (Freesound), 편집: Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/blue-hour-foley-sfx/blue-hour-foley-sfx.zip) | 2026-11-30 |
+| [5 Blip UI sound effects!](https://opengameart.org/content/5-blip-ui-sound-effects) | `sfx` | FunnyDude | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/5-blip-ui-sound-effects/5-blip-ui-sound-effects.zip) | 2026-11-29 |
 | [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-garden-wall/chinese-garden-wall.zip) | 2026-11-29 |
 | [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-octagonal-pagoda/chinese-octagonal-pagoda.zip) | 2026-11-29 |
 | [Chinese Paifang Archway](https://polyfork.dev/asset/chinese-paifang-archway-8a9e41) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-paifang-archway/chinese-paifang-archway.zip) | 2026-11-29 |
@@ -32,6 +33,8 @@
 | [Fairy-Tale Palace Keep](https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-palace-keep/fairy-tale-palace-keep.zip) | 2026-11-29 |
 | [Fresh Meat](https://opengameart.org/content/fresh-meat) | `sfx` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/fresh-meat/fresh-meat.zip) | 2026-11-29 |
 | [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/helter-skelter/helter-skelter.zip) | 2026-11-29 |
+| [Middle Mouse Click](https://opengameart.org/content/middle-mouse-click) | `sfx` | 1j01 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/middle-mouse-click/middle-mouse-click.zip) | 2026-11-29 |
+| [Monster Scream](https://opengameart.org/content/monster-scream) | `sfx` | SneidXK | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/monster-scream/monster-scream.zip) | 2026-11-29 |
 | [Open Stable](https://polyfork.dev/asset/open-stable-dbf2d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/open-stable/open-stable.zip) | 2026-11-29 |
 | [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | `music` | hellovn | OGA-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/peaceful-adventure/peaceful-adventure.zip) | 2026-11-29 |
 | [Russian swears male voice pack](https://opengameart.org/content/russian-swears-male-voice-pack) | `sfx` | Reactorcore | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/russian-swears-male-voice-pack/russian-swears-male-voice-pack.zip) | 2026-11-29 |
@@ -110,6 +113,3 @@
 | [Poly Haven Plastic Crate 03](https://polyhaven.com/a/plastic_crate_03) | `model-3d` | Pacific Penguin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-plastic-crate-03/polyhaven-plastic-crate-03.zip) | 2026-11-27 |
 | [Poly Haven Plastic Torch 6V](https://polyhaven.com/a/pastic_torch_6v) | `model-3d` | James Cocks | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-pastic-torch-6v/polyhaven-pastic-torch-6v.zip) | 2026-11-27 |
 | [Poly Haven Portable Generator](https://polyhaven.com/a/portable_generator) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-portable-generator/polyhaven-portable-generator.zip) | 2026-11-27 |
-| [Poly Haven Portable Searchlight](https://polyhaven.com/a/portable_searchlight) | `model-3d` | Elijah Cragg | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-portable-searchlight/polyhaven-portable-searchlight.zip) | 2026-11-27 |
-| [Poly Haven Raw Wooden Floor 01](https://polyhaven.com/a/raw_wooden_floor_01) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-raw-wooden-floor-01/polyhaven-raw-wooden-floor-01.zip) | 2026-11-27 |
-| [Poly Haven Ribbed Block Wall](https://polyhaven.com/a/ribbed_block_wall) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-ribbed-block-wall/polyhaven-ribbed-block-wall.zip) | 2026-11-27 |

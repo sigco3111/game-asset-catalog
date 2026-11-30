@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261130-20 자동 수집 등록 (3팩, 2026-11-30 20:35 KST)
+
+- 팩: Alert/Notification Sound (slug alertnotification-sound), 라이선스: CC0, 제작자: frosty ham
+- 출처: https://opengameart.org/content/alertnotification-sound
+- 저장: assets-3d-lowpoly-2 alertnotification-sound/alertnotification-sound.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2583→2586, 기존 행 불변 확인
+- 팩: Metal hit (slug metal-hit-0), 라이선스: CC-BY 4.0, 제작자: ycake
+- 출처: https://opengameart.org/content/metal-hit-0
+- 저장: assets-3d-lowpoly-2 metal-hit-0/metal-hit-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2583→2586, 기존 행 불변 확인
+- 팩: Zombie Noises (slug zombie-noises), 라이선스: CC-BY 4.0, 제작자: DonkeyMan
+- 출처: https://opengameart.org/content/zombie-noises
+- 저장: assets-3d-lowpoly-2 zombie-noises/zombie-noises.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2583→2586, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### Bastionfall 한글화 후 코드 에셋 등록 (3팩, 2026-11-30 KST)
 
 - 팩: Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT) (slug bastionfall-audio-synth), 라이선스: MIT, 제작자: Chris Edwards

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@85e248db48e96274406ba479561e3f3eedd56a9c`
+> generated from `catalog.csv@5315b3936f15cfcce2e0b5842f190ae92f7653e8`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Alert/Notification Sound](https://opengameart.org/content/alertnotification-sound) | `sfx` | frosty ham | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/alertnotification-sound/alertnotification-sound.zip) | 2026-11-30 |
 | [Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-tower-monster-models/bastionfall-tower-monster-models.zip) | 2026-11-30 |
 | [Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip) | 2026-11-30 |
 | [Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-audio-synth/bastionfall-audio-synth.zip) | 2026-11-30 |
@@ -26,11 +27,13 @@
 | [Friendlies 선수 캐릭터 6종](https://patch.gg/games/blendi/friendlies) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/friendlies-players/friendlies-players.zip) | 2026-11-30 |
 | [Friendlies 음악 5곡 (Kevin MacLeod)](https://incompetech.com/music/royalty-free/) | `music` | Kevin MacLeod (incompetech.com) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/friendlies-kevin-macleod-music/friendlies-kevin-macleod-music.zip) | 2026-11-30 |
 | [Level 0 Survive Props](https://github.com/animenzzz128/level-0-survive) | `model-3d` | Jacky Yao (animenzzz128) | CC BY-SA 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/level-0-survive-props/level-0-survive-props.zip) | 2026-11-30 |
+| [Metal hit](https://opengameart.org/content/metal-hit-0) | `sfx` | ycake | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/metal-hit-0/metal-hit-0.zip) | 2026-11-30 |
 | [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | `font` | The Funnel Project Authors (Dicotype) / The Red Hat Project Authors | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/ringfall-fonts/ringfall-fonts.zip) | 2026-11-30 |
 | [Roller Coaster Car](https://polyfork.dev/asset/roller-coaster-car-0ab591) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/roller-coaster-car/roller-coaster-car.zip) | 2026-11-30 |
 | [The Blue Hour 1920s Characters](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip) | 2026-11-30 |
 | [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-hour-artdeco-props/blue-hour-artdeco-props.zip) | 2026-11-30 |
 | [The Blue Hour Footsteps & Lighter SFX](https://patch.gg/games/blendi/the-blue-hour) | `sfx` | allrealsound, magnuscarlssen (Freesound), 편집: Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/blue-hour-foley-sfx/blue-hour-foley-sfx.zip) | 2026-11-30 |
+| [Zombie Noises](https://opengameart.org/content/zombie-noises) | `sfx` | DonkeyMan | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/zombie-noises/zombie-noises.zip) | 2026-11-30 |
 | [5 Blip UI sound effects!](https://opengameart.org/content/5-blip-ui-sound-effects) | `sfx` | FunnyDude | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/5-blip-ui-sound-effects/5-blip-ui-sound-effects.zip) | 2026-11-29 |
 | [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-garden-wall/chinese-garden-wall.zip) | 2026-11-29 |
 | [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-octagonal-pagoda/chinese-octagonal-pagoda.zip) | 2026-11-29 |
@@ -110,6 +113,3 @@
 | [Poly Haven Dashed Anti Skid Tiles](https://polyhaven.com/a/dashed_anti_skid_tiles) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-dashed-anti-skid-tiles/polyhaven-dashed-anti-skid-tiles.zip) | 2026-11-27 |
 | [Poly Haven Dining Table](https://polyhaven.com/a/dining_table) | `model-3d` | Aron Łyczek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-dining-table/polyhaven-dining-table.zip) | 2026-11-27 |
 | [Poly Haven Flood Lights](https://polyhaven.com/a/flood_lights) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-flood-lights/polyhaven-flood-lights.zip) | 2026-11-27 |
-| [Poly Haven Glasshouse Sunset](https://polyhaven.com/a/glasshouse_sunset) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-glasshouse-sunset/glasshouse_sunset_1k.hdr) | 2026-11-27 |
-| [Poly Haven Gravel Embedded Concrete 02](https://polyhaven.com/a/gravel_embedded_concrete_02) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-gravel-embedded-concrete-02/polyhaven-gravel-embedded-concrete-02.zip) | 2026-11-27 |
-| [Poly Haven Herringbone Concrete Tile 03](https://polyhaven.com/a/herringbone_concrete_tile_03) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-herringbone-concrete-tile-03/polyhaven-herringbone-concrete-tile-03.zip) | 2026-11-27 |

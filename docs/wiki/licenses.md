@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f50e8d5040b88396153bde2107df55d625c07af3`
+> generated from `catalog.csv@626918289b06295c905d2fde05f1d2c38c1ee7f2`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2592개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2594개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,7 +16,7 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 2056 | 0 | 예 |
+| cc0 | CC0 | 2058 | 0 | 예 |
 | cc-by | CC-BY | 425 | 425 | 예 |
 | mit | MIT | 57 | 56 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
@@ -35,7 +35,7 @@
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
-| CC0 1.0 | cc0 | X | 7 |
+| CC0 1.0 | cc0 | X | 9 |
 | OGA-BY 3.0 | other | O | 7 |
 | OFL-1.1 | other | O | 6 |
 | Apache-2.0 | other | O | 4 |
@@ -597,10 +597,12 @@
 
 ## 라이선스 비고(license_note)가 있는 에셋
 
-이중 표기 등으로 선택한 라이선스를 기록한 에셋 19개입니다. 비고는 색인 값 그대로입니다.
+이중 표기 등으로 선택한 라이선스를 기록한 에셋 21개입니다. 비고는 색인 값 그대로입니다.
 
 | 이름 | 라이선스 | 비고 |
 |---|---|---|
+| [Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | CC0 1.0 | 1.0 |
+| [Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | CC0 1.0 | 1.0 |
 | [Cold Embers SVG 아이콘 (307개, GPL)](https://github.com/worldv4nquisher-cyber/Cold-Embers) | GPL 3.0 (GPL-3.0-or-later) | GPL-3.0-or-later |
 | [Don't Look Away 석재·목재 PBR 텍스처 (Poly Haven CC0)](https://patch.gg/games/blendi/dont-look-away) | CC0 1.0 | 1.0 |
 | [Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성)](https://patch.gg/games/blendi/dont-look-away) | CC0 1.0 | 1.0 |

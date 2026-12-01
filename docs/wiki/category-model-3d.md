@@ -1,22 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f50e8d5040b88396153bde2107df55d625c07af3`
+> generated from `catalog.csv@626918289b06295c905d2fde05f1d2c38c1ee7f2`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **882개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **883개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 882개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 883개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `model-3d` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-scan-models/wild-fields-1648-scan-models.zip) | 2026-12-01 |
 | [Cantilever Rack](https://polyfork.dev/asset/cantilever-rack-7923a7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cantilever-rack/cantilever-rack.zip) | 2026-11-30 |
 | [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/covered-wooden-bridge/covered-wooden-bridge.zip) | 2026-11-30 |
 | [Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0)](https://github.com/sigco3111/dead-summer) | `model-3d` | ardhanaputra, oscar\_creativo, pxltiger, LxNazarov, jungle\_jim, LasquetiSpice (Sketchfab) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/dead-summer-characters/dead-summer-characters.zip) | 2026-11-30 |
@@ -416,4 +417,3 @@
 | [mini-characters](https://opengameart.org/content/mini-characters) | `model-3d` | 출처 페이지 참조 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/mini-characters/mini-characters.zip) | 2026-11-17 |
 | [mini-shop](https://opengameart.org/content/mini-shop) | `model-3d` | 출처 페이지 참조 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/mini-shop/mini-shop.zip) | 2026-11-17 |
 | [Poly Haven Grass Medium 01](https://polyhaven.com/a/grass_medium_01) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-grass-medium-01/polyhaven-grass-medium-01.zip) | 2026-11-17 |
-| [sissors and a stappler](https://opengameart.org/content/sissors-and-a-stappler) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sissors-and-a-stappler/sissors-and-a-stappler.zip) | 2026-11-17 |

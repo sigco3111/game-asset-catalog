@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f50e8d5040b88396153bde2107df55d625c07af3`
+> generated from `catalog.csv@626918289b06295c905d2fde05f1d2c38c1ee7f2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,8 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `other` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-pbr-textures/wild-fields-1648-pbr-textures.zip) | 2026-12-01 |
+| [Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `model-3d` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-scan-models/wild-fields-1648-scan-models.zip) | 2026-12-01 |
 | [Alert/Notification Sound](https://opengameart.org/content/alertnotification-sound) | `sfx` | frosty ham | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/alertnotification-sound/alertnotification-sound.zip) | 2026-11-30 |
 | [Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-tower-monster-models/bastionfall-tower-monster-models.zip) | 2026-11-30 |
 | [Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip) | 2026-11-30 |
@@ -111,5 +113,3 @@
 | [I Miss You](https://opengameart.org/content/i-miss-you-0) | `music` | purrplecat | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-i-miss-you-0/i-miss-you-0.zip) | 2026-11-27 |
 | [Jumpscare sound](https://opengameart.org/content/jumpscare-sound) | `sfx` | Orcblood Finegold | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/jumpscare-sound/jumpscare-sound.zip) | 2026-11-27 |
 | [Machete](https://opengameart.org/content/machete) | `music` | Guy G. Gamerson | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/machete/machete.zip) | 2026-11-27 |
-| [Pixel\_Boss](https://opengameart.org/content/pixelboss) | `music` | G\_P | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/pixelboss/pixelboss.zip) | 2026-11-27 |
-| [Poly Haven Aarfontein Dawn](https://polyhaven.com/a/aarfontein_dawn) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/polyhaven-aarfontein-dawn/aarfontein_dawn_1k.hdr) | 2026-11-27 |

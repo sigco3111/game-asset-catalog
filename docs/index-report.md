@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@f50e8d5040b88396153bde2107df55d625c07af3`
-- 데이터 행 수: **2592**
+- 원본: `catalog.csv@626918289b06295c905d2fde05f1d2c38c1ee7f2`
+- 데이터 행 수: **2594**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 3,920,401 bytes, `assets-index.min.json` 3,172,800 bytes
+- 파일 크기: `assets-index.json` 3,924,279 bytes, `assets-index.min.json` 3,175,917 bytes
 
 ## 2. 집계
 
@@ -19,7 +19,7 @@
 | assets-2d-pixel | 733 |
 | assets-audio | 595 |
 | assets-3d-lowpoly | 510 |
-| assets-3d-lowpoly-2 | 297 |
+| assets-3d-lowpoly-2 | 299 |
 | assets-ui-icons | 264 |
 | assets-3d-polyfork | 150 |
 | assets-code | 40 |
@@ -29,11 +29,11 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 882 |
+| model-3d | 883 |
 | music | 321 |
 | sfx | 269 |
 | ui | 235 |
-| other | 180 |
+| other | 181 |
 | sprite-2d | 173 |
 | effect | 147 |
 | tileset-2d | 146 |
@@ -54,7 +54,7 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 570 |
+| 3D 모델 | model-3d | 571 |
 | 음악 | music | 298 |
 | 효과음 | sfx | 269 |
 | 3D | model-3d | 237 |
@@ -90,13 +90,13 @@
 | 2D·텍스처 | other | 4 |
 | 3D 자연 | model-3d | 4 |
 | 코드 모듈 (오디오) | other | 4 |
+| 텍스처 | other | 4 |
 | 2D 맵 | map-2d | 3 |
 | 2D 일러스트 | other | 3 |
 | 3D 동물 | model-3d | 3 |
 | model-3d | other | 3 |
 | 음성 | voice | 3 |
 | 코드 모듈 (렌더링) | other | 3 |
-| 텍스처 | other | 3 |
 | 2D | portrait | 2 |
 | 2D 퍼즐 | puzzle | 2 |
 | 3D 애니메이션 | model-3d | 2 |
@@ -138,7 +138,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 2056 |
+| cc0 | 2058 |
 | cc-by | 425 |
 | mit | 57 |
 | other | 42 |
@@ -155,7 +155,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 알 수 없음 | 15 |
 | CC-BY | 11 |
 | GPL 3.0 | 11 |
-| CC0 1.0 | 7 |
+| CC0 1.0 | 9 |
 | OGA-BY 3.0 | 7 |
 | OFL-1.1 | 6 |
 | Apache-2.0 | 4 |
@@ -208,12 +208,13 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-11-28 | 21 |
 | 2026-11-29 | 21 |
 | 2026-11-30 | 27 |
+| 2026-12-01 | 2 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 663 |
+| 3d | 664 |
 | lowpoly | 309 |
 | opengameart | 295 |
 | 2d | 278 |
@@ -226,17 +227,17 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | fantasy | 126 |
 | audio | 118 |
 | icons | 110 |
+| texture | 108 |
 | platformer | 107 |
-| texture | 107 |
 | ui | 100 |
 | character | 93 |
-| cc0 | 87 |
+| cc0 | 89 |
 | effect | 85 |
 | animated | 84 |
 | magic | 77 |
 | tileset | 69 |
+| medieval | 65 |
 | effects | 64 |
-| medieval | 64 |
 | modular | 62 |
 | spell | 62 |
 | sprite | 60 |
@@ -264,16 +265,16 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 27 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 292 / 2592
+- effect_kind가 하나 이상인 에셋: 292 / 2594
 
-- attribution_required=true: 532, ai_generated=true: 51, preview 있음: 2014, 분할(split) 행: 151
+- attribution_required=true: 532, ai_generated=true: 51, preview 있음: 2016, 분할(split) 행: 151
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
 ### 3.1 필수 필드가 빈 행: 0건
 
 
-### 3.2 source_url 중복: 37개 URL에 걸쳐 114행 (한 페이지에서 여러 팩을 만든 경우 포함)
+### 3.2 source_url 중복: 38개 URL에 걸쳐 116행 (한 페이지에서 여러 팩을 만든 경우 포함)
 
 | source_url | 행 수 | id 예시 |
 |---|---|---|
@@ -316,12 +317,12 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
 - 허용 목록과 정확히 일치: 2531행
-- 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 19행 (11종)
+- 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
 - 허용 목록에 해당하지 않음: **42행** (9종)
 
 | 부가 설명이 붙은 license | 행 수 |
 |---|---|
-| CC0 1.0 | 7 |
+| CC0 1.0 | 9 |
 | CC-BY 3.0 / GPL 2.0 (원본 페이지 이중 표기, 둘 다 허용 라이선스; CC-BY 3.0 선택) | 3 |
 | CC-BY 4.0 (페이지에 CC-BY 3.0 / OGA-BY 3.0 / OGA-BY 4.0 / CC-BY 4.0 / CC-BY-SA 4.0 / CC-BY-SA 3.0 병기, CC-BY 4.0 선택) | 1 |
 | CC-BY 4.0 (페이지에 CC-BY 3.0 / OGA-BY 3.0 / OGA-BY 4.0 병기, CC-BY 4.0 선택) | 1 |
@@ -359,7 +360,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 - 참고: license_family가 cc-by/mit/gpl인데 attribution이 `optional`로 시작하는 행: 1건 (규칙상 attribution_required=false 처리됨; 확인 필요)
   - assets-audio/the-lost-storm-replacement-sfx
-- 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 289건
+- 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 291건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 13건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56)
 - 참고: attribution_required=true인 행 532건 (cc0인데 true: 0건)
 
@@ -374,14 +375,14 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 1928 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
 | 1932 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1000행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1002행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 151행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 2501, .part01 47, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .hdr 2, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 2503, .part01 47, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .hdr 2, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
-- category가 `other`인 행: 180 (원본 type 분포: 2D 120, 코드 모듈 (3D) 24, 코드 모듈 (음향) 5, 2D·텍스처 4, 코드 모듈 (오디오) 4, 2D 일러스트 3, model-3d 3, 텍스처 3, 코드 모듈 (렌더링) 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
+- category가 `other`인 행: 181 (원본 type 분포: 2D 120, 코드 모듈 (3D) 24, 코드 모듈 (음향) 5, 텍스처 4, 2D·텍스처 4, 코드 모듈 (오디오) 4, 2D 일러스트 3, model-3d 3, 코드 모듈 (렌더링) 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
 - notes에 `AI 생성` 문자열이 있는 행 188건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 49건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 51건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
@@ -546,10 +547,11 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | UI Sounds | assets-audio | 714, 1543 | releases/download/v6.5/ui-sounds.zip; ui-sounds/ui-sounds.zip |
 | Weapon Slash - Effect | assets-2d-pixel | 897, 1827 | releases/download/v8.26/weapon-slash-effect.zip; weapon-slash-effect/weapon-slash-everything.zip |
 
-- source_url이 같은 값 37개(114행):
+- source_url이 같은 값 38개(116행):
 
 | source_url | CSV 줄 | name |
 |---|---|---|
+| https://github.com/0xInsiderhq/wild-fields-1648 | 2594, 2595 | Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0); Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0) |
 | https://github.com/AgenticGameDevs/generated-assets | 1889, 1890, 1891, 1892, 1893, 1894, 1895, 1896 | Fjordfall Boats & Vehicles; Fjordfall Buildings; Fjordfall Characters; Skybound Six Synthesized SFX; Fjordfall Props; Fjordfall Wildlife; Fjordfall Vegetation; Fjordfall Sound Effects |
 | https://github.com/Bao5ye/dead-precinct | 2350, 2351, 2352 | Dead Precinct 프리렌더 배경 10장 (320×240); Dead Precinct WebAudio 합성 효과음 26종·음악 3곡 코드; Dead Precinct PS1 WebGL 렌더러 코드 |
 | https://github.com/ChrisEdwards/bastionfall | 2582, 2583, 2584 | Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT); Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT); Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT) |

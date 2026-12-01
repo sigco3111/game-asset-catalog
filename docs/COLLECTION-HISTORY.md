@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261202-01 자동 수집 등록 (1팩, 2026-12-02 01:39 KST)
+
+- 팩: Rob-8tt8 (90s themed Humanoid Robot) (slug rob-8tt8-90s-themed-humanoid-robot), 라이선스: CC0, 제작자: EmoPreben
+- 출처: https://opengameart.org/content/rob-8tt8-90s-themed-humanoid-robot
+- 저장: assets-3d-lowpoly-2 rob-8tt8-90s-themed-humanoid-robot/rob-8tt8-90s-themed-humanoid-robot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2597→2598, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261201-16 자동 수집 등록 (3팩, 2026-12-01 16:18 KST)
 
 - 팩: Open Hip Quiver (slug open-hip-quiver), 라이선스: CC-BY 4.0, 제작자: Polyfork

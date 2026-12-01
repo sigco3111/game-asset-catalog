@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@050cddc9e4c3853dcc353f352836d0e51c675daa`
+> generated from `catalog.csv@cae3be95cf8f1032aff1c6a21278a3bf4b4dcb10`
 
 # 게임 에셋 카탈로그 위키
 
@@ -12,7 +12,7 @@
 - 이 위키의 자동 생성 문서는 직접 고치지 않습니다. 에셋이 바뀌면 두 스크립트를 다시 실행합니다(표준 라이브러리만 사용, 같은 입력이면 같은 출력).
 - 에셋마다 쪽을 따로 만들지 않습니다. 표의 이름을 누르면 제작자의 출처 페이지로 갑니다.
 - 손으로 쓰는 문서는 [사용 장부](usage-ledger.md) 하나뿐이며 생성기가 덮어쓰지 않습니다.
-- 현재 색인: 에셋 **2597개** (`catalog.csv@050cddc9e4c3853dcc353f352836d0e51c675daa`).
+- 현재 색인: 에셋 **2598개** (`catalog.csv@cae3be95cf8f1032aff1c6a21278a3bf4b4dcb10`).
 
 ## 링크
 
@@ -54,7 +54,7 @@
 | `portrait` | 초상화 | 2 | [category-portrait.md](category-portrait.md) |
 | `font` | 폰트 | 8 | [category-font.md](category-font.md) |
 | `texture` | 텍스처 | 74 | [category-texture.md](category-texture.md) |
-| `model-3d` | 3D 모델 | 886 | [category-model-3d.md](category-model-3d.md) |
+| `model-3d` | 3D 모델 | 887 | [category-model-3d.md](category-model-3d.md) |
 | `character-3d` | 3D 캐릭터 | 35 | [category-character-3d.md](category-character-3d.md) |
 | `vehicle-3d` | 3D 탈것 | 10 | [category-vehicle-3d.md](category-vehicle-3d.md) |
 | `building-3d` | 3D 건물 | 23 | [category-building-3d.md](category-building-3d.md) |
@@ -62,7 +62,7 @@
 | `puzzle` | 퍼즐 | 2 | [category-puzzle.md](category-puzzle.md) |
 | `other` | 기타 | 181 | [category-other.md](category-other.md) |
 
-합계 2597개. 분류가 400행을 넘는 목록은 `-2` 쪽으로 이어집니다.
+합계 2598개. 분류가 400행을 넘는 목록은 `-2` 쪽으로 이어집니다.
 
 ## 효과 종류별 개수
 

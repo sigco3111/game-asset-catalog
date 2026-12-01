@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@050cddc9e4c3853dcc353f352836d0e51c675daa`
+> generated from `catalog.csv@cae3be95cf8f1032aff1c6a21278a3bf4b4dcb10`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -15,6 +15,7 @@
 |---|---|---|---|---|---|---|---|
 | [Open Hip Quiver](https://polyfork.dev/asset/open-hip-quiver-8d3aae) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/open-hip-quiver/open-hip-quiver.zip) | 2026-12-01 |
 | [Ring-Pommel Dao](https://polyfork.dev/asset/ring-pommel-dao-79eff1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-pommel-dao/ring-pommel-dao.zip) | 2026-12-01 |
+| [Rob-8tt8 (90s themed Humanoid Robot)](https://opengameart.org/content/rob-8tt8-90s-themed-humanoid-robot) | `model-3d` | EmoPreben | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/rob-8tt8-90s-themed-humanoid-robot/rob-8tt8-90s-themed-humanoid-robot.zip) | 2026-12-01 |
 | [Shuo Heavy Lance](https://polyfork.dev/asset/shuo-heavy-lance-da43f1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shuo-heavy-lance/shuo-heavy-lance.zip) | 2026-12-01 |
 | [Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `other` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-pbr-textures/wild-fields-1648-pbr-textures.zip) | 2026-12-01 |
 | [Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `model-3d` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-scan-models/wild-fields-1648-scan-models.zip) | 2026-12-01 |
@@ -112,4 +113,3 @@
 | [Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성)](https://patch.gg/games/blendi/dont-look-away) | `model-3d` | Blendi Bylygbashi (Patch @blendi) | CC0 1.0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/dont-look-away-models/dont-look-away-models.zip) | 2026-11-27 |
 | [Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명)](https://patch.gg/games/blendi/dont-look-away) | `sfx` | Blendi Bylygbashi (Patch @blendi), ElevenLabs Sound Effects 생성 | 알 수 없음 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/dont-look-away-sfx/dont-look-away-sfx.zip) | 2026-11-27 |
 | [Family Traveller](https://polyfork.dev/asset/family-traveller-9af47e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/family-traveller/family-traveller.zip) | 2026-11-27 |
-| [Harbour Quay Edge Run](https://polyfork.dev/asset/harbour-quay-edge-run-95df75) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-quay-edge-run/harbour-quay-edge-run.zip) | 2026-11-27 |

@@ -1,5 +1,18 @@
 # 수집 이력 (라운드별 상세)
 
+### Wild Fields 1648 (github.com/0xInsiderhq/wild-fields-1648) 에셋 수집 (2팩, 2026-12-01 KST)
+
+사용자가 한글화 포크(sigco3111/wild-fields-1648-ko) 작업 후 원작의 활용 가능 에셋 수집을 요청했습니다. 원작 CREDITS.md가 모델과 텍스처 전부를 Poly Haven CC0로 명시하고, 원작 코드는 MIT입니다. CC0로 명시된 항목만 수집했습니다.
+
+| 팩 | 저장소 | 제작 | 라이선스 | 비고 |
+| --- | --- | --- | --- | --- |
+| [Wild Fields 1648 스캔 모델 20종](https://github.com/sigco3111/assets-3d-lowpoly-2/tree/main/wild-fields-1648-scan-models) | assets-3d-lowpoly-2 | Poly Haven (경량화: 0xInsiderhq) | CC0 | scan_pack.js 44메시를 GLB 20개로 변환; shrub_02·rock_moss_set_01은 timberfall-nature-models와 소스 중복(경량판) |
+| [Wild Fields 1648 PBR 텍스처 6종](https://github.com/sigco3111/assets-3d-lowpoly-2/tree/main/wild-fields-1648-pbr-textures) | assets-3d-lowpoly-2 | Poly Haven (경량화: 0xInsiderhq) | CC0 | 지붕·회벽·판자·돌·껍질·지면 스트립; 파일별 원본 대응은 원작이 밝히지 않음 |
+
+제외: 게임 코드(MIT, 게임 전용 로직), 소리(코드 합성이라 파일 없음), 홍보 영상·이미지(media/).
+
+포털 등록: catalog.csv 2592→2594, 기존 행 불변 확인.
+
 ### AUTO-20261201-01 자동 수집 등록 (6팩, 2026-12-01 01:14 KST)
 
 - 팩: Cantilever Rack (slug cantilever-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork

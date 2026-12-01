@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261201-16 자동 수집 등록 (3팩, 2026-12-01 16:18 KST)
+
+- 팩: Open Hip Quiver (slug open-hip-quiver), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/open-hip-quiver-8d3aae
+- 저장: assets-3d-polyfork open-hip-quiver/open-hip-quiver.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2594→2597, 기존 행 불변 확인
+- 팩: Ring-Pommel Dao (slug ring-pommel-dao), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ring-pommel-dao-79eff1
+- 저장: assets-3d-polyfork ring-pommel-dao/ring-pommel-dao.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2594→2597, 기존 행 불변 확인
+- 팩: Shuo Heavy Lance (slug shuo-heavy-lance), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shuo-heavy-lance-da43f1
+- 저장: assets-3d-polyfork shuo-heavy-lance/shuo-heavy-lance.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2594→2597, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### Wild Fields 1648 (github.com/0xInsiderhq/wild-fields-1648) 에셋 수집 (2팩, 2026-12-01 KST)
 
 사용자가 한글화 포크(sigco3111/wild-fields-1648-ko) 작업 후 원작의 활용 가능 에셋 수집을 요청했습니다. 원작 CREDITS.md가 모델과 텍스처 전부를 Poly Haven CC0로 명시하고, 원작 코드는 MIT입니다. CC0로 명시된 항목만 수집했습니다.

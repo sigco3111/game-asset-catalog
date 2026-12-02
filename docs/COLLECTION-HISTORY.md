@@ -1,5 +1,12 @@
 # 수집 이력 (라운드별 상세)
 
+### VFX-20261202 수동 등록 (2팩, 2026-12-02 KST)
+
+- 팩: VFX Shots 주문 VFX 10종 (vfx-shots-spells-gen2), VFX Shots 2 주문 VFX 10종 (vfx-shots-2-spells-gen2), 라이선스: MIT, 제작자: mohamedachrefelouafi
+- 출처: https://github.com/achrefelouafi/VFXPlaygroundGen2ThreeJS , https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS
+- 저장: assets-code (소스 코드 중심; Mixamo류 FBX·diffuse.png·cathedral 텍스처·HDR·contact 이미지는 출처 불명으로 제외)
+- 포털 등록: catalog.csv 2602→2604, 기존 행 불변 확인
+
 ### AUTO-20261202-01 자동 수집 등록 (1팩, 2026-12-02 01:39 KST)
 
 - 팩: Rob-8tt8 (90s themed Humanoid Robot) (slug rob-8tt8-90s-themed-humanoid-robot), 라이선스: CC0, 제작자: EmoPreben

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261202-13 자동 수집 등록 (3팩, 2026-12-02 13:59 KST)
+
+- 팩: Chestnut Cavalry Horse (slug chestnut-cavalry-horse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chestnut-cavalry-horse-d12395
+- 저장: assets-3d-polyfork chestnut-cavalry-horse/chestnut-cavalry-horse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2604→2607, 기존 행 불변 확인
+- 팩: Grey Officer's Charger (slug grey-officer-s-charger), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/grey-officer-s-charger-fc0ddd
+- 저장: assets-3d-polyfork grey-officer-s-charger/grey-officer-s-charger.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2604→2607, 기존 행 불변 확인
+- 팩: Steppe Pony (slug steppe-pony), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/steppe-pony-5fd104
+- 저장: assets-3d-polyfork steppe-pony/steppe-pony.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2604→2607, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### VFX-20261202 수동 등록 (2팩, 2026-12-02 KST)
 
 - 팩: VFX Shots 주문 VFX 10종 (vfx-shots-spells-gen2), VFX Shots 2 주문 VFX 10종 (vfx-shots-2-spells-gen2), 라이선스: MIT, 제작자: mohamedachrefelouafi

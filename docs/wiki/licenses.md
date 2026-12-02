@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@142a784edc97d74d15a1d7349940b31ca4c28355`
+> generated from `catalog.csv@e22bf825592548446b6cab038cdf5af3f1986af6`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2602개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2604개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 2059 | 0 | 예 |
 | cc-by | CC-BY | 428 | 428 | 예 |
-| mit | MIT | 61 | 60 | 예 |
+| mit | MIT | 63 | 62 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
 
@@ -31,7 +31,7 @@
 | CC0 | cc0 | X | 2047 |
 | CC-BY 4.0 | cc-by | O | 282 |
 | CC-BY 3.0 | cc-by | O | 127 |
-| MIT | mit | O | 60 |
+| MIT | mit | O | 62 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -58,10 +58,12 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 539개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 541개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [VFX Shots 2 시네마틱 주문 VFX 10종 (Three.js GLSL)](https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi) | 2026-12-02 |
+| [VFX Shots 시네마틱 주문 VFX 10종 (Three.js WebGPU·TSL)](https://github.com/achrefelouafi/VFXPlaygroundGen2ThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi) | 2026-12-02 |
 | [털실 행성 절차적 캐릭터 코드](https://github.com/makerjackie/yarn-planet) | Maker Jackie | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maker Jackie) | 2026-12-02 |
 | [털실 행성 털실 실 시스템 코드](https://github.com/makerjackie/yarn-planet) | Maker Jackie | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maker Jackie) | 2026-12-02 |
 | [털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드](https://github.com/makerjackie/yarn-planet) | Maker Jackie | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maker Jackie) | 2026-12-02 |

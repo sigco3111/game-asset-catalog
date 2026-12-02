@@ -1,5 +1,133 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261202-18 자동 수집 등록 (31팩, 2026-12-02 18:53 KST)
+
+- 팩: ambientCG Bricks106A (slug ambientcg-bricks106a), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks106A
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks106a/ambientcg-bricks106a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks106B (slug ambientcg-bricks106b), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks106B
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks106b/ambientcg-bricks106b.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks107A (slug ambientcg-bricks107a), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks107A
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks107a/ambientcg-bricks107a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks107B (slug ambientcg-bricks107b), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks107B
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks107b/ambientcg-bricks107b.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks108A (slug ambientcg-bricks108a), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks108A
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks108a/ambientcg-bricks108a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks108B (slug ambientcg-bricks108b), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks108B
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks108b/ambientcg-bricks108b.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks109A (slug ambientcg-bricks109a), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks109A
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks109a/ambientcg-bricks109a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks109B (slug ambientcg-bricks109b), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks109B
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks109b/ambientcg-bricks109b.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks110A (slug ambientcg-bricks110a), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks110A
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks110a/ambientcg-bricks110a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks110B (slug ambientcg-bricks110b), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks110B
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks110b/ambientcg-bricks110b.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks111A (slug ambientcg-bricks111a), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks111A
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks111a/ambientcg-bricks111a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks111B (slug ambientcg-bricks111b), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks111B
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks111b/ambientcg-bricks111b.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks112A (slug ambientcg-bricks112a), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks112A
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks112a/ambientcg-bricks112a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Bricks112B (slug ambientcg-bricks112b), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Bricks112B
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-bricks112b/ambientcg-bricks112b.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Clay007 (slug ambientcg-clay007), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Clay007
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-clay007/ambientcg-clay007.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: ambientCG Clay008 (slug ambientcg-clay008), 라이선스: CC0, 제작자: ambientCG
+- 출처: https://ambientcg.com/a/Clay008
+- 저장: assets-3d-lowpoly-3 release:pack-ambientcg-clay008/ambientcg-clay008.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI aarfontein dawn 2 (slug polyhaven-hdri-aarfontein-dawn-2), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/aarfontein_dawn_2
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-aarfontein-dawn-2/aarfontein_dawn_2_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI aarfontein dirt road (slug polyhaven-hdri-aarfontein-dirt-road), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/aarfontein_dirt_road
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-aarfontein-dirt-road/aarfontein_dirt_road_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI aarfontein dusk (slug polyhaven-hdri-aarfontein-dusk), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/aarfontein_dusk
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-aarfontein-dusk/aarfontein_dusk_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI aarfontein pan (slug polyhaven-hdri-aarfontein-pan), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/aarfontein_pan
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-aarfontein-pan/aarfontein_pan_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI aarfontein sunrise (slug polyhaven-hdri-aarfontein-sunrise), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/aarfontein_sunrise
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-aarfontein-sunrise/aarfontein_sunrise_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned bakery (slug polyhaven-hdri-abandoned-bakery), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_bakery
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-bakery/abandoned_bakery_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned church (slug polyhaven-hdri-abandoned-church), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_church
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-church/abandoned_church_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned construction (slug polyhaven-hdri-abandoned-construction), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_construction
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-construction/abandoned_construction_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned factory canteen 01 (slug polyhaven-hdri-abandoned-factory-canteen-01), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_factory_canteen_01
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-factory-canteen-01/abandoned_factory_canteen_01_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned factory canteen 02 (slug polyhaven-hdri-abandoned-factory-canteen-02), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_factory_canteen_02
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-factory-canteen-02/abandoned_factory_canteen_02_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned games room 01 (slug polyhaven-hdri-abandoned-games-room-01), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_games_room_01
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-games-room-01/abandoned_games_room_01_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned games room 02 (slug polyhaven-hdri-abandoned-games-room-02), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_games_room_02
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-games-room-02/abandoned_games_room_02_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned garage (slug polyhaven-hdri-abandoned-garage), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_garage
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-garage/abandoned_garage_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned greenhouse (slug polyhaven-hdri-abandoned-greenhouse), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_greenhouse
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-greenhouse/abandoned_greenhouse_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 팩: Poly Haven HDRI abandoned hall 01 (slug polyhaven-hdri-abandoned-hall-01), 라이선스: CC0, 제작자: Poly Haven
+- 출처: https://polyhaven.com/a/abandoned_hall_01
+- 저장: assets-3d-lowpoly-3 polyhaven-hdri-abandoned-hall-01/abandoned_hall_01_1k.hdr (auto-collect 수집)
+- 포털 등록: catalog.csv 2610→2641, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261202-17 자동 수집 등록 (3팩, 2026-12-02 17:29 KST)
 
 - 팩: Animated Tanks Pack (slug animated-tanks-pack), 라이선스: CC0, 제작자: Quaternius

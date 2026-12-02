@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261202-17 자동 수집 등록 (3팩, 2026-12-02 17:29 KST)
+
+- 팩: Animated Tanks Pack (slug animated-tanks-pack), 라이선스: CC0, 제작자: Quaternius
+- 출처: https://quaternius.com/packs/animatedtanks.html
+- 저장: assets-3d-lowpoly-3 animated-tanks-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2607→2610, 기존 행 불변 확인
+- 팩: Animated Woman Pack (slug animated-woman-pack), 라이선스: CC0, 제작자: Quaternius
+- 출처: https://quaternius.com/packs/animatedwoman.html
+- 저장: assets-3d-lowpoly-3 release:animated-woman-pack-v1/animated-woman-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2607→2610, 기존 행 불변 확인
+- 팩: Toon Shooter Game Kit (slug toon-shooter-game-kit), 라이선스: CC0, 제작자: Quaternius
+- 출처: https://quaternius.com/packs/toonshootergamekit.html
+- 저장: assets-3d-lowpoly-3 release:toon-shooter-game-kit-v1/toon-shooter-game-kit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2607→2610, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261202-13 자동 수집 등록 (3팩, 2026-12-02 13:59 KST)
 
 - 팩: Chestnut Cavalry Horse (slug chestnut-cavalry-horse), 라이선스: CC-BY 4.0, 제작자: Polyfork

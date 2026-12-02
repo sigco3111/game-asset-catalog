@@ -1,20 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cae3be95cf8f1032aff1c6a21278a3bf4b4dcb10`
+> generated from `catalog.csv@142a784edc97d74d15a1d7349940b31ca4c28355`
 
 # 기타 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `other`(기타)에 해당하는 에셋 **181개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
+분류 `other`(기타)에 해당하는 에셋 **185개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 181행 (전체 181개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 185행 (전체 185개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [털실 행성 절차적 캐릭터 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-character-toolkit/yarn-planet-character-toolkit.zip) | 2026-12-02 |
+| [털실 행성 털실 실 시스템 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-thread-system/yarn-planet-thread-system.zip) | 2026-12-02 |
+| [털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-toon-art/yarn-planet-toon-art.zip) | 2026-12-02 |
+| [털실 행성 합성 음악·효과음 엔진](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-audio-synth/yarn-planet-audio-synth.zip) | 2026-12-02 |
 | [Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `other` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-pbr-textures/wild-fields-1648-pbr-textures.zip) | 2026-12-01 |
 | [Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-tower-monster-models/bastionfall-tower-monster-models.zip) | 2026-11-30 |
 | [Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip) | 2026-11-30 |

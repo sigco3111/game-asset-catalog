@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@aafa8ab9eadf3ee7a4f995f223e068fed7ab4f56`
+> generated from `catalog.csv@f11ebe68897de36575b1fc0357ddcbbc77d2236d`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2643개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2646개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 2095 | 0 | 예 |
-| cc-by | CC-BY | 431 | 431 | 예 |
+| cc-by | CC-BY | 434 | 434 | 예 |
 | mit | MIT | 63 | 62 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 2083 |
-| CC-BY 4.0 | cc-by | O | 285 |
+| CC-BY 4.0 | cc-by | O | 288 |
 | CC-BY 3.0 | cc-by | O | 127 |
 | MIT | mit | O | 62 |
 | 알 수 없음 | other | O | 15 |
@@ -58,10 +58,13 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 544개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 547개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | Polyfork | CC-BY 4.0 | Curtain-Sider Trailer by Polyfork (https://polyfork.dev/asset/curtain-sider-trailer-b990da), CC BY 4.0 | 2026-12-03 |
+| [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | Polyfork | CC-BY 4.0 | Loading Yard Apron Tile by Polyfork (https://polyfork.dev/asset/loading-yard-apron-tile-73c897), CC BY 4.0 | 2026-12-03 |
+| [Warehouse Floor Tile](https://polyfork.dev/asset/warehouse-floor-tile-6cceb5) | Polyfork | CC-BY 4.0 | Warehouse Floor Tile by Polyfork (https://polyfork.dev/asset/warehouse-floor-tile-6cceb5), CC BY 4.0 | 2026-12-03 |
 | [Chestnut Cavalry Horse](https://polyfork.dev/asset/chestnut-cavalry-horse-d12395) | Polyfork | CC-BY 4.0 | Chestnut Cavalry Horse by Polyfork (https://polyfork.dev/asset/chestnut-cavalry-horse-d12395), CC BY 4.0 | 2026-12-02 |
 | [Grey Officer's Charger](https://polyfork.dev/asset/grey-officer-s-charger-fc0ddd) | Polyfork | CC-BY 4.0 | Grey Officer's Charger by Polyfork (https://polyfork.dev/asset/grey-officer-s-charger-fc0ddd), CC BY 4.0 | 2026-12-02 |
 | [Steppe Pony](https://polyfork.dev/asset/steppe-pony-5fd104) | Polyfork | CC-BY 4.0 | Steppe Pony by Polyfork (https://polyfork.dev/asset/steppe-pony-5fd104), CC BY 4.0 | 2026-12-02 |

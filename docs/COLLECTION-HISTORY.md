@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261203-14 자동 수집 등록 (3팩, 2026-12-03 14:00 KST)
+
+- 팩: Curtain-Sider Trailer (slug curtain-sider-trailer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curtain-sider-trailer-b990da
+- 저장: assets-3d-polyfork curtain-sider-trailer/curtain-sider-trailer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2643→2646, 기존 행 불변 확인
+- 팩: Loading Yard Apron Tile (slug loading-yard-apron-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/loading-yard-apron-tile-73c897
+- 저장: assets-3d-polyfork loading-yard-apron-tile/loading-yard-apron-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2643→2646, 기존 행 불변 확인
+- 팩: Warehouse Floor Tile (slug warehouse-floor-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/warehouse-floor-tile-6cceb5
+- 저장: assets-3d-polyfork warehouse-floor-tile/warehouse-floor-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2643→2646, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261203-13 자동 수집 등록 (2팩, 2026-12-03 13:51 KST)
 
 - 팩: Medieval Theme Voxels (slug medieval-theme-voxels), 라이선스: CC0, 제작자: FuzzyManStudios

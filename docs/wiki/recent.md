@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@66289b50b058ac186c0eb9fd8872cc120922f208`
+> generated from `catalog.csv@aafa8ab9eadf3ee7a4f995f223e068fed7ab4f56`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,8 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Medieval Theme Voxels](https://opengameart.org/content/medieval-theme-voxels-asset-pack) | `model-3d` | FuzzyManStudios | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/medieval-theme-voxels/medieval-theme-voxels.zip) | 2026-12-03 |
+| [Voxel Dungeon Kit (Free Core)](https://zaddyfi.itch.io/dungeon-kit) | `model-3d` | ZaddyFi (zaddy99999) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/voxel-dungeon-kit/voxel-dungeon-kit.zip) | 2026-12-03 |
 | [ambientCG Bricks106A](https://ambientcg.com/a/Bricks106A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106a/ambientcg-bricks106a.zip) | 2026-12-02 |
 | [ambientCG Bricks106B](https://ambientcg.com/a/Bricks106B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106b/ambientcg-bricks106b.zip) | 2026-12-02 |
 | [ambientCG Bricks107A](https://ambientcg.com/a/Bricks107A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks107a/ambientcg-bricks107a.zip) | 2026-12-02 |
@@ -111,5 +113,3 @@
 | [Walking Outside & Rethinking Life](https://opengameart.org/content/walking-outside-rethinking-life) | `music` | hellovn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/walking-outside-rethinking-life/walking-outside-rethinking-life.zip) | 2026-11-29 |
 | [Young father](https://polyfork.dev/asset/young-father-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/young-father/young-father.zip) | 2026-11-29 |
 | [Castle Round Tower](https://polyfork.dev/asset/castle-round-tower-cde2e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/castle-round-tower/castle-round-tower.zip) | 2026-11-28 |
-| [cicada sounds](https://opengameart.org/content/cicada-sounds) | `sfx` | syncopika | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/cicada-sounds/cicada-sounds.zip) | 2026-11-28 |
-| [Dark Adventure](https://opengameart.org/content/dark-adventure) | `music` | hellovn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/dark-adventure/dark-adventure.zip) | 2026-11-28 |

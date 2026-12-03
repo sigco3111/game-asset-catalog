@@ -1,5 +1,17 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261203-13 자동 수집 등록 (2팩, 2026-12-03 13:51 KST)
+
+- 팩: Medieval Theme Voxels (slug medieval-theme-voxels), 라이선스: CC0, 제작자: FuzzyManStudios
+- 출처: https://opengameart.org/content/medieval-theme-voxels-asset-pack
+- 저장: assets-3d-lowpoly-3 medieval-theme-voxels/medieval-theme-voxels.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2641→2643, 기존 행 불변 확인
+- 팩: Voxel Dungeon Kit (Free Core) (slug voxel-dungeon-kit), 라이선스: CC0, 제작자: ZaddyFi (zaddy99999)
+- 출처: https://zaddyfi.itch.io/dungeon-kit
+- 저장: assets-3d-lowpoly-3 voxel-dungeon-kit/voxel-dungeon-kit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2641→2643, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261202-18 자동 수집 등록 (31팩, 2026-12-02 18:53 KST)
 
 - 팩: ambientCG Bricks106A (slug ambientcg-bricks106a), 라이선스: CC0, 제작자: ambientCG

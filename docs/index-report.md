@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@66289b50b058ac186c0eb9fd8872cc120922f208`
-- 데이터 행 수: **2641**
+- 원본: `catalog.csv@aafa8ab9eadf3ee7a4f995f223e068fed7ab4f56`
+- 데이터 행 수: **2643**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 3,995,858 bytes, `assets-index.min.json` 3,233,932 bytes
+- 파일 크기: `assets-index.json` 3,999,586 bytes, `assets-index.min.json` 3,237,016 bytes
 
 ## 2. 집계
 
@@ -23,14 +23,14 @@
 | assets-ui-icons | 264 |
 | assets-3d-polyfork | 156 |
 | assets-code | 46 |
-| assets-3d-lowpoly-3 | 34 |
+| assets-3d-lowpoly-3 | 36 |
 | assets-2d-portraits | 3 |
 
 ### 카테고리(category)별
 
 | category | 개수 |
 |---|---|
-| model-3d | 924 |
+| model-3d | 926 |
 | music | 321 |
 | sfx | 269 |
 | ui | 235 |
@@ -55,7 +55,7 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 612 |
+| 3D 모델 | model-3d | 614 |
 | 음악 | music | 298 |
 | 효과음 | sfx | 269 |
 | 3D | model-3d | 237 |
@@ -139,7 +139,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 2093 |
+| cc0 | 2095 |
 | cc-by | 431 |
 | mit | 63 |
 | other | 42 |
@@ -149,7 +149,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license | 개수 |
 |---|---|
-| CC0 | 2081 |
+| CC0 | 2083 |
 | CC-BY 4.0 | 285 |
 | CC-BY 3.0 | 127 |
 | MIT | 63 |
@@ -211,14 +211,15 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-11-30 | 27 |
 | 2026-12-01 | 6 |
 | 2026-12-02 | 43 |
+| 2026-12-03 | 2 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 674 |
+| 3d | 676 |
 | lowpoly | 315 |
-| opengameart | 296 |
+| opengameart | 297 |
 | 2d | 278 |
 | sfx | 259 |
 | music | 240 |
@@ -238,10 +239,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | animated | 84 |
 | magic | 77 |
 | tileset | 69 |
-| medieval | 65 |
+| medieval | 66 |
 | effects | 64 |
 | spell | 64 |
-| modular | 62 |
+| modular | 63 |
 | sprite | 60 |
 | animation | 56 |
 | vfx | 55 |
@@ -267,9 +268,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 27 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 294 / 2641
+- effect_kind가 하나 이상인 에셋: 294 / 2643
 
-- attribution_required=true: 544, ai_generated=true: 51, preview 있음: 2063, 분할(split) 행: 151
+- attribution_required=true: 544, ai_generated=true: 51, preview 있음: 2065, 분할(split) 행: 151
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -318,7 +319,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 2578행
+- 허용 목록과 정확히 일치: 2580행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
 - 허용 목록에 해당하지 않음: **42행** (9종)
 
@@ -377,10 +378,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 1928 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
 | 1932 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1049행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1051행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 151행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 2535, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 2537, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 

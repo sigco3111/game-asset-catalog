@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261203-17 자동 수집 등록 (1팩, 2026-12-03 17:30 KST)
+
+- 팩: Basic Mecha (slug basic-mecha), 라이선스: CC0, 제작자: TrashProfessor
+- 출처: https://opengameart.org/content/basic-mecha
+- 저장: assets-3d-lowpoly-2 basic-mecha/basic-mecha.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2646→2647, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261203-14 자동 수집 등록 (3팩, 2026-12-03 14:00 KST)
 
 - 팩: Curtain-Sider Trailer (slug curtain-sider-trailer), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261204-14 자동 수집 등록 (3팩, 2026-12-04 14:57 KST)
+
+- 팩: Elite Heavy Lancer (slug elite-heavy-lancer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/elite-heavy-lancer-4295d5
+- 저장: assets-3d-polyfork elite-heavy-lancer/elite-heavy-lancer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2655→2658, 기존 행 불변 확인
+- 팩: European Village Front (slug european-village-front), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/european-village-front-2b8509
+- 저장: assets-3d-polyfork european-village-front/european-village-front.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2655→2658, 기존 행 불변 확인
+- 팩: Red Carpet Run (slug red-carpet-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/red-carpet-run-248f06
+- 저장: assets-3d-polyfork red-carpet-run/red-carpet-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2655→2658, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### Petalwake(Windborne Courier) 한글화 후 에셋 등록 (5팩, 2026-12-04 KST)
 
 - 팩: Petalwake 섬 모델 팩 (GLB, MIT) (slug petalwake-island-models), 라이선스: MIT, 제작자: Jacob Miller

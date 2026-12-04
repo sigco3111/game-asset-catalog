@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@28cc879f57576c0a33414c1395cc4a7226648336`
+> generated from `catalog.csv@307a4f61d1a9fc899cab8ea4957c12e67866ad2c`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,8 +13,10 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Blimped Studio Camera](https://polyfork.dev/asset/blimped-studio-camera-88ac7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/blimped-studio-camera/blimped-studio-camera.zip) | 2026-12-04 |
 | [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/elite-heavy-lancer/elite-heavy-lancer.zip) | 2026-12-04 |
 | [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/european-village-front/european-village-front.zip) | 2026-12-04 |
+| [Marble Guardian Lion](https://polyfork.dev/asset/marble-guardian-lion-30db72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/marble-guardian-lion/marble-guardian-lion.zip) | 2026-12-04 |
 | [Ninja Adventure - Asset Pack](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | `sprite-2d` | pixel-boy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/release%3Aninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip) | 2026-12-04 |
 | [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-island-models/petalwake-island-models.zip) | 2026-12-04 |
 | [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-hidden-places-flora/petalwake-hidden-places-flora.zip) | 2026-12-04 |
@@ -25,6 +27,7 @@
 | [Twin Rails WebAudio 합성 사운드 엔진 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-audio-synth/twin-rails-audio-synth.zip) | 2026-12-04 |
 | [Twin Rails 공원 지형·맵 생성기 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-park-terrain-gen/twin-rails-park-terrain-gen.zip) | 2026-12-04 |
 | [Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-classic-ride-art/twin-rails-classic-ride-art.zip) | 2026-12-04 |
+| [Votive Relief Stele](https://polyfork.dev/asset/votive-relief-stele-bbe671) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/votive-relief-stele/votive-relief-stele.zip) | 2026-12-04 |
 | [Basic Mecha](https://opengameart.org/content/basic-mecha) | `model-3d` | TrashProfessor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/basic-mecha/basic-mecha.zip) | 2026-12-03 |
 | [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/curtain-sider-trailer/curtain-sider-trailer.zip) | 2026-12-03 |
 | [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/loading-yard-apron-tile/loading-yard-apron-tile.zip) | 2026-12-03 |
@@ -110,6 +113,3 @@
 | [5 Blip UI sound effects!](https://opengameart.org/content/5-blip-ui-sound-effects) | `sfx` | FunnyDude | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/5-blip-ui-sound-effects/5-blip-ui-sound-effects.zip) | 2026-11-29 |
 | [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-garden-wall/chinese-garden-wall.zip) | 2026-11-29 |
 | [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-octagonal-pagoda/chinese-octagonal-pagoda.zip) | 2026-11-29 |
-| [Chinese Paifang Archway](https://polyfork.dev/asset/chinese-paifang-archway-8a9e41) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-paifang-archway/chinese-paifang-archway.zip) | 2026-11-29 |
-| [Chinese Zigzag Bridge](https://polyfork.dev/asset/chinese-zigzag-bridge-d8519e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-zigzag-bridge/chinese-zigzag-bridge.zip) | 2026-11-29 |
-| [Chips Bag Sounds](https://opengameart.org/content/chips-bag-sounds) | `sfx` | JumboSizedFish | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/chips-bag-sounds/chips-bag-sounds.zip) | 2026-11-29 |

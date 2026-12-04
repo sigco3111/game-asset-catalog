@@ -1,27 +1,30 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@28cc879f57576c0a33414c1395cc4a7226648336`
+> generated from `catalog.csv@307a4f61d1a9fc899cab8ea4957c12e67866ad2c`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **935개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **938개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 935개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 938개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Blimped Studio Camera](https://polyfork.dev/asset/blimped-studio-camera-88ac7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/blimped-studio-camera/blimped-studio-camera.zip) | 2026-12-04 |
 | [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/elite-heavy-lancer/elite-heavy-lancer.zip) | 2026-12-04 |
 | [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/european-village-front/european-village-front.zip) | 2026-12-04 |
+| [Marble Guardian Lion](https://polyfork.dev/asset/marble-guardian-lion-30db72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/marble-guardian-lion/marble-guardian-lion.zip) | 2026-12-04 |
 | [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-island-models/petalwake-island-models.zip) | 2026-12-04 |
 | [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-hidden-places-flora/petalwake-hidden-places-flora.zip) | 2026-12-04 |
 | [Red Carpet Run](https://polyfork.dev/asset/red-carpet-run-248f06) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/red-carpet-run/red-carpet-run.zip) | 2026-12-04 |
+| [Votive Relief Stele](https://polyfork.dev/asset/votive-relief-stele-bbe671) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/votive-relief-stele/votive-relief-stele.zip) | 2026-12-04 |
 | [Basic Mecha](https://opengameart.org/content/basic-mecha) | `model-3d` | TrashProfessor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/basic-mecha/basic-mecha.zip) | 2026-12-03 |
 | [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/curtain-sider-trailer/curtain-sider-trailer.zip) | 2026-12-03 |
 | [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/loading-yard-apron-tile/loading-yard-apron-tile.zip) | 2026-12-03 |
@@ -414,6 +417,3 @@
 | [Snipper Rifle Lowpoly](https://opengameart.org/content/snipper-rifle-lowpoly) | `model-3d` | NephthysGameDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/snipper-rifle-lowpoly/snipper-rifle-lowpoly.zip) | 2026-11-19 |
 | [Space Kit (remade)](https://opengameart.org/content/space-kit-remade) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-space-kit-remade/space-kit-remade.zip) | 2026-11-19 |
 | [space ship 3d&2d](https://opengameart.org/content/space-ship-3d2d) | `model-3d` | killyoverdrive | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/space-ship-3d2d/space-ship-3d2d.zip) | 2026-11-19 |
-| [Spacecraft](https://opengameart.org/content/spacecraft-1) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/spacecraft-1/spacecraft-1.zip) | 2026-11-19 |
-| [Stylized Wizard Staff](https://opengameart.org/content/stylized-wizard-staff) | `model-3d` | TCCDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/stylized-wizard-staff/stylized-wizard-staff.zip) | 2026-11-19 |
-| [Sword](https://opengameart.org/content/sword-13) | `model-3d` | MonoTone | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sword-13/sword-13.zip) | 2026-11-19 |

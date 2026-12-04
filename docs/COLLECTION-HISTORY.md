@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261204-23 자동 수집 등록 (3팩, 2026-12-04 23:50 KST)
+
+- 팩: Blimped Studio Camera (slug blimped-studio-camera), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blimped-studio-camera-88ac7e
+- 저장: assets-3d-polyfork blimped-studio-camera/blimped-studio-camera.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2659→2662, 기존 행 불변 확인
+- 팩: Marble Guardian Lion (slug marble-guardian-lion), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/marble-guardian-lion-30db72
+- 저장: assets-3d-polyfork marble-guardian-lion/marble-guardian-lion.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2659→2662, 기존 행 불변 확인
+- 팩: Votive Relief Stele (slug votive-relief-stele), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/votive-relief-stele-bbe671
+- 저장: assets-3d-polyfork votive-relief-stele/votive-relief-stele.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2659→2662, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261204-15 자동 수집 등록 (1팩, 2026-12-04 15:45 KST)
 
 - 팩: Ninja Adventure - Asset Pack (slug ninja-adventure-asset-pack), 라이선스: CC0, 제작자: pixel-boy

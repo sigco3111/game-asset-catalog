@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261204-15 자동 수집 등록 (1팩, 2026-12-04 15:45 KST)
+
+- 팩: Ninja Adventure - Asset Pack (slug ninja-adventure-asset-pack), 라이선스: CC0, 제작자: pixel-boy
+- 출처: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+- 저장: assets-3d-lowpoly-2 release:ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2658→2659, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261204-14 자동 수집 등록 (3팩, 2026-12-04 14:57 KST)
 
 - 팩: Elite Heavy Lancer (slug elite-heavy-lancer), 라이선스: CC-BY 4.0, 제작자: Polyfork

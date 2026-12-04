@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@bfed9f678ee8333bd0cd88235ba558886f6c46a2`
+> generated from `catalog.csv@2c6e13a38e5883691ba794b8da0dcbf9253a5d4f`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -15,6 +15,7 @@
 |---|---|---|---|---|---|---|---|
 | [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/elite-heavy-lancer/elite-heavy-lancer.zip) | 2026-12-04 |
 | [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/european-village-front/european-village-front.zip) | 2026-12-04 |
+| [Ninja Adventure - Asset Pack](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | `sprite-2d` | pixel-boy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/release%3Aninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip) | 2026-12-04 |
 | [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-island-models/petalwake-island-models.zip) | 2026-12-04 |
 | [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-hidden-places-flora/petalwake-hidden-places-flora.zip) | 2026-12-04 |
 | [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-world-fx-gen/petalwake-world-fx-gen.zip) | 2026-12-04 |
@@ -112,4 +113,3 @@
 | [Chinese Paifang Archway](https://polyfork.dev/asset/chinese-paifang-archway-8a9e41) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-paifang-archway/chinese-paifang-archway.zip) | 2026-11-29 |
 | [Chinese Zigzag Bridge](https://polyfork.dev/asset/chinese-zigzag-bridge-d8519e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-zigzag-bridge/chinese-zigzag-bridge.zip) | 2026-11-29 |
 | [Chips Bag Sounds](https://opengameart.org/content/chips-bag-sounds) | `sfx` | JumboSizedFish | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/chips-bag-sounds/chips-bag-sounds.zip) | 2026-11-29 |
-| [Cotton Candy Cart](https://polyfork.dev/asset/cotton-candy-cart-b6ab7d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cotton-candy-cart/cotton-candy-cart.zip) | 2026-11-29 |

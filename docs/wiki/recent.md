@@ -1,18 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2ebe4aaff7da3fe406d2f41a54b1ea5038ac3573`
+> generated from `catalog.csv@5832953060c0fae8f0216f83c83262945a16374f`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-11-29.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-11-30.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Papyrus Clump](https://polyfork.dev/asset/papyrus-clump-dbcb0b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/papyrus-clump/papyrus-clump.zip) | 2026-12-05 |
+| [Potter's Wheel](https://polyfork.dev/asset/potter-s-wheel-5dde3a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/potter-s-wheel/potter-s-wheel.zip) | 2026-12-05 |
+| [Sycamore Fig Tree](https://polyfork.dev/asset/sycamore-fig-tree-f57765) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sycamore-fig-tree/sycamore-fig-tree.zip) | 2026-12-05 |
 | [Blimped Studio Camera](https://polyfork.dev/asset/blimped-studio-camera-88ac7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/blimped-studio-camera/blimped-studio-camera.zip) | 2026-12-04 |
 | [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/elite-heavy-lancer/elite-heavy-lancer.zip) | 2026-12-04 |
 | [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/european-village-front/european-village-front.zip) | 2026-12-04 |
@@ -110,6 +113,3 @@
 | [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-hour-artdeco-props/blue-hour-artdeco-props.zip) | 2026-11-30 |
 | [The Blue Hour Footsteps & Lighter SFX](https://patch.gg/games/blendi/the-blue-hour) | `sfx` | allrealsound, magnuscarlssen (Freesound), 편집: Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/blue-hour-foley-sfx/blue-hour-foley-sfx.zip) | 2026-11-30 |
 | [Zombie Noises](https://opengameart.org/content/zombie-noises) | `sfx` | DonkeyMan | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/zombie-noises/zombie-noises.zip) | 2026-11-30 |
-| [5 Blip UI sound effects!](https://opengameart.org/content/5-blip-ui-sound-effects) | `sfx` | FunnyDude | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/5-blip-ui-sound-effects/5-blip-ui-sound-effects.zip) | 2026-11-29 |
-| [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-garden-wall/chinese-garden-wall.zip) | 2026-11-29 |
-| [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-octagonal-pagoda/chinese-octagonal-pagoda.zip) | 2026-11-29 |

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261205-07 자동 수집 등록 (3팩, 2026-12-05 07:30 KST)
+
+- 팩: Papyrus Clump (slug papyrus-clump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/papyrus-clump-dbcb0b
+- 저장: assets-3d-polyfork papyrus-clump/papyrus-clump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2662→2665, 기존 행 불변 확인
+- 팩: Potter's Wheel (slug potter-s-wheel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/potter-s-wheel-5dde3a
+- 저장: assets-3d-polyfork potter-s-wheel/potter-s-wheel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2662→2665, 기존 행 불변 확인
+- 팩: Sycamore Fig Tree (slug sycamore-fig-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sycamore-fig-tree-f57765
+- 저장: assets-3d-polyfork sycamore-fig-tree/sycamore-fig-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2662→2665, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261204-23 자동 수집 등록 (3팩, 2026-12-04 23:50 KST)
 
 - 팩: Blimped Studio Camera (slug blimped-studio-camera), 라이선스: CC-BY 4.0, 제작자: Polyfork

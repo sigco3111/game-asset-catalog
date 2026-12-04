@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@267a2587a129e5579e1a809fd0e056f682cea5e9`
+> generated from `catalog.csv@e34bbd02df6bba3a4d3ca9b42800546fdcbd5408`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -18,6 +18,9 @@
 | [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-world-fx-gen/petalwake-world-fx-gen.zip) | 2026-12-04 |
 | [Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT)](https://github.com/king001gg/Windborne-Courier) | `texture` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/petalwake-terrain-textures/petalwake-terrain-textures.zip) | 2026-12-04 |
 | [Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-town-builder-kit/petalwake-town-builder-kit.zip) | 2026-12-04 |
+| [Twin Rails WebAudio 합성 사운드 엔진 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-audio-synth/twin-rails-audio-synth.zip) | 2026-12-04 |
+| [Twin Rails 공원 지형·맵 생성기 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-park-terrain-gen/twin-rails-park-terrain-gen.zip) | 2026-12-04 |
+| [Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-classic-ride-art/twin-rails-classic-ride-art.zip) | 2026-12-04 |
 | [Basic Mecha](https://opengameart.org/content/basic-mecha) | `model-3d` | TrashProfessor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/basic-mecha/basic-mecha.zip) | 2026-12-03 |
 | [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/curtain-sider-trailer/curtain-sider-trailer.zip) | 2026-12-03 |
 | [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/loading-yard-apron-tile/loading-yard-apron-tile.zip) | 2026-12-03 |
@@ -110,6 +113,3 @@
 | [Drop Tower Ride](https://polyfork.dev/asset/drop-tower-ride-9e616a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/drop-tower-ride/drop-tower-ride.zip) | 2026-11-29 |
 | [Fairy-Tale Castle Wall](https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-castle-wall/fairy-tale-castle-wall.zip) | 2026-11-29 |
 | [Fairy-Tale Palace Keep](https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-palace-keep/fairy-tale-palace-keep.zip) | 2026-11-29 |
-| [Fresh Meat](https://opengameart.org/content/fresh-meat) | `sfx` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/fresh-meat/fresh-meat.zip) | 2026-11-29 |
-| [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/helter-skelter/helter-skelter.zip) | 2026-11-29 |
-| [Middle Mouse Click](https://opengameart.org/content/middle-mouse-click) | `sfx` | 1j01 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/middle-mouse-click/middle-mouse-click.zip) | 2026-11-29 |

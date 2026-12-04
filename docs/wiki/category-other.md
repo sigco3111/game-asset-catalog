@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@267a2587a129e5579e1a809fd0e056f682cea5e9`
+> generated from `catalog.csv@e34bbd02df6bba3a4d3ca9b42800546fdcbd5408`
 
 # 기타 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `other`(기타)에 해당하는 에셋 **189개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
+분류 `other`(기타)에 해당하는 에셋 **192개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 189행 (전체 189개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 192행 (전체 192개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-world-fx-gen/petalwake-world-fx-gen.zip) | 2026-12-04 |
 | [Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-town-builder-kit/petalwake-town-builder-kit.zip) | 2026-12-04 |
+| [Twin Rails WebAudio 합성 사운드 엔진 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-audio-synth/twin-rails-audio-synth.zip) | 2026-12-04 |
+| [Twin Rails 공원 지형·맵 생성기 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-park-terrain-gen/twin-rails-park-terrain-gen.zip) | 2026-12-04 |
+| [Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-classic-ride-art/twin-rails-classic-ride-art.zip) | 2026-12-04 |
 | [VFX Shots 2 시네마틱 주문 VFX 10종 (Three.js GLSL)](https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS) | `other` | mohamedachrefelouafi | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vfx-shots-2-spells-gen2/vfx-shots-2-spells-gen2.zip) | 2026-12-02 |
 | [VFX Shots 시네마틱 주문 VFX 10종 (Three.js WebGPU·TSL)](https://github.com/achrefelouafi/VFXPlaygroundGen2ThreeJS) | `other` | mohamedachrefelouafi | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vfx-shots-spells-gen2/vfx-shots-spells-gen2.zip) | 2026-12-02 |
 | [털실 행성 절차적 캐릭터 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-character-toolkit/yarn-planet-character-toolkit.zip) | 2026-12-02 |

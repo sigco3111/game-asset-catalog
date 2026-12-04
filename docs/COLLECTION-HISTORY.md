@@ -1,5 +1,17 @@
 # 수집 이력 (라운드별 상세)
 
+### Petalwake(Windborne Courier) 한글화 후 에셋 등록 (5팩, 2026-12-04 KST)
+
+- 팩: Petalwake 섬 모델 팩 (GLB, MIT) (slug petalwake-island-models), 라이선스: MIT, 제작자: Jacob Miller
+- 팩: Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT) (slug petalwake-hidden-places-flora), 라이선스: MIT, 제작자: Jacob Miller
+- 팩: Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT) (slug petalwake-terrain-textures), 라이선스: MIT, 제작자: Jacob Miller
+- 팩: Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT) (slug petalwake-town-builder-kit), 라이선스: MIT, 제작자: Jacob Miller
+- 팩: Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT) (slug petalwake-world-fx-gen), 라이선스: MIT, 제작자: Jacob Miller
+- 출처: https://github.com/king001gg/Windborne-Courier (MIT, 원작 소스 커밋 0447d03)
+- 저장: assets-3d-lowpoly-2 69149c0, assets-2d-pixel a29b10e, assets-code f8c0c47
+- 포털 등록: catalog.csv 2647→2652, 기존 행 불변 확인
+- 규칙 메모: AI 생성 에셋(Meshy meshy-7.1 이미지→3D, fal nano-banana-pro 컨셉, fal patina 텍스처)을 원작자가 가공 후 MIT로 공개. 원작자 플랜 미확인, 게임 사용 시 도구 약관 확인 필요(CREDITS·노트 표기). 코드 팩 2개는 원작자 직접 작성 MIT. 사용자 승인(12-04 12:55) 후 등록
+
 ### AUTO-20261203-17 자동 수집 등록 (1팩, 2026-12-03 17:30 KST)
 
 - 팩: Basic Mecha (slug basic-mecha), 라이선스: CC0, 제작자: TrashProfessor

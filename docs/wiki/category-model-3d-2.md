@@ -1,22 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@dabe73ac1f9cb6d9a930ee02957731b3b51b22fe`
+> generated from `catalog.csv@267a2587a129e5579e1a809fd0e056f682cea5e9`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **930개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **932개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 930개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 932개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [toy\_train](https://opengameart.org/content/toytrain) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/toytrain/toytrain.zip) | 2026-11-19 |
+| [USS Horne](https://opengameart.org/content/uss-horne) | `model-3d` | Captain\_Ahab\_62 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/uss-horne/uss-horne.zip) | 2026-11-19 |
 | [USS Iowa](https://opengameart.org/content/uss-iowa) | `model-3d` | Captain\_Ahab\_62 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/uss-iowa/uss-iowa.zip) | 2026-11-19 |
 | [USS Ticonderoga](https://opengameart.org/content/uss-ticonderoga) | `model-3d` | Captain\_Ahab\_62 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/uss-ticonderoga/uss-ticonderoga.zip) | 2026-11-19 |
 | [Wall decoration with pendants and picture frames](https://opengameart.org/content/wall-decoration-with-pendants-and-picture-frames) | `model-3d` | Klooverice | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wall-decoration-with-pendants-and-picture-frames/wall-decoration-with-pendants-and-picture-frames.zip) | 2026-11-19 |
@@ -415,5 +417,3 @@
 | [KayKit Fantasy Weapons Bits 1.0](https://kaylousberg.itch.io/fantasy-weapons-bits) | `model-3d` | Kay Lousberg | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/kaykit-fantasy-weapons-bits.zip) | 2026-10-29 |
 | [KayKit Forest Nature Pack 1.0](https://kaylousberg.itch.io/kaykit-forest) | `model-3d` | Kay Lousberg | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/kaykit-forest-nature-pack.zip) | 2026-10-29 |
 | [KayKit Holiday Bits 1.0](https://kaylousberg.itch.io/holiday-bits) | `model-3d` | Kay Lousberg | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/kaykit-holiday-bits.zip) | 2026-10-29 |
-| [KayKit Platformer Pack 1.0](https://kaylousberg.itch.io/kaykit-platformer) | `model-3d` | Kay Lousberg | CC0 | X | X | 2개 분할 | 2026-10-29 |
-| [KayKit Resource Bits 1.0](https://kaylousberg.itch.io/resource-bits) | `model-3d` | Kay Lousberg | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/kaykit-resource-bits.zip) | 2026-10-29 |

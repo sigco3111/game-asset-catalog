@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@dabe73ac1f9cb6d9a930ee02957731b3b51b22fe`
+> generated from `catalog.csv@267a2587a129e5579e1a809fd0e056f682cea5e9`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,11 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-island-models/petalwake-island-models.zip) | 2026-12-04 |
+| [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-hidden-places-flora/petalwake-hidden-places-flora.zip) | 2026-12-04 |
+| [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-world-fx-gen/petalwake-world-fx-gen.zip) | 2026-12-04 |
+| [Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT)](https://github.com/king001gg/Windborne-Courier) | `texture` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/petalwake-terrain-textures/petalwake-terrain-textures.zip) | 2026-12-04 |
+| [Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-town-builder-kit/petalwake-town-builder-kit.zip) | 2026-12-04 |
 | [Basic Mecha](https://opengameart.org/content/basic-mecha) | `model-3d` | TrashProfessor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/basic-mecha/basic-mecha.zip) | 2026-12-03 |
 | [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/curtain-sider-trailer/curtain-sider-trailer.zip) | 2026-12-03 |
 | [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/loading-yard-apron-tile/loading-yard-apron-tile.zip) | 2026-12-03 |
@@ -108,8 +113,3 @@
 | [Fresh Meat](https://opengameart.org/content/fresh-meat) | `sfx` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/fresh-meat/fresh-meat.zip) | 2026-11-29 |
 | [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/helter-skelter/helter-skelter.zip) | 2026-11-29 |
 | [Middle Mouse Click](https://opengameart.org/content/middle-mouse-click) | `sfx` | 1j01 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/middle-mouse-click/middle-mouse-click.zip) | 2026-11-29 |
-| [Monster Scream](https://opengameart.org/content/monster-scream) | `sfx` | SneidXK | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/monster-scream/monster-scream.zip) | 2026-11-29 |
-| [Open Stable](https://polyfork.dev/asset/open-stable-dbf2d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/open-stable/open-stable.zip) | 2026-11-29 |
-| [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | `music` | hellovn | OGA-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/peaceful-adventure/peaceful-adventure.zip) | 2026-11-29 |
-| [Russian swears male voice pack](https://opengameart.org/content/russian-swears-male-voice-pack) | `sfx` | Reactorcore | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/russian-swears-male-voice-pack/russian-swears-male-voice-pack.zip) | 2026-11-29 |
-| [shadow](https://opengameart.org/content/shadow-3) | `music` | hellovn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-shadow-3/shadow-3.zip) | 2026-11-29 |

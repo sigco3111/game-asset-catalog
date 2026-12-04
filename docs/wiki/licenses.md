@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@dabe73ac1f9cb6d9a930ee02957731b3b51b22fe`
+> generated from `catalog.csv@267a2587a129e5579e1a809fd0e056f682cea5e9`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2647개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2652개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 2096 | 0 | 예 |
 | cc-by | CC-BY | 434 | 434 | 예 |
-| mit | MIT | 63 | 62 | 예 |
+| mit | MIT | 68 | 67 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
 
@@ -31,7 +31,7 @@
 | CC0 | cc0 | X | 2084 |
 | CC-BY 4.0 | cc-by | O | 288 |
 | CC-BY 3.0 | cc-by | O | 127 |
-| MIT | mit | O | 62 |
+| MIT | mit | O | 67 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -58,10 +58,15 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 547개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 552개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
 | [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | Polyfork | CC-BY 4.0 | Curtain-Sider Trailer by Polyfork (https://polyfork.dev/asset/curtain-sider-trailer-b990da), CC BY 4.0 | 2026-12-03 |
 | [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | Polyfork | CC-BY 4.0 | Loading Yard Apron Tile by Polyfork (https://polyfork.dev/asset/loading-yard-apron-tile-73c897), CC BY 4.0 | 2026-12-03 |
 | [Warehouse Floor Tile](https://polyfork.dev/asset/warehouse-floor-tile-6cceb5) | Polyfork | CC-BY 4.0 | Warehouse Floor Tile by Polyfork (https://polyfork.dev/asset/warehouse-floor-tile-6cceb5), CC BY 4.0 | 2026-12-03 |
@@ -689,10 +694,13 @@ license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 42개입니다. 
 
 ## AI 생성 표시 에셋
 
-`ai_generated`가 참인 에셋 51개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
+`ai_generated`가 참인 에셋 54개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
 
 | 이름 | 분류 | 라이선스 계열 | 추가일 |
 |---|---|---|---|
+| [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | mit | 2026-12-04 |
+| [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | mit | 2026-12-04 |
+| [Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT)](https://github.com/king001gg/Windborne-Courier) | `texture` | mit | 2026-12-04 |
 | [Friendlies 벽화·코트·배경 이미지 (19장)](https://patch.gg/games/blendi/friendlies) | `texture` | cc0 | 2026-11-30 |
 | [Friendlies 브라질 골목 집·계단·식물 (36 GLB)](https://patch.gg/games/blendi/friendlies) | `model-3d` | cc0 | 2026-11-30 |
 | [Friendlies 선수 캐릭터 6종](https://patch.gg/games/blendi/friendlies) | `model-3d` | cc0 | 2026-11-30 |

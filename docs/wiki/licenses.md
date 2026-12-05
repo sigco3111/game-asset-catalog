@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0865732fe763b770d0532ef6d2c4a8f370298dcd`
+> generated from `catalog.csv@add8f662cb170279fda404ddae7c218eb42226bf`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2671개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2674개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 2097 | 0 | 예 |
-| cc-by | CC-BY | 449 | 449 | 예 |
+| cc-by | CC-BY | 452 | 452 | 예 |
 | mit | MIT | 71 | 70 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 2085 |
-| CC-BY 4.0 | cc-by | O | 303 |
+| CC-BY 4.0 | cc-by | O | 306 |
 | CC-BY 3.0 | cc-by | O | 127 |
 | MIT | mit | O | 70 |
 | 알 수 없음 | other | O | 15 |
@@ -58,17 +58,20 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 570개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 573개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | Polyfork | CC-BY 4.0 | Chew Bone by Polyfork (https://polyfork.dev/asset/chew-bone-09082d), CC BY 4.0 | 2026-12-05 |
+| [Discotheque Dance Floor](https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b) | Polyfork | CC-BY 4.0 | Discotheque Dance Floor by Polyfork (https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b), CC BY 4.0 | 2026-12-05 |
 | [Display Plinth](https://polyfork.dev/asset/display-plinth-7360f7) | Polyfork | CC-BY 4.0 | Display Plinth by Polyfork (https://polyfork.dev/asset/display-plinth-7360f7), CC BY 4.0 | 2026-12-05 |
 | [Dodecahedron](https://polyfork.dev/asset/dodecahedron-ce4dc1) | Polyfork | CC-BY 4.0 | Dodecahedron by Polyfork (https://polyfork.dev/asset/dodecahedron-ce4dc1), CC BY 4.0 | 2026-12-05 |
 | [Dodgem Rink](https://polyfork.dev/asset/dodgem-rink-59f641) | Polyfork | CC-BY 4.0 | Dodgem Rink by Polyfork (https://polyfork.dev/asset/dodgem-rink-59f641), CC BY 4.0 | 2026-12-05 |
 | [Papyrus Clump](https://polyfork.dev/asset/papyrus-clump-dbcb0b) | Polyfork | CC-BY 4.0 | Papyrus Clump by Polyfork (https://polyfork.dev/asset/papyrus-clump-dbcb0b), CC BY 4.0 | 2026-12-05 |
 | [Park Bench](https://polyfork.dev/asset/park-bench-3059dc) | Polyfork | CC-BY 4.0 | Park Bench by Polyfork (https://polyfork.dev/asset/park-bench-3059dc), CC BY 4.0 | 2026-12-05 |
 | [Potter's Wheel](https://polyfork.dev/asset/potter-s-wheel-5dde3a) | Polyfork | CC-BY 4.0 | Potter's Wheel by Polyfork (https://polyfork.dev/asset/potter-s-wheel-5dde3a), CC BY 4.0 | 2026-12-05 |
+| [Studio guard](https://polyfork.dev/asset/studio-guard-base) | Polyfork | CC-BY 4.0 | Studio guard by Polyfork (https://polyfork.dev/asset/studio-guard-base), CC BY 4.0 | 2026-12-05 |
+| [Stuntman](https://polyfork.dev/asset/stuntman-base) | Polyfork | CC-BY 4.0 | Stuntman by Polyfork (https://polyfork.dev/asset/stuntman-base), CC BY 4.0 | 2026-12-05 |
 | [Sycamore Fig Tree](https://polyfork.dev/asset/sycamore-fig-tree-f57765) | Polyfork | CC-BY 4.0 | Sycamore Fig Tree by Polyfork (https://polyfork.dev/asset/sycamore-fig-tree-f57765), CC BY 4.0 | 2026-12-05 |
 | [Toy Town Road](https://polyfork.dev/asset/toy-town-road-acf9d4) | Polyfork | CC-BY 4.0 | Toy Town Road by Polyfork (https://polyfork.dev/asset/toy-town-road-acf9d4), CC BY 4.0 | 2026-12-05 |
 | [Blimped Studio Camera](https://polyfork.dev/asset/blimped-studio-camera-88ac7e) | Polyfork | CC-BY 4.0 | Blimped Studio Camera by Polyfork (https://polyfork.dev/asset/blimped-studio-camera-88ac7e), CC BY 4.0 | 2026-12-04 |

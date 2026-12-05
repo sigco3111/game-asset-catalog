@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261205-22 자동 수집 등록 (3팩, 2026-12-05 22:20 KST)
+
+- 팩: Discotheque Dance Floor (slug discotheque-dance-floor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b
+- 저장: assets-3d-polyfork discotheque-dance-floor/discotheque-dance-floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2671→2674, 기존 행 불변 확인
+- 팩: Studio guard (slug studio-guard), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/studio-guard-base
+- 저장: assets-3d-polyfork studio-guard/studio-guard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2671→2674, 기존 행 불변 확인
+- 팩: Stuntman (slug stuntman), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/stuntman-base
+- 저장: assets-3d-polyfork stuntman/stuntman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2671→2674, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261205-12 자동 수집 등록 (6팩, 2026-12-05 12:50 KST)
 
 - 팩: Chew Bone (slug chew-bone), 라이선스: CC-BY 4.0, 제작자: Polyfork

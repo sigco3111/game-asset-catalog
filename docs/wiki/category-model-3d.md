@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b95f5703b726ac1f1e353f82ea4d5ff9584b6e7a`
+> generated from `catalog.csv@617facaee630a8c4b8e692f93db4ab9820230be4`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **950개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **953개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 950개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 953개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
+| [Makeup Table](https://polyfork.dev/asset/makeup-table-9d92a0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/makeup-table/makeup-table.zip) | 2026-12-06 |
+| [Studio Main Gate](https://polyfork.dev/asset/studio-main-gate-58d7a2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/studio-main-gate/studio-main-gate.zip) | 2026-12-06 |
 | [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chew-bone/chew-bone.zip) | 2026-12-05 |
 | [Discotheque Dance Floor](https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/discotheque-dance-floor/discotheque-dance-floor.zip) | 2026-12-05 |
 | [Display Plinth](https://polyfork.dev/asset/display-plinth-7360f7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/display-plinth/display-plinth.zip) | 2026-12-05 |
@@ -414,6 +417,3 @@
 | [PS2 Styled Characters](https://opengameart.org/content/ps2-styled-characters) | `model-3d` | Wobble Blocks | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/ps2-styled-characters/ps2-styled-characters.zip) | 2026-11-19 |
 | [PSX style medieval house](https://opengameart.org/content/psx-style-medieval-house) | `model-3d` | \_Creature\_ | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/psx-style-medieval-house/psx-style-medieval-house.zip) | 2026-11-19 |
 | [PSX style medieval keep](https://opengameart.org/content/psx-style-medieval-keep) | `model-3d` | \_Creature\_ | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/psx-style-medieval-keep/psx-style-medieval-keep.zip) | 2026-11-19 |
-| [Pyramid 3d](https://opengameart.org/content/pyramid-3d) | `model-3d` | Intrix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/pyramid-3d/pyramid-3d.zip) | 2026-11-19 |
-| [Radio](https://opengameart.org/content/radio-1) | `model-3d` | Radiance | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/radio-1/radio-1.zip) | 2026-11-19 |
-| [Rail Basic assets v1](https://opengameart.org/content/rail-basic-assets-v1) | `model-3d` | eracoon | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/rail-basic-assets-v1/rail-basic-assets-v1.zip) | 2026-11-19 |

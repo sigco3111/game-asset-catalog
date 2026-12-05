@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261206-06 자동 수집 등록 (3팩, 2026-12-06 06:31 KST)
+
+- 팩: 1960s Colour TV Studio Camera (slug 1960s-colour-tv-studio-camera), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/1960s-colour-tv-studio-d78513
+- 저장: assets-3d-polyfork 1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2674→2677, 기존 행 불변 확인
+- 팩: Makeup Table (slug makeup-table), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/makeup-table-9d92a0
+- 저장: assets-3d-polyfork makeup-table/makeup-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2674→2677, 기존 행 불변 확인
+- 팩: Studio Main Gate (slug studio-main-gate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/studio-main-gate-58d7a2
+- 저장: assets-3d-polyfork studio-main-gate/studio-main-gate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2674→2677, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261205-22 자동 수집 등록 (3팩, 2026-12-05 22:20 KST)
 
 - 팩: Discotheque Dance Floor (slug discotheque-dance-floor), 라이선스: CC-BY 4.0, 제작자: Polyfork

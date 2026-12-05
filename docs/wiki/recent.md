@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b95f5703b726ac1f1e353f82ea4d5ff9584b6e7a`
+> generated from `catalog.csv@617facaee630a8c4b8e692f93db4ab9820230be4`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
+| [Makeup Table](https://polyfork.dev/asset/makeup-table-9d92a0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/makeup-table/makeup-table.zip) | 2026-12-06 |
+| [Studio Main Gate](https://polyfork.dev/asset/studio-main-gate-58d7a2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/studio-main-gate/studio-main-gate.zip) | 2026-12-06 |
 | [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chew-bone/chew-bone.zip) | 2026-12-05 |
 | [Discotheque Dance Floor](https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/discotheque-dance-floor/discotheque-dance-floor.zip) | 2026-12-05 |
 | [Display Plinth](https://polyfork.dev/asset/display-plinth-7360f7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/display-plinth/display-plinth.zip) | 2026-12-05 |
@@ -110,6 +113,3 @@
 | [Friendlies 벽화·코트·배경 이미지 (19장)](https://patch.gg/games/blendi/friendlies) | `texture` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/friendlies-paintings/friendlies-paintings.zip) | 2026-11-30 |
 | [Friendlies 브라질 골목 집·계단·식물 (36 GLB)](https://patch.gg/games/blendi/friendlies) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/friendlies-favela-houses/friendlies-favela-houses.zip) | 2026-11-30 |
 | [Friendlies 선수 캐릭터 6종](https://patch.gg/games/blendi/friendlies) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/friendlies-players/friendlies-players.zip) | 2026-11-30 |
-| [Friendlies 음악 5곡 (Kevin MacLeod)](https://incompetech.com/music/royalty-free/) | `music` | Kevin MacLeod (incompetech.com) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/friendlies-kevin-macleod-music/friendlies-kevin-macleod-music.zip) | 2026-11-30 |
-| [Ice-Ray Paving Slab](https://polyfork.dev/asset/ice-ray-paving-slab-5ad5d8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ice-ray-paving-slab/ice-ray-paving-slab.zip) | 2026-11-30 |
-| [Level 0 Survive Props](https://github.com/animenzzz128/level-0-survive) | `model-3d` | Jacky Yao (animenzzz128) | CC BY-SA 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/level-0-survive-props/level-0-survive-props.zip) | 2026-11-30 |

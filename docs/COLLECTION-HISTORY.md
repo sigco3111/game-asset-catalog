@@ -1,5 +1,33 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261205-12 자동 수집 등록 (6팩, 2026-12-05 12:50 KST)
+
+- 팩: Chew Bone (slug chew-bone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chew-bone-09082d
+- 저장: assets-3d-polyfork chew-bone/chew-bone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2665→2671, 기존 행 불변 확인
+- 팩: Display Plinth (slug display-plinth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/display-plinth-7360f7
+- 저장: assets-3d-polyfork display-plinth/display-plinth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2665→2671, 기존 행 불변 확인
+- 팩: Dodecahedron (slug dodecahedron), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dodecahedron-ce4dc1
+- 저장: assets-3d-polyfork dodecahedron/dodecahedron.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2665→2671, 기존 행 불변 확인
+- 팩: Dodgem Rink (slug dodgem-rink), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dodgem-rink-59f641
+- 저장: assets-3d-polyfork dodgem-rink/dodgem-rink.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2665→2671, 기존 행 불변 확인
+- 팩: Park Bench (slug park-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/park-bench-3059dc
+- 저장: assets-3d-polyfork park-bench/park-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2665→2671, 기존 행 불변 확인
+- 팩: Toy Town Road (slug toy-town-road), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/toy-town-road-acf9d4
+- 저장: assets-3d-polyfork toy-town-road/toy-town-road.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2665→2671, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261205-07 자동 수집 등록 (3팩, 2026-12-05 07:30 KST)
 
 - 팩: Papyrus Clump (slug papyrus-clump), 라이선스: CC-BY 4.0, 제작자: Polyfork

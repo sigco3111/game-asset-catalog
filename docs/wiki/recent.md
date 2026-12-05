@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5832953060c0fae8f0216f83c83262945a16374f`
+> generated from `catalog.csv@7c84ed3722e296a0dc4d65bd971a5eeba513a367`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,9 +13,15 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chew-bone/chew-bone.zip) | 2026-12-05 |
+| [Display Plinth](https://polyfork.dev/asset/display-plinth-7360f7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/display-plinth/display-plinth.zip) | 2026-12-05 |
+| [Dodecahedron](https://polyfork.dev/asset/dodecahedron-ce4dc1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dodecahedron/dodecahedron.zip) | 2026-12-05 |
+| [Dodgem Rink](https://polyfork.dev/asset/dodgem-rink-59f641) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dodgem-rink/dodgem-rink.zip) | 2026-12-05 |
 | [Papyrus Clump](https://polyfork.dev/asset/papyrus-clump-dbcb0b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/papyrus-clump/papyrus-clump.zip) | 2026-12-05 |
+| [Park Bench](https://polyfork.dev/asset/park-bench-3059dc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/park-bench/park-bench.zip) | 2026-12-05 |
 | [Potter's Wheel](https://polyfork.dev/asset/potter-s-wheel-5dde3a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/potter-s-wheel/potter-s-wheel.zip) | 2026-12-05 |
 | [Sycamore Fig Tree](https://polyfork.dev/asset/sycamore-fig-tree-f57765) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sycamore-fig-tree/sycamore-fig-tree.zip) | 2026-12-05 |
+| [Toy Town Road](https://polyfork.dev/asset/toy-town-road-acf9d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/toy-town-road/toy-town-road.zip) | 2026-12-05 |
 | [Blimped Studio Camera](https://polyfork.dev/asset/blimped-studio-camera-88ac7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/blimped-studio-camera/blimped-studio-camera.zip) | 2026-12-04 |
 | [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/elite-heavy-lancer/elite-heavy-lancer.zip) | 2026-12-04 |
 | [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/european-village-front/european-village-front.zip) | 2026-12-04 |
@@ -107,9 +113,3 @@
 | [Metal hit](https://opengameart.org/content/metal-hit-0) | `sfx` | ycake | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/metal-hit-0/metal-hit-0.zip) | 2026-11-30 |
 | [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | `font` | The Funnel Project Authors (Dicotype) / The Red Hat Project Authors | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/ringfall-fonts/ringfall-fonts.zip) | 2026-11-30 |
 | [River Embankment Wall](https://polyfork.dev/asset/river-embankment-wall-1182d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/river-embankment-wall/river-embankment-wall.zip) | 2026-11-30 |
-| [Roller Coaster Car](https://polyfork.dev/asset/roller-coaster-car-0ab591) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/roller-coaster-car/roller-coaster-car.zip) | 2026-11-30 |
-| [Sandplay Glass Nugget](https://polyfork.dev/asset/sandplay-glass-nugget-49d2c9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sandplay-glass-nugget/sandplay-glass-nugget.zip) | 2026-11-30 |
-| [The Blue Hour 1920s Characters](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip) | 2026-11-30 |
-| [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-hour-artdeco-props/blue-hour-artdeco-props.zip) | 2026-11-30 |
-| [The Blue Hour Footsteps & Lighter SFX](https://patch.gg/games/blendi/the-blue-hour) | `sfx` | allrealsound, magnuscarlssen (Freesound), 편집: Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/blue-hour-foley-sfx/blue-hour-foley-sfx.zip) | 2026-11-30 |
-| [Zombie Noises](https://opengameart.org/content/zombie-noises) | `sfx` | DonkeyMan | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/zombie-noises/zombie-noises.zip) | 2026-11-30 |

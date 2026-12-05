@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5832953060c0fae8f0216f83c83262945a16374f`
+> generated from `catalog.csv@7c84ed3722e296a0dc4d65bd971a5eeba513a367`
 
 # 폭발 이펙트 모음
 

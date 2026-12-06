@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261207-06 자동 수집 등록 (3팩, 2026-12-07 06:43 KST)
+
+- 팩: Location Sound Recorder Cart (slug location-sound-recorder-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b
+- 저장: assets-3d-polyfork location-sound-recorder-cart/location-sound-recorder-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2686→2689, 기존 행 불변 확인
+- 팩: Scenery Flat Run (slug scenery-flat-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/scenery-flat-run-9f3731
+- 저장: assets-3d-polyfork scenery-flat-run/scenery-flat-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2686→2689, 기존 행 불변 확인
+- 팩: Stake-Bed Truck (slug stake-bed-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/stake-bed-truck-21adf3
+- 저장: assets-3d-polyfork stake-bed-truck/stake-bed-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2686→2689, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261207-05 자동 수집 등록 (3팩, 2026-12-07 05:30 KST)
 
 - 팩: Balance Scale (slug balance-scale), 라이선스: CC-BY 4.0, 제작자: Polyfork

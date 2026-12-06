@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261206-20 자동 수집 등록 (3팩, 2026-12-06 20:53 KST)
+
+- 팩: Chain Segment (slug chain-segment), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chain-segment-0ef5e7
+- 저장: assets-3d-polyfork chain-segment/chain-segment.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2680→2683, 기존 행 불변 확인
+- 팩: Crescent Moon (slug crescent-moon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crescent-moon-460c02
+- 저장: assets-3d-polyfork crescent-moon/crescent-moon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2680→2683, 기존 행 불변 확인
+- 팩: Female Horse Archer (slug female-horse-archer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/female-horse-archer-3bf6b8
+- 저장: assets-3d-polyfork female-horse-archer/female-horse-archer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2680→2683, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261206-11 자동 수집 등록 (3팩, 2026-12-06 11:46 KST)
 
 - 팩: Forklift mechanic (slug forklift-mechanic), 라이선스: CC-BY 4.0, 제작자: Polyfork

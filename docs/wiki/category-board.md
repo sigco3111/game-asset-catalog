@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ada7da8acc438b5cd76c26509e1ccb7845d13e68`
+> generated from `catalog.csv@1149cbd002bf7094100787a6e2d3d6b32aa28354`
 
 # 보드게임 모음
 

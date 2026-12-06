@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ada7da8acc438b5cd76c26509e1ccb7845d13e68`
+> generated from `catalog.csv@1149cbd002bf7094100787a6e2d3d6b32aa28354`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **956개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **959개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 956개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 959개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Pack of extremly low poly soviet vehicles in pixel art style.](https://opengameart.org/content/pack-of-extremly-low-poly-soviet-vehicles-in-pixel-art-style) | `model-3d` | madmedicsoft | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/pack-of-extremly-low-poly-soviet-vehicles-in-pixel-art-style/pack-of-extremly-low-poly-soviet-vehicles-in-pixel-art-style.zip) | 2026-11-19 |
+| [Pirate](https://opengameart.org/content/pirate) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/pirate/pirate.zip) | 2026-11-19 |
+| [Porta Potty / Portable Toilet / Mobile Toilet](https://opengameart.org/content/porta-potty-portable-toilet-mobile-toilet) | `model-3d` | mubble | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/porta-potty-portable-toilet-mobile-toilet/porta-potty-portable-toilet-mobile-toilet.zip) | 2026-11-19 |
 | [PS2 Styled Characters](https://opengameart.org/content/ps2-styled-characters) | `model-3d` | Wobble Blocks | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/ps2-styled-characters/ps2-styled-characters.zip) | 2026-11-19 |
 | [PSX style medieval house](https://opengameart.org/content/psx-style-medieval-house) | `model-3d` | \_Creature\_ | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/psx-style-medieval-house/psx-style-medieval-house.zip) | 2026-11-19 |
 | [PSX style medieval keep](https://opengameart.org/content/psx-style-medieval-keep) | `model-3d` | \_Creature\_ | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/psx-style-medieval-keep/psx-style-medieval-keep.zip) | 2026-11-19 |
@@ -414,6 +417,3 @@
 | [Tropical shrubs](https://opengameart.org/content/tropical-shrubs) | `model-3d` | Mev Lyshkin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/tropical-shrubs.zip) | 2026-11-04 |
 | [Two Pistols](https://opengameart.org/content/two-pistols) | `model-3d` | Anonymous (not verified) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/two-pistols.zip) | 2026-11-04 |
 | [Undead Squirrel (ANIMATED)](https://opengameart.org/content/undead-squirrel-animated) | `model-3d` | Alopex | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.25/undead-squirrel-animated.zip) | 2026-11-04 |
-| [Vehicles Assets pt1](https://opengameart.org/content/vehicles-assets-pt1) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/vehicles-assets-pt1.zip) | 2026-11-04 |
-| [Very Low Poly Human](https://opengameart.org/content/very-low-poly-human) | `model-3d` | Prinsu-Kun | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/very-low-poly-human.zip) | 2026-11-04 |
-| [Watchtower-Wood](https://opengameart.org/content/watchtower-wood) | `model-3d` | Duion2 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.31/watchtower-wood.zip) | 2026-11-04 |

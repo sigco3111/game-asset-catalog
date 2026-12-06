@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ada7da8acc438b5cd76c26509e1ccb7845d13e68`
+> generated from `catalog.csv@1149cbd002bf7094100787a6e2d3d6b32aa28354`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **956개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **959개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽**
 
-현재 쪽: 156행 (전체 956개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 159행 (전체 959개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Vehicles Assets pt1](https://opengameart.org/content/vehicles-assets-pt1) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/vehicles-assets-pt1.zip) | 2026-11-04 |
+| [Very Low Poly Human](https://opengameart.org/content/very-low-poly-human) | `model-3d` | Prinsu-Kun | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/very-low-poly-human.zip) | 2026-11-04 |
+| [Watchtower-Wood](https://opengameart.org/content/watchtower-wood) | `model-3d` | Duion2 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.31/watchtower-wood.zip) | 2026-11-04 |
 | [Weapon Box Pack](https://opengameart.org/content/weapon-box-pack) | `model-3d` | biglew | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.31/weapon-box-pack.zip) | 2026-11-04 |
 | [Weapon Box pack 2](https://opengameart.org/content/weapon-box-pack-2) | `model-3d` | bart | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/weapon-box-pack-2.zip) | 2026-11-04 |
 | [Wolf](https://opengameart.org/content/wolf-1) | `model-3d` | Duion2 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.25/wolf-1.zip) | 2026-11-04 |

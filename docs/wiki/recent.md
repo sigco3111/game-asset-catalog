@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ada7da8acc438b5cd76c26509e1ccb7845d13e68`
+> generated from `catalog.csv@1149cbd002bf7094100787a6e2d3d6b32aa28354`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,6 +14,9 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
+| [Chain Segment](https://polyfork.dev/asset/chain-segment-0ef5e7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-segment/chain-segment.zip) | 2026-12-06 |
+| [Crescent Moon](https://polyfork.dev/asset/crescent-moon-460c02) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crescent-moon/crescent-moon.zip) | 2026-12-06 |
+| [Female Horse Archer](https://polyfork.dev/asset/female-horse-archer-3bf6b8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/female-horse-archer/female-horse-archer.zip) | 2026-12-06 |
 | [Forklift mechanic](https://polyfork.dev/asset/forklift-mechanic-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/forklift-mechanic/forklift-mechanic.zip) | 2026-12-06 |
 | [Makeup Table](https://polyfork.dev/asset/makeup-table-9d92a0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/makeup-table/makeup-table.zip) | 2026-12-06 |
 | [Order picker](https://polyfork.dev/asset/order-picker-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/order-picker/order-picker.zip) | 2026-12-06 |
@@ -110,6 +113,3 @@
 | [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/covered-wooden-bridge/covered-wooden-bridge.zip) | 2026-11-30 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | `font` | Black Han Sans Project Authors / Google·Adobe (Noto Sans KR) / Dharma Type (Bebas Neue) / Oswald Project Authors | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/dead-summer-fonts/dead-summer-fonts.zip) | 2026-11-30 |
 | [Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0)](https://github.com/sigco3111/dead-summer) | `model-3d` | ardhanaputra, oscar\_creativo, pxltiger, LxNazarov, jungle\_jim, LasquetiSpice (Sketchfab) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/dead-summer-characters/dead-summer-characters.zip) | 2026-11-30 |
-| [Dock Traffic Light](https://polyfork.dev/asset/dock-traffic-light-7ccd77) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dock-traffic-light/dock-traffic-light.zip) | 2026-11-30 |
-| [Electric Pallet Stacker](https://polyfork.dev/asset/electric-pallet-stacker-5d9e8a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/electric-pallet-stacker/electric-pallet-stacker.zip) | 2026-11-30 |
-| [Finger-Drawn Sand Furrow Decal](https://polyfork.dev/asset/finger-drawn-sand-furrow-81d264) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/finger-drawn-sand-furrow-decal/finger-drawn-sand-furrow-decal.zip) | 2026-11-30 |

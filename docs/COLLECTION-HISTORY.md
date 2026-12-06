@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261206-11 자동 수집 등록 (3팩, 2026-12-06 11:46 KST)
+
+- 팩: Forklift mechanic (slug forklift-mechanic), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/forklift-mechanic-base
+- 저장: assets-3d-polyfork forklift-mechanic/forklift-mechanic.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2677→2680, 기존 행 불변 확인
+- 팩: Order picker (slug order-picker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/order-picker-base
+- 저장: assets-3d-polyfork order-picker/order-picker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2677→2680, 기존 행 불변 확인
+- 팩: Shift supervisor (slug shift-supervisor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shift-supervisor-base
+- 저장: assets-3d-polyfork shift-supervisor/shift-supervisor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2677→2680, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261206-06 자동 수집 등록 (3팩, 2026-12-06 06:31 KST)
 
 - 팩: 1960s Colour TV Studio Camera (slug 1960s-colour-tv-studio-camera), 라이선스: CC-BY 4.0, 제작자: Polyfork

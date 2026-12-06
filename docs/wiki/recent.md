@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@617facaee630a8c4b8e692f93db4ab9820230be4`
+> generated from `catalog.csv@eb316746a0e6ccc4603a7fb90c8ea375baac39c5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,7 +14,10 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
+| [Forklift mechanic](https://polyfork.dev/asset/forklift-mechanic-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/forklift-mechanic/forklift-mechanic.zip) | 2026-12-06 |
 | [Makeup Table](https://polyfork.dev/asset/makeup-table-9d92a0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/makeup-table/makeup-table.zip) | 2026-12-06 |
+| [Order picker](https://polyfork.dev/asset/order-picker-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/order-picker/order-picker.zip) | 2026-12-06 |
+| [Shift supervisor](https://polyfork.dev/asset/shift-supervisor-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shift-supervisor/shift-supervisor.zip) | 2026-12-06 |
 | [Studio Main Gate](https://polyfork.dev/asset/studio-main-gate-58d7a2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/studio-main-gate/studio-main-gate.zip) | 2026-12-06 |
 | [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chew-bone/chew-bone.zip) | 2026-12-05 |
 | [Discotheque Dance Floor](https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/discotheque-dance-floor/discotheque-dance-floor.zip) | 2026-12-05 |
@@ -110,6 +113,3 @@
 | [Dock Traffic Light](https://polyfork.dev/asset/dock-traffic-light-7ccd77) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dock-traffic-light/dock-traffic-light.zip) | 2026-11-30 |
 | [Electric Pallet Stacker](https://polyfork.dev/asset/electric-pallet-stacker-5d9e8a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/electric-pallet-stacker/electric-pallet-stacker.zip) | 2026-11-30 |
 | [Finger-Drawn Sand Furrow Decal](https://polyfork.dev/asset/finger-drawn-sand-furrow-81d264) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/finger-drawn-sand-furrow-decal/finger-drawn-sand-furrow-decal.zip) | 2026-11-30 |
-| [Friendlies 벽화·코트·배경 이미지 (19장)](https://patch.gg/games/blendi/friendlies) | `texture` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/friendlies-paintings/friendlies-paintings.zip) | 2026-11-30 |
-| [Friendlies 브라질 골목 집·계단·식물 (36 GLB)](https://patch.gg/games/blendi/friendlies) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/friendlies-favela-houses/friendlies-favela-houses.zip) | 2026-11-30 |
-| [Friendlies 선수 캐릭터 6종](https://patch.gg/games/blendi/friendlies) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/friendlies-players/friendlies-players.zip) | 2026-11-30 |

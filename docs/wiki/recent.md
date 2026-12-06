@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0407b890612ec3a57f47ee7597129ffc0d15081b`
+> generated from `catalog.csv@884dbda57d8c056be85dad4f0826b9b7fbca9772`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
+| [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/empty-picture-frame/empty-picture-frame.zip) | 2026-12-07 |
+| [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mended-heart/mended-heart.zip) | 2026-12-07 |
 | [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
 | [Chain Segment](https://polyfork.dev/asset/chain-segment-0ef5e7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-segment/chain-segment.zip) | 2026-12-06 |
 | [Crescent Moon](https://polyfork.dev/asset/crescent-moon-460c02) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crescent-moon/crescent-moon.zip) | 2026-12-06 |
@@ -110,6 +113,3 @@
 | [Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-audio-synth/bastionfall-audio-synth.zip) | 2026-11-30 |
 | [Cantilever Rack](https://polyfork.dev/asset/cantilever-rack-7923a7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cantilever-rack/cantilever-rack.zip) | 2026-11-30 |
 | [Cold Embers SVG 아이콘 (307개, GPL)](https://github.com/worldv4nquisher-cyber/Cold-Embers) | `icon` | worldv4nquisher-cyber (Cold Embers 寒烬北行) | GPL 3.0 (GPL-3.0-or-later) | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/cold-embers-icons/cold-embers-icons.zip) | 2026-11-30 |
-| [Covered Wooden Bridge](https://polyfork.dev/asset/covered-wooden-bridge-eaca64) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/covered-wooden-bridge/covered-wooden-bridge.zip) | 2026-11-30 |
-| [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | `font` | Black Han Sans Project Authors / Google·Adobe (Noto Sans KR) / Dharma Type (Bebas Neue) / Oswald Project Authors | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/dead-summer-fonts/dead-summer-fonts.zip) | 2026-11-30 |
-| [Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0)](https://github.com/sigco3111/dead-summer) | `model-3d` | ardhanaputra, oscar\_creativo, pxltiger, LxNazarov, jungle\_jim, LasquetiSpice (Sketchfab) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/dead-summer-characters/dead-summer-characters.zip) | 2026-11-30 |

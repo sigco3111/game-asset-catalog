@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261207-05 자동 수집 등록 (3팩, 2026-12-07 05:30 KST)
+
+- 팩: Balance Scale (slug balance-scale), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/balance-scale-61163b
+- 저장: assets-3d-polyfork balance-scale/balance-scale.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2683→2686, 기존 행 불변 확인
+- 팩: Empty Picture Frame (slug empty-picture-frame), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/empty-picture-frame-513a3d
+- 저장: assets-3d-polyfork empty-picture-frame/empty-picture-frame.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2683→2686, 기존 행 불변 확인
+- 팩: Mended Heart (slug mended-heart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mended-heart-0eeacc
+- 저장: assets-3d-polyfork mended-heart/mended-heart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2683→2686, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261206-20 자동 수집 등록 (3팩, 2026-12-06 20:53 KST)
 
 - 팩: Chain Segment (slug chain-segment), 라이선스: CC-BY 4.0, 제작자: Polyfork

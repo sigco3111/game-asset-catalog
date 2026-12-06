@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0407b890612ec3a57f47ee7597129ffc0d15081b`
+> generated from `catalog.csv@884dbda57d8c056be85dad4f0826b9b7fbca9772`
 
 # 불 이펙트 모음
 

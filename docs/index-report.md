@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@1ab42e7e98f0fbed48795b92de1e3abb48b4170e`
-- 데이터 행 수: **2697**
+- 원본: `catalog.csv@419be35ff561e3e4af78a00b6e20d45a48ba8f6b`
+- 데이터 행 수: **2700**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 4,080,239 bytes, `assets-index.min.json` 3,302,542 bytes
+- 파일 크기: `assets-index.json` 4,085,314 bytes, `assets-index.min.json` 3,306,660 bytes
 
 ## 2. 집계
 
@@ -19,10 +19,10 @@
 | assets-2d-pixel | 735 |
 | assets-audio | 595 |
 | assets-3d-lowpoly | 510 |
-| assets-3d-lowpoly-2 | 304 |
+| assets-3d-lowpoly-2 | 305 |
 | assets-ui-icons | 264 |
 | assets-3d-polyfork | 198 |
-| assets-code | 52 |
+| assets-code | 54 |
 | assets-3d-lowpoly-3 | 36 |
 | assets-2d-portraits | 3 |
 
@@ -30,11 +30,11 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 972 |
+| model-3d | 973 |
 | music | 321 |
 | sfx | 269 |
 | ui | 235 |
-| other | 193 |
+| other | 195 |
 | sprite-2d | 174 |
 | effect | 147 |
 | tileset-2d | 146 |
@@ -55,7 +55,7 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 660 |
+| 3D 모델 | model-3d | 661 |
 | 음악 | music | 298 |
 | 효과음 | sfx | 269 |
 | 3D | model-3d | 237 |
@@ -68,7 +68,7 @@
 | 2D | tileset-2d | 48 |
 | 아이콘 | icon | 41 |
 | 3D 캐릭터 | character-3d | 35 |
-| 코드 모듈 (3D) | other | 30 |
+| 코드 모듈 (3D) | other | 31 |
 | 2D | sprite-2d | 29 |
 | 3D 모듈 키트 | model-3d | 26 |
 | 3D 건물 | building-3d | 23 |
@@ -82,8 +82,8 @@
 | 3D 탈것 | vehicle-3d | 10 |
 | 3D 무기 | model-3d | 8 |
 | 3D 환경 | model-3d | 8 |
+| 코드 모듈 (오디오) | other | 7 |
 | 폰트 | font | 7 |
-| 코드 모듈 (오디오) | other | 6 |
 | UI 키트 | ui | 5 |
 | 보드게임 | board | 5 |
 | 이펙트 | effect | 5 |
@@ -144,7 +144,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 |---|---|
 | cc0 | 2098 |
 | cc-by | 473 |
-| mit | 72 |
+| mit | 75 |
 | other | 42 |
 | gpl | 12 |
 
@@ -155,7 +155,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | CC0 | 2086 |
 | CC-BY 4.0 | 327 |
 | CC-BY 3.0 | 127 |
-| MIT | 72 |
+| MIT | 75 |
 | 알 수 없음 | 15 |
 | CC-BY | 11 |
 | GPL 3.0 | 11 |
@@ -219,25 +219,26 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-05 | 12 |
 | 2026-12-06 | 9 |
 | 2026-12-07 | 14 |
+| 2026-12-08 | 3 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 723 |
+| 3d | 725 |
 | lowpoly | 359 |
 | opengameart | 298 |
 | 2d | 279 |
-| sfx | 261 |
-| music | 242 |
+| sfx | 262 |
+| music | 243 |
 | polyfork | 204 |
 | ui·아이콘 | 182 |
 | rpg | 152 |
 | pixel | 136 |
 | fantasy | 126 |
-| audio | 120 |
+| audio | 121 |
 | icons | 110 |
-| texture | 109 |
+| texture | 110 |
 | platformer | 107 |
 | ui | 101 |
 | character | 94 |
@@ -253,7 +254,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | sprite | 61 |
 | animation | 56 |
 | vfx | 55 |
-| explosion | 53 |
+| code | 54 |
 
 ### effect_kind별 (키워드 일치 기준, 하나의 에셋이 여러 종류에 속할 수 있음)
 
@@ -275,16 +276,16 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 27 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 295 / 2697
+- effect_kind가 하나 이상인 에셋: 295 / 2700
 
-- attribution_required=true: 595, ai_generated=true: 54, preview 있음: 2119, 분할(split) 행: 151
+- attribution_required=true: 598, ai_generated=true: 54, preview 있음: 2122, 분할(split) 행: 151
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
 ### 3.1 필수 필드가 빈 행: 0건
 
 
-### 3.2 source_url 중복: 41개 URL에 걸쳐 128행 (한 페이지에서 여러 팩을 만든 경우 포함)
+### 3.2 source_url 중복: 42개 URL에 걸쳐 131행 (한 페이지에서 여러 팩을 만든 경우 포함)
 
 | source_url | 행 수 | id 예시 |
 |---|---|---|
@@ -326,7 +327,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 2634행
+- 허용 목록과 정확히 일치: 2637행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
 - 허용 목록에 해당하지 않음: **42행** (9종)
 
@@ -372,7 +373,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 328건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 13건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56)
-- 참고: attribution_required=true인 행 595건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 598건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 6건
 
@@ -385,14 +386,14 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 1928 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
 | 1932 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1105행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1108행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 151행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 2591, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 2594, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
-- category가 `other`인 행: 193 (원본 type 분포: 2D 120, 코드 모듈 (3D) 30, 코드 모듈 (오디오) 6, 코드 모듈 (음향) 5, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1, 코드 모듈 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
+- category가 `other`인 행: 195 (원본 type 분포: 2D 120, 코드 모듈 (3D) 31, 코드 모듈 (오디오) 7, 코드 모듈 (음향) 5, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1, 코드 모듈 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
 - notes에 `AI 생성` 문자열이 있는 행 191건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 52건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 54건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
@@ -560,7 +561,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | UI Sounds | assets-audio | 714, 1543 | releases/download/v6.5/ui-sounds.zip; ui-sounds/ui-sounds.zip |
 | Weapon Slash - Effect | assets-2d-pixel | 897, 1827 | releases/download/v8.26/weapon-slash-effect.zip; weapon-slash-effect/weapon-slash-everything.zip |
 
-- source_url이 같은 값 41개(128행):
+- source_url이 같은 값 42개(131행):
 
 | source_url | CSV 줄 | name |
 |---|---|---|
@@ -582,6 +583,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | https://github.com/lqszhsp/dangpu | 2417, 2418, 2419, 2420 | 마문 전당포 인물 일러스트 793; 마문 전당포 아이템 아이콘 504; 마문 전당포 배경·오브젝트 일러스트 107; 마문 전당포 UI 아이콘 55 |
 | https://github.com/majidmanzarpour/threejs-procedural-animals | 2253, 2254 | Procedural Animals 절차적 동물 24종 코드 (three.js); Procedural Animals 베이크 샘플 6종 (.animal) |
 | https://github.com/makerjackie/yarn-planet | 2600, 2601, 2602, 2603 | 털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드; 털실 행성 털실 실 시스템 코드; 털실 행성 합성 음악·효과음 엔진; 털실 행성 절차적 캐릭터 코드 |
+| https://github.com/nanha0130/maple-run-fable | 2699, 2700, 2701 | Maple Run 열차 칸 3D 모델 (GLB); Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas); Maple Run 합성 음악·효과음 코드 (WebAudio) |
 | https://github.com/pajama-studio/lowpoly-tree-generator | 2250, 2251 | Lowpoly Tree Generator 절차적 나무 생성 코드; Lowpoly Tree 샘플 모델 6종 (GLB) |
 | https://github.com/rossinek/cold-boot | 2123, 2124, 2141 | Cold Boot 할보르센 3D 머리 (MakeHuman CC0); Cold Boot 토마스 3D 머리 (Lee Perry-Smith 스캔); Cold Boot 인하우스 생성 음성 484파일 |
 | https://github.com/sigco3111/dead-summer | 2580, 2581 | Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0); Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL) |

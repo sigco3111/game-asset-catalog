@@ -1,20 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1ab42e7e98f0fbed48795b92de1e3abb48b4170e`
+> generated from `catalog.csv@419be35ff561e3e4af78a00b6e20d45a48ba8f6b`
 
 # 기타 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `other`(기타)에 해당하는 에셋 **193개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
+분류 `other`(기타)에 해당하는 에셋 **195개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 193행 (전체 193개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 195행 (전체 195개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-procedural-art/maple-run-procedural-art.zip) | 2026-12-08 |
+| [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-audio-synth/maple-run-audio-synth.zip) | 2026-12-08 |
 | [테라 드릴 안개형 구름 스프라이트 (MIT)](https://github.com/sigco3111/terra-drill) | `other` | sigco3111 (본인 프로젝트) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/terra-drill-fog-cloud-sprites/terra-drill-fog-cloud-sprites.zip) | 2026-12-07 |
 | [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-world-fx-gen/petalwake-world-fx-gen.zip) | 2026-12-04 |
 | [Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-town-builder-kit/petalwake-town-builder-kit.zip) | 2026-12-04 |

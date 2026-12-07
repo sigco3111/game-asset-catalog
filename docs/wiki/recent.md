@@ -1,18 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1ab42e7e98f0fbed48795b92de1e3abb48b4170e`
+> generated from `catalog.csv@419be35ff561e3e4af78a00b6e20d45a48ba8f6b`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-01.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-02.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Maple Run 열차 칸 3D 모델 (GLB)](https://github.com/nanha0130/maple-run-fable) | `model-3d` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/maple-run-train-car/maple-run-train-car.zip) | 2026-12-08 |
+| [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-procedural-art/maple-run-procedural-art.zip) | 2026-12-08 |
+| [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-audio-synth/maple-run-audio-synth.zip) | 2026-12-08 |
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator/camera-operator.zip) | 2026-12-07 |
 | [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/desert-scorpion/desert-scorpion.zip) | 2026-12-07 |
@@ -110,6 +113,3 @@
 | [VFX Shots 시네마틱 주문 VFX 10종 (Three.js WebGPU·TSL)](https://github.com/achrefelouafi/VFXPlaygroundGen2ThreeJS) | `other` | mohamedachrefelouafi | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vfx-shots-spells-gen2/vfx-shots-spells-gen2.zip) | 2026-12-02 |
 | [털실 행성 절차적 캐릭터 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-character-toolkit/yarn-planet-character-toolkit.zip) | 2026-12-02 |
 | [털실 행성 털실 실 시스템 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-thread-system/yarn-planet-thread-system.zip) | 2026-12-02 |
-| [털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-toon-art/yarn-planet-toon-art.zip) | 2026-12-02 |
-| [털실 행성 합성 음악·효과음 엔진](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-audio-synth/yarn-planet-audio-synth.zip) | 2026-12-02 |
-| [Open Hip Quiver](https://polyfork.dev/asset/open-hip-quiver-8d3aae) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/open-hip-quiver/open-hip-quiver.zip) | 2026-12-01 |

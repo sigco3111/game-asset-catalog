@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1ab42e7e98f0fbed48795b92de1e3abb48b4170e`
+> generated from `catalog.csv@419be35ff561e3e4af78a00b6e20d45a48ba8f6b`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2697개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2700개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 2098 | 0 | 예 |
 | cc-by | CC-BY | 473 | 473 | 예 |
-| mit | MIT | 72 | 71 | 예 |
+| mit | MIT | 75 | 74 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
 
@@ -31,7 +31,7 @@
 | CC0 | cc0 | X | 2086 |
 | CC-BY 4.0 | cc-by | O | 327 |
 | CC-BY 3.0 | cc-by | O | 127 |
-| MIT | mit | O | 71 |
+| MIT | mit | O | 74 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -58,10 +58,13 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 595개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 598개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Maple Run 열차 칸 3D 모델 (GLB)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
+| [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
+| [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | Polyfork | CC-BY 4.0 | Balance Scale by Polyfork (https://polyfork.dev/asset/balance-scale-61163b), CC BY 4.0 | 2026-12-07 |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) | Polyfork | CC-BY 4.0 | Camera operator by Polyfork (https://polyfork.dev/asset/camera-operator-base), CC BY 4.0 | 2026-12-07 |
 | [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | Polyfork | CC-BY 4.0 | Desert scorpion by Polyfork (https://polyfork.dev/asset/desert-scorpion-base), CC BY 4.0 | 2026-12-07 |

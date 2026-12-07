@@ -1,19 +1,19 @@
 # 저장소 용량 점검 보고서
 
-생성: 2026-11-30 14:46 KST (`python3 tools/check_sizes.py`, 매주 월요일 자동 갱신)
+생성: 2026-12-07 14:49 KST (`python3 tools/check_sizes.py`, 매주 월요일 자동 갱신)
 
 | 저장소 | 용량(MB) | 상태 | 900MB까지 남은 용량(MB) |
 | --- | ---: | --- | ---: |
-| assets-2d-pixel | 618.6 | 양호 | 281.4 |
+| assets-2d-pixel | 631.5 | 양호 | 268.5 |
 | assets-audio | 658.9 | 양호 | 241.1 |
 | assets-3d-lowpoly | 671.6 | 양호 | 228.4 |
-| assets-3d-lowpoly-2 | 671.7 | 양호 | 228.3 |
+| assets-3d-lowpoly-2 | 752.3 | 주의 | 147.7 |
 | assets-ui-icons | 95.6 | 양호 | 804.4 |
 | assets-2d-portraits | 50.8 | 양호 | 849.2 |
-| assets-code | 27.2 | 양호 | 872.8 |
-| assets-3d-polyfork | 12.7 | 양호 | 887.3 |
+| assets-code | 40.3 | 양호 | 859.7 |
+| assets-3d-polyfork | 17.7 | 양호 | 882.3 |
 
-5개 저장소 합계: 2,807.0MB (저장소별로 판단하며 합계는 참고용입니다).
+5개 저장소 합계: 2,918.7MB (저장소별로 판단하며 합계는 참고용입니다).
 
 ## 판정 규칙
 

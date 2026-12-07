@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1a52f3f73414815066e6c286c25f49324b387dd5`
+> generated from `catalog.csv@ca61b2033409384f75f1d7a3bd41dd319fc6e47a`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,10 +14,13 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
+| [Camera operator](https://polyfork.dev/asset/camera-operator-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator/camera-operator.zip) | 2026-12-07 |
+| [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/desert-scorpion/desert-scorpion.zip) | 2026-12-07 |
 | [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/empty-picture-frame/empty-picture-frame.zip) | 2026-12-07 |
 | [Leading man](https://polyfork.dev/asset/leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man/leading-man.zip) | 2026-12-07 |
 | [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man-1930s-costume/leading-man-1930s-costume.zip) | 2026-12-07 |
 | [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/location-sound-recorder-cart/location-sound-recorder-cart.zip) | 2026-12-07 |
+| [Lounging Cat](https://polyfork.dev/asset/lounging-cat-a35803) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lounging-cat/lounging-cat.zip) | 2026-12-07 |
 | [Low-poly faceted clouds, set of 3](https://www.innerscene.com/tools/library/3d-parts/low-poly-faceted-clouds-set-of-3-02c1b377) | `model-3d` | Innerscene (3D Parts Library) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/innerscene-low-poly-faceted-clouds/innerscene-low-poly-faceted-clouds.zip) | 2026-12-07 |
 | [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mended-heart/mended-heart.zip) | 2026-12-07 |
 | [Process Car Mock-up](https://polyfork.dev/asset/process-car-mock-up-066de7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/process-car-mock-up/process-car-mock-up.zip) | 2026-12-07 |
@@ -110,6 +113,3 @@
 | [털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-toon-art/yarn-planet-toon-art.zip) | 2026-12-02 |
 | [털실 행성 합성 음악·효과음 엔진](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-audio-synth/yarn-planet-audio-synth.zip) | 2026-12-02 |
 | [Open Hip Quiver](https://polyfork.dev/asset/open-hip-quiver-8d3aae) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/open-hip-quiver/open-hip-quiver.zip) | 2026-12-01 |
-| [Ring-Pommel Dao](https://polyfork.dev/asset/ring-pommel-dao-79eff1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-pommel-dao/ring-pommel-dao.zip) | 2026-12-01 |
-| [Rob-8tt8 (90s themed Humanoid Robot)](https://opengameart.org/content/rob-8tt8-90s-themed-humanoid-robot) | `model-3d` | EmoPreben | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/rob-8tt8-90s-themed-humanoid-robot/rob-8tt8-90s-themed-humanoid-robot.zip) | 2026-12-01 |
-| [Shuo Heavy Lance](https://polyfork.dev/asset/shuo-heavy-lance-da43f1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shuo-heavy-lance/shuo-heavy-lance.zip) | 2026-12-01 |

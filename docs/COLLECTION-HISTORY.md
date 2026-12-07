@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261207-20 자동 수집 등록 (3팩, 2026-12-07 20:32 KST)
+
+- 팩: Camera operator (slug camera-operator), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camera-operator-base
+- 저장: assets-3d-polyfork camera-operator/camera-operator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2694→2697, 기존 행 불변 확인
+- 팩: Desert scorpion (slug desert-scorpion), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/desert-scorpion-base
+- 저장: assets-3d-polyfork desert-scorpion/desert-scorpion.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2694→2697, 기존 행 불변 확인
+- 팩: Lounging Cat (slug lounging-cat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/lounging-cat-a35803
+- 저장: assets-3d-polyfork lounging-cat/lounging-cat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2694→2697, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### TERRA-DRILL-20261207 구름 에셋 등록 (2팩, 2026-12-07 15:25 KST)
 
 - 팩: Low-poly faceted clouds, set of 3 (slug innerscene-low-poly-faceted-clouds), 라이선스: CC0 1.0, 제작자: Innerscene

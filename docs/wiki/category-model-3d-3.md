@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1a52f3f73414815066e6c286c25f49324b387dd5`
+> generated from `catalog.csv@ca61b2033409384f75f1d7a3bd41dd319fc6e47a`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **969개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **972개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽**
 
-현재 쪽: 169행 (전체 969개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 172행 (전체 972개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Suburb Asset pt1](https://opengameart.org/content/suburb-asset-pt1) | `model-3d` | asenqualia | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/suburb-asset-pt1.zip) | 2026-11-04 |
+| [Superpowers assets 3D stuff](https://opengameart.org/content/superpowers-assets-3d-stuff) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/superpowers-assets-3d-stuff.zip) | 2026-11-04 |
+| [Tiby 3D rigged model](https://opengameart.org/content/tiby-3d-rigged-model) | `model-3d` | bambooman | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/tiby-3d-rigged-model.zip) | 2026-11-04 |
 | [Tiny weeds](https://opengameart.org/content/tiny-weeds) | `model-3d` | Bonsaiheldin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/tiny-weeds.zip) | 2026-11-04 |
 | [Tiny weeds 2](https://opengameart.org/content/tiny-weeds-2) | `model-3d` | Duion2 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/tiny-weeds-2.zip) | 2026-11-04 |
 | [Tiny weeds 3](https://opengameart.org/content/tiny-weeds-3) | `model-3d` | riidom | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/tiny-weeds-3.zip) | 2026-11-04 |

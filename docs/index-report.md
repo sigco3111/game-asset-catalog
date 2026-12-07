@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@8384287a0573d69b105ecc4b9113e41127b3180f`
-- 데이터 행 수: **2692**
+- 원본: `catalog.csv@1a52f3f73414815066e6c286c25f49324b387dd5`
+- 데이터 행 수: **2694**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 4,072,732 bytes, `assets-index.min.json` 3,296,420 bytes
+- 파일 크기: `assets-index.json` 4,075,969 bytes, `assets-index.min.json` 3,299,076 bytes
 
 ## 2. 집계
 
@@ -19,10 +19,10 @@
 | assets-2d-pixel | 735 |
 | assets-audio | 595 |
 | assets-3d-lowpoly | 510 |
-| assets-3d-lowpoly-2 | 303 |
+| assets-3d-lowpoly-2 | 304 |
 | assets-ui-icons | 264 |
 | assets-3d-polyfork | 195 |
-| assets-code | 51 |
+| assets-code | 52 |
 | assets-3d-lowpoly-3 | 36 |
 | assets-2d-portraits | 3 |
 
@@ -30,11 +30,11 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 968 |
+| model-3d | 969 |
 | music | 321 |
 | sfx | 269 |
 | ui | 235 |
-| other | 192 |
+| other | 193 |
 | sprite-2d | 174 |
 | effect | 147 |
 | tileset-2d | 146 |
@@ -55,7 +55,7 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 656 |
+| 3D 모델 | model-3d | 657 |
 | 음악 | music | 298 |
 | 효과음 | sfx | 269 |
 | 3D | model-3d | 237 |
@@ -115,6 +115,7 @@
 | 소스 프로젝트 | other | 1 |
 | 오디오 | other | 1 |
 | 재질 | other | 1 |
+| 코드 모듈 | other | 1 |
 | 코드 모듈 (3D 장면) | other | 1 |
 | 코드 모듈 (UI) | other | 1 |
 | 코드 모듈 (게임 로직) | other | 1 |
@@ -141,21 +142,21 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 2097 |
+| cc0 | 2098 |
 | cc-by | 470 |
 | mit | 71 |
-| other | 42 |
+| other | 43 |
 | gpl | 12 |
 
 ### 라이선스 문자열(license)별
 
 | license | 개수 |
 |---|---|
-| CC0 | 2085 |
+| CC0 | 2086 |
 | CC-BY 4.0 | 324 |
 | CC-BY 3.0 | 127 |
 | MIT | 71 |
-| 알 수 없음 | 15 |
+| 알 수 없음 | 16 |
 | CC-BY | 11 |
 | GPL 3.0 | 11 |
 | CC0 1.0 | 9 |
@@ -217,13 +218,13 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-04 | 15 |
 | 2026-12-05 | 12 |
 | 2026-12-06 | 9 |
-| 2026-12-07 | 9 |
+| 2026-12-07 | 11 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 719 |
+| 3d | 720 |
 | lowpoly | 356 |
 | opengameart | 298 |
 | 2d | 279 |
@@ -249,7 +250,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | effects | 64 |
 | spell | 64 |
 | modular | 63 |
-| sprite | 60 |
+| sprite | 61 |
 | animation | 56 |
 | vfx | 55 |
 | explosion | 53 |
@@ -274,9 +275,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 27 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 295 / 2692
+- effect_kind가 하나 이상인 에셋: 295 / 2694
 
-- attribution_required=true: 591, ai_generated=true: 54, preview 있음: 2114, 분할(split) 행: 151
+- attribution_required=true: 592, ai_generated=true: 54, preview 있음: 2116, 분할(split) 행: 151
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -325,9 +326,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 2629행
+- 허용 목록과 정확히 일치: 2630행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
-- 허용 목록에 해당하지 않음: **42행** (9종)
+- 허용 목록에 해당하지 않음: **43행** (9종)
 
 | 부가 설명이 붙은 license | 행 수 |
 |---|---|
@@ -351,7 +352,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | OFL-1.1 | 6 | assets-ui-icons/afterlight-세리프-웹폰트-3족-alegreya-cinzel, assets-ui-icons/galmuri-비트맵-한글-폰트-galmuri11-galmuri14, assets-ui-icons/long-wind-수묵-세리프-폰트-4종-google-fonts-ofl, assets-ui-icons/don-t-look-away-웹폰트-cormorant-garamond-manrope-ofl, assets-ui-icons/ringfall-웹폰트-funnel-sans-funnel-display-red-hat-mono-ofl, assets-ui-icons/dead-summer-웹폰트-black-han-sans-noto-sans-kr-한글-서브셋-bebas-neue-oswald-ofl |
 | OGA-BY 3.0 | 7 | assets-ui-icons/tiny-misc-ui, assets-audio/nintendo-esque-music-2, assets-audio/generic-video-game-music, assets-audio/nintendo-esque-menu-music, assets-audio/spooky-month, assets-audio/cave-background-music, assets-audio/peaceful-adventure |
 | OGA-BY 4.0 | 3 | assets-audio/when-i-m-feeling-a-bit-snowed-in, assets-audio/gay-old-time-bounce-house, assets-audio/shells |
-| 알 수 없음 | 15 | assets-2d-pixel/물결-소탕-스프라이트-26-everyday-game, assets-code/배달-라이더-광저우-드리프트-절차적-3d-코드-everyday-game, assets-code/everyday-game-절차적-3d-코드-11종-three-js, assets-3d-lowpoly-2/concrete-echo-fps-프롭-3d-모델-24종-soldier, assets-2d-pixel/concrete-echo-콘크리트-플라스터-pbr-텍스처-6쌍, assets-code/lanternfall-절차적-3d-rpg-코드-17종, assets-audio/pocket-soccer-3d-경기-효과음-해설-음성-14종, assets-2d-pixel/pocket-soccer-3d-타이틀-아트워크-앱-아이콘, assets-audio/cold-boot-인하우스-생성-음성-484파일, assets-3d-lowpoly-2/abilitycasting-상어-드래곤-자이로스코프-모델-환경-텍스처-권리-미확인, assets-3d-lowpoly-2/hisar-중세-공성전-3d-모델-12종-권리-미확인, assets-ui-icons/hisar-중세-게임-ui-아이콘-16종-로고-문장-권리-미확인, assets-2d-pixel/hisar-치비-캐릭터-아트-9종-권리-미확인, assets-ui-icons/small-magic-ui-아트-17종-주문-메달리온-라이프바-로고-로딩, assets-audio/don-t-look-away-효과음-9종-elevenlabs-생성-라이선스-불명 |
+| 알 수 없음 | 16 | assets-2d-pixel/물결-소탕-스프라이트-26-everyday-game, assets-code/배달-라이더-광저우-드리프트-절차적-3d-코드-everyday-game, assets-code/everyday-game-절차적-3d-코드-11종-three-js, assets-3d-lowpoly-2/concrete-echo-fps-프롭-3d-모델-24종-soldier, assets-2d-pixel/concrete-echo-콘크리트-플라스터-pbr-텍스처-6쌍, assets-code/lanternfall-절차적-3d-rpg-코드-17종, assets-audio/pocket-soccer-3d-경기-효과음-해설-음성-14종, assets-2d-pixel/pocket-soccer-3d-타이틀-아트워크-앱-아이콘, assets-audio/cold-boot-인하우스-생성-음성-484파일, assets-3d-lowpoly-2/abilitycasting-상어-드래곤-자이로스코프-모델-환경-텍스처-권리-미확인, assets-3d-lowpoly-2/hisar-중세-공성전-3d-모델-12종-권리-미확인, assets-ui-icons/hisar-중세-게임-ui-아이콘-16종-로고-문장-권리-미확인, assets-2d-pixel/hisar-치비-캐릭터-아트-9종-권리-미확인, assets-ui-icons/small-magic-ui-아트-17종-주문-메달리온-라이프바-로고-로딩, assets-audio/don-t-look-away-효과음-9종-elevenlabs-생성-라이선스-불명, assets-code/테라-드릴-안개형-구름-스프라이트 |
 | 원작자 허용 (수정·사용 자유; 그대로 다시 올려 파는 것 금지) | 1 | assets-2d-pixel/불씨의-서약-아트 |
 | 자체 제작(소유자 보유) · Instinct(소유자의 AI 어시스턴트)가 AI로 생성, 소유자 결정으로 유지 · 조건 없이 사용 가능 (own work, AI-generated by Instinct, kept by owner decision) | 2 | assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56 |
 
@@ -369,9 +370,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 - 참고: license_family가 cc-by/mit/gpl인데 attribution이 `optional`로 시작하는 행: 1건 (규칙상 attribution_required=false 처리됨; 확인 필요)
   - assets-audio/the-lost-storm-replacement-sfx
-- 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 327건
+- 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 328건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 13건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56)
-- 참고: attribution_required=true인 행 591건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 592건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 6건
 
@@ -384,14 +385,14 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 1928 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
 | 1932 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1100행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1102행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 151행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 2586, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 2588, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
-- category가 `other`인 행: 192 (원본 type 분포: 2D 120, 코드 모듈 (3D) 30, 코드 모듈 (오디오) 6, 코드 모듈 (음향) 5, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
+- category가 `other`인 행: 193 (원본 type 분포: 2D 120, 코드 모듈 (3D) 30, 코드 모듈 (오디오) 6, 코드 모듈 (음향) 5, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1, 코드 모듈 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
 - notes에 `AI 생성` 문자열이 있는 행 191건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 52건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 54건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
@@ -618,7 +619,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 
 ### (c) 허용 목록 밖의 자체 제작 라이선스 표기 (값 유지, 소유자 확인용)
 
-license가 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 맞춤 문구(`own work, AI-generated …`)인 행 42건. 값은 그대로 두었고 `license_family`는 other, `ai_generated`는 true입니다.
+license가 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 맞춤 문구(`own work, AI-generated …`)인 행 43건. 값은 그대로 두었고 `license_family`는 other, `ai_generated`는 true입니다.
 
 | CSV 줄 | name | repo | attribution |
 |---|---|---|---|
@@ -664,6 +665,7 @@ license가 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 맞춤 문구(`own
 | 2567 | ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
 | 2568 | Level 0 Survive Props | assets-3d-lowpoly | 필수: "Level 0: Survive" Jacky Yao + Backrooms Wiki 개념(Level 0 "Threshold": DivineAtlas, DrAkimoto, RobertGoerman), CC BY-SA 3.0; 동일조건 공유(수정본도 CC BY-SA 3.0 또는 호환) |
 | 2581 | Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지(fonts/LICENSES.txt), 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 2695 | 테라 드릴 안개형 구름 스프라이트 | assets-code | 소유자 본인 코드, 라이선스 미정 |
 
 ### (d) 분할 업로드 행 정책
 

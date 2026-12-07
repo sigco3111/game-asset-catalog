@@ -1,5 +1,15 @@
 # 수집 이력 (라운드별 상세)
 
+### TERRA-DRILL-20261207 구름 에셋 등록 (2팩, 2026-12-07 15:25 KST)
+
+- 팩: Low-poly faceted clouds, set of 3 (slug innerscene-low-poly-faceted-clouds), 라이선스: CC0 1.0, 제작자: Innerscene
+- 출처: https://www.innerscene.com/tools/library/3d-parts/low-poly-faceted-clouds-set-of-3-02c1b377
+- 저장: assets-3d-lowpoly-2 innerscene-low-poly-faceted-clouds/ (원본 GLB + 변환 OBJ 3개)
+- 팩: 테라 드릴 안개형 구름 스프라이트 (slug terra-drill-fog-cloud-sprites), 라이선스: 알 수 없음 (소유자 본인 코드, 결정 대기)
+- 저장: assets-code terra-drill-fog-cloud-sprites/
+- 포털 등록: catalog.csv 2692→2694, 기존 행 불변 확인
+- 규칙 메모: 테라 드릴 프로젝트에서 사용한 에셋 환원 등록 (사용자 요청)
+
 ### AUTO-20261207-11 자동 수집 등록 (3팩, 2026-12-07 11:04 KST)
 
 - 팩: Leading man (slug leading-man), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261207-11 자동 수집 등록 (3팩, 2026-12-07 11:04 KST)
+
+- 팩: Leading man (slug leading-man), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/leading-man-base
+- 저장: assets-3d-polyfork leading-man/leading-man.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2689→2692, 기존 행 불변 확인
+- 팩: Leading Man, 1930s Costume (slug leading-man-1930s-costume), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/leading-man-d3366a
+- 저장: assets-3d-polyfork leading-man-1930s-costume/leading-man-1930s-costume.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2689→2692, 기존 행 불변 확인
+- 팩: Process Car Mock-up (slug process-car-mock-up), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/process-car-mock-up-066de7
+- 저장: assets-3d-polyfork process-car-mock-up/process-car-mock-up.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2689→2692, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261207-06 자동 수집 등록 (3팩, 2026-12-07 06:43 KST)
 
 - 팩: Location Sound Recorder Cart (slug location-sound-recorder-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork

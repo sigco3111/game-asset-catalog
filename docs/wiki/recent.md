@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8174bc736ead4cd73dcd55c5c5d10fb3ceed9241`
+> generated from `catalog.csv@8384287a0573d69b105ecc4b9113e41127b3180f`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-11-30.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-01.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
@@ -15,8 +15,11 @@
 |---|---|---|---|---|---|---|---|
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
 | [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/empty-picture-frame/empty-picture-frame.zip) | 2026-12-07 |
+| [Leading man](https://polyfork.dev/asset/leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man/leading-man.zip) | 2026-12-07 |
+| [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man-1930s-costume/leading-man-1930s-costume.zip) | 2026-12-07 |
 | [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/location-sound-recorder-cart/location-sound-recorder-cart.zip) | 2026-12-07 |
 | [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mended-heart/mended-heart.zip) | 2026-12-07 |
+| [Process Car Mock-up](https://polyfork.dev/asset/process-car-mock-up-066de7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/process-car-mock-up/process-car-mock-up.zip) | 2026-12-07 |
 | [Scenery Flat Run](https://polyfork.dev/asset/scenery-flat-run-9f3731) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/scenery-flat-run/scenery-flat-run.zip) | 2026-12-07 |
 | [Stake-Bed Truck](https://polyfork.dev/asset/stake-bed-truck-21adf3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stake-bed-truck/stake-bed-truck.zip) | 2026-12-07 |
 | [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
@@ -110,6 +113,3 @@
 | [Shuo Heavy Lance](https://polyfork.dev/asset/shuo-heavy-lance-da43f1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shuo-heavy-lance/shuo-heavy-lance.zip) | 2026-12-01 |
 | [Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `other` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-pbr-textures/wild-fields-1648-pbr-textures.zip) | 2026-12-01 |
 | [Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | `model-3d` | Poly Haven (경량화: 0xInsiderhq) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/wild-fields-1648-scan-models/wild-fields-1648-scan-models.zip) | 2026-12-01 |
-| [Alert/Notification Sound](https://opengameart.org/content/alertnotification-sound) | `sfx` | frosty ham | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/alertnotification-sound/alertnotification-sound.zip) | 2026-11-30 |
-| [Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-tower-monster-models/bastionfall-tower-monster-models.zip) | 2026-11-30 |
-| [Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT)](https://github.com/ChrisEdwards/bastionfall) | `other` | Chris Edwards | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/bastionfall-world-terrain-fx/bastionfall-world-terrain-fx.zip) | 2026-11-30 |

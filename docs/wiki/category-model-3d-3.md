@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8174bc736ead4cd73dcd55c5c5d10fb3ceed9241`
+> generated from `catalog.csv@8384287a0573d69b105ecc4b9113e41127b3180f`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **965개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **968개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽**
 
-현재 쪽: 165행 (전체 965개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 168행 (전체 968개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Tiny weeds 2](https://opengameart.org/content/tiny-weeds-2) | `model-3d` | Duion2 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/tiny-weeds-2.zip) | 2026-11-04 |
+| [Tiny weeds 3](https://opengameart.org/content/tiny-weeds-3) | `model-3d` | riidom | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/tiny-weeds-3.zip) | 2026-11-04 |
+| [Treasure Chest](https://opengameart.org/content/treasure-chest-3) | `model-3d` | cdoty | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/treasure-chest-3.zip) | 2026-11-04 |
 | [Treasure Pack](https://opengameart.org/content/treasure-pack) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.19/treasure-pack.zip) | 2026-11-04 |
 | [tree](https://opengameart.org/content/tree-5) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/tree-5.zip) | 2026-11-04 |
 | [Tropical plant 02](https://opengameart.org/content/tropical-plant-02-0) | `model-3d` | cemkalyoncu | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/tropical-plant-02-0.zip) | 2026-11-04 |

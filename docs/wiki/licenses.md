@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ca61b2033409384f75f1d7a3bd41dd319fc6e47a`
+> generated from `catalog.csv@1ab42e7e98f0fbed48795b92de1e3abb48b4170e`
 
 # 라이선스 모음
 
@@ -18,9 +18,9 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 2098 | 0 | 예 |
 | cc-by | CC-BY | 473 | 473 | 예 |
-| mit | MIT | 71 | 70 | 예 |
+| mit | MIT | 72 | 71 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
-| other | 기타(허용 목록 밖) | 43 | 40 | 아니오 |
+| other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
 
 ## 라이선스 문구(license)별 개수
 
@@ -31,8 +31,8 @@
 | CC0 | cc0 | X | 2086 |
 | CC-BY 4.0 | cc-by | O | 327 |
 | CC-BY 3.0 | cc-by | O | 127 |
-| MIT | mit | O | 70 |
-| 알 수 없음 | other | O | 16 |
+| MIT | mit | O | 71 |
+| 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
 | CC0 1.0 | cc0 | X | 9 |
@@ -74,7 +74,7 @@
 | [Process Car Mock-up](https://polyfork.dev/asset/process-car-mock-up-066de7) | Polyfork | CC-BY 4.0 | Process Car Mock-up by Polyfork (https://polyfork.dev/asset/process-car-mock-up-066de7), CC BY 4.0 | 2026-12-07 |
 | [Scenery Flat Run](https://polyfork.dev/asset/scenery-flat-run-9f3731) | Polyfork | CC-BY 4.0 | Scenery Flat Run by Polyfork (https://polyfork.dev/asset/scenery-flat-run-9f3731), CC BY 4.0 | 2026-12-07 |
 | [Stake-Bed Truck](https://polyfork.dev/asset/stake-bed-truck-21adf3) | Polyfork | CC-BY 4.0 | Stake-Bed Truck by Polyfork (https://polyfork.dev/asset/stake-bed-truck-21adf3), CC BY 4.0 | 2026-12-07 |
-| [테라 드릴 안개형 구름 스프라이트](https://github.com/sigco3111/terra-drill) | sigco3111 (본인 프로젝트) | 알 수 없음 | 소유자 본인 코드, 라이선스 미정 | 2026-12-07 |
+| [테라 드릴 안개형 구름 스프라이트 (MIT)](https://github.com/sigco3111/terra-drill) | sigco3111 (본인 프로젝트) | MIT | required (MIT): Copyright (c) 2026 sigco3111 — 저작권·허가 고지 유지 | 2026-12-07 |
 | [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | Polyfork | CC-BY 4.0 | 1960s Colour TV Studio Camera by Polyfork (https://polyfork.dev/asset/1960s-colour-tv-studio-d78513), CC BY 4.0 | 2026-12-06 |
 | [Chain Segment](https://polyfork.dev/asset/chain-segment-0ef5e7) | Polyfork | CC-BY 4.0 | Chain Segment by Polyfork (https://polyfork.dev/asset/chain-segment-0ef5e7), CC BY 4.0 | 2026-12-06 |
 | [Crescent Moon](https://polyfork.dev/asset/crescent-moon-460c02) | Polyfork | CC-BY 4.0 | Crescent Moon by Polyfork (https://polyfork.dev/asset/crescent-moon-460c02), CC BY 4.0 | 2026-12-06 |
@@ -688,11 +688,10 @@
 
 ## 허용 목록 밖 에셋 (확인 없이 쓰지 마세요)
 
-license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 43개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
+license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 42개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
 
 | 이름 | license_family | 라이선스 | 표기 필요 | AI 생성 | 추가일 |
 |---|---|---|---|---|---|
-| [테라 드릴 안개형 구름 스프라이트](https://github.com/sigco3111/terra-drill) | other | 알 수 없음 | O | X | 2026-12-07 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | other | OFL-1.1 | O | X | 2026-11-30 |
 | [Level 0 Survive Props](https://github.com/animenzzz128/level-0-survive) | other | CC BY-SA 3.0 | O | X | 2026-11-30 |
 | [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | other | OFL-1.1 | O | X | 2026-11-30 |

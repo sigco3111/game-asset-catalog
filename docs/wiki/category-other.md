@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ca61b2033409384f75f1d7a3bd41dd319fc6e47a`
+> generated from `catalog.csv@1ab42e7e98f0fbed48795b92de1e3abb48b4170e`
 
 # 기타 모음
 
@@ -15,7 +15,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
-| [테라 드릴 안개형 구름 스프라이트](https://github.com/sigco3111/terra-drill) | `other` | sigco3111 (본인 프로젝트) | 알 수 없음 | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/terra-drill-fog-cloud-sprites/terra-drill-fog-cloud-sprites.zip) | 2026-12-07 |
+| [테라 드릴 안개형 구름 스프라이트 (MIT)](https://github.com/sigco3111/terra-drill) | `other` | sigco3111 (본인 프로젝트) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/terra-drill-fog-cloud-sprites/terra-drill-fog-cloud-sprites.zip) | 2026-12-07 |
 | [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-world-fx-gen/petalwake-world-fx-gen.zip) | 2026-12-04 |
 | [Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-town-builder-kit/petalwake-town-builder-kit.zip) | 2026-12-04 |
 | [Twin Rails WebAudio 합성 사운드 엔진 (MIT)](https://github.com/flatpanda/twin-rails) | `other` | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/twin-rails-audio-synth/twin-rails-audio-synth.zip) | 2026-12-04 |

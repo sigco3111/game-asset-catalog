@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ca61b2033409384f75f1d7a3bd41dd319fc6e47a`
+> generated from `catalog.csv@1ab42e7e98f0fbed48795b92de1e3abb48b4170e`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -26,7 +26,7 @@
 | [Process Car Mock-up](https://polyfork.dev/asset/process-car-mock-up-066de7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/process-car-mock-up/process-car-mock-up.zip) | 2026-12-07 |
 | [Scenery Flat Run](https://polyfork.dev/asset/scenery-flat-run-9f3731) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/scenery-flat-run/scenery-flat-run.zip) | 2026-12-07 |
 | [Stake-Bed Truck](https://polyfork.dev/asset/stake-bed-truck-21adf3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stake-bed-truck/stake-bed-truck.zip) | 2026-12-07 |
-| [테라 드릴 안개형 구름 스프라이트](https://github.com/sigco3111/terra-drill) | `other` | sigco3111 (본인 프로젝트) | 알 수 없음 | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/terra-drill-fog-cloud-sprites/terra-drill-fog-cloud-sprites.zip) | 2026-12-07 |
+| [테라 드릴 안개형 구름 스프라이트 (MIT)](https://github.com/sigco3111/terra-drill) | `other` | sigco3111 (본인 프로젝트) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/terra-drill-fog-cloud-sprites/terra-drill-fog-cloud-sprites.zip) | 2026-12-07 |
 | [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
 | [Chain Segment](https://polyfork.dev/asset/chain-segment-0ef5e7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-segment/chain-segment.zip) | 2026-12-06 |
 | [Crescent Moon](https://polyfork.dev/asset/crescent-moon-460c02) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crescent-moon/crescent-moon.zip) | 2026-12-06 |

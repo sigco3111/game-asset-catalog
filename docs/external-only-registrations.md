@@ -19,6 +19,7 @@
 
 - 다운로드 설정 기록(재취득 시 참고): skin 없음, 30fps, keyframeReduction none, FBX Binary, overdrive 50, armSpace 50, trim 0-100, mirror 없음.
 - 등록 경위: 2026-11-18 Ashen Oath 프로젝트 취득물 등록 인계(i1). 인계 자료의 sha256 기록은 인계 측(game-dev 담당)이 보관.
+- 2026-12-09 참고: AItoZ 영상(도트 게임 만들기, 오크 2,000마리)이 기본 콤보와 QWER 스킬용 무료 클립 10종을 썼다고 밝혔으나 클립명은 미공개. 특정 클립이 필요하면 위 취득 방법으로 각자 검색한다.
 
 ## RPG Mega Pack (anoisek, itch.io)
 
@@ -27,4 +28,3 @@
 - 출처: https://anoisek.itch.io/rpg-mega-pack
 - 취득 방법: itch.io 페이지에서 각자 직접 내려받아 자기 게임에만 포함. 이 저장소에는 파일을 올리지 않음.
 - 등록 경위: 2026-12-08 사용자 요청으로 메타데이터만 등록(팩 수에 불포함).
-

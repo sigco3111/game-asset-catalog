@@ -1,24 +1,27 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0cad027a09d73f8c8cbfabda8337e1196b8a2827`
+> generated from `catalog.csv@f4d5500ea5a6f9cb67ded02c36868985d4b3b860`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **976개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **979개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 976개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 979개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Cork Bark Hide](https://polyfork.dev/asset/cork-bark-hide-3d0d3f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cork-bark-hide/cork-bark-hide.zip) | 2026-12-08 |
+| [Crinkle Cat Tunnel](https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crinkle-cat-tunnel/crinkle-cat-tunnel.zip) | 2026-12-08 |
 | [Date Palm](https://polyfork.dev/asset/date-palm-657fdb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/date-palm/date-palm.zip) | 2026-12-08 |
 | [Felucca](https://polyfork.dev/asset/felucca-2c30f8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/felucca/felucca.zip) | 2026-12-08 |
+| [Lighting Catwalk Run](https://polyfork.dev/asset/lighting-catwalk-run-847269) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lighting-catwalk-run/lighting-catwalk-run.zip) | 2026-12-08 |
 | [Maple Run 열차 칸 3D 모델 (GLB)](https://github.com/nanha0130/maple-run-fable) | `model-3d` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/maple-run-train-car/maple-run-train-car.zip) | 2026-12-08 |
 | [Shaduf Well-Sweep](https://polyfork.dev/asset/shaduf-well-sweep-ff1813) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shaduf-well-sweep/shaduf-well-sweep.zip) | 2026-12-08 |
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
@@ -414,6 +417,3 @@
 | [Low Poly Chess Set v2](https://opengameart.org/content/low-poly-chess-set-v2) | `model-3d` | gubbins | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-chess-set-v2/low-poly-chess-set-v2.zip) | 2026-11-19 |
 | [Low Poly Chuveiro (Brazilian Electric Shower)](https://opengameart.org/content/low-poly-chuveiro-brazilian-electric-shower) | `model-3d` | cosmac | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-chuveiro-brazilian-electric-shower/low-poly-chuveiro-brazilian-electric-shower.zip) | 2026-11-19 |
 | [Low Poly Honey Bun 3D](https://opengameart.org/content/low-poly-honey-bun-3d) | `model-3d` | WarmHoneyBun | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-honey-bun-3d/low-poly-honey-bun-3d.zip) | 2026-11-19 |
-| [Low Poly Speaker](https://opengameart.org/content/low-poly-speaker) | `model-3d` | cosmac | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-speaker/low-poly-speaker.zip) | 2026-11-19 |
-| [Low-poly Crossbow](https://opengameart.org/content/low-poly-crossbow) | `model-3d` | Lamoot | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-crossbow/low-poly-crossbow.zip) | 2026-11-19 |
-| [Low-Poly Lighthouse Scene](https://opengameart.org/content/low-poly-lighthouse-scene) | `model-3d` | ultr4vis1tor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-lighthouse-scene/low-poly-lighthouse-scene.zip) | 2026-11-19 |

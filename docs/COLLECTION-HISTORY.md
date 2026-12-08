@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261208-20 자동 수집 등록 (3팩, 2026-12-08 20:51 KST)
+
+- 팩: Cork Bark Hide (slug cork-bark-hide), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cork-bark-hide-3d0d3f
+- 저장: assets-3d-polyfork cork-bark-hide/cork-bark-hide.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2707→2710, 기존 행 불변 확인
+- 팩: Crinkle Cat Tunnel (slug crinkle-cat-tunnel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e
+- 저장: assets-3d-polyfork crinkle-cat-tunnel/crinkle-cat-tunnel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2707→2710, 기존 행 불변 확인
+- 팩: Lighting Catwalk Run (slug lighting-catwalk-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/lighting-catwalk-run-847269
+- 저장: assets-3d-polyfork lighting-catwalk-run/lighting-catwalk-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2707→2710, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### MANUAL-20261208 itch.io·OpenGameArt 2D 에셋 수동 등록 (4팩, 2026-12-08 KST)
 
 - 팩: Free Pixel Monster Pack (slug free-pixel-monster-pack), 라이선스: CC0, 제작자: ArslanEren-Dev

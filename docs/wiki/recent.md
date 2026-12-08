@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@419be35ff561e3e4af78a00b6e20d45a48ba8f6b`
+> generated from `catalog.csv@e121bdc6b676acd37b63581f8ad95c7b55b4442c`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,9 +13,12 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Date Palm](https://polyfork.dev/asset/date-palm-657fdb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/date-palm/date-palm.zip) | 2026-12-08 |
+| [Felucca](https://polyfork.dev/asset/felucca-2c30f8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/felucca/felucca.zip) | 2026-12-08 |
 | [Maple Run 열차 칸 3D 모델 (GLB)](https://github.com/nanha0130/maple-run-fable) | `model-3d` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/maple-run-train-car/maple-run-train-car.zip) | 2026-12-08 |
 | [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-procedural-art/maple-run-procedural-art.zip) | 2026-12-08 |
 | [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-audio-synth/maple-run-audio-synth.zip) | 2026-12-08 |
+| [Shaduf Well-Sweep](https://polyfork.dev/asset/shaduf-well-sweep-ff1813) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shaduf-well-sweep/shaduf-well-sweep.zip) | 2026-12-08 |
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator/camera-operator.zip) | 2026-12-07 |
 | [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/desert-scorpion/desert-scorpion.zip) | 2026-12-07 |
@@ -110,6 +113,3 @@
 | [Steppe Pony](https://polyfork.dev/asset/steppe-pony-5fd104) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/steppe-pony/steppe-pony.zip) | 2026-12-02 |
 | [Toon Shooter Game Kit](https://quaternius.com/packs/toonshootergamekit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Atoon-shooter-game-kit-v1/toon-shooter-game-kit.zip) | 2026-12-02 |
 | [VFX Shots 2 시네마틱 주문 VFX 10종 (Three.js GLSL)](https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS) | `other` | mohamedachrefelouafi | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vfx-shots-2-spells-gen2/vfx-shots-2-spells-gen2.zip) | 2026-12-02 |
-| [VFX Shots 시네마틱 주문 VFX 10종 (Three.js WebGPU·TSL)](https://github.com/achrefelouafi/VFXPlaygroundGen2ThreeJS) | `other` | mohamedachrefelouafi | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vfx-shots-spells-gen2/vfx-shots-spells-gen2.zip) | 2026-12-02 |
-| [털실 행성 절차적 캐릭터 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-character-toolkit/yarn-planet-character-toolkit.zip) | 2026-12-02 |
-| [털실 행성 털실 실 시스템 코드](https://github.com/makerjackie/yarn-planet) | `other` | Maker Jackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/yarn-planet-thread-system/yarn-planet-thread-system.zip) | 2026-12-02 |

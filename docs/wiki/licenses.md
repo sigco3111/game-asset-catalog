@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a6e9597c77f4c777d4f311285b8c36ab556f222c`
+> generated from `catalog.csv@0cad027a09d73f8c8cbfabda8337e1196b8a2827`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2703개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2707개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,7 +16,7 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 2098 | 0 | 예 |
+| cc0 | CC0 | 2102 | 0 | 예 |
 | cc-by | CC-BY | 476 | 476 | 예 |
 | mit | MIT | 75 | 74 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
@@ -28,7 +28,7 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 2086 |
+| CC0 | cc0 | X | 2090 |
 | CC-BY 4.0 | cc-by | O | 330 |
 | CC-BY 3.0 | cc-by | O | 127 |
 | MIT | mit | O | 74 |
@@ -743,10 +743,12 @@ license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 42개입니다. 
 
 ## AI 생성 표시 에셋
 
-`ai_generated`가 참인 에셋 54개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
+`ai_generated`가 참인 에셋 56개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
 
 | 이름 | 분류 | 라이선스 계열 | 추가일 |
 |---|---|---|---|
+| [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | cc0 | 2026-12-08 |
+| [Tiny RPG CC0 Characters and Portraits](https://opengameart.org/content/tiny-rpg-cc0-characters-and-portraits) | `sprite-2d` | cc0 | 2026-12-08 |
 | [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | mit | 2026-12-04 |
 | [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | mit | 2026-12-04 |
 | [Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT)](https://github.com/king001gg/Windborne-Courier) | `texture` | mit | 2026-12-04 |

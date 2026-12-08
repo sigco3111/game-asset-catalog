@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a6e9597c77f4c777d4f311285b8c36ab556f222c`
+> generated from `catalog.csv@0cad027a09d73f8c8cbfabda8337e1196b8a2827`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,12 +13,16 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | marionline | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/anime-style-walkabouts/anime-style-walkabouts.zip) | 2026-12-08 |
 | [Date Palm](https://polyfork.dev/asset/date-palm-657fdb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/date-palm/date-palm.zip) | 2026-12-08 |
 | [Felucca](https://polyfork.dev/asset/felucca-2c30f8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/felucca/felucca.zip) | 2026-12-08 |
+| [Free Pixel Monster Pack](https://arslaneren-dev.itch.io/free-pixel-monster-pack) | `sprite-2d` | ArslanEren-Dev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-monster-pack/free-pixel-monster-pack.zip) | 2026-12-08 |
 | [Maple Run 열차 칸 3D 모델 (GLB)](https://github.com/nanha0130/maple-run-fable) | `model-3d` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/maple-run-train-car/maple-run-train-car.zip) | 2026-12-08 |
 | [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-procedural-art/maple-run-procedural-art.zip) | 2026-12-08 |
 | [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-audio-synth/maple-run-audio-synth.zip) | 2026-12-08 |
 | [Shaduf Well-Sweep](https://polyfork.dev/asset/shaduf-well-sweep-ff1813) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shaduf-well-sweep/shaduf-well-sweep.zip) | 2026-12-08 |
+| [Spellspark Free: 12 Pixel Art VFX](https://khurdbeen.itch.io/spellspark-free) | `effect` | khurdbeen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/spellspark-free/spellspark-free.zip) | 2026-12-08 |
+| [Tiny RPG CC0 Characters and Portraits](https://opengameart.org/content/tiny-rpg-cc0-characters-and-portraits) | `sprite-2d` | tiopalada (Gabriel Lima) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/tiny-rpg-cc0-characters-and-portraits/tiny-rpg-cc0-characters-and-portraits.zip) | 2026-12-08 |
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator/camera-operator.zip) | 2026-12-07 |
 | [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/desert-scorpion/desert-scorpion.zip) | 2026-12-07 |
@@ -109,7 +113,3 @@
 | [Poly Haven HDRI abandoned games room 02](https://polyhaven.com/a/abandoned_games_room_02) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-games-room-02/abandoned_games_room_02_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI abandoned garage](https://polyhaven.com/a/abandoned_garage) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-garage/abandoned_garage_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI abandoned greenhouse](https://polyhaven.com/a/abandoned_greenhouse) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-greenhouse/abandoned_greenhouse_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI abandoned hall 01](https://polyhaven.com/a/abandoned_hall_01) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-hall-01/abandoned_hall_01_1k.hdr) | 2026-12-02 |
-| [Steppe Pony](https://polyfork.dev/asset/steppe-pony-5fd104) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/steppe-pony/steppe-pony.zip) | 2026-12-02 |
-| [Toon Shooter Game Kit](https://quaternius.com/packs/toonshootergamekit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Atoon-shooter-game-kit-v1/toon-shooter-game-kit.zip) | 2026-12-02 |
-| [VFX Shots 2 시네마틱 주문 VFX 10종 (Three.js GLSL)](https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS) | `other` | mohamedachrefelouafi | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vfx-shots-2-spells-gen2/vfx-shots-2-spells-gen2.zip) | 2026-12-02 |

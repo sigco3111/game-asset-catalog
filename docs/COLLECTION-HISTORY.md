@@ -1,5 +1,16 @@
 # 수집 이력 (라운드별 상세)
 
+### MANUAL-20261208 itch.io·OpenGameArt 2D 에셋 수동 등록 (4팩, 2026-12-08 KST)
+
+- 팩: Free Pixel Monster Pack (slug free-pixel-monster-pack), 라이선스: CC0, 제작자: ArslanEren-Dev
+- 팩: Spellspark Free: 12 Pixel Art VFX (slug spellspark-free), 라이선스: CC0, 제작자: khurdbeen
+- 팩: Tiny RPG CC0 Characters and Portraits (slug tiny-rpg-cc0-characters-and-portraits), 라이선스: CC0, 제작자: tiopalada
+- 팩: Anime Style Walkabouts (slug anime-style-walkabouts), 라이선스: CC0, 제작자: marionline
+- 저장: assets-2d-pixel 각 slug 폴더 (출처 페이지 라이선스를 2026-12-08에 원본 페이지에서 재확인)
+- 포털 등록: catalog.csv 2703→2707, 기존 행 불변 확인
+- 파일 미수록 등록: RPG Mega Pack (anoisek) - 재배포 금지 조건이라 docs/external-only-registrations.md에만 기록, 팩 수에 불포함
+- 규칙 메모: 사용자 요청("검색한 2d에셋 중 우리 에셋저장소에 추가할 수 있는 것은 추가해줘")에 따른 등록, 몬스터 팩은 중복 변형 zip 제외
+
 ### AUTO-20261208-09 자동 수집 등록 (3팩, 2026-12-08 09:47 KST)
 
 - 팩: Date Palm (slug date-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork

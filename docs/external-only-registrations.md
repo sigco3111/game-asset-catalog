@@ -19,3 +19,12 @@
 
 - 다운로드 설정 기록(재취득 시 참고): skin 없음, 30fps, keyframeReduction none, FBX Binary, overdrive 50, armSpace 50, trim 0-100, mirror 없음.
 - 등록 경위: 2026-11-18 Ashen Oath 프로젝트 취득물 등록 인계(i1). 인계 자료의 sha256 기록은 인계 측(game-dev 담당)이 보관.
+
+## RPG Mega Pack (anoisek, itch.io)
+
+- 조건: 무료·상용 게임에 사용 가능, 크레딧 불필요. 단독으로든 다른 에셋 팩 안에서든 에셋 재배포 금지(출처 페이지 License 문구, 2026-12-08 확인). CC0 아님.
+- 내용: 아이콘·캐릭터·몬스터·타일셋·UI 약 1500개 (페이지 제목 기준). 페이지 AI 표기: 절차적 코드로 생성, 코드 작성에 AI 보조.
+- 출처: https://anoisek.itch.io/rpg-mega-pack
+- 취득 방법: itch.io 페이지에서 각자 직접 내려받아 자기 게임에만 포함. 이 저장소에는 파일을 올리지 않음.
+- 등록 경위: 2026-12-08 사용자 요청으로 메타데이터만 등록(팩 수에 불포함).
+

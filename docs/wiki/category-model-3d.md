@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a42325d30b8b8ff33f12fdb4f784c7e38a7f7a33`
+> generated from `catalog.csv@834be5fa45f43d3c7cc78783f7e77858a62bd85b`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **979개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **982개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 979개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 982개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Cat Grass Planter](https://polyfork.dev/asset/cat-grass-planter-dbe3aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cat-grass-planter/cat-grass-planter.zip) | 2026-12-09 |
+| [Leading lady](https://polyfork.dev/asset/leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady/leading-lady.zip) | 2026-12-09 |
+| [Pet Food Bag](https://polyfork.dev/asset/pet-food-bag-54d3a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-food-bag/pet-food-bag.zip) | 2026-12-09 |
 | [Cork Bark Hide](https://polyfork.dev/asset/cork-bark-hide-3d0d3f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cork-bark-hide/cork-bark-hide.zip) | 2026-12-08 |
 | [Crinkle Cat Tunnel](https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crinkle-cat-tunnel/crinkle-cat-tunnel.zip) | 2026-12-08 |
 | [Date Palm](https://polyfork.dev/asset/date-palm-657fdb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/date-palm/date-palm.zip) | 2026-12-08 |
@@ -414,6 +417,3 @@
 | [Laptop](https://opengameart.org/content/laptop-1) | `model-3d` | Klooverice | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/laptop-1/laptop-1.zip) | 2026-11-19 |
 | [Lightning Pump Action Rifle](https://opengameart.org/content/lightning-pump-action-rifle) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip) | 2026-11-19 |
 | [low poly canon](https://opengameart.org/content/low-poly-canon) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-canon/low-poly-canon.zip) | 2026-11-19 |
-| [Low Poly Chess Set v2](https://opengameart.org/content/low-poly-chess-set-v2) | `model-3d` | gubbins | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-chess-set-v2/low-poly-chess-set-v2.zip) | 2026-11-19 |
-| [Low Poly Chuveiro (Brazilian Electric Shower)](https://opengameart.org/content/low-poly-chuveiro-brazilian-electric-shower) | `model-3d` | cosmac | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-chuveiro-brazilian-electric-shower/low-poly-chuveiro-brazilian-electric-shower.zip) | 2026-11-19 |
-| [Low Poly Honey Bun 3D](https://opengameart.org/content/low-poly-honey-bun-3d) | `model-3d` | WarmHoneyBun | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-honey-bun-3d/low-poly-honey-bun-3d.zip) | 2026-11-19 |

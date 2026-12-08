@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261209-08 자동 수집 등록 (3팩, 2026-12-09 08:33 KST)
+
+- 팩: Cat Grass Planter (slug cat-grass-planter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cat-grass-planter-dbe3aa
+- 저장: assets-3d-polyfork cat-grass-planter/cat-grass-planter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2710→2713, 기존 행 불변 확인
+- 팩: Leading lady (slug leading-lady), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/leading-lady-base
+- 저장: assets-3d-polyfork leading-lady/leading-lady.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2710→2713, 기존 행 불변 확인
+- 팩: Pet Food Bag (slug pet-food-bag), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/pet-food-bag-54d3a4
+- 저장: assets-3d-polyfork pet-food-bag/pet-food-bag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2710→2713, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261208-20 자동 수집 등록 (3팩, 2026-12-08 20:51 KST)
 
 - 팩: Cork Bark Hide (slug cork-bark-hide), 라이선스: CC-BY 4.0, 제작자: Polyfork

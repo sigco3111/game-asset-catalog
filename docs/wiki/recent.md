@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a42325d30b8b8ff33f12fdb4f784c7e38a7f7a33`
+> generated from `catalog.csv@834be5fa45f43d3c7cc78783f7e77858a62bd85b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Cat Grass Planter](https://polyfork.dev/asset/cat-grass-planter-dbe3aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cat-grass-planter/cat-grass-planter.zip) | 2026-12-09 |
+| [Leading lady](https://polyfork.dev/asset/leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady/leading-lady.zip) | 2026-12-09 |
+| [Pet Food Bag](https://polyfork.dev/asset/pet-food-bag-54d3a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-food-bag/pet-food-bag.zip) | 2026-12-09 |
 | [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | marionline | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/anime-style-walkabouts/anime-style-walkabouts.zip) | 2026-12-08 |
 | [Cork Bark Hide](https://polyfork.dev/asset/cork-bark-hide-3d0d3f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cork-bark-hide/cork-bark-hide.zip) | 2026-12-08 |
 | [Crinkle Cat Tunnel](https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crinkle-cat-tunnel/crinkle-cat-tunnel.zip) | 2026-12-08 |
@@ -110,6 +113,3 @@
 | [Poly Haven HDRI abandoned bakery](https://polyhaven.com/a/abandoned_bakery) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-bakery/abandoned_bakery_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI abandoned church](https://polyhaven.com/a/abandoned_church) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-church/abandoned_church_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI abandoned construction](https://polyhaven.com/a/abandoned_construction) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-construction/abandoned_construction_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI abandoned factory canteen 01](https://polyhaven.com/a/abandoned_factory_canteen_01) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-factory-canteen-01/abandoned_factory_canteen_01_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI abandoned factory canteen 02](https://polyhaven.com/a/abandoned_factory_canteen_02) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-factory-canteen-02/abandoned_factory_canteen_02_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI abandoned games room 01](https://polyhaven.com/a/abandoned_games_room_01) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-games-room-01/abandoned_games_room_01_1k.hdr) | 2026-12-02 |

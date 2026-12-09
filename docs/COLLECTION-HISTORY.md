@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261209-17 자동 수집 등록 (1팩, 2026-12-09 17:05 KST)
+
+- 팩: Road Block Kit (slug road-block-kit), 라이선스: CC0, 제작자: Kenney
+- 출처: https://kenney.nl/assets/road-block-kit
+- 저장: assets-3d-lowpoly-3 release:road-block-kit-v1/road-block-kit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2720→2721, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261209-16 자동 수집 등록 (3팩, 2026-12-09 16:57 KST)
 
 - 팩: Arched-Roof Kennel (slug arched-roof-kennel), 라이선스: CC-BY 4.0, 제작자: Polyfork

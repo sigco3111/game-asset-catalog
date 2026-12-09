@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a8118396adf97267a55158a00e26de53d06b4fd8`
+> generated from `catalog.csv@9ceb154981c5796a365162c2d3eab69013103aa2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -19,6 +19,7 @@
 | [Leading lady](https://polyfork.dev/asset/leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady/leading-lady.zip) | 2026-12-09 |
 | [Pet Carrier](https://polyfork.dev/asset/pet-carrier-eefe23) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-carrier/pet-carrier.zip) | 2026-12-09 |
 | [Pet Food Bag](https://polyfork.dev/asset/pet-food-bag-54d3a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-food-bag/pet-food-bag.zip) | 2026-12-09 |
+| [Road Block Kit](https://kenney.nl/assets/road-block-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aroad-block-kit-v1/road-block-kit.zip) | 2026-12-09 |
 | [VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)](https://github.com/makerjackie/vibeville-remake) | `other` | MakerJackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vibeville-coastal-town-code/vibeville-coastal-town-code.zip) | 2026-12-09 |
 | [던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-webaudio-ambience/dungeonforge-webaudio-ambience.zip) | 2026-12-09 |
 | [던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-procedural-dungeon-models/dungeonforge-procedural-dungeon-models.zip) | 2026-12-09 |
@@ -112,4 +113,3 @@
 | [Animated Woman Pack](https://quaternius.com/packs/animatedwoman.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aanimated-woman-pack-v1/animated-woman-pack.zip) | 2026-12-02 |
 | [Chestnut Cavalry Horse](https://polyfork.dev/asset/chestnut-cavalry-horse-d12395) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chestnut-cavalry-horse/chestnut-cavalry-horse.zip) | 2026-12-02 |
 | [Grey Officer's Charger](https://polyfork.dev/asset/grey-officer-s-charger-fc0ddd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/grey-officer-s-charger/grey-officer-s-charger.zip) | 2026-12-02 |
-| [Poly Haven HDRI aarfontein dawn 2](https://polyhaven.com/a/aarfontein_dawn_2) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-dawn-2/aarfontein_dawn_2_1k.hdr) | 2026-12-02 |

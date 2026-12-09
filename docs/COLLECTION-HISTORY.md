@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261210-08 자동 수집 등록 (3팩, 2026-12-10 08:27 KST)
+
+- 팩: King cobra (slug king-cobra), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/king-cobra-base
+- 저장: assets-3d-polyfork release:pack-king-cobra/king-cobra.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2721→2724, 기존 행 불변 확인
+- 팩: Rubber Bone Chew Toy (slug rubber-bone-chew-toy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c
+- 저장: assets-3d-polyfork rubber-bone-chew-toy/rubber-bone-chew-toy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2721→2724, 기존 행 불변 확인
+- 팩: Trophy (slug trophy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/trophy-8b9bd5
+- 저장: assets-3d-polyfork trophy/trophy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2721→2724, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261209-17 자동 수집 등록 (1팩, 2026-12-09 17:05 KST)
 
 - 팩: Road Block Kit (slug road-block-kit), 라이선스: CC0, 제작자: Kenney

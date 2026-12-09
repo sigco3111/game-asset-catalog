@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0907c7ead3c69ca3df82e20f4e7969f467e018c8`
+> generated from `catalog.csv@0db287c44b15253488ebc28fe2819a87f9203687`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/release%3Apack-king-cobra/king-cobra.zip) | 2026-12-10 |
+| [Rubber Bone Chew Toy](https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rubber-bone-chew-toy/rubber-bone-chew-toy.zip) | 2026-12-10 |
+| [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trophy/trophy.zip) | 2026-12-10 |
 | [Arched-Roof Kennel](https://polyfork.dev/asset/arched-roof-kennel-7acf82) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arched-roof-kennel/arched-roof-kennel.zip) | 2026-12-09 |
 | [Cat Grass Planter](https://polyfork.dev/asset/cat-grass-planter-dbe3aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cat-grass-planter/cat-grass-planter.zip) | 2026-12-09 |
 | [Cowboy extra](https://polyfork.dev/asset/cowboy-extra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cowboy-extra/cowboy-extra.zip) | 2026-12-09 |
@@ -110,6 +113,3 @@
 | [ambientCG Clay007](https://ambientcg.com/a/Clay007) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay007/ambientcg-clay007.zip) | 2026-12-02 |
 | [ambientCG Clay008](https://ambientcg.com/a/Clay008) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay008/ambientcg-clay008.zip) | 2026-12-02 |
 | [Animated Tanks Pack](https://quaternius.com/packs/animatedtanks.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack.zip) | 2026-12-02 |
-| [Animated Woman Pack](https://quaternius.com/packs/animatedwoman.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aanimated-woman-pack-v1/animated-woman-pack.zip) | 2026-12-02 |
-| [Chestnut Cavalry Horse](https://polyfork.dev/asset/chestnut-cavalry-horse-d12395) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chestnut-cavalry-horse/chestnut-cavalry-horse.zip) | 2026-12-02 |
-| [Grey Officer's Charger](https://polyfork.dev/asset/grey-officer-s-charger-fc0ddd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/grey-officer-s-charger/grey-officer-s-charger.zip) | 2026-12-02 |

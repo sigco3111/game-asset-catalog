@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261209-16 자동 수집 등록 (3팩, 2026-12-09 16:57 KST)
+
+- 팩: Arched-Roof Kennel (slug arched-roof-kennel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arched-roof-kennel-7acf82
+- 저장: assets-3d-polyfork arched-roof-kennel/arched-roof-kennel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2717→2720, 기존 행 불변 확인
+- 팩: Cowboy extra (slug cowboy-extra), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cowboy-extra-base
+- 저장: assets-3d-polyfork cowboy-extra/cowboy-extra.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2717→2720, 기존 행 불변 확인
+- 팩: Pet Carrier (slug pet-carrier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/pet-carrier-eefe23
+- 저장: assets-3d-polyfork pet-carrier/pet-carrier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2717→2720, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### MANUAL-20261209-DF DungeonForge 코드 팩 수동 등록 (3팩, 2026-12-09 KST)
 
 - 팩: 던전 포지 절차 생성 던전 3D 모델·텍스처 코드 / WebAudio 환경음·효과음 합성 코드 / 풍경·하늘·지형 코드 (slug dungeonforge-procedural-dungeon-models, dungeonforge-webaudio-ambience, dungeonforge-landscape-sky-code), 라이선스: MIT, 제작자: Eduardo Morais

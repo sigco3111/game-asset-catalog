@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### MANUAL-20261209 vibeville-remake 코드 팩 수동 등록 (1팩, 2026-12-09 KST)
+
+- 팩: VIBEVILLE 해안 마을 절차적 3D 코드 (MIT) (slug vibeville-coastal-town-code), 라이선스: MIT, 제작자: MakerJackie
+- 출처: https://github.com/makerjackie/vibeville-remake
+- 저장: assets-code vibeville-coastal-town-code/vibeville-coastal-town-code.zip (사용자 요청으로 수집)
+- 포털 등록: catalog.csv 2713→2714, 기존 행 불변 확인
+- 규칙 메모: 원 저장소 README의 라이선스 예외 항목(refs/, public/remake/refs/, reference-grid.*, shots/ 내 원작 영상 부분 — Danny Postma 저작물)은 미수록. 원작 재현 프롬프트(remake-kit/, src/remake/)도 장면 룩 복제 방지 차원에서 제외. 코드·문서는 MIT 확인. 미리보기는 원 장면이 아닌 모듈 단위 조합을 헤드리스 렌더로 촬영
+
 ### AUTO-20261209-08 자동 수집 등록 (3팩, 2026-12-09 08:33 KST)
 
 - 팩: Cat Grass Planter (slug cat-grass-planter), 라이선스: CC-BY 4.0, 제작자: Polyfork

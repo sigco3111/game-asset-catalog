@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### MANUAL-20261209-DF DungeonForge 코드 팩 수동 등록 (3팩, 2026-12-09 KST)
+
+- 팩: 던전 포지 절차 생성 던전 3D 모델·텍스처 코드 / WebAudio 환경음·효과음 합성 코드 / 풍경·하늘·지형 코드 (slug dungeonforge-procedural-dungeon-models, dungeonforge-webaudio-ambience, dungeonforge-landscape-sky-code), 라이선스: MIT, 제작자: Eduardo Morais
+- 출처: https://github.com/edmorais/DungeonForge (한글화 repo sigco3111/DungeonForge-ko 작업 중 확인, 사용자 요청으로 수집)
+- 저장: assets-code 각 slug/zip, 원본 영문 소스(커밋 94e22eb)만 수록
+- 포털 등록: catalog.csv 2714→2717, 기존 행 불변 확인
+- 규칙 메모: 이미지·오디오·모델 파일은 원작에 없음(전량 코드 생성). 앱 아이콘은 제외. 미리보기는 게임 화면 캡처(한글판 UI). 단독 빌드 미검증
+
 ### MANUAL-20261209 vibeville-remake 코드 팩 수동 등록 (1팩, 2026-12-09 KST)
 
 - 팩: VIBEVILLE 해안 마을 절차적 3D 코드 (MIT) (slug vibeville-coastal-town-code), 라이선스: MIT, 제작자: MakerJackie

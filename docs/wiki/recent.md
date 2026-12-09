@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7f99528a2e8a7a2359bf5f43fc5e9948538db10c`
+> generated from `catalog.csv@f3bfa66e650d2fd28d0d091cf8007d63620d8cdb`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -17,6 +17,9 @@
 | [Leading lady](https://polyfork.dev/asset/leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady/leading-lady.zip) | 2026-12-09 |
 | [Pet Food Bag](https://polyfork.dev/asset/pet-food-bag-54d3a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-food-bag/pet-food-bag.zip) | 2026-12-09 |
 | [VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)](https://github.com/makerjackie/vibeville-remake) | `other` | MakerJackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vibeville-coastal-town-code/vibeville-coastal-town-code.zip) | 2026-12-09 |
+| [던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-webaudio-ambience/dungeonforge-webaudio-ambience.zip) | 2026-12-09 |
+| [던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-procedural-dungeon-models/dungeonforge-procedural-dungeon-models.zip) | 2026-12-09 |
+| [던전 포지 풍경·하늘·지형 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-landscape-sky-code/dungeonforge-landscape-sky-code.zip) | 2026-12-09 |
 | [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | marionline | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/anime-style-walkabouts/anime-style-walkabouts.zip) | 2026-12-08 |
 | [Cork Bark Hide](https://polyfork.dev/asset/cork-bark-hide-3d0d3f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cork-bark-hide/cork-bark-hide.zip) | 2026-12-08 |
 | [Crinkle Cat Tunnel](https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crinkle-cat-tunnel/crinkle-cat-tunnel.zip) | 2026-12-08 |
@@ -110,6 +113,3 @@
 | [Poly Haven HDRI aarfontein dirt road](https://polyhaven.com/a/aarfontein_dirt_road) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-dirt-road/aarfontein_dirt_road_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI aarfontein dusk](https://polyhaven.com/a/aarfontein_dusk) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-dusk/aarfontein_dusk_1k.hdr) | 2026-12-02 |
 | [Poly Haven HDRI aarfontein pan](https://polyhaven.com/a/aarfontein_pan) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-pan/aarfontein_pan_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI aarfontein sunrise](https://polyhaven.com/a/aarfontein_sunrise) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-sunrise/aarfontein_sunrise_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI abandoned bakery](https://polyhaven.com/a/abandoned_bakery) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-bakery/abandoned_bakery_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI abandoned church](https://polyhaven.com/a/abandoned_church) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-abandoned-church/abandoned_church_1k.hdr) | 2026-12-02 |

@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@7f99528a2e8a7a2359bf5f43fc5e9948538db10c`
-- 데이터 행 수: **2714**
+- 원본: `catalog.csv@f3bfa66e650d2fd28d0d091cf8007d63620d8cdb`
+- 데이터 행 수: **2717**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 4,107,759 bytes, `assets-index.min.json` 3,324,986 bytes
+- 파일 크기: `assets-index.json` 4,113,611 bytes, `assets-index.min.json` 3,329,766 bytes
 
 ## 2. 집계
 
@@ -22,7 +22,7 @@
 | assets-3d-lowpoly-2 | 305 |
 | assets-ui-icons | 264 |
 | assets-3d-polyfork | 207 |
-| assets-code | 55 |
+| assets-code | 58 |
 | assets-3d-lowpoly-3 | 36 |
 | assets-2d-portraits | 3 |
 
@@ -34,7 +34,7 @@
 | music | 321 |
 | sfx | 269 |
 | ui | 235 |
-| other | 196 |
+| other | 199 |
 | sprite-2d | 177 |
 | effect | 148 |
 | tileset-2d | 146 |
@@ -82,7 +82,7 @@
 | 3D 탈것 | vehicle-3d | 10 |
 | 3D 무기 | model-3d | 8 |
 | 3D 환경 | model-3d | 8 |
-| 코드 모듈 (오디오) | other | 7 |
+| 코드 모듈 (오디오) | other | 8 |
 | 폰트 | font | 7 |
 | UI 키트 | ui | 5 |
 | 보드게임 | board | 5 |
@@ -98,6 +98,7 @@
 | 3D 동물 | model-3d | 3 |
 | model-3d | other | 3 |
 | 음성 | voice | 3 |
+| 코드 모듈 (3D 월드) | other | 3 |
 | 2D | portrait | 2 |
 | 2D 퍼즐 | puzzle | 2 |
 | 3D 애니메이션 | model-3d | 2 |
@@ -116,7 +117,6 @@
 | 오디오 | other | 1 |
 | 재질 | other | 1 |
 | 코드 모듈 | other | 1 |
-| 코드 모듈 (3D 월드) | other | 1 |
 | 코드 모듈 (3D 장면) | other | 1 |
 | 코드 모듈 (UI) | other | 1 |
 | 코드 모듈 (게임 로직) | other | 1 |
@@ -145,7 +145,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 |---|---|
 | cc0 | 2102 |
 | cc-by | 482 |
-| mit | 76 |
+| mit | 79 |
 | other | 42 |
 | gpl | 12 |
 
@@ -156,7 +156,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | CC0 | 2090 |
 | CC-BY 4.0 | 336 |
 | CC-BY 3.0 | 127 |
-| MIT | 76 |
+| MIT | 79 |
 | 알 수 없음 | 15 |
 | CC-BY | 11 |
 | GPL 3.0 | 11 |
@@ -221,7 +221,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-06 | 9 |
 | 2026-12-07 | 14 |
 | 2026-12-08 | 13 |
-| 2026-12-09 | 4 |
+| 2026-12-09 | 7 |
 
 ### 상위 태그 30
 
@@ -231,14 +231,14 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | lowpoly | 368 |
 | opengameart | 300 |
 | 2d | 279 |
-| sfx | 262 |
+| sfx | 263 |
 | music | 243 |
 | polyfork | 213 |
 | ui·아이콘 | 182 |
 | rpg | 154 |
 | pixel | 140 |
-| fantasy | 126 |
-| audio | 121 |
+| fantasy | 127 |
+| audio | 122 |
 | icons | 110 |
 | texture | 110 |
 | platformer | 107 |
@@ -254,9 +254,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | spell | 64 |
 | modular | 63 |
 | sprite | 61 |
+| code | 58 |
 | animation | 56 |
 | vfx | 56 |
-| code | 55 |
 
 ### effect_kind별 (키워드 일치 기준, 하나의 에셋이 여러 종류에 속할 수 있음)
 
@@ -267,9 +267,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | magic | 115 |
 | explosion | 73 |
 | lightning | 36 |
-| fire | 66 |
+| fire | 67 |
 | ice | 26 |
-| wind | 21 |
+| wind | 22 |
 | heal | 17 |
 | laser | 18 |
 | particle | 41 |
@@ -278,16 +278,16 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 27 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 296 / 2714
+- effect_kind가 하나 이상인 에셋: 297 / 2717
 
-- attribution_required=true: 608, ai_generated=true: 56, preview 있음: 2136, 분할(split) 행: 151
+- attribution_required=true: 611, ai_generated=true: 56, preview 있음: 2139, 분할(split) 행: 151
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
 ### 3.1 필수 필드가 빈 행: 0건
 
 
-### 3.2 source_url 중복: 42개 URL에 걸쳐 131행 (한 페이지에서 여러 팩을 만든 경우 포함)
+### 3.2 source_url 중복: 43개 URL에 걸쳐 134행 (한 페이지에서 여러 팩을 만든 경우 포함)
 
 | source_url | 행 수 | id 예시 |
 |---|---|---|
@@ -329,7 +329,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 2651행
+- 허용 목록과 정확히 일치: 2654행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
 - 허용 목록에 해당하지 않음: **42행** (9종)
 
@@ -375,7 +375,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 328건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 13건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56)
-- 참고: attribution_required=true인 행 608건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 611건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 6건
 
@@ -388,14 +388,14 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 1928 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
 | 1932 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1122행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1592행, 저장소 트리 경로 1125행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 151행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 2608, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 2611, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
-- category가 `other`인 행: 196 (원본 type 분포: 2D 120, 코드 모듈 (3D) 31, 코드 모듈 (오디오) 7, 코드 모듈 (음향) 5, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1, 코드 모듈 1, 코드 모듈 (3D 월드) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
+- category가 `other`인 행: 199 (원본 type 분포: 2D 120, 코드 모듈 (3D) 31, 코드 모듈 (오디오) 8, 코드 모듈 (음향) 5, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 코드 모듈 (3D 월드) 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1, 코드 모듈 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
 - notes에 `AI 생성` 문자열이 있는 행 193건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 54건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 56건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
@@ -565,7 +565,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | UI Sounds | assets-audio | 714, 1543 | releases/download/v6.5/ui-sounds.zip; ui-sounds/ui-sounds.zip |
 | Weapon Slash - Effect | assets-2d-pixel | 897, 1827 | releases/download/v8.26/weapon-slash-effect.zip; weapon-slash-effect/weapon-slash-everything.zip |
 
-- source_url이 같은 값 42개(131행):
+- source_url이 같은 값 43개(134행):
 
 | source_url | CSV 줄 | name |
 |---|---|---|
@@ -579,6 +579,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | https://github.com/ShaunPrice/soccer-3d | 2139, 2140 | Pocket Soccer 3D 경기 효과음·해설 음성 14종; Pocket Soccer 3D 타이틀 아트워크·앱 아이콘 |
 | https://github.com/achrefelouafi/AbilityCastingThreeJS | 2271, 2272, 2273 | AbilityCasting 시네마틱 주문 VFX 코드 9종 (Three.js·GLSL); AbilityCasting 결투장·생물·소품 3D 모델 5종 (GLB); AbilityCasting 상어·드래곤·자이로스코프 모델·환경 텍스처 (권리 미확인) |
 | https://github.com/achrefelouafi/CyberCityThreeJS | 1527, 1528 | CyberCity Modular Kit; CyberCity Hover Car |
+| https://github.com/edmorais/DungeonForge | 2716, 2717, 2718 | 던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT); 던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT); 던전 포지 풍경·하늘·지형 코드 (MIT) |
 | https://github.com/flatpanda/twin-rails | 2654, 2655, 2656 | Twin Rails WebAudio 합성 사운드 엔진 (MIT); Twin Rails 공원 지형·맵 생성기 (MIT); Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT) |
 | https://github.com/huiskylabs/cold-smoke | 2344, 2345, 2346 | Cold Smoke 절차적 인체 생성 코드 (Human); Cold Smoke WebAudio 음악·효과음 합성 코드; Cold Smoke SDF 메쉬 생성 코드 (Surface Nets) |
 | https://github.com/itsLucas02/lighthouse-cup | 2407, 2408, 2409, 2410 | Lighthouse Cup OKLab 90색 디더링 픽셀 후처리 코드; Lighthouse Cup WebAudio 관중·타격음 합성 코드; Lighthouse Cup 체육관 코트·네트·리깅 선수 생성 코드; Lighthouse Cup 배구 매치 시뮬레이션 엔진·시드 로스터 코드 |

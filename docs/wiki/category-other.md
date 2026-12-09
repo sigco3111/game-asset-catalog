@@ -1,21 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7f99528a2e8a7a2359bf5f43fc5e9948538db10c`
+> generated from `catalog.csv@f3bfa66e650d2fd28d0d091cf8007d63620d8cdb`
 
 # 기타 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `other`(기타)에 해당하는 에셋 **196개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
+분류 `other`(기타)에 해당하는 에셋 **199개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 196행 (전체 196개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 199행 (전체 199개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)](https://github.com/makerjackie/vibeville-remake) | `other` | MakerJackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vibeville-coastal-town-code/vibeville-coastal-town-code.zip) | 2026-12-09 |
+| [던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-webaudio-ambience/dungeonforge-webaudio-ambience.zip) | 2026-12-09 |
+| [던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-procedural-dungeon-models/dungeonforge-procedural-dungeon-models.zip) | 2026-12-09 |
+| [던전 포지 풍경·하늘·지형 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-landscape-sky-code/dungeonforge-landscape-sky-code.zip) | 2026-12-09 |
 | [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-procedural-art/maple-run-procedural-art.zip) | 2026-12-08 |
 | [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | `other` | Maple Run authors (nanha0130) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/maple-run-audio-synth/maple-run-audio-synth.zip) | 2026-12-08 |
 | [테라 드릴 안개형 구름 스프라이트 (MIT)](https://github.com/sigco3111/terra-drill) | `other` | sigco3111 (본인 프로젝트) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/terra-drill-fog-cloud-sprites/terra-drill-fog-cloud-sprites.zip) | 2026-12-07 |

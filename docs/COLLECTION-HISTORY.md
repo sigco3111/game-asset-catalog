@@ -1,5 +1,29 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261210-16 자동 수집 등록 (5팩, 2026-12-10 16:00 KST)
+
+- 팩: Poly Haven Arm Chair 01 (slug polyhaven-armchair_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/ArmChair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-armchair_01/polyhaven-armchair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2734→2739, 기존 행 불변 확인
+- 팩: Poly Haven Barber Shop Chair 01 (slug polyhaven-barbershopchair_01), 라이선스: CC0, 제작자: Fernando Quinn
+- 출처: https://polyhaven.com/a/BarberShopChair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-barbershopchair_01/polyhaven-barbershopchair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2734→2739, 기존 행 불변 확인
+- 팩: Poly Haven Barrel_01 (slug polyhaven-barrel_01), 라이선스: CC0, 제작자: Jorge Camacho
+- 출처: https://polyhaven.com/a/Barrel_01
+- 저장: assets-3d-lowpoly-3 polyhaven-barrel_01/polyhaven-barrel_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2734→2739, 기존 행 불변 확인
+- 팩: Poly Haven Barrel 02 (slug polyhaven-barrel_02), 라이선스: CC0, 제작자: Jorge Camacho
+- 출처: https://polyhaven.com/a/Barrel_02
+- 저장: assets-3d-lowpoly-3 polyhaven-barrel_02/polyhaven-barrel_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2734→2739, 기존 행 불변 확인
+- 팩: Poly Haven Camera 01 (slug polyhaven-camera_01), 라이선스: CC0, 제작자: Rajil Jose Macatangay
+- 출처: https://polyhaven.com/a/Camera_01
+- 저장: assets-3d-lowpoly-3 polyhaven-camera_01/polyhaven-camera_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2734→2739, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261210-08 자동 수집 등록 (3팩, 2026-12-10 08:27 KST)
 
 - 팩: King cobra (slug king-cobra), 라이선스: CC-BY 4.0, 제작자: Polyfork

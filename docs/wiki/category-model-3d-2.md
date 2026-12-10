@@ -1,22 +1,27 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2239a95f988a2f1e4125fd3740fe279f960195e2`
+> generated from `catalog.csv@40759450d34ec028e7bf24d9de2b55390edd9f75`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **993개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **998개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 993개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 998개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Feminine Humanoid base mesh](https://opengameart.org/content/feminine-humanoid-base-mesh) | `model-3d` | GoldenThumbs | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/feminine-humanoid-base-mesh/feminine-humanoid-base-mesh.zip) | 2026-11-19 |
+| [Flathead Screwdriver](https://opengameart.org/content/flathead-screwdriver) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/flathead-screwdriver/flathead-screwdriver.zip) | 2026-11-19 |
+| [Free Fantasy Medieval Town Props Unity Assets low-poly 3D model](https://opengameart.org/content/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model) | `model-3d` | EmacEArt | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip) | 2026-11-19 |
+| [Game console](https://opengameart.org/content/game-console) | `model-3d` | Radiance | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/game-console/game-console.zip) | 2026-11-19 |
+| [Gems](https://opengameart.org/content/gems) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/gems/gems.zip) | 2026-11-19 |
 | [Genie](https://opengameart.org/content/genie) | `model-3d` | Teh\_Bucket | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/genie/genie.zip) | 2026-11-19 |
 | [Gnarly Tools](https://opengameart.org/content/gnarly-tools) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/gnarly-tools/gnarly-tools.zip) | 2026-11-19 |
 | [Hammer](https://opengameart.org/content/hammer-5) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/hammer-5/hammer-5.zip) | 2026-11-19 |
@@ -412,8 +417,3 @@
 | [Potions](https://opengameart.org/content/potions-6) | `model-3d` | inmysights | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/potions-6.zip) | 2026-11-04 |
 | [QueChan](https://opengameart.org/content/quechan) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.29/quechan.zip) | 2026-11-04 |
 | [Rabbit](https://opengameart.org/content/rabbit-0) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/rabbit-0.zip) | 2026-11-04 |
-| [Racing Assets v1](https://opengameart.org/content/racing-assets-v1) | `model-3d` | AnthonyMyers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.15/racing-assets-v1.zip) | 2026-11-04 |
-| [Realtime Rancher's 3D Model Pack](https://opengameart.org/content/realtime-ranchers-3d-model-pack) | `model-3d` | Iconoclast | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.27/realtime-ranchers-3d-model-pack.zip) | 2026-11-04 |
-| [Retro Medieval Kit](https://opengameart.org/content/retro-medieval-kit) | `model-3d` | genderfreak | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/retro-medieval-kit.zip) | 2026-11-04 |
-| [Rigged Horse](https://opengameart.org/content/rigged-horse) | `model-3d` | Iconoclast | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/rigged-horse.zip) | 2026-11-04 |
-| [Rocks](https://opengameart.org/content/rocks-0) | `model-3d` | 불명 (OGA 계정 삭제됨) | CC0 | X | X | 2개 분할 | 2026-11-04 |

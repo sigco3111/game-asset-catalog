@@ -1,5 +1,14 @@
 # 수집 이력 (라운드별 상세)
 
+### Quaternius Ultimate Modular Men Pack 수동 수집 (1팩, 2026-12-11 KST)
+
+- 팩: Ultimate Modular Men Pack (February 2022) (slug ultimate-modular-men-pack), 라이선스: CC0, 제작자: Quaternius
+- 출처: https://quaternius.com/packs/ultimatemodularcharacters.html (공식 Google Drive 배포 폴더)
+- 계기: Breakdoze 꾸이년 해변 장면이 이 팩의 Beach/Casual 모델을 사용한다고 사용자에게 안내한 뒤, 사용자가 관련 에셋 수록을 요청 (iMessage 2026-12-11)
+- 중복 점검: 정확한 이름·별칭(Modular Men/Characters)·출처 URL로 catalog.csv 전수 검사 — 미등록 확인. Ultimate Modular Women Pack (February 2022)은 2026-11-07 A6 기존 등록분이라 이번 추가 없음
+- 저장: assets-3d-quaternius Releases(pack-ultimate-modular-men-pack) part1~4 zip 4개(51MB; 원본 Drive 111파일 전량, 폴더 구조 복원 검증 완료) + 폴더에 pack.md·preview.jpg·원본 License.txt
+- 포털 등록: catalog.csv 2765→2766, 기존 행 불변 확인
+
 ### AUTO-20261211-06 자동 수집 등록 (20팩, 2026-12-11 06:57 KST)
 
 - 팩: Poly Haven Cash Register 01 (slug polyhaven-cashregister_01), 라이선스: CC0, 제작자: Joe Seabuhr

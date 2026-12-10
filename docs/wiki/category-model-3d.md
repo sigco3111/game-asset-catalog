@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fa424b7950a3ab6b0097bf739c77620b97f0a8f6`
+> generated from `catalog.csv@58dad0e41be4485c616e453c35e349bf78baa689`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1002개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1022개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 1002개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1022개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -30,6 +30,26 @@
 | [Poly Haven Barrel 02](https://polyhaven.com/a/Barrel_02) | `model-3d` | Jorge Camacho | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-barrel_02/polyhaven-barrel_02.zip) | 2026-12-10 |
 | [Poly Haven Barrel\_01](https://polyhaven.com/a/Barrel_01) | `model-3d` | Jorge Camacho | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-barrel_01/polyhaven-barrel_01.zip) | 2026-12-10 |
 | [Poly Haven Camera 01](https://polyhaven.com/a/Camera_01) | `model-3d` | Rajil Jose Macatangay | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-camera_01/polyhaven-camera_01.zip) | 2026-12-10 |
+| [Poly Haven Cash Register 01](https://polyhaven.com/a/CashRegister_01) | `model-3d` | Joe Seabuhr | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-cashregister_01/polyhaven-cashregister_01.zip) | 2026-12-10 |
+| [Poly Haven Chandelier 01](https://polyhaven.com/a/Chandelier_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-chandelier_01/polyhaven-chandelier_01.zip) | 2026-12-10 |
+| [Poly Haven Chandelier 02](https://polyhaven.com/a/Chandelier_02) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-chandelier_02/polyhaven-chandelier_02.zip) | 2026-12-10 |
+| [Poly Haven Chandelier 03](https://polyhaven.com/a/Chandelier_03) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-chandelier_03/polyhaven-chandelier_03.zip) | 2026-12-10 |
+| [Poly Haven CheeseBox\_01](https://polyhaven.com/a/CheeseBox_01) | `model-3d` | Gabriel Radić | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-cheesebox_01/polyhaven-cheesebox_01.zip) | 2026-12-10 |
+| [Poly Haven Classic Console 01](https://polyhaven.com/a/ClassicConsole_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-classicconsole_01/polyhaven-classicconsole_01.zip) | 2026-12-10 |
+| [Poly Haven Classic Nightstand 01](https://polyhaven.com/a/ClassicNightstand_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-classicnightstand_01/polyhaven-classicnightstand_01.zip) | 2026-12-10 |
+| [Poly Haven Coffee Cart 01](https://polyhaven.com/a/CoffeeCart_01) | `model-3d` | Joe Seabuhr | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-coffeecart_01/polyhaven-coffeecart_01.zip) | 2026-12-10 |
+| [Poly Haven Coffee Table 01](https://polyhaven.com/a/CoffeeTable_01) | `model-3d` | Fernando Quinn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-coffeetable_01/polyhaven-coffeetable_01.zip) | 2026-12-10 |
+| [Poly Haven Drill 01](https://polyhaven.com/a/Drill_01) | `model-3d` | Fernando Quinn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drill_01/polyhaven-drill_01.zip) | 2026-12-10 |
+| [Poly Haven Gothic Bed 01](https://polyhaven.com/a/GothicBed_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothicbed_01/polyhaven-gothicbed_01.zip) | 2026-12-10 |
+| [Poly Haven Gothic Cabinet 01](https://polyhaven.com/a/GothicCabinet_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothiccabinet_01/polyhaven-gothiccabinet_01.zip) | 2026-12-10 |
+| [Poly Haven Gothic Commode 01](https://polyhaven.com/a/GothicCommode_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothiccommode_01/polyhaven-gothiccommode_01.zip) | 2026-12-10 |
+| [Poly Haven Green Chair 01](https://polyhaven.com/a/GreenChair_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-greenchair_01/polyhaven-greenchair_01.zip) | 2026-12-10 |
+| [Poly Haven Lantern 01](https://polyhaven.com/a/Lantern_01) | `model-3d` | Rajil Jose Macatangay | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-lantern_01/polyhaven-lantern_01.zip) | 2026-12-10 |
+| [Poly Haven Megaphone 01](https://polyhaven.com/a/Megaphone_01) | `model-3d` | Ethan Simon-Law | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-megaphone_01/polyhaven-megaphone_01.zip) | 2026-12-10 |
+| [Poly Haven Ottoman 01](https://polyhaven.com/a/Ottoman_01) | `model-3d` | Caspian Fortune | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-ottoman_01/polyhaven-ottoman_01.zip) | 2026-12-10 |
+| [Poly Haven Rockingchair 01](https://polyhaven.com/a/Rockingchair_01) | `model-3d` | Jorge Camacho | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-rockingchair_01/polyhaven-rockingchair_01.zip) | 2026-12-10 |
+| [Poly Haven School Chair 01](https://polyhaven.com/a/SchoolChair_01) | `model-3d` | Ethan Place | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-schoolchair_01/polyhaven-schoolchair_01.zip) | 2026-12-10 |
+| [Poly Haven School Desk 01](https://polyhaven.com/a/SchoolDesk_01) | `model-3d` | Ethan Place | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-schooldesk_01/polyhaven-schooldesk_01.zip) | 2026-12-10 |
 | [RPG Animations GLB FREE (비무장 64종)](https://store.godotengine.org/asset/explosive-llc/rpg-character-animations-pack-free/) | `model-3d` | Explosive LLC | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/rpg-animations-glb-free/rpg-animations-glb-free.zip) | 2026-12-10 |
 | [Rubber Bone Chew Toy](https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rubber-bone-chew-toy/rubber-bone-chew-toy.zip) | 2026-12-10 |
 | [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trophy/trophy.zip) | 2026-12-10 |
@@ -397,23 +417,3 @@
 | [Bike](https://opengameart.org/content/bike-0) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bike-0/bike-0.zip) | 2026-11-19 |
 | [blue toy car](https://opengameart.org/content/blue-toy-car) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-toy-car/blue-toy-car.zip) | 2026-11-19 |
 | [Bottle Cap](https://opengameart.org/content/bottle-cap) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bottle-cap/bottle-cap.zip) | 2026-11-19 |
-| [Box with different colors](https://opengameart.org/content/box-with-different-colors) | `model-3d` | iamsujitcu | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/box-with-different-colors/box-with-different-colors.zip) | 2026-11-19 |
-| [Brigand](https://opengameart.org/content/brigand) | `model-3d` | AnthonyMyers | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-brigand/brigand.zip) | 2026-11-19 |
-| [Bunny 3D](https://opengameart.org/content/bunny-3d) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bunny-3d/bunny-3d.zip) | 2026-11-19 |
-| [Castle Kit](https://opengameart.org/content/castle-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/castle-kit/castle-kit.zip) | 2026-11-19 |
-| [Cave Man Creation](https://opengameart.org/content/cave-man-creation) | `model-3d` | Johannes Nienaber Creations | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/cave-man-creation/cave-man-creation.zip) | 2026-11-19 |
-| [Chair](https://opengameart.org/content/chair-8) | `model-3d` | pikachufan25 | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/chair-8/chair-8.zip) | 2026-11-19 |
-| [Chorketown Vegetables](https://opengameart.org/content/chorketown-vegetables) | `model-3d` | agdg reject | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/chorketown-vegetables/chorketown-vegetables.zip) | 2026-11-19 |
-| [Classical Guitar](https://opengameart.org/content/classical-guitar) | `model-3d` | MonoTone | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/classical-guitar/classical-guitar.zip) | 2026-11-19 |
-| [Claw Hammer](https://opengameart.org/content/claw-hammer-0) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/claw-hammer-0/claw-hammer-0.zip) | 2026-11-19 |
-| [Colt lowpoly revolver](https://opengameart.org/content/colt-lowpoly-revolver) | `model-3d` | TimDev | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/colt-lowpoly-revolver/colt-lowpoly-revolver.zip) | 2026-11-19 |
-| [Cordless Drill](https://opengameart.org/content/cordless-drill) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-cordless-drill/cordless-drill.zip) | 2026-11-19 |
-| [Cottage](https://opengameart.org/content/cottage) | `model-3d` | WeaponGuy | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-cottage/cottage.zip) | 2026-11-19 |
-| [Cup](https://opengameart.org/content/cup-2) | `model-3d` | pikachufan25 | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/cup-2/cup-2.zip) | 2026-11-19 |
-| [Darkness\_Castle\_Temple](https://opengameart.org/content/darknesscastletemple) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-darknesscastletemple/darknesscastletemple.zip) | 2026-11-19 |
-| [Derringer Pistol](https://opengameart.org/content/derringer-pistol) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-derringer-pistol/derringer-pistol.zip) | 2026-11-19 |
-| [Detective Special Revolver](https://opengameart.org/content/detective-special-revolver) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-detective-special-revolver/detective-special-revolver.zip) | 2026-11-19 |
-| [Dim's arboretum](https://opengameart.org/content/dims-arboretum) | `model-3d` | WeaponGuy | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-dims-arboretum/dims-arboretum.zip) | 2026-11-19 |
-| [Dim's arboretum for Blender 4.3.1+](https://opengameart.org/content/dims-arboretum-for-blender-431) | `model-3d` | velocirection | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip) | 2026-11-19 |
-| [Electric Guitar](https://opengameart.org/content/electric-guitar) | `model-3d` | Firefly in the Dusk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/electric-guitar/electric-guitar.zip) | 2026-11-19 |
-| [Elven blade](https://opengameart.org/content/elven-blade) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/elven-blade/elven-blade.zip) | 2026-11-19 |

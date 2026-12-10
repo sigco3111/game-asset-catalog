@@ -1,22 +1,42 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fa424b7950a3ab6b0097bf739c77620b97f0a8f6`
+> generated from `catalog.csv@58dad0e41be4485c616e453c35e349bf78baa689`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1002개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1022개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽**
 
-현재 쪽: 202행 (전체 1002개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 222행 (전체 1022개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Modular Medieval House Pack 03](https://opengameart.org/content/modular-medieval-house-pack-03) | `model-3d` | ? | CC0 | X | X | 2개 분할 | 2026-11-04 |
+| [Modular Medieval House Pack 04](https://opengameart.org/content/modular-medieval-house-pack-04) | `model-3d` | ? | CC0 | X | X | 2개 분할 | 2026-11-04 |
+| [Modular Racetrack - 3D Models](https://opengameart.org/content/modular-racetrack-3d-models) | `model-3d` | Keith at Fertil... | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.20/modular-racetrack-3d-models.zip) | 2026-11-04 |
+| [Modular RPG Characters](https://opengameart.org/content/modular-rpg-characters) | `model-3d` | buttons | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/modular-rpg-characters.zip) | 2026-11-04 |
+| [Modular Temple - 3D Models](https://opengameart.org/content/modular-temple-3d-models) | `model-3d` | JWS | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/modular-temple-3d-models.zip) | 2026-11-04 |
+| [Modular Terrain](https://opengameart.org/content/modular-terrain) | `model-3d` | Keith at Fertil... | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/modular-terrain.zip) | 2026-11-04 |
+| [Modular Village](https://opengameart.org/content/modular-village) | `model-3d` | Croomfolk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/modular-village.zip) | 2026-11-04 |
+| [Money](https://opengameart.org/content/money) | `model-3d` | qubodup | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/money.zip) | 2026-11-04 |
+| [Monk](https://opengameart.org/content/monk) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/monk.zip) | 2026-11-04 |
+| [Mossy Stone Rock](https://opengameart.org/content/mossy-stone-rock) | `model-3d` | bytheleft | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/mossy-stone-rock.zip) | 2026-11-04 |
+| [Mudeater (animated)](https://opengameart.org/content/mudeater-animated) | `model-3d` | Tozan | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.21/mudeater-animated.zip) | 2026-11-04 |
+| [Multi stylized grass](https://opengameart.org/content/multi-stylized-grass) | `model-3d` | Danimal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.15/multi-stylized-grass.zip) | 2026-11-04 |
+| [Nature Kit](https://opengameart.org/content/nature-kit) | `model-3d` | Luca Pixel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/nature-kit.zip) | 2026-11-04 |
+| [Old Deer Male](https://opengameart.org/content/old-deer-male) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/old-deer-male.zip) | 2026-11-04 |
+| [Old Lady](https://opengameart.org/content/old-lady) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/old-lady.zip) | 2026-11-04 |
+| [old windmill](https://opengameart.org/content/old-windmill) | `model-3d` | bart | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/old-windmill.zip) | 2026-11-04 |
+| [Oldschool AFPS Weapons](https://opengameart.org/content/oldschool-afps-weapons) | `model-3d` | FiveBrosStopMosYT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/oldschool-afps-weapons.zip) | 2026-11-04 |
+| [Palm tree v2](https://opengameart.org/content/palm-tree-v2) | `model-3d` | manwesulimo2004 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.19/palm-tree-v2.zip) | 2026-11-04 |
+| [Pirate Sword (Animated)](https://opengameart.org/content/pirate-sword-animated) | `model-3d` | Drummyfish | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.30/pirate-sword-animated.zip) | 2026-11-04 |
+| [Plastic Barrel Pack](https://opengameart.org/content/plastic-barrel-pack) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/plastic-barrel-pack.zip) | 2026-11-04 |
 | [Potion Bottle](https://opengameart.org/content/potion-bottle-0) | `model-3d` | Grahhhhh | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/potion-bottle-0.zip) | 2026-11-04 |
 | [Potions](https://opengameart.org/content/potions-6) | `model-3d` | inmysights | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/potions-6.zip) | 2026-11-04 |
 | [QueChan](https://opengameart.org/content/quechan) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.29/quechan.zip) | 2026-11-04 |

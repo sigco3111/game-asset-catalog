@@ -1,5 +1,89 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261211-06 자동 수집 등록 (20팩, 2026-12-11 06:57 KST)
+
+- 팩: Poly Haven Cash Register 01 (slug polyhaven-cashregister_01), 라이선스: CC0, 제작자: Joe Seabuhr
+- 출처: https://polyhaven.com/a/CashRegister_01
+- 저장: assets-3d-lowpoly-3 polyhaven-cashregister_01/polyhaven-cashregister_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Chandelier 01 (slug polyhaven-chandelier_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/Chandelier_01
+- 저장: assets-3d-lowpoly-3 polyhaven-chandelier_01/polyhaven-chandelier_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Chandelier 02 (slug polyhaven-chandelier_02), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/Chandelier_02
+- 저장: assets-3d-lowpoly-3 polyhaven-chandelier_02/polyhaven-chandelier_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Chandelier 03 (slug polyhaven-chandelier_03), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/Chandelier_03
+- 저장: assets-3d-lowpoly-3 polyhaven-chandelier_03/polyhaven-chandelier_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven CheeseBox_01 (slug polyhaven-cheesebox_01), 라이선스: CC0, 제작자: Gabriel Radić
+- 출처: https://polyhaven.com/a/CheeseBox_01
+- 저장: assets-3d-lowpoly-3 polyhaven-cheesebox_01/polyhaven-cheesebox_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Classic Console 01 (slug polyhaven-classicconsole_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/ClassicConsole_01
+- 저장: assets-3d-lowpoly-3 polyhaven-classicconsole_01/polyhaven-classicconsole_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Classic Nightstand 01 (slug polyhaven-classicnightstand_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/ClassicNightstand_01
+- 저장: assets-3d-lowpoly-3 polyhaven-classicnightstand_01/polyhaven-classicnightstand_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Coffee Cart 01 (slug polyhaven-coffeecart_01), 라이선스: CC0, 제작자: Joe Seabuhr
+- 출처: https://polyhaven.com/a/CoffeeCart_01
+- 저장: assets-3d-lowpoly-3 polyhaven-coffeecart_01/polyhaven-coffeecart_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Coffee Table 01 (slug polyhaven-coffeetable_01), 라이선스: CC0, 제작자: Fernando Quinn
+- 출처: https://polyhaven.com/a/CoffeeTable_01
+- 저장: assets-3d-lowpoly-3 polyhaven-coffeetable_01/polyhaven-coffeetable_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Drill 01 (slug polyhaven-drill_01), 라이선스: CC0, 제작자: Fernando Quinn
+- 출처: https://polyhaven.com/a/Drill_01
+- 저장: assets-3d-lowpoly-3 polyhaven-drill_01/polyhaven-drill_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Gothic Bed 01 (slug polyhaven-gothicbed_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/GothicBed_01
+- 저장: assets-3d-lowpoly-3 polyhaven-gothicbed_01/polyhaven-gothicbed_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Gothic Cabinet 01 (slug polyhaven-gothiccabinet_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/GothicCabinet_01
+- 저장: assets-3d-lowpoly-3 polyhaven-gothiccabinet_01/polyhaven-gothiccabinet_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Gothic Commode 01 (slug polyhaven-gothiccommode_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/GothicCommode_01
+- 저장: assets-3d-lowpoly-3 polyhaven-gothiccommode_01/polyhaven-gothiccommode_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Green Chair 01 (slug polyhaven-greenchair_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/GreenChair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-greenchair_01/polyhaven-greenchair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Lantern 01 (slug polyhaven-lantern_01), 라이선스: CC0, 제작자: Rajil Jose Macatangay
+- 출처: https://polyhaven.com/a/Lantern_01
+- 저장: assets-3d-lowpoly-3 polyhaven-lantern_01/polyhaven-lantern_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Megaphone 01 (slug polyhaven-megaphone_01), 라이선스: CC0, 제작자: Ethan Simon-Law
+- 출처: https://polyhaven.com/a/Megaphone_01
+- 저장: assets-3d-lowpoly-3 polyhaven-megaphone_01/polyhaven-megaphone_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Ottoman 01 (slug polyhaven-ottoman_01), 라이선스: CC0, 제작자: Caspian Fortune
+- 출처: https://polyhaven.com/a/Ottoman_01
+- 저장: assets-3d-lowpoly-3 polyhaven-ottoman_01/polyhaven-ottoman_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven Rockingchair 01 (slug polyhaven-rockingchair_01), 라이선스: CC0, 제작자: Jorge Camacho
+- 출처: https://polyhaven.com/a/Rockingchair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-rockingchair_01/polyhaven-rockingchair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven School Chair 01 (slug polyhaven-schoolchair_01), 라이선스: CC0, 제작자: Ethan Place
+- 출처: https://polyhaven.com/a/SchoolChair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-schoolchair_01/polyhaven-schoolchair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 팩: Poly Haven School Desk 01 (slug polyhaven-schooldesk_01), 라이선스: CC0, 제작자: Ethan Place
+- 출처: https://polyhaven.com/a/SchoolDesk_01
+- 저장: assets-3d-lowpoly-3 polyhaven-schooldesk_01/polyhaven-schooldesk_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2745→2765, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261210-20 자동 수집 등록 (3팩, 2026-12-10 20:34 KST)
 
 - 팩: Allotment Plot Tile (slug allotment-plot-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork

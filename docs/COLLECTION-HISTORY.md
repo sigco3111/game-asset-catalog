@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### OpenMMO 선별 수집 (3팩, 2026-12-10 KST)
+
+- CC BY 4.0 3D 소품·탈것 GLB 11개: [assets-3d-lowpoly-2](https://github.com/sigco3111/assets-3d-lowpoly-2/tree/main/openmmo-cc-by-props)
+- CC0 Poly Haven 지형·건물 재질 GLB 36개: [assets-2d-pixel](https://github.com/sigco3111/assets-2d-pixel/tree/main/openmmo-polyhaven-materials)
+- CC0 낚시·날씨 OGG 7개: [assets-audio](https://github.com/sigco3111/assets-audio/tree/main/openmmo-cc0-fishing-weather)
+- 각 팩에 개별 출처·변경 이력·SHA-256 목록 동봉. NC 장식이 있는 겨울나무, Mixamo·AI 생성물 제외.
+- catalog.csv 2739→2742; 기존 행과 원본 바이트 보존.
+
 ### AUTO-20261210-16 자동 수집 등록 (5팩, 2026-12-10 16:00 KST)
 
 - 팩: Poly Haven Arm Chair 01 (slug polyhaven-armchair_01), 라이선스: CC0, 제작자: Kirill Sannikov

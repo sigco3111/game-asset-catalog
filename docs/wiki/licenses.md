@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6e472d0c636926e5a8247343fb105c89b3100a23`
+> generated from `catalog.csv@2239a95f988a2f1e4125fd3740fe279f960195e2`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **2724개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **2734개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,11 +16,11 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 2103 | 0 | 예 |
-| cc-by | CC-BY | 488 | 488 | 예 |
-| mit | MIT | 79 | 78 | 예 |
+| cc0 | CC0 | 2108 | 0 | 예 |
+| cc-by | CC-BY | 490 | 490 | 예 |
+| mit | MIT | 81 | 80 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
-| other | 기타(허용 목록 밖) | 42 | 39 | 아니오 |
+| other | 기타(허용 목록 밖) | 43 | 40 | 아니오 |
 
 ## 라이선스 문구(license)별 개수
 
@@ -28,17 +28,17 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 2091 |
-| CC-BY 4.0 | cc-by | O | 342 |
+| CC0 | cc0 | X | 2096 |
+| CC-BY 4.0 | cc-by | O | 344 |
 | CC-BY 3.0 | cc-by | O | 127 |
-| MIT | mit | O | 78 |
+| MIT | mit | O | 80 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
 | CC0 1.0 | cc0 | X | 9 |
 | OGA-BY 3.0 | other | O | 7 |
 | OFL-1.1 | other | O | 6 |
-| Apache-2.0 | other | O | 4 |
+| Apache-2.0 | other | O | 5 |
 | CC BY 4.0 | other | O | 3 |
 | CC-BY 3.0 / GPL 2.0 (원본 페이지 이중 표기, 둘 다 허용 라이선스; CC-BY 3.0 선택) | cc-by | O | 3 |
 | OGA-BY 4.0 | other | O | 3 |
@@ -58,11 +58,16 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 617개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 622개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | Copper Cat Creations | CC-BY 4.0 | 필수: Copper Cat Creations (Godot Asset Store), CC-BY 4.0 | 2026-12-10 |
+| [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | Lulle Music | CC-BY 4.0 | 필수: Lulle Music (Godot Asset Store / lullemusic.itch.io), CC-BY 4.0 | 2026-12-10 |
 | [King cobra](https://polyfork.dev/asset/king-cobra-base) | Polyfork | CC-BY 4.0 | King cobra by Polyfork (https://polyfork.dev/asset/king-cobra-base), CC BY 4.0 | 2026-12-10 |
+| [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | Anokolisa | Apache-2.0 | 필수: 라이선스 사본 포함 (Apache-2.0); 제작자 표기 권장: Anokolisa | 2026-12-10 |
+| [Pixel RPG 무기·아이템 아이콘 64종](https://store.godotengine.org/asset/morbidember/pixel-rpg-starter-pack/) | MorbidEmber | MIT | 필수: MorbidEmber (Godot Asset Store), MIT | 2026-12-10 |
+| [RPG Animations GLB FREE (비무장 64종)](https://store.godotengine.org/asset/explosive-llc/rpg-character-animations-pack-free/) | Explosive LLC | MIT | 필수: Explosive LLC (Godot Asset Store), MIT | 2026-12-10 |
 | [Rubber Bone Chew Toy](https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c) | Polyfork | CC-BY 4.0 | Rubber Bone Chew Toy by Polyfork (https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c), CC BY 4.0 | 2026-12-10 |
 | [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | Polyfork | CC-BY 4.0 | Trophy by Polyfork (https://polyfork.dev/asset/trophy-8b9bd5), CC BY 4.0 | 2026-12-10 |
 | [Arched-Roof Kennel](https://polyfork.dev/asset/arched-roof-kennel-7acf82) | Polyfork | CC-BY 4.0 | Arched-Roof Kennel by Polyfork (https://polyfork.dev/asset/arched-roof-kennel-7acf82), CC BY 4.0 | 2026-12-09 |
@@ -710,10 +715,11 @@
 
 ## 허용 목록 밖 에셋 (확인 없이 쓰지 마세요)
 
-license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 42개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
+license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 43개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
 
 | 이름 | license_family | 라이선스 | 표기 필요 | AI 생성 | 추가일 |
 |---|---|---|---|---|---|
+| [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | other | Apache-2.0 | O | O | 2026-12-10 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | other | OFL-1.1 | O | X | 2026-11-30 |
 | [Level 0 Survive Props](https://github.com/animenzzz128/level-0-survive) | other | CC BY-SA 3.0 | O | X | 2026-11-30 |
 | [ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)](https://patch.gg/games/rehan/ringfall) | other | OFL-1.1 | O | X | 2026-11-30 |
@@ -759,10 +765,11 @@ license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 42개입니다. 
 
 ## AI 생성 표시 에셋
 
-`ai_generated`가 참인 에셋 56개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
+`ai_generated`가 참인 에셋 57개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
 
 | 이름 | 분류 | 라이선스 계열 | 추가일 |
 |---|---|---|---|
+| [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | other | 2026-12-10 |
 | [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | cc0 | 2026-12-08 |
 | [Tiny RPG CC0 Characters and Portraits](https://opengameart.org/content/tiny-rpg-cc0-characters-and-portraits) | `sprite-2d` | cc0 | 2026-12-08 |
 | [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | mit | 2026-12-04 |

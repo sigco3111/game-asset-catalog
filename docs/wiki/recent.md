@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6e472d0c636926e5a8247343fb105c89b3100a23`
+> generated from `catalog.csv@2239a95f988a2f1e4125fd3740fe279f960195e2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,7 +13,17 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Casual UI Pack (카툰 UI 600+)](https://store.godotengine.org/asset/dobo/casual-ui-pack/) | `ui` | dobo | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/casual-ui-pack/casual-ui-pack.zip) | 2026-12-10 |
+| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
+| [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | `music` | Lulle Music | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/free-music-pack-v1/free-music-pack.zip) | 2026-12-10 |
+| [Free Pixel Effects (폭발·히트·매직 30종)](https://store.godotengine.org/asset/cs5475/free-pixel-effects/) | `effect` | cs5475 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-effects/free-pixel-effects.zip) | 2026-12-10 |
+| [Glitch Kit (글리치 효과음 300)](https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/) | `sfx` | Vita Mirae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/glitch-kit-v1/glitch-kit.zip) | 2026-12-10 |
 | [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/release%3Apack-king-cobra/king-cobra.zip) | 2026-12-10 |
+| [Kyle's Rock Pack (바위 612 프리팹)](https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/kyles-rock-pack-v1/kyles-rock-pack.zip) | 2026-12-10 |
+| [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | Anokolisa | Apache-2.0 | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/legacy-fantasy-forest-sidescroller/legacy-fantasy-forest-sidescroller.zip) | 2026-12-10 |
+| [Low Poly Food Asset Pack (음식 58종)](https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/low-poly-food-asset-pack/low-poly-food-asset-pack.zip) | 2026-12-10 |
+| [Pixel RPG 무기·아이템 아이콘 64종](https://store.godotengine.org/asset/morbidember/pixel-rpg-starter-pack/) | `icon` | MorbidEmber | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/pixel-rpg-starter-pack/pixel-rpg-starter-pack.zip) | 2026-12-10 |
+| [RPG Animations GLB FREE (비무장 64종)](https://store.godotengine.org/asset/explosive-llc/rpg-character-animations-pack-free/) | `model-3d` | Explosive LLC | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/rpg-animations-glb-free/rpg-animations-glb-free.zip) | 2026-12-10 |
 | [Rubber Bone Chew Toy](https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rubber-bone-chew-toy/rubber-bone-chew-toy.zip) | 2026-12-10 |
 | [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trophy/trophy.zip) | 2026-12-10 |
 | [Arched-Roof Kennel](https://polyfork.dev/asset/arched-roof-kennel-7acf82) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arched-roof-kennel/arched-roof-kennel.zip) | 2026-12-09 |
@@ -103,13 +113,3 @@
 | [ambientCG Bricks108A](https://ambientcg.com/a/Bricks108A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks108a/ambientcg-bricks108a.zip) | 2026-12-02 |
 | [ambientCG Bricks108B](https://ambientcg.com/a/Bricks108B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks108b/ambientcg-bricks108b.zip) | 2026-12-02 |
 | [ambientCG Bricks109A](https://ambientcg.com/a/Bricks109A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks109a/ambientcg-bricks109a.zip) | 2026-12-02 |
-| [ambientCG Bricks109B](https://ambientcg.com/a/Bricks109B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks109b/ambientcg-bricks109b.zip) | 2026-12-02 |
-| [ambientCG Bricks110A](https://ambientcg.com/a/Bricks110A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks110a/ambientcg-bricks110a.zip) | 2026-12-02 |
-| [ambientCG Bricks110B](https://ambientcg.com/a/Bricks110B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks110b/ambientcg-bricks110b.zip) | 2026-12-02 |
-| [ambientCG Bricks111A](https://ambientcg.com/a/Bricks111A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks111a/ambientcg-bricks111a.zip) | 2026-12-02 |
-| [ambientCG Bricks111B](https://ambientcg.com/a/Bricks111B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks111b/ambientcg-bricks111b.zip) | 2026-12-02 |
-| [ambientCG Bricks112A](https://ambientcg.com/a/Bricks112A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks112a/ambientcg-bricks112a.zip) | 2026-12-02 |
-| [ambientCG Bricks112B](https://ambientcg.com/a/Bricks112B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks112b/ambientcg-bricks112b.zip) | 2026-12-02 |
-| [ambientCG Clay007](https://ambientcg.com/a/Clay007) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay007/ambientcg-clay007.zip) | 2026-12-02 |
-| [ambientCG Clay008](https://ambientcg.com/a/Clay008) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay008/ambientcg-clay008.zip) | 2026-12-02 |
-| [Animated Tanks Pack](https://quaternius.com/packs/animatedtanks.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack.zip) | 2026-12-02 |

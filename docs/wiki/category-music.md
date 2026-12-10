@@ -1,20 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6e472d0c636926e5a8247343fb105c89b3100a23`
+> generated from `catalog.csv@2239a95f988a2f1e4125fd3740fe279f960195e2`
 
 # 음악 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `music`(음악)에 해당하는 에셋 **321개**입니다. 라이브러리에서 보기: [?cat=music](https://sigco3111.github.io/game-asset-catalog/?cat=music)
+분류 `music`(음악)에 해당하는 에셋 **322개**입니다. 라이브러리에서 보기: [?cat=music](https://sigco3111.github.io/game-asset-catalog/?cat=music)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 321행 (전체 321개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 322행 (전체 322개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | `music` | Lulle Music | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/free-music-pack-v1/free-music-pack.zip) | 2026-12-10 |
 | [Friendlies 음악 5곡 (Kevin MacLeod)](https://incompetech.com/music/royalty-free/) | `music` | Kevin MacLeod (incompetech.com) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/friendlies-kevin-macleod-music/friendlies-kevin-macleod-music.zip) | 2026-11-30 |
 | [Peaceful Adventure](https://opengameart.org/content/peaceful-adventure) | `music` | hellovn | OGA-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/peaceful-adventure/peaceful-adventure.zip) | 2026-11-29 |
 | [shadow](https://opengameart.org/content/shadow-3) | `music` | hellovn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-shadow-3/shadow-3.zip) | 2026-11-29 |

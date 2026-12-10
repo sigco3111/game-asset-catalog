@@ -1,23 +1,27 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6e472d0c636926e5a8247343fb105c89b3100a23`
+> generated from `catalog.csv@2239a95f988a2f1e4125fd3740fe279f960195e2`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **989개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **993개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 989개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 993개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
 | [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/release%3Apack-king-cobra/king-cobra.zip) | 2026-12-10 |
+| [Kyle's Rock Pack (바위 612 프리팹)](https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/kyles-rock-pack-v1/kyles-rock-pack.zip) | 2026-12-10 |
+| [Low Poly Food Asset Pack (음식 58종)](https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/low-poly-food-asset-pack/low-poly-food-asset-pack.zip) | 2026-12-10 |
+| [RPG Animations GLB FREE (비무장 64종)](https://store.godotengine.org/asset/explosive-llc/rpg-character-animations-pack-free/) | `model-3d` | Explosive LLC | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/rpg-animations-glb-free/rpg-animations-glb-free.zip) | 2026-12-10 |
 | [Rubber Bone Chew Toy](https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rubber-bone-chew-toy/rubber-bone-chew-toy.zip) | 2026-12-10 |
 | [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trophy/trophy.zip) | 2026-12-10 |
 | [Arched-Roof Kennel](https://polyfork.dev/asset/arched-roof-kennel-7acf82) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arched-roof-kennel/arched-roof-kennel.zip) | 2026-12-09 |
@@ -413,7 +417,3 @@
 | [Free Fantasy Medieval Town Props Unity Assets low-poly 3D model](https://opengameart.org/content/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model) | `model-3d` | EmacEArt | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip) | 2026-11-19 |
 | [Game console](https://opengameart.org/content/game-console) | `model-3d` | Radiance | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/game-console/game-console.zip) | 2026-11-19 |
 | [Gems](https://opengameart.org/content/gems) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/gems/gems.zip) | 2026-11-19 |
-| [Genie](https://opengameart.org/content/genie) | `model-3d` | Teh\_Bucket | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/genie/genie.zip) | 2026-11-19 |
-| [Gnarly Tools](https://opengameart.org/content/gnarly-tools) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/gnarly-tools/gnarly-tools.zip) | 2026-11-19 |
-| [Hammer](https://opengameart.org/content/hammer-5) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/hammer-5/hammer-5.zip) | 2026-11-19 |
-| [Harvester Truck in C&C Tiberian Sun style](https://opengameart.org/content/harvester-truck-in-cc-tiberian-sun-style) | `model-3d` | 32kda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/harvester-truck-in-cc-tiberian-sun-style/harvester-truck-in-cc-tiberian-sun-style.zip) | 2026-11-19 |

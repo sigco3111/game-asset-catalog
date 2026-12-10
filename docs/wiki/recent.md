@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@39b6aaa0776afb2fbdc328551764480cfa0ef357`
+> generated from `catalog.csv@c682632370ece771337801a8cad82d89d9ff82e0`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Ultimate Modular Men Pack (February 2022)](https://quaternius.com/packs/ultimatemodularcharacters.html) | `model-3d` | Quaternius | CC0 | X | X | 4개 분할 | 2026-12-11 |
 | [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
 | [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
 | [Casual UI Pack (카툰 UI 600+)](https://store.godotengine.org/asset/dobo/casual-ui-pack/) | `ui` | dobo | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/casual-ui-pack/casual-ui-pack.zip) | 2026-12-10 |
@@ -112,4 +113,3 @@
 | [Papyrus Clump](https://polyfork.dev/asset/papyrus-clump-dbcb0b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/papyrus-clump/papyrus-clump.zip) | 2026-12-05 |
 | [Park Bench](https://polyfork.dev/asset/park-bench-3059dc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/park-bench/park-bench.zip) | 2026-12-05 |
 | [Potter's Wheel](https://polyfork.dev/asset/potter-s-wheel-5dde3a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/potter-s-wheel/potter-s-wheel.zip) | 2026-12-05 |
-| [Studio guard](https://polyfork.dev/asset/studio-guard-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/studio-guard/studio-guard.zip) | 2026-12-05 |

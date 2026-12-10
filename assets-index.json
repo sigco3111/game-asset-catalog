@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@39b6aaa0776afb2fbdc328551764480cfa0ef357",
-  "count": 2765,
+  "generated_from": "catalog.csv@c682632370ece771337801a8cad82d89d9ff82e0",
+  "count": 2766,
   "assets": [
     {
       "id": "assets-2d-pixel/micro-roguelike-1-2",
@@ -100505,6 +100505,55 @@
       "sample": null,
       "multipart": false,
       "split_parts": []
+    },
+    {
+      "id": "assets-3d-quaternius/ultimate-modular-men-pack-february-2022",
+      "name": "Ultimate Modular Men Pack (February 2022)",
+      "repo": "assets-3d-quaternius",
+      "file": "releases/download/pack-ultimate-modular-men-pack/ultimate-modular-men-pack-part1.zip",
+      "type": "3D 모델",
+      "category": "model-3d",
+      "tags": [
+        "characters",
+        "men",
+        "modular",
+        "animated",
+        "rigged",
+        "humanoid",
+        "lowpoly",
+        "gltf",
+        "fbx",
+        "blend"
+      ],
+      "effect_kind": [],
+      "author": "Quaternius",
+      "source_url": "https://quaternius.com/packs/ultimatemodularcharacters.html",
+      "license": "CC0",
+      "license_note": null,
+      "license_family": "cc0",
+      "attribution": "optional: Quaternius (quaternius.com)",
+      "attribution_required": false,
+      "ai_generated": false,
+      "added": "2026-12-11",
+      "added_at": "2026-12-11T07:59:08+09:00",
+      "notes": "남성 캐릭터 11종(부품 4분할 조합, 애니메이션 24종, 휴머노이드 리그)+Horse·Weapons (Blend/FBX/glTF); 파일 111개; 공식 Drive 배포본 전량 내려받아 Drive 기록 크기 대조(111/111 일치), 폴더 단위로 part1~4 zip 4개로 분할(zip 합계 51MB, 내용 변경 없음; 같은 위치에 풀면 복원); 팩 페이지 CC0 확인 + 원본 License.txt(CC0) 동봉; 폴더에 pack.md; assets-3d-quaternius 첫 수록",
+      "preview": "ultimate-modular-men-pack/preview.jpg",
+      "download_path": "releases/download/pack-ultimate-modular-men-pack/ultimate-modular-men-pack-part1.zip",
+      "download_url": null,
+      "download_urls": [
+        "https://github.com/sigco3111/assets-3d-quaternius/releases/download/pack-ultimate-modular-men-pack/ultimate-modular-men-pack-part1.zip",
+        "https://github.com/sigco3111/assets-3d-quaternius/releases/download/pack-ultimate-modular-men-pack/ultimate-modular-men-pack-part2.zip",
+        "https://github.com/sigco3111/assets-3d-quaternius/releases/download/pack-ultimate-modular-men-pack/ultimate-modular-men-pack-part3.zip",
+        "https://github.com/sigco3111/assets-3d-quaternius/releases/download/pack-ultimate-modular-men-pack/ultimate-modular-men-pack-part4.zip"
+      ],
+      "sample": null,
+      "multipart": true,
+      "split_parts": [
+        "ultimate-modular-men-pack-part1.zip",
+        "ultimate-modular-men-pack-part2.zip",
+        "ultimate-modular-men-pack-part3.zip",
+        "ultimate-modular-men-pack-part4.zip"
+      ]
     }
   ]
 }

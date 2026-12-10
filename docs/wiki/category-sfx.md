@@ -1,21 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@40759450d34ec028e7bf24d9de2b55390edd9f75`
+> generated from `catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488`
 
 # 효과음 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `sfx`(효과음)에 해당하는 에셋 **270개**입니다. 라이브러리에서 보기: [?cat=sfx](https://sigco3111.github.io/game-asset-catalog/?cat=sfx)
+분류 `sfx`(효과음)에 해당하는 에셋 **271개**입니다. 라이브러리에서 보기: [?cat=sfx](https://sigco3111.github.io/game-asset-catalog/?cat=sfx)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 270행 (전체 270개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 271행 (전체 271개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Glitch Kit (글리치 효과음 300)](https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/) | `sfx` | Vita Mirae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/glitch-kit-v1/glitch-kit.zip) | 2026-12-10 |
+| [OpenMMO 낚시·날씨 효과음 (CC0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/sfx.md) | `sfx` | Kenney · rubberduck · Kresiek The Furry | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/openmmo-cc0-fishing-weather/openmmo-cc0-fishing-weather.zip) | 2026-12-10 |
 | [Alert/Notification Sound](https://opengameart.org/content/alertnotification-sound) | `sfx` | frosty ham | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/alertnotification-sound/alertnotification-sound.zip) | 2026-11-30 |
 | [Metal hit](https://opengameart.org/content/metal-hit-0) | `sfx` | ycake | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/metal-hit-0/metal-hit-0.zip) | 2026-11-30 |
 | [The Blue Hour Footsteps & Lighter SFX](https://patch.gg/games/blendi/the-blue-hour) | `sfx` | allrealsound, magnuscarlssen (Freesound), 편집: Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/blue-hour-foley-sfx/blue-hour-foley-sfx.zip) | 2026-11-30 |

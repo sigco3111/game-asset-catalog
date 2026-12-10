@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@40759450d34ec028e7bf24d9de2b55390edd9f75`
+> generated from `catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-02.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-03.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
@@ -22,6 +22,9 @@
 | [Kyle's Rock Pack (바위 612 프리팹)](https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/kyles-rock-pack-v1/kyles-rock-pack.zip) | 2026-12-10 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | Anokolisa | Apache-2.0 | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/legacy-fantasy-forest-sidescroller/legacy-fantasy-forest-sidescroller.zip) | 2026-12-10 |
 | [Low Poly Food Asset Pack (음식 58종)](https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/low-poly-food-asset-pack/low-poly-food-asset-pack.zip) | 2026-12-10 |
+| [OpenMMO 3D 소품·탈것 (CC BY 4.0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/props.md) | `model-3d` | MAXDESIGN-3D · Alex Gimson · effiebop · Kyan0s · DJMaesen · Nicholas-3D · Xillute \| Dev | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/openmmo-cc-by-props/openmmo-cc-by-props.zip) | 2026-12-10 |
+| [OpenMMO 낚시·날씨 효과음 (CC0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/sfx.md) | `sfx` | Kenney · rubberduck · Kresiek The Furry | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/openmmo-cc0-fishing-weather/openmmo-cc0-fishing-weather.zip) | 2026-12-10 |
+| [OpenMMO 지형·건물 재질 (Poly Haven CC0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/environment.md) | `texture` | Poly Haven (재질별 제작자 동봉) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/openmmo-polyhaven-materials/openmmo-polyhaven-materials.zip) | 2026-12-10 |
 | [Pixel RPG 무기·아이템 아이콘 64종](https://store.godotengine.org/asset/morbidember/pixel-rpg-starter-pack/) | `icon` | MorbidEmber | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/pixel-rpg-starter-pack/pixel-rpg-starter-pack.zip) | 2026-12-10 |
 | [Poly Haven Arm Chair 01](https://polyhaven.com/a/ArmChair_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-armchair_01/polyhaven-armchair_01.zip) | 2026-12-10 |
 | [Poly Haven Barber Shop Chair 01](https://polyhaven.com/a/BarberShopChair_01) | `model-3d` | Fernando Quinn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-barbershopchair_01/polyhaven-barbershopchair_01.zip) | 2026-12-10 |
@@ -110,6 +113,3 @@
 | [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/loading-yard-apron-tile/loading-yard-apron-tile.zip) | 2026-12-03 |
 | [Medieval Theme Voxels](https://opengameart.org/content/medieval-theme-voxels-asset-pack) | `model-3d` | FuzzyManStudios | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/medieval-theme-voxels/medieval-theme-voxels.zip) | 2026-12-03 |
 | [Voxel Dungeon Kit (Free Core)](https://zaddyfi.itch.io/dungeon-kit) | `model-3d` | ZaddyFi (zaddy99999) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/voxel-dungeon-kit/voxel-dungeon-kit.zip) | 2026-12-03 |
-| [Warehouse Floor Tile](https://polyfork.dev/asset/warehouse-floor-tile-6cceb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/warehouse-floor-tile/warehouse-floor-tile.zip) | 2026-12-03 |
-| [ambientCG Bricks106A](https://ambientcg.com/a/Bricks106A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106a/ambientcg-bricks106a.zip) | 2026-12-02 |
-| [ambientCG Bricks106B](https://ambientcg.com/a/Bricks106B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106b/ambientcg-bricks106b.zip) | 2026-12-02 |

@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@40759450d34ec028e7bf24d9de2b55390edd9f75`
-- 데이터 행 수: **2739**
+- 원본: `catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488`
+- 데이터 행 수: **2742**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 4,148,286 bytes, `assets-index.min.json` 3,357,746 bytes
+- 파일 크기: `assets-index.json` 4,153,372 bytes, `assets-index.min.json` 3,361,947 bytes
 
 ## 2. 집계
 
@@ -16,10 +16,10 @@
 
 | repo | 개수 |
 |---|---|
-| assets-2d-pixel | 741 |
-| assets-audio | 597 |
+| assets-2d-pixel | 742 |
+| assets-audio | 598 |
 | assets-3d-lowpoly | 514 |
-| assets-3d-lowpoly-2 | 305 |
+| assets-3d-lowpoly-2 | 306 |
 | assets-ui-icons | 266 |
 | assets-3d-polyfork | 213 |
 | assets-code | 58 |
@@ -30,15 +30,15 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 998 |
+| model-3d | 999 |
 | music | 322 |
-| sfx | 270 |
+| sfx | 271 |
 | ui | 236 |
 | other | 199 |
 | sprite-2d | 178 |
 | effect | 149 |
 | tileset-2d | 146 |
-| texture | 75 |
+| texture | 76 |
 | icon | 43 |
 | character-3d | 35 |
 | background-2d | 32 |
@@ -57,14 +57,14 @@
 |---|---|---|
 | 3D 모델 | model-3d | 685 |
 | 음악 | music | 299 |
-| 효과음 | sfx | 270 |
+| 효과음 | sfx | 271 |
 | 3D | model-3d | 237 |
 | UI·아이콘 | ui | 216 |
 | 2D 스프라이트 | sprite-2d | 133 |
 | 2D 이펙트 | effect | 124 |
 | 2D | other | 120 |
 | 2D 타일셋 | tileset-2d | 98 |
-| 2D 텍스처 | texture | 71 |
+| 2D 텍스처 | texture | 72 |
 | 2D | tileset-2d | 48 |
 | 아이콘 | icon | 42 |
 | 3D 캐릭터 | character-3d | 35 |
@@ -74,8 +74,8 @@
 | 3D 건물 | building-3d | 23 |
 | 배경음악 | music | 23 |
 | 2D 배경 | background-2d | 22 |
+| 3D 소품 | model-3d | 21 |
 | 2D | effect | 20 |
-| 3D 소품 | model-3d | 20 |
 | 2D 캐릭터 | sprite-2d | 15 |
 | 2D UI | ui | 13 |
 | 2D | background-2d | 10 |
@@ -143,8 +143,8 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 2113 |
-| cc-by | 490 |
+| cc0 | 2115 |
+| cc-by | 491 |
 | mit | 81 |
 | other | 43 |
 | gpl | 12 |
@@ -153,8 +153,8 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license | 개수 |
 |---|---|
-| CC0 | 2101 |
-| CC-BY 4.0 | 344 |
+| CC0 | 2103 |
+| CC-BY 4.0 | 345 |
 | CC-BY 3.0 | 127 |
 | MIT | 81 |
 | 알 수 없음 | 15 |
@@ -222,17 +222,17 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-07 | 14 |
 | 2026-12-08 | 13 |
 | 2026-12-09 | 11 |
-| 2026-12-10 | 18 |
+| 2026-12-10 | 21 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 750 |
+| 3d | 751 |
 | lowpoly | 376 |
 | opengameart | 300 |
 | 2d | 281 |
-| sfx | 264 |
+| sfx | 265 |
 | music | 244 |
 | polyfork | 219 |
 | ui·아이콘 | 182 |
@@ -250,7 +250,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | animated | 85 |
 | magic | 79 |
 | tileset | 71 |
-| medieval | 66 |
+| medieval | 67 |
 | effects | 65 |
 | spell | 64 |
 | modular | 63 |
@@ -279,9 +279,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 27 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 298 / 2739
+- effect_kind가 하나 이상인 에셋: 298 / 2742
 
-- attribution_required=true: 622, ai_generated=true: 57, preview 있음: 2161, 분할(split) 행: 151
+- attribution_required=true: 623, ai_generated=true: 57, preview 있음: 2163, 분할(split) 행: 151
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -330,7 +330,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 2675행
+- 허용 목록과 정확히 일치: 2678행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
 - 허용 목록에 해당하지 않음: **43행** (9종)
 
@@ -376,7 +376,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 328건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 13건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56)
-- 참고: attribution_required=true인 행 622건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 623건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 6건
 
@@ -389,10 +389,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 1928 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
 | 1932 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1596행, 저장소 트리 경로 1143행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 1596행, 저장소 트리 경로 1146행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 151행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 2633, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 2636, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
@@ -461,7 +461,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2726 | Legacy Fantasy 무료 숲 사이드스크롤러 팩 | assets-2d-pixel | notes `AI 생성` |
 
 - notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 17건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
-- preview가 없는 행: 578건
+- preview가 없는 행: 579건
 
 ## 4. 샘플 링크 점검 (전수 점검 아님, 표본)
 

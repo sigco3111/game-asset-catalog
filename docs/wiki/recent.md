@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@31df7cc1ae7514cb3fef64f42516f5690074ba8d`
+> generated from `catalog.csv@fa424b7950a3ab6b0097bf739c77620b97f0a8f6`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,7 +13,10 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
+| [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
 | [Casual UI Pack (카툰 UI 600+)](https://store.godotengine.org/asset/dobo/casual-ui-pack/) | `ui` | dobo | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/casual-ui-pack/casual-ui-pack.zip) | 2026-12-10 |
+| [Colossal Copper Statue on a Star-Fort Pedestal](https://polyfork.dev/asset/colossal-copper-statue-on-cc6995) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/colossal-copper-statue-on-a-star-fort-pedestal/colossal-copper-statue-on-a-star-fort-pedestal.zip) | 2026-12-10 |
 | [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
 | [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | `music` | Lulle Music | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/free-music-pack-v1/free-music-pack.zip) | 2026-12-10 |
 | [Free Pixel Effects (폭발·히트·매직 30종)](https://store.godotengine.org/asset/cs5475/free-pixel-effects/) | `effect` | cs5475 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-effects/free-pixel-effects.zip) | 2026-12-10 |
@@ -110,6 +113,3 @@
 | [Votive Relief Stele](https://polyfork.dev/asset/votive-relief-stele-bbe671) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/votive-relief-stele/votive-relief-stele.zip) | 2026-12-04 |
 | [Basic Mecha](https://opengameart.org/content/basic-mecha) | `model-3d` | TrashProfessor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/basic-mecha/basic-mecha.zip) | 2026-12-03 |
 | [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/curtain-sider-trailer/curtain-sider-trailer.zip) | 2026-12-03 |
-| [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/loading-yard-apron-tile/loading-yard-apron-tile.zip) | 2026-12-03 |
-| [Medieval Theme Voxels](https://opengameart.org/content/medieval-theme-voxels-asset-pack) | `model-3d` | FuzzyManStudios | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/medieval-theme-voxels/medieval-theme-voxels.zip) | 2026-12-03 |
-| [Voxel Dungeon Kit (Free Core)](https://zaddyfi.itch.io/dungeon-kit) | `model-3d` | ZaddyFi (zaddy99999) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/voxel-dungeon-kit/voxel-dungeon-kit.zip) | 2026-12-03 |

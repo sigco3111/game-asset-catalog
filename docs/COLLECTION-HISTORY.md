@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261210-20 자동 수집 등록 (3팩, 2026-12-10 20:34 KST)
+
+- 팩: Allotment Plot Tile (slug allotment-plot-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/allotment-plot-tile-2dc160
+- 저장: assets-3d-polyfork allotment-plot-tile/allotment-plot-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2742→2745, 기존 행 불변 확인
+- 팩: Box Truck (slug box-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/box-truck-7ac56a
+- 저장: assets-3d-polyfork box-truck/box-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2742→2745, 기존 행 불변 확인
+- 팩: Colossal Copper Statue on a Star-Fort Pedestal (slug colossal-copper-statue-on-a-star-fort-pedestal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colossal-copper-statue-on-cc6995
+- 저장: assets-3d-polyfork colossal-copper-statue-on-a-star-fort-pedestal/colossal-copper-statue-on-a-star-fort-pedestal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2742→2745, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### OpenMMO 선별 수집 (3팩, 2026-12-10 KST)
 
 - CC BY 4.0 3D 소품·탈것 GLB 11개: [assets-3d-lowpoly-2](https://github.com/sigco3111/assets-3d-lowpoly-2/tree/main/openmmo-cc-by-props)

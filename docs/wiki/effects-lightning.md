@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488`
+> generated from `catalog.csv@31df7cc1ae7514cb3fef64f42516f5690074ba8d`
 
 # 번개 이펙트 모음
 
@@ -24,7 +24,7 @@
 | [Effekseer 샘플 이펙트 33종 (.efk, WebGL 런타임 포함)](https://patch.gg/patch/effekseer) | `effect` | Effekseer 프로젝트, Pierre, NextSoft, AndrewFM, Suzuki, tktk | CC0 (런타임 MIT) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/effekseer-sample-effects/effekseer-sample-effects.zip) | 2026-11-23 |
 | [Ultra Elements 원소 주문 VFX 코드 39종 (Three.js·WebGL2)](https://github.com/Humpalumps/ultra-elements) | `other` | Humpalumps (Ultra Elements), 데모 어댑트: Patch | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/ultra-elements-spell-vfx/ultra-elements-spell-vfx.zip) | 2026-11-23 |
 | [Electric Guitar](https://opengameart.org/content/electric-guitar) | `model-3d` | Firefly in the Dusk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/electric-guitar/electric-guitar.zip) | 2026-11-19 |
-| [Lightning Pump Action Rifle](https://opengameart.org/content/lightning-pump-action-rifle) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip) | 2026-11-19 |
+| [Lightning Pump Action Rifle](https://opengameart.org/content/lightning-pump-action-rifle) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip) | 2026-11-19 |
 | [Low Poly Chuveiro (Brazilian Electric Shower)](https://opengameart.org/content/low-poly-chuveiro-brazilian-electric-shower) | `model-3d` | cosmac | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-chuveiro-brazilian-electric-shower/low-poly-chuveiro-brazilian-electric-shower.zip) | 2026-11-19 |
 | [Elemental Charge Effects](https://opengameart.org/content/elemental-charge-effects) | `effect` | Kelvin Shadewing | GPL 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/elemental-charge-effects/elemental-charge-effects.zip) | 2026-11-12 |
 | [Lightning (low quality)](https://opengameart.org/content/lightning-low-quality) | `effect` | cogitollc | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/lightning-low-quality/lightning-low-quality.zip) | 2026-11-12 |

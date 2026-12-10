@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488`
+> generated from `catalog.csv@31df7cc1ae7514cb3fef64f42516f5690074ba8d`
 
 # 기타 모음
 
@@ -48,7 +48,7 @@
 | [Timberfall 재해 시스템 코드 (토네이도·화재·지진·날씨, MIT)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/timberfall-disasters/timberfall-disasters.zip) | 2026-11-27 |
 | [Timberfall 하늘·입자 효과 코드 (three.js, MIT)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/timberfall-sky-particles/timberfall-sky-particles.zip) | 2026-11-27 |
 | [Timberfall 합성 사운드 엔진 (WebAudio, MIT)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/timberfall-audio-synth/timberfall-audio-synth.zip) | 2026-11-27 |
-| [Timberfall 환경 PBR 텍스처 10종·잎사귀 카드·하늘 HDR (CC0)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-timberfall-env-textures/timberfall-env-textures.zip) | 2026-11-27 |
+| [Timberfall 환경 PBR 텍스처 10종·잎사귀 카드·하늘 HDR (CC0)](https://patch.gg/games/blendi/timberfall) | `other` | Patch (@blendi) | CC0 1.0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-timberfall-env-textures/timberfall-env-textures.zip) | 2026-11-27 |
 | [Lighthouse Cup OKLab 90색 디더링 픽셀 후처리 코드](https://github.com/itsLucas02/lighthouse-cup) | `other` | Aizzul Luqman | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/lighthouse-cup-oklab-dither-pipeline/lighthouse-cup-oklab-dither-pipeline.zip) | 2026-11-26 |
 | [Lighthouse Cup WebAudio 관중·타격음 합성 코드](https://github.com/itsLucas02/lighthouse-cup) | `other` | Aizzul Luqman | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/lighthouse-cup-webaudio-synth/lighthouse-cup-webaudio-synth.zip) | 2026-11-26 |
 | [Lighthouse Cup 배구 매치 시뮬레이션 엔진·시드 로스터 코드](https://github.com/itsLucas02/lighthouse-cup) | `other` | Aizzul Luqman | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/lighthouse-cup-volleyball-sim-engine/lighthouse-cup-volleyball-sim-engine.zip) | 2026-11-26 |

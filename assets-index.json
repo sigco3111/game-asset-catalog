@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488",
+  "generated_from": "catalog.csv@31df7cc1ae7514cb3fef64f42516f5690074ba8d",
   "count": 2742,
   "assets": [
     {
@@ -71220,7 +71220,7 @@
       "id": "assets-3d-lowpoly-2/prehistoric-car",
       "name": "Prehistoric car",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-prehistoric-car/prehistoric-car.zip",
+      "file": "releases/download/pack-prehistoric-car/prehistoric-car.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -71240,10 +71240,10 @@
       "added_at": "2026-11-18T19:41:53+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": "prehistoric-car/preview.png",
-      "download_path": "release:pack-prehistoric-car/prehistoric-car.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-prehistoric-car/prehistoric-car.zip",
+      "download_path": "releases/download/pack-prehistoric-car/prehistoric-car.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-prehistoric-car/prehistoric-car.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-prehistoric-car/prehistoric-car.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-prehistoric-car/prehistoric-car.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -71781,7 +71781,7 @@
       "id": "assets-3d-lowpoly-2/sci-fi-radio-dish-antenna",
       "name": "Sci-Fi Radio Dish Antenna",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip",
+      "file": "releases/download/pack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -71801,10 +71801,10 @@
       "added_at": "2026-11-19T04:31:46+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": "sci-fi-radio-dish-antenna/preview.png",
-      "download_path": "release:pack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip",
+      "download_path": "releases/download/pack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-sci-fi-radio-dish-antenna/sci-fi-radio-dish-antenna.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -72278,7 +72278,7 @@
       "id": "assets-3d-lowpoly-2/dim-s-arboretum-for-blender-4-3-1",
       "name": "Dim's arboretum for Blender 4.3.1+",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip",
+      "file": "releases/download/pack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -72298,10 +72298,10 @@
       "added_at": "2026-11-19T14:31:36+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": "dims-arboretum-for-blender-431/preview.png",
-      "download_path": "release:pack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip",
+      "download_path": "releases/download/pack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-dims-arboretum-for-blender-431/dims-arboretum-for-blender-431.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -72377,7 +72377,7 @@
       "id": "assets-3d-lowpoly-2/20-cups-4-chairs-and-a-toilet",
       "name": "20 Cups, 4 Chairs, and a Toilet",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip",
+      "file": "releases/download/pack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -72397,10 +72397,10 @@
       "added_at": "2026-11-19T17:57:43+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "20-cups-4-chairs-and-a-toilet/preview.png",
-      "download_path": "release:pack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip",
+      "download_path": "releases/download/pack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-20-cups-4-chairs-and-a-toilet/20-cups-4-chairs-and-a-toilet.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -72575,7 +72575,7 @@
       "id": "assets-3d-lowpoly-2/3d-tables-and-chairs-ultimate-asset-pack",
       "name": "3d Tables and Chairs (Ultimate Asset Pack)",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip",
+      "file": "releases/download/pack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -72595,10 +72595,10 @@
       "added_at": "2026-11-19T17:57:43+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "3d-tables-and-chairs-ultimate-asset-pack/preview.png",
-      "download_path": "release:pack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip",
+      "download_path": "releases/download/pack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-3d-tables-and-chairs-ultimate-asset-pack/3d-tables-and-chairs-ultimate-asset-pack.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -73006,7 +73006,7 @@
       "id": "assets-3d-lowpoly-2/darkness-castle-temple",
       "name": "Darkness_Castle_Temple",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-darknesscastletemple/darknesscastletemple.zip",
+      "file": "releases/download/pack-darknesscastletemple/darknesscastletemple.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -73026,10 +73026,10 @@
       "added_at": "2026-11-19T17:57:43+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "darknesscastletemple/preview.png",
-      "download_path": "release:pack-darknesscastletemple/darknesscastletemple.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-darknesscastletemple/darknesscastletemple.zip",
+      "download_path": "releases/download/pack-darknesscastletemple/darknesscastletemple.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-darknesscastletemple/darknesscastletemple.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-darknesscastletemple/darknesscastletemple.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-darknesscastletemple/darknesscastletemple.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -73435,7 +73435,7 @@
       "id": "assets-3d-lowpoly-2/low-res-pistol",
       "name": "Low-res pistol",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-low-res-pistol/low-res-pistol.zip",
+      "file": "releases/download/pack-low-res-pistol/low-res-pistol.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -73455,10 +73455,10 @@
       "added_at": "2026-11-19T17:57:43+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": "low-res-pistol/preview.png",
-      "download_path": "release:pack-low-res-pistol/low-res-pistol.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-low-res-pistol/low-res-pistol.zip",
+      "download_path": "releases/download/pack-low-res-pistol/low-res-pistol.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-low-res-pistol/low-res-pistol.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-low-res-pistol/low-res-pistol.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-low-res-pistol/low-res-pistol.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74161,7 +74161,7 @@
       "id": "assets-3d-lowpoly-2/wizzah-s-3d-models-pack-1",
       "name": "Wizzah's 3D Models Pack 1",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip",
+      "file": "releases/download/pack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74181,10 +74181,10 @@
       "added_at": "2026-11-19T17:57:43+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "wizzahs-3d-models-pack-1/preview.png",
-      "download_path": "release:pack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip",
+      "download_path": "releases/download/pack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-wizzahs-3d-models-pack-1/wizzahs-3d-models-pack-1.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74359,7 +74359,7 @@
       "id": "assets-3d-lowpoly-2/bartender",
       "name": "Bartender",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-bartender/bartender.zip",
+      "file": "releases/download/pack-bartender/bartender.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74379,10 +74379,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "bartender/preview.png",
-      "download_path": "release:pack-bartender/bartender.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-bartender/bartender.zip",
+      "download_path": "releases/download/pack-bartender/bartender.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-bartender/bartender.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-bartender/bartender.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-bartender/bartender.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74392,7 +74392,7 @@
       "id": "assets-3d-lowpoly-2/basic-3d-terrain-tiles",
       "name": "Basic 3D Terrain Tiles",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip",
+      "file": "releases/download/pack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74412,10 +74412,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "basic-3d-terrain-tiles/preview.png",
-      "download_path": "release:pack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip",
+      "download_path": "releases/download/pack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-basic-3d-terrain-tiles/basic-3d-terrain-tiles.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74458,7 +74458,7 @@
       "id": "assets-3d-lowpoly-2/brigand",
       "name": "Brigand",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-brigand/brigand.zip",
+      "file": "releases/download/pack-brigand/brigand.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74478,10 +74478,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": "brigand/preview.png",
-      "download_path": "release:pack-brigand/brigand.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-brigand/brigand.zip",
+      "download_path": "releases/download/pack-brigand/brigand.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-brigand/brigand.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-brigand/brigand.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-brigand/brigand.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74590,7 +74590,7 @@
       "id": "assets-3d-lowpoly-2/cordless-drill",
       "name": "Cordless Drill",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-cordless-drill/cordless-drill.zip",
+      "file": "releases/download/pack-cordless-drill/cordless-drill.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74610,10 +74610,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "cordless-drill/preview.png",
-      "download_path": "release:pack-cordless-drill/cordless-drill.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-cordless-drill/cordless-drill.zip",
+      "download_path": "releases/download/pack-cordless-drill/cordless-drill.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-cordless-drill/cordless-drill.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-cordless-drill/cordless-drill.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-cordless-drill/cordless-drill.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74623,7 +74623,7 @@
       "id": "assets-3d-lowpoly-2/cottage",
       "name": "Cottage",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-cottage/cottage.zip",
+      "file": "releases/download/pack-cottage/cottage.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74643,10 +74643,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": "cottage/preview.png",
-      "download_path": "release:pack-cottage/cottage.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-cottage/cottage.zip",
+      "download_path": "releases/download/pack-cottage/cottage.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-cottage/cottage.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-cottage/cottage.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-cottage/cottage.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74656,7 +74656,7 @@
       "id": "assets-3d-lowpoly-2/derringer-pistol",
       "name": "Derringer Pistol",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-derringer-pistol/derringer-pistol.zip",
+      "file": "releases/download/pack-derringer-pistol/derringer-pistol.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74676,10 +74676,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "derringer-pistol/preview.png",
-      "download_path": "release:pack-derringer-pistol/derringer-pistol.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-derringer-pistol/derringer-pistol.zip",
+      "download_path": "releases/download/pack-derringer-pistol/derringer-pistol.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-derringer-pistol/derringer-pistol.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-derringer-pistol/derringer-pistol.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-derringer-pistol/derringer-pistol.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74689,7 +74689,7 @@
       "id": "assets-3d-lowpoly-2/detective-special-revolver",
       "name": "Detective Special Revolver",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-detective-special-revolver/detective-special-revolver.zip",
+      "file": "releases/download/pack-detective-special-revolver/detective-special-revolver.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74709,10 +74709,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "detective-special-revolver/preview.png",
-      "download_path": "release:pack-detective-special-revolver/detective-special-revolver.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-detective-special-revolver/detective-special-revolver.zip",
+      "download_path": "releases/download/pack-detective-special-revolver/detective-special-revolver.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-detective-special-revolver/detective-special-revolver.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-detective-special-revolver/detective-special-revolver.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-detective-special-revolver/detective-special-revolver.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74722,7 +74722,7 @@
       "id": "assets-3d-lowpoly-2/dim-s-arboretum",
       "name": "Dim's arboretum",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-dims-arboretum/dims-arboretum.zip",
+      "file": "releases/download/pack-dims-arboretum/dims-arboretum.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74742,10 +74742,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": "dims-arboretum/preview.png",
-      "download_path": "release:pack-dims-arboretum/dims-arboretum.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-dims-arboretum/dims-arboretum.zip",
+      "download_path": "releases/download/pack-dims-arboretum/dims-arboretum.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-dims-arboretum/dims-arboretum.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-dims-arboretum/dims-arboretum.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-dims-arboretum/dims-arboretum.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74755,7 +74755,7 @@
       "id": "assets-3d-lowpoly-2/fantasy-tombstone",
       "name": "Fantasy tombstone",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-fantasy-tombstone/fantasy-tombstone.zip",
+      "file": "releases/download/pack-fantasy-tombstone/fantasy-tombstone.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74775,10 +74775,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "fantasy-tombstone/preview.png",
-      "download_path": "release:pack-fantasy-tombstone/fantasy-tombstone.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-fantasy-tombstone/fantasy-tombstone.zip",
+      "download_path": "releases/download/pack-fantasy-tombstone/fantasy-tombstone.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-fantasy-tombstone/fantasy-tombstone.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-fantasy-tombstone/fantasy-tombstone.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-fantasy-tombstone/fantasy-tombstone.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -74821,7 +74821,7 @@
       "id": "assets-3d-lowpoly-2/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model",
       "name": "Free Fantasy Medieval Town Props Unity Assets low-poly 3D model",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip",
+      "file": "releases/download/pack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -74841,10 +74841,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": "free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/preview.png",
-      "download_path": "release:pack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip",
+      "download_path": "releases/download/pack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -75052,7 +75052,7 @@
       "id": "assets-3d-lowpoly-2/lightning-pump-action-rifle",
       "name": "Lightning Pump Action Rifle",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip",
+      "file": "releases/download/pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -75074,10 +75074,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "lightning-pump-action-rifle/preview.png",
-      "download_path": "release:pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip",
+      "download_path": "releases/download/pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -75353,7 +75353,7 @@
       "id": "assets-3d-lowpoly-2/mk2-grenade",
       "name": "Mk2 Grenade",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-mk2-grenade/mk2-grenade.zip",
+      "file": "releases/download/pack-mk2-grenade/mk2-grenade.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -75373,10 +75373,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "mk2-grenade/preview.png",
-      "download_path": "release:pack-mk2-grenade/mk2-grenade.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-mk2-grenade/mk2-grenade.zip",
+      "download_path": "releases/download/pack-mk2-grenade/mk2-grenade.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-mk2-grenade/mk2-grenade.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-mk2-grenade/mk2-grenade.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-mk2-grenade/mk2-grenade.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -75520,7 +75520,7 @@
       "id": "assets-3d-lowpoly-2/old-baseball",
       "name": "Old Baseball",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-old-baseball/old-baseball.zip",
+      "file": "releases/download/pack-old-baseball/old-baseball.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -75540,10 +75540,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "old-baseball/preview.png",
-      "download_path": "release:pack-old-baseball/old-baseball.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-old-baseball/old-baseball.zip",
+      "download_path": "releases/download/pack-old-baseball/old-baseball.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-old-baseball/old-baseball.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-old-baseball/old-baseball.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-old-baseball/old-baseball.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -75619,7 +75619,7 @@
       "id": "assets-3d-lowpoly-2/old-wooden-baseball-bat",
       "name": "Old Wooden Baseball Bat",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip",
+      "file": "releases/download/pack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -75639,10 +75639,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "old-wooden-baseball-bat/preview.png",
-      "download_path": "release:pack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip",
+      "download_path": "releases/download/pack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-old-wooden-baseball-bat/old-wooden-baseball-bat.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -75916,7 +75916,7 @@
       "id": "assets-3d-lowpoly-2/space-kit-remade",
       "name": "Space Kit (remade)",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-space-kit-remade/space-kit-remade.zip",
+      "file": "releases/download/pack-space-kit-remade/space-kit-remade.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -75936,10 +75936,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "space-kit-remade/preview.png",
-      "download_path": "release:pack-space-kit-remade/space-kit-remade.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-space-kit-remade/space-kit-remade.zip",
+      "download_path": "releases/download/pack-space-kit-remade/space-kit-remade.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-space-kit-remade/space-kit-remade.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-space-kit-remade/space-kit-remade.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-space-kit-remade/space-kit-remade.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -75982,7 +75982,7 @@
       "id": "assets-3d-lowpoly-2/tetine-elfe",
       "name": "Tetine Elfe",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-tetine-elfe/tetine-elfe.zip",
+      "file": "releases/download/pack-tetine-elfe/tetine-elfe.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -76002,10 +76002,10 @@
       "added_at": "2026-11-19T18:38:39+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": "tetine-elfe/preview.png",
-      "download_path": "release:pack-tetine-elfe/tetine-elfe.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-tetine-elfe/tetine-elfe.zip",
+      "download_path": "releases/download/pack-tetine-elfe/tetine-elfe.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-tetine-elfe/tetine-elfe.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-tetine-elfe/tetine-elfe.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-tetine-elfe/tetine-elfe.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -76428,7 +76428,7 @@
       "id": "assets-audio/silly-song-1",
       "name": "Silly Song 1",
       "repo": "assets-audio",
-      "file": "release:pack-silly-song-1/silly-song-1.zip",
+      "file": "releases/download/pack-silly-song-1/silly-song-1.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -76448,10 +76448,10 @@
       "added_at": "2026-11-20T11:08:04+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-silly-song-1/silly-song-1.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-silly-song-1/silly-song-1.zip",
+      "download_path": "releases/download/pack-silly-song-1/silly-song-1.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-silly-song-1/silly-song-1.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-silly-song-1/silly-song-1.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-silly-song-1/silly-song-1.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -76461,7 +76461,7 @@
       "id": "assets-audio/sometimes-i-feel-like-i-m-stuck-in-limbo",
       "name": "Sometimes I Feel Like I'm Stuck in Limbo",
       "repo": "assets-audio",
-      "file": "release:pack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip",
+      "file": "releases/download/pack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -76481,10 +76481,10 @@
       "added_at": "2026-11-20T11:08:04+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip",
+      "download_path": "releases/download/pack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-sometimes-i-feel-like-im-stuck-in-limbo/sometimes-i-feel-like-im-stuck-in-limbo.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -76494,7 +76494,7 @@
       "id": "assets-audio/three-western-desert-like-tracks",
       "name": "Three \"western desert\" like tracks",
       "repo": "assets-audio",
-      "file": "release:pack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip",
+      "file": "releases/download/pack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -76514,10 +76514,10 @@
       "added_at": "2026-11-20T11:08:04+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip",
+      "download_path": "releases/download/pack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-three-western-desert-like-tracks/three-western-desert-like-tracks.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -78249,7 +78249,7 @@
       "id": "assets-audio/cyber-core",
       "name": "cyber core",
       "repo": "assets-audio",
-      "file": "release:pack-cyber-core/cyber-core.zip",
+      "file": "releases/download/pack-cyber-core/cyber-core.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -78269,10 +78269,10 @@
       "added_at": "2026-11-21T01:22:45+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-cyber-core/cyber-core.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-cyber-core/cyber-core.zip",
+      "download_path": "releases/download/pack-cyber-core/cyber-core.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-cyber-core/cyber-core.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-cyber-core/cyber-core.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-cyber-core/cyber-core.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -79670,7 +79670,7 @@
       "id": "assets-audio/hiding-in-my-room-until-everyone-leaves",
       "name": "Hiding in My Room Until Everyone Leaves",
       "repo": "assets-audio",
-      "file": "release:pack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip",
+      "file": "releases/download/pack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -79690,10 +79690,10 @@
       "added_at": "2026-11-22T03:12:53+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip",
+      "download_path": "releases/download/pack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-hiding-in-my-room-until-everyone-leaves/hiding-in-my-room-until-everyone-leaves.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -80074,7 +80074,7 @@
       "id": "assets-ui-icons/medieval-icons-inventory-284",
       "name": "Medieval Icons | Inventory +284",
       "repo": "assets-ui-icons",
-      "file": "release:pack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip",
+      "file": "releases/download/pack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip",
       "type": "UI·아이콘",
       "category": "ui",
       "tags": [
@@ -80095,10 +80095,10 @@
       "added_at": "2026-11-22T08:35:22+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "medieval-icons-inventory-284/preview.png",
-      "download_path": "release:pack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip",
-      "download_url": "https://github.com/sigco3111/assets-ui-icons/raw/main/release%3Apack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip",
+      "download_path": "releases/download/pack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip",
+      "download_url": "https://github.com/sigco3111/assets-ui-icons/releases/download/pack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-ui-icons/raw/main/release%3Apack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip"
+        "https://github.com/sigco3111/assets-ui-icons/releases/download/pack-medieval-icons-inventory-284/medieval-icons-inventory-284.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -81325,7 +81325,7 @@
       "id": "assets-audio/loading-screen",
       "name": "Loading Screen",
       "repo": "assets-audio",
-      "file": "release:pack-loading-screen/loading-screen.zip",
+      "file": "releases/download/pack-loading-screen/loading-screen.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -81345,10 +81345,10 @@
       "added_at": "2026-11-23T03:31:12+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-loading-screen/loading-screen.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-loading-screen/loading-screen.zip",
+      "download_path": "releases/download/pack-loading-screen/loading-screen.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-loading-screen/loading-screen.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-loading-screen/loading-screen.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-loading-screen/loading-screen.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -83080,7 +83080,7 @@
       "id": "assets-3d-lowpoly-2/windmill-model",
       "name": "Windmill model",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-windmill-model/windmill-model.zip",
+      "file": "releases/download/pack-windmill-model/windmill-model.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -83100,10 +83100,10 @@
       "added_at": "2026-11-23T21:28:33+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": "windmill-model/preview.png",
-      "download_path": "release:pack-windmill-model/windmill-model.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-windmill-model/windmill-model.zip",
+      "download_path": "releases/download/pack-windmill-model/windmill-model.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-windmill-model/windmill-model.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-windmill-model/windmill-model.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-windmill-model/windmill-model.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -83380,7 +83380,7 @@
       "id": "assets-audio/sigh",
       "name": "Sigh",
       "repo": "assets-audio",
-      "file": "release:pack-sigh/sigh.zip",
+      "file": "releases/download/pack-sigh/sigh.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -83400,10 +83400,10 @@
       "added_at": "2026-11-23T23:32:17+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-sigh/sigh.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-sigh/sigh.zip",
+      "download_path": "releases/download/pack-sigh/sigh.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-sigh/sigh.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-sigh/sigh.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-sigh/sigh.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -86749,7 +86749,7 @@
       "id": "assets-audio/taking-a-bath-and-jumping-into-bed",
       "name": "Taking a Bath and Jumping Into Bed",
       "repo": "assets-audio",
-      "file": "release:pack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip",
+      "file": "releases/download/pack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -86769,10 +86769,10 @@
       "added_at": "2026-11-25T13:43:30+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip",
+      "download_path": "releases/download/pack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-taking-a-bath-and-jumping-into-bed/taking-a-bath-and-jumping-into-bed.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -87507,7 +87507,7 @@
       "id": "assets-audio/light-puzzles-14-looping",
       "name": "Light Puzzles 14 (Looping)",
       "repo": "assets-audio",
-      "file": "release:pack-light-puzzles-14-looping/light-puzzles-14-looping.zip",
+      "file": "releases/download/pack-light-puzzles-14-looping/light-puzzles-14-looping.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -87527,10 +87527,10 @@
       "added_at": "2026-11-26T08:28:49+09:00",
       "notes": "출처 페이지 License(s) CC-BY 3.0 확인 (자동 수집, 원문: : CC-BY 3.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-light-puzzles-14-looping/light-puzzles-14-looping.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-light-puzzles-14-looping/light-puzzles-14-looping.zip",
+      "download_path": "releases/download/pack-light-puzzles-14-looping/light-puzzles-14-looping.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-light-puzzles-14-looping/light-puzzles-14-looping.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-light-puzzles-14-looping/light-puzzles-14-looping.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-light-puzzles-14-looping/light-puzzles-14-looping.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88059,7 +88059,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-paving-stones-152",
       "name": "ambientCG Paving Stones 152",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip",
+      "file": "releases/download/pack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88083,10 +88083,10 @@
       "added_at": "2026-11-26T16:13:14+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip (8MB, Releases 보관). 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-pavingstones152/preview.png",
-      "download_path": "release:pack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip",
+      "download_path": "releases/download/pack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-pavingstones152/ambientcg-pavingstones152.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88171,7 +88171,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-fabric-087",
       "name": "ambientCG Fabric 087",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-fabric087/ambientcg-fabric087.zip",
+      "file": "releases/download/pack-ambientcg-fabric087/ambientcg-fabric087.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88193,10 +88193,10 @@
       "added_at": "2026-11-26T18:49:53+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-fabric087/preview.png",
-      "download_path": "release:pack-ambientcg-fabric087/ambientcg-fabric087.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-fabric087/ambientcg-fabric087.zip",
+      "download_path": "releases/download/pack-ambientcg-fabric087/ambientcg-fabric087.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-fabric087/ambientcg-fabric087.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-fabric087/ambientcg-fabric087.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-fabric087/ambientcg-fabric087.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88206,7 +88206,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-paving-stones-153",
       "name": "ambientCG Paving Stones 153",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip",
+      "file": "releases/download/pack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88228,10 +88228,10 @@
       "added_at": "2026-11-26T18:49:53+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-pavingstones153/preview.png",
-      "download_path": "release:pack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip",
+      "download_path": "releases/download/pack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-pavingstones153/ambientcg-pavingstones153.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88702,7 +88702,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-bark-016",
       "name": "ambientCG Bark 016",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-bark016/ambientcg-bark016.zip",
+      "file": "releases/download/pack-ambientcg-bark016/ambientcg-bark016.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88724,10 +88724,10 @@
       "added_at": "2026-11-27T02:44:58+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-bark016/preview.png",
-      "download_path": "release:pack-ambientcg-bark016/ambientcg-bark016.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bark016/ambientcg-bark016.zip",
+      "download_path": "releases/download/pack-ambientcg-bark016/ambientcg-bark016.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-bark016/ambientcg-bark016.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bark016/ambientcg-bark016.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-bark016/ambientcg-bark016.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88737,7 +88737,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-bricks-113a",
       "name": "ambientCG Bricks 113A",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-bricks113a/ambientcg-bricks113a.zip",
+      "file": "releases/download/pack-ambientcg-bricks113a/ambientcg-bricks113a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88759,10 +88759,10 @@
       "added_at": "2026-11-27T02:44:58+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-bricks113a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks113a/ambientcg-bricks113a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bricks113a/ambientcg-bricks113a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks113a/ambientcg-bricks113a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-bricks113a/ambientcg-bricks113a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bricks113a/ambientcg-bricks113a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-bricks113a/ambientcg-bricks113a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88772,7 +88772,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-clay-009",
       "name": "ambientCG Clay 009",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-clay009/ambientcg-clay009.zip",
+      "file": "releases/download/pack-ambientcg-clay009/ambientcg-clay009.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88794,10 +88794,10 @@
       "added_at": "2026-11-27T02:44:58+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-clay009/preview.png",
-      "download_path": "release:pack-ambientcg-clay009/ambientcg-clay009.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-clay009/ambientcg-clay009.zip",
+      "download_path": "releases/download/pack-ambientcg-clay009/ambientcg-clay009.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-clay009/ambientcg-clay009.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-clay009/ambientcg-clay009.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-clay009/ambientcg-clay009.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88807,7 +88807,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-metal-064",
       "name": "ambientCG Metal 064",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-metal064/ambientcg-metal064.zip",
+      "file": "releases/download/pack-ambientcg-metal064/ambientcg-metal064.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88829,10 +88829,10 @@
       "added_at": "2026-11-27T02:44:58+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-metal064/preview.png",
-      "download_path": "release:pack-ambientcg-metal064/ambientcg-metal064.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-metal064/ambientcg-metal064.zip",
+      "download_path": "releases/download/pack-ambientcg-metal064/ambientcg-metal064.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-metal064/ambientcg-metal064.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-metal064/ambientcg-metal064.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-metal064/ambientcg-metal064.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -88842,7 +88842,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-planks-040",
       "name": "ambientCG Planks 040",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-planks040/ambientcg-planks040.zip",
+      "file": "releases/download/pack-ambientcg-planks040/ambientcg-planks040.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -88864,10 +88864,10 @@
       "added_at": "2026-11-27T02:44:58+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (docs.ambientcg.com/license 확인)",
       "preview": "ambientcg-planks040/preview.png",
-      "download_path": "release:pack-ambientcg-planks040/ambientcg-planks040.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-planks040/ambientcg-planks040.zip",
+      "download_path": "releases/download/pack-ambientcg-planks040/ambientcg-planks040.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-planks040/ambientcg-planks040.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-planks040/ambientcg-planks040.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-planks040/ambientcg-planks040.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -89342,7 +89342,7 @@
       "id": "assets-3d-lowpoly-2/poly-haven-overhead-crane",
       "name": "Poly Haven Overhead Crane",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip",
+      "file": "releases/download/pack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -89365,10 +89365,10 @@
       "added_at": "2026-11-27T02:53:40+09:00",
       "notes": "Poly Haven 1K glTF 모델 zip (gltf + 텍스처). 라이선스 CC0 (polyhaven.com/license 확인)",
       "preview": "polyhaven-overhead-crane/preview.png",
-      "download_path": "release:pack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip",
+      "download_path": "releases/download/pack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-polyhaven-overhead-crane/polyhaven-overhead-crane.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -89522,7 +89522,7 @@
       "id": "assets-audio/turtle-sandbox",
       "name": "Turtle Sandbox",
       "repo": "assets-audio",
-      "file": "release:pack-turtle-sandbox/turtle-sandbox.zip",
+      "file": "releases/download/pack-turtle-sandbox/turtle-sandbox.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -89542,10 +89542,10 @@
       "added_at": "2026-11-27T09:00:22+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-turtle-sandbox/turtle-sandbox.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-turtle-sandbox/turtle-sandbox.zip",
+      "download_path": "releases/download/pack-turtle-sandbox/turtle-sandbox.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-turtle-sandbox/turtle-sandbox.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-turtle-sandbox/turtle-sandbox.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-turtle-sandbox/turtle-sandbox.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -90404,7 +90404,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-bricks-113-b",
       "name": "ambientCG Bricks 113 B",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-bricks113b/ambientcg-bricks113b.zip",
+      "file": "releases/download/pack-ambientcg-bricks113b/ambientcg-bricks113b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -90426,10 +90426,10 @@
       "added_at": "2026-11-27T13:48:43+09:00",
       "notes": "ambientCG 1K JPG 팩 (docs.ambientcg.com/license 확인, CC0)",
       "preview": "ambientcg-bricks113b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks113b/ambientcg-bricks113b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bricks113b/ambientcg-bricks113b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks113b/ambientcg-bricks113b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-bricks113b/ambientcg-bricks113b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-bricks113b/ambientcg-bricks113b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-bricks113b/ambientcg-bricks113b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -90643,7 +90643,7 @@
       "id": "assets-3d-lowpoly-2/ambientcg-fabric-086",
       "name": "ambientCG Fabric 086",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-ambientcg-fabric086/ambientcg-fabric086.zip",
+      "file": "releases/download/pack-ambientcg-fabric086/ambientcg-fabric086.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -90665,10 +90665,10 @@
       "added_at": "2026-11-27T13:48:43+09:00",
       "notes": "ambientCG 1K JPG 팩 (docs.ambientcg.com/license 확인, CC0)",
       "preview": "ambientcg-fabric086/preview.png",
-      "download_path": "release:pack-ambientcg-fabric086/ambientcg-fabric086.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-fabric086/ambientcg-fabric086.zip",
+      "download_path": "releases/download/pack-ambientcg-fabric086/ambientcg-fabric086.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-fabric086/ambientcg-fabric086.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-ambientcg-fabric086/ambientcg-fabric086.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-ambientcg-fabric086/ambientcg-fabric086.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -91128,7 +91128,7 @@
       "id": "assets-3d-lowpoly-2/timberfall-환경-pbr-텍스처-10종-잎사귀-카드-하늘-hdr-cc0",
       "name": "Timberfall 환경 PBR 텍스처 10종·잎사귀 카드·하늘 HDR (CC0)",
       "repo": "assets-3d-lowpoly-2",
-      "file": "release:pack-timberfall-env-textures/timberfall-env-textures.zip",
+      "file": "releases/download/pack-timberfall-env-textures/timberfall-env-textures.zip",
       "type": "텍스처",
       "category": "other",
       "tags": [
@@ -91163,10 +91163,10 @@
       "added_at": "2026-11-27T17:39:04+09:00",
       "notes": "Poly Haven PBR 10종×3맵(WebP 1K)+ambientCG 컷아웃 카드 2종+Qwantani Late Afternoon 1K HDR. 원작 LICENSE-ART가 CC0 명시(2026-11-27 확인). zip 9MB대로 Releases 첨부",
       "preview": "timberfall-env-textures/preview.jpg",
-      "download_path": "release:pack-timberfall-env-textures/timberfall-env-textures.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-timberfall-env-textures/timberfall-env-textures.zip",
+      "download_path": "releases/download/pack-timberfall-env-textures/timberfall-env-textures.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-timberfall-env-textures/timberfall-env-textures.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/release%3Apack-timberfall-env-textures/timberfall-env-textures.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-timberfall-env-textures/timberfall-env-textures.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -91490,7 +91490,7 @@
       "id": "assets-audio/i-miss-you",
       "name": "I Miss You",
       "repo": "assets-audio",
-      "file": "release:pack-i-miss-you-0/i-miss-you-0.zip",
+      "file": "releases/download/pack-i-miss-you-0/i-miss-you-0.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -91510,10 +91510,10 @@
       "added_at": "2026-11-28T02:35:08+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-i-miss-you-0/i-miss-you-0.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-i-miss-you-0/i-miss-you-0.zip",
+      "download_path": "releases/download/pack-i-miss-you-0/i-miss-you-0.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-i-miss-you-0/i-miss-you-0.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-i-miss-you-0/i-miss-you-0.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-i-miss-you-0/i-miss-you-0.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -91691,7 +91691,7 @@
       "id": "assets-audio/256x-oversampling",
       "name": "256x Oversampling",
       "repo": "assets-audio",
-      "file": "release:pack-256x-oversampling/256x-oversampling.zip",
+      "file": "releases/download/pack-256x-oversampling/256x-oversampling.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -91711,10 +91711,10 @@
       "added_at": "2026-11-28T09:41:58+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-256x-oversampling/256x-oversampling.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-256x-oversampling/256x-oversampling.zip",
+      "download_path": "releases/download/pack-256x-oversampling/256x-oversampling.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-256x-oversampling/256x-oversampling.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-256x-oversampling/256x-oversampling.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-256x-oversampling/256x-oversampling.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -92093,7 +92093,7 @@
       "id": "assets-audio/goodbye-i-hope-we-meet-again",
       "name": "Goodbye, I Hope We Meet Again",
       "repo": "assets-audio",
-      "file": "release:pack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip",
+      "file": "releases/download/pack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -92113,10 +92113,10 @@
       "added_at": "2026-11-29T02:04:18+09:00",
       "notes": "출처 페이지 License(s) CC-BY 4.0 확인 (자동 수집, 원문: : CC-BY 4.0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip",
+      "download_path": "releases/download/pack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-goodbye-i-hope-we-meet-again/goodbye-i-hope-we-meet-again.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -92930,7 +92930,7 @@
       "id": "assets-audio/shadow",
       "name": "shadow",
       "repo": "assets-audio",
-      "file": "release:pack-shadow-3/shadow-3.zip",
+      "file": "releases/download/pack-shadow-3/shadow-3.zip",
       "type": "음악",
       "category": "music",
       "tags": [
@@ -92950,10 +92950,10 @@
       "added_at": "2026-11-30T05:45:35+09:00",
       "notes": "출처 페이지 License(s) CC0 확인 (자동 수집, 원문: : CC0 ); CREDITS.txt 표기",
       "preview": null,
-      "download_path": "release:pack-shadow-3/shadow-3.zip",
-      "download_url": "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-shadow-3/shadow-3.zip",
+      "download_path": "releases/download/pack-shadow-3/shadow-3.zip",
+      "download_url": "https://github.com/sigco3111/assets-audio/releases/download/pack-shadow-3/shadow-3.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-audio/raw/main/release%3Apack-shadow-3/shadow-3.zip"
+        "https://github.com/sigco3111/assets-audio/releases/download/pack-shadow-3/shadow-3.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94729,7 +94729,7 @@
       "id": "assets-3d-lowpoly-3/animated-woman-pack",
       "name": "Animated Woman Pack",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:animated-woman-pack-v1/animated-woman-pack.zip",
+      "file": "releases/download/animated-woman-pack-v1/animated-woman-pack.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94750,10 +94750,10 @@
       "added_at": "2026-12-02T17:29:27+09:00",
       "notes": "Quaternius CC0 pack",
       "preview": "animated-woman-pack/preview.png",
-      "download_path": "release:animated-woman-pack-v1/animated-woman-pack.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aanimated-woman-pack-v1/animated-woman-pack.zip",
+      "download_path": "releases/download/animated-woman-pack-v1/animated-woman-pack.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/animated-woman-pack-v1/animated-woman-pack.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aanimated-woman-pack-v1/animated-woman-pack.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/animated-woman-pack-v1/animated-woman-pack.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94763,7 +94763,7 @@
       "id": "assets-3d-lowpoly-3/toon-shooter-game-kit",
       "name": "Toon Shooter Game Kit",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:toon-shooter-game-kit-v1/toon-shooter-game-kit.zip",
+      "file": "releases/download/toon-shooter-game-kit-v1/toon-shooter-game-kit.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94784,10 +94784,10 @@
       "added_at": "2026-12-02T17:29:27+09:00",
       "notes": "Quaternius CC0 pack",
       "preview": "toon-shooter-game-kit/preview.png",
-      "download_path": "release:toon-shooter-game-kit-v1/toon-shooter-game-kit.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Atoon-shooter-game-kit-v1/toon-shooter-game-kit.zip",
+      "download_path": "releases/download/toon-shooter-game-kit-v1/toon-shooter-game-kit.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/toon-shooter-game-kit-v1/toon-shooter-game-kit.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Atoon-shooter-game-kit-v1/toon-shooter-game-kit.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/toon-shooter-game-kit-v1/toon-shooter-game-kit.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94797,7 +94797,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks106a",
       "name": "ambientCG Bricks106A",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks106a/ambientcg-bricks106a.zip",
+      "file": "releases/download/pack-ambientcg-bricks106a/ambientcg-bricks106a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94820,10 +94820,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks106a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks106a/ambientcg-bricks106a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106a/ambientcg-bricks106a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks106a/ambientcg-bricks106a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks106a/ambientcg-bricks106a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106a/ambientcg-bricks106a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks106a/ambientcg-bricks106a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94833,7 +94833,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks106b",
       "name": "ambientCG Bricks106B",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks106b/ambientcg-bricks106b.zip",
+      "file": "releases/download/pack-ambientcg-bricks106b/ambientcg-bricks106b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94856,10 +94856,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks106b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks106b/ambientcg-bricks106b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106b/ambientcg-bricks106b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks106b/ambientcg-bricks106b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks106b/ambientcg-bricks106b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks106b/ambientcg-bricks106b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks106b/ambientcg-bricks106b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94869,7 +94869,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks107a",
       "name": "ambientCG Bricks107A",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks107a/ambientcg-bricks107a.zip",
+      "file": "releases/download/pack-ambientcg-bricks107a/ambientcg-bricks107a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94892,10 +94892,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks107a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks107a/ambientcg-bricks107a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks107a/ambientcg-bricks107a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks107a/ambientcg-bricks107a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks107a/ambientcg-bricks107a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks107a/ambientcg-bricks107a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks107a/ambientcg-bricks107a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94905,7 +94905,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks107b",
       "name": "ambientCG Bricks107B",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks107b/ambientcg-bricks107b.zip",
+      "file": "releases/download/pack-ambientcg-bricks107b/ambientcg-bricks107b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94928,10 +94928,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks107b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks107b/ambientcg-bricks107b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks107b/ambientcg-bricks107b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks107b/ambientcg-bricks107b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks107b/ambientcg-bricks107b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks107b/ambientcg-bricks107b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks107b/ambientcg-bricks107b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94941,7 +94941,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks108a",
       "name": "ambientCG Bricks108A",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks108a/ambientcg-bricks108a.zip",
+      "file": "releases/download/pack-ambientcg-bricks108a/ambientcg-bricks108a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94964,10 +94964,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks108a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks108a/ambientcg-bricks108a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks108a/ambientcg-bricks108a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks108a/ambientcg-bricks108a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks108a/ambientcg-bricks108a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks108a/ambientcg-bricks108a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks108a/ambientcg-bricks108a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94977,7 +94977,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks108b",
       "name": "ambientCG Bricks108B",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks108b/ambientcg-bricks108b.zip",
+      "file": "releases/download/pack-ambientcg-bricks108b/ambientcg-bricks108b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95000,10 +95000,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks108b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks108b/ambientcg-bricks108b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks108b/ambientcg-bricks108b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks108b/ambientcg-bricks108b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks108b/ambientcg-bricks108b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks108b/ambientcg-bricks108b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks108b/ambientcg-bricks108b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95013,7 +95013,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks109a",
       "name": "ambientCG Bricks109A",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks109a/ambientcg-bricks109a.zip",
+      "file": "releases/download/pack-ambientcg-bricks109a/ambientcg-bricks109a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95036,10 +95036,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks109a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks109a/ambientcg-bricks109a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks109a/ambientcg-bricks109a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks109a/ambientcg-bricks109a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks109a/ambientcg-bricks109a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks109a/ambientcg-bricks109a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks109a/ambientcg-bricks109a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95049,7 +95049,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks109b",
       "name": "ambientCG Bricks109B",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks109b/ambientcg-bricks109b.zip",
+      "file": "releases/download/pack-ambientcg-bricks109b/ambientcg-bricks109b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95072,10 +95072,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks109b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks109b/ambientcg-bricks109b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks109b/ambientcg-bricks109b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks109b/ambientcg-bricks109b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks109b/ambientcg-bricks109b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks109b/ambientcg-bricks109b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks109b/ambientcg-bricks109b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95085,7 +95085,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks110a",
       "name": "ambientCG Bricks110A",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks110a/ambientcg-bricks110a.zip",
+      "file": "releases/download/pack-ambientcg-bricks110a/ambientcg-bricks110a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95108,10 +95108,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks110a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks110a/ambientcg-bricks110a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks110a/ambientcg-bricks110a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks110a/ambientcg-bricks110a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks110a/ambientcg-bricks110a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks110a/ambientcg-bricks110a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks110a/ambientcg-bricks110a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95121,7 +95121,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks110b",
       "name": "ambientCG Bricks110B",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks110b/ambientcg-bricks110b.zip",
+      "file": "releases/download/pack-ambientcg-bricks110b/ambientcg-bricks110b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95144,10 +95144,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks110b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks110b/ambientcg-bricks110b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks110b/ambientcg-bricks110b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks110b/ambientcg-bricks110b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks110b/ambientcg-bricks110b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks110b/ambientcg-bricks110b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks110b/ambientcg-bricks110b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95157,7 +95157,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks111a",
       "name": "ambientCG Bricks111A",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks111a/ambientcg-bricks111a.zip",
+      "file": "releases/download/pack-ambientcg-bricks111a/ambientcg-bricks111a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95180,10 +95180,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks111a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks111a/ambientcg-bricks111a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks111a/ambientcg-bricks111a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks111a/ambientcg-bricks111a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks111a/ambientcg-bricks111a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks111a/ambientcg-bricks111a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks111a/ambientcg-bricks111a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95193,7 +95193,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks111b",
       "name": "ambientCG Bricks111B",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks111b/ambientcg-bricks111b.zip",
+      "file": "releases/download/pack-ambientcg-bricks111b/ambientcg-bricks111b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95216,10 +95216,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks111b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks111b/ambientcg-bricks111b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks111b/ambientcg-bricks111b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks111b/ambientcg-bricks111b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks111b/ambientcg-bricks111b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks111b/ambientcg-bricks111b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks111b/ambientcg-bricks111b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95229,7 +95229,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks112a",
       "name": "ambientCG Bricks112A",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks112a/ambientcg-bricks112a.zip",
+      "file": "releases/download/pack-ambientcg-bricks112a/ambientcg-bricks112a.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95252,10 +95252,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks112a/preview.png",
-      "download_path": "release:pack-ambientcg-bricks112a/ambientcg-bricks112a.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks112a/ambientcg-bricks112a.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks112a/ambientcg-bricks112a.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks112a/ambientcg-bricks112a.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks112a/ambientcg-bricks112a.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks112a/ambientcg-bricks112a.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95265,7 +95265,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-bricks112b",
       "name": "ambientCG Bricks112B",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-bricks112b/ambientcg-bricks112b.zip",
+      "file": "releases/download/pack-ambientcg-bricks112b/ambientcg-bricks112b.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95288,10 +95288,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-bricks112b/preview.png",
-      "download_path": "release:pack-ambientcg-bricks112b/ambientcg-bricks112b.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks112b/ambientcg-bricks112b.zip",
+      "download_path": "releases/download/pack-ambientcg-bricks112b/ambientcg-bricks112b.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks112b/ambientcg-bricks112b.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-bricks112b/ambientcg-bricks112b.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks112b/ambientcg-bricks112b.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95301,7 +95301,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-clay007",
       "name": "ambientCG Clay007",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-clay007/ambientcg-clay007.zip",
+      "file": "releases/download/pack-ambientcg-clay007/ambientcg-clay007.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95324,10 +95324,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-clay007/preview.png",
-      "download_path": "release:pack-ambientcg-clay007/ambientcg-clay007.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay007/ambientcg-clay007.zip",
+      "download_path": "releases/download/pack-ambientcg-clay007/ambientcg-clay007.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay007/ambientcg-clay007.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay007/ambientcg-clay007.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay007/ambientcg-clay007.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -95337,7 +95337,7 @@
       "id": "assets-3d-lowpoly-3/ambientcg-clay008",
       "name": "ambientCG Clay008",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:pack-ambientcg-clay008/ambientcg-clay008.zip",
+      "file": "releases/download/pack-ambientcg-clay008/ambientcg-clay008.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -95360,10 +95360,10 @@
       "added_at": "2026-12-02T18:53:08+09:00",
       "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
       "preview": "ambientcg-clay008/preview.png",
-      "download_path": "release:pack-ambientcg-clay008/ambientcg-clay008.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay008/ambientcg-clay008.zip",
+      "download_path": "releases/download/pack-ambientcg-clay008/ambientcg-clay008.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay008/ambientcg-clay008.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Apack-ambientcg-clay008/ambientcg-clay008.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay008/ambientcg-clay008.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -96561,7 +96561,7 @@
       "id": "assets-2d-pixel/ninja-adventure-asset-pack",
       "name": "Ninja Adventure - Asset Pack",
       "repo": "assets-2d-pixel",
-      "file": "release:ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
+      "file": "releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
       "type": "2D 스프라이트",
       "category": "sprite-2d",
       "tags": [
@@ -96592,10 +96592,10 @@
       "added_at": "2026-12-04T15:45:12+09:00",
       "notes": "itch.io 무료 CC0 탑다운 닌자 테마 팩: 캐릭터 50+, 몬스터 30+, 보스 9, 아이템 60+, 타일셋, 효과음 100+, 음악 37, UI, 이펙트, 폰트 2. 팩 zip 약 90MB(Release). Godot 예제 프로젝트 zip은 제외. 소유자 요청 수집",
       "preview": "ninja-adventure-asset-pack/preview.png",
-      "download_path": "release:ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
-      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/release%3Aninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
+      "download_path": "releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-pixel/releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-2d-pixel/raw/main/release%3Aninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip"
+        "https://github.com/sigco3111/assets-2d-pixel/releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -98772,7 +98772,7 @@
       "id": "assets-3d-lowpoly-3/road-block-kit",
       "name": "Road Block Kit",
       "repo": "assets-3d-lowpoly-3",
-      "file": "release:road-block-kit-v1/road-block-kit.zip",
+      "file": "releases/download/road-block-kit-v1/road-block-kit.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -98794,10 +98794,10 @@
       "added_at": "2026-12-09T17:05:11+09:00",
       "notes": "Kenney CC0 3D pack, model files 951 (GLB/FBX/OBJ etc. as in zip). Source page states CC0; zip license file kept inside zip.",
       "preview": "road-block-kit/preview.png",
-      "download_path": "release:road-block-kit-v1/road-block-kit.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aroad-block-kit-v1/road-block-kit.zip",
+      "download_path": "releases/download/road-block-kit-v1/road-block-kit.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/road-block-kit-v1/road-block-kit.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aroad-block-kit-v1/road-block-kit.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/road-block-kit-v1/road-block-kit.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -98807,7 +98807,7 @@
       "id": "assets-3d-polyfork/king-cobra",
       "name": "King cobra",
       "repo": "assets-3d-polyfork",
-      "file": "release:pack-king-cobra/king-cobra.zip",
+      "file": "releases/download/pack-king-cobra/king-cobra.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -98828,10 +98828,10 @@
       "added_at": "2026-12-10T08:27:41+09:00",
       "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
       "preview": "king-cobra/preview.png",
-      "download_path": "release:pack-king-cobra/king-cobra.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-polyfork/raw/main/release%3Apack-king-cobra/king-cobra.zip",
+      "download_path": "releases/download/pack-king-cobra/king-cobra.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-polyfork/releases/download/pack-king-cobra/king-cobra.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-polyfork/raw/main/release%3Apack-king-cobra/king-cobra.zip"
+        "https://github.com/sigco3111/assets-3d-polyfork/releases/download/pack-king-cobra/king-cobra.zip"
       ],
       "sample": null,
       "multipart": false,

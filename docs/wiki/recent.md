@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488`
+> generated from `catalog.csv@31df7cc1ae7514cb3fef64f42516f5690074ba8d`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -18,7 +18,7 @@
 | [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | `music` | Lulle Music | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/free-music-pack-v1/free-music-pack.zip) | 2026-12-10 |
 | [Free Pixel Effects (폭발·히트·매직 30종)](https://store.godotengine.org/asset/cs5475/free-pixel-effects/) | `effect` | cs5475 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-effects/free-pixel-effects.zip) | 2026-12-10 |
 | [Glitch Kit (글리치 효과음 300)](https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/) | `sfx` | Vita Mirae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/glitch-kit-v1/glitch-kit.zip) | 2026-12-10 |
-| [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/release%3Apack-king-cobra/king-cobra.zip) | 2026-12-10 |
+| [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/releases/download/pack-king-cobra/king-cobra.zip) | 2026-12-10 |
 | [Kyle's Rock Pack (바위 612 프리팹)](https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/kyles-rock-pack-v1/kyles-rock-pack.zip) | 2026-12-10 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | Anokolisa | Apache-2.0 | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/legacy-fantasy-forest-sidescroller/legacy-fantasy-forest-sidescroller.zip) | 2026-12-10 |
 | [Low Poly Food Asset Pack (음식 58종)](https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/low-poly-food-asset-pack/low-poly-food-asset-pack.zip) | 2026-12-10 |
@@ -40,7 +40,7 @@
 | [Leading lady](https://polyfork.dev/asset/leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady/leading-lady.zip) | 2026-12-09 |
 | [Pet Carrier](https://polyfork.dev/asset/pet-carrier-eefe23) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-carrier/pet-carrier.zip) | 2026-12-09 |
 | [Pet Food Bag](https://polyfork.dev/asset/pet-food-bag-54d3a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-food-bag/pet-food-bag.zip) | 2026-12-09 |
-| [Road Block Kit](https://kenney.nl/assets/road-block-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/release%3Aroad-block-kit-v1/road-block-kit.zip) | 2026-12-09 |
+| [Road Block Kit](https://kenney.nl/assets/road-block-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/road-block-kit-v1/road-block-kit.zip) | 2026-12-09 |
 | [VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)](https://github.com/makerjackie/vibeville-remake) | `other` | MakerJackie | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/vibeville-coastal-town-code/vibeville-coastal-town-code.zip) | 2026-12-09 |
 | [던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-webaudio-ambience/dungeonforge-webaudio-ambience.zip) | 2026-12-09 |
 | [던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)](https://github.com/edmorais/DungeonForge) | `other` | Eduardo Morais | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/dungeonforge-procedural-dungeon-models/dungeonforge-procedural-dungeon-models.zip) | 2026-12-09 |
@@ -97,7 +97,7 @@
 | [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/elite-heavy-lancer/elite-heavy-lancer.zip) | 2026-12-04 |
 | [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/european-village-front/european-village-front.zip) | 2026-12-04 |
 | [Marble Guardian Lion](https://polyfork.dev/asset/marble-guardian-lion-30db72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/marble-guardian-lion/marble-guardian-lion.zip) | 2026-12-04 |
-| [Ninja Adventure - Asset Pack](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | `sprite-2d` | pixel-boy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/release%3Aninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip) | 2026-12-04 |
+| [Ninja Adventure - Asset Pack](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | `sprite-2d` | pixel-boy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip) | 2026-12-04 |
 | [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-island-models/petalwake-island-models.zip) | 2026-12-04 |
 | [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | `model-3d` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/petalwake-hidden-places-flora/petalwake-hidden-places-flora.zip) | 2026-12-04 |
 | [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | `other` | Jacob Miller | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/petalwake-world-fx-gen/petalwake-world-fx-gen.zip) | 2026-12-04 |

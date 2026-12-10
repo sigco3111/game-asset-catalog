@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@90a8985c797ed15bdca7a5d848af46262f4f9488`
+> generated from `catalog.csv@31df7cc1ae7514cb3fef64f42516f5690074ba8d`
 
 # 2D 스프라이트 모음
 
@@ -19,7 +19,7 @@
 | [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | marionline | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/anime-style-walkabouts/anime-style-walkabouts.zip) | 2026-12-08 |
 | [Free Pixel Monster Pack](https://arslaneren-dev.itch.io/free-pixel-monster-pack) | `sprite-2d` | ArslanEren-Dev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-monster-pack/free-pixel-monster-pack.zip) | 2026-12-08 |
 | [Tiny RPG CC0 Characters and Portraits](https://opengameart.org/content/tiny-rpg-cc0-characters-and-portraits) | `sprite-2d` | tiopalada (Gabriel Lima) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/tiny-rpg-cc0-characters-and-portraits/tiny-rpg-cc0-characters-and-portraits.zip) | 2026-12-08 |
-| [Ninja Adventure - Asset Pack](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | `sprite-2d` | pixel-boy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/release%3Aninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip) | 2026-12-04 |
+| [Ninja Adventure - Asset Pack](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | `sprite-2d` | pixel-boy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/ninja-adventure-asset-pack-v1/ninja-adventure-asset-pack.zip) | 2026-12-04 |
 | [Chess Tilesheet](https://opengameart.org/content/chess-tilesheet) | `sprite-2d` | nour314 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/chess-tilesheet/chess-tilesheet.zip) | 2026-11-26 |
 | [DOS/EGA-style platformer character and tiles](https://opengameart.org/content/dosega-style-platformer-character-and-tiles) | `sprite-2d` | marie\_iskandar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/dosega-style-platformer-tiles/dosega-style-platformer-tiles.zip) | 2026-11-26 |
 | [Low Res Computer fan](https://opengameart.org/content/low-res-computer-fan) | `sprite-2d` | BiscuitGames | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/low-res-computer-fan/low-res-computer-fan.zip) | 2026-11-26 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d4fe082dd6499fc26fe4753c175f4781fc3ea7b5`
+> generated from `catalog.csv@130b4db3fbf6ef846074894ce448d49c750e6de5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,8 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/delivery-van/delivery-van.zip) | 2026-12-11 |
+| [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-tractor/farm-tractor.zip) | 2026-12-11 |
 | [Iconbound Free - 12 Pixel Art Skill Icons (16x16)](https://opengameart.org/content/iconbound-free-12-pixel-art-skill-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-free-12-pixel-art-skill-icons-16x16/iconbound-free-12-pixel-art-skill-icons-16x16.zip) | 2026-12-11 |
 | [Iconbound Items Free - 12 Pixel Art Item Icons (16x16)](https://opengameart.org/content/iconbound-items-free-12-pixel-art-item-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-items-free-12-pixel-art-item-icons-16x16/iconbound-items-free-12-pixel-art-item-icons-16x16.zip) | 2026-12-11 |
 | [Poly Haven Adjustable Wrench](https://polyhaven.com/a/adjustable_wrench) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-adjustable_wrench/polyhaven-adjustable_wrench.zip) | 2026-12-11 |
@@ -35,6 +37,7 @@
 | [Poly Haven Wooden Table 01](https://polyhaven.com/a/WoodenTable_01) | `model-3d` | Ethan Place | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_01/polyhaven-woodentable_01.zip) | 2026-12-11 |
 | [Poly Haven Wooden Table 02](https://polyhaven.com/a/WoodenTable_02) | `model-3d` | Fran Calvente | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_02/polyhaven-woodentable_02.zip) | 2026-12-11 |
 | [Poly Haven Wooden Table 03](https://polyhaven.com/a/WoodenTable_03) | `model-3d` | Gabriel Radić | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_03/polyhaven-woodentable_03.zip) | 2026-12-11 |
+| [Road Sign Post](https://polyfork.dev/asset/road-sign-post-e35b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/road-sign-post/road-sign-post.zip) | 2026-12-11 |
 | [Ultimate Modular Men Pack (February 2022)](https://quaternius.com/packs/ultimatemodularcharacters.html) | `model-3d` | Quaternius | CC0 | X | X | 4개 분할 | 2026-12-11 |
 | [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
 | [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
@@ -110,6 +113,3 @@
 | [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/empty-picture-frame/empty-picture-frame.zip) | 2026-12-07 |
 | [Leading man](https://polyfork.dev/asset/leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man/leading-man.zip) | 2026-12-07 |
 | [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man-1930s-costume/leading-man-1930s-costume.zip) | 2026-12-07 |
-| [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/location-sound-recorder-cart/location-sound-recorder-cart.zip) | 2026-12-07 |
-| [Lounging Cat](https://polyfork.dev/asset/lounging-cat-a35803) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lounging-cat/lounging-cat.zip) | 2026-12-07 |
-| [Low-poly faceted clouds, set of 3](https://www.innerscene.com/tools/library/3d-parts/low-poly-faceted-clouds-set-of-3-02c1b377) | `model-3d` | Innerscene (3D Parts Library) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/innerscene-low-poly-faceted-clouds/innerscene-low-poly-faceted-clouds.zip) | 2026-12-07 |

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261211-13 자동 수집 등록 (3팩, 2026-12-11 13:47 KST)
+
+- 팩: Delivery Van (slug delivery-van), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/delivery-van-84f155
+- 저장: assets-3d-polyfork delivery-van/delivery-van.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2788→2791, 기존 행 불변 확인
+- 팩: Farm Tractor (slug farm-tractor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/farm-tractor-45750f
+- 저장: assets-3d-polyfork farm-tractor/farm-tractor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2788→2791, 기존 행 불변 확인
+- 팩: Road Sign Post (slug road-sign-post), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/road-sign-post-e35b18
+- 저장: assets-3d-polyfork road-sign-post/road-sign-post.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2788→2791, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261211-13 자동 수집 등록 (2팩, 2026-12-11 13:22 KST)
 
 - 팩: Iconbound Free - 12 Pixel Art Skill Icons (16x16) (slug iconbound-free-12-pixel-art-skill-icons-16x16), 라이선스: CC0, 제작자: callmenath

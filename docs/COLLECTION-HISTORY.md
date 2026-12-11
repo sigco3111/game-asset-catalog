@@ -1,5 +1,89 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261211-16 자동 수집 등록 (20팩, 2026-12-11 16:34 KST)
+
+- 팩: Poly Haven Bark Debris 01 (slug polyhaven-bark_debris_01), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/bark_debris_01
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-bark_debris_01-v1/polyhaven-bark_debris_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Barrel 03 (slug polyhaven-barrel_03), 라이선스: CC0, 제작자: Serhii Khromov
+- 출처: https://polyhaven.com/a/barrel_03
+- 저장: assets-3d-lowpoly-3 polyhaven-barrel_03/polyhaven-barrel_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Barrel Stove (slug polyhaven-barrel_stove), 라이선스: CC0, 제작자: MP
+- 출처: https://polyhaven.com/a/barrel_stove
+- 저장: assets-3d-lowpoly-3 polyhaven-barrel_stove/polyhaven-barrel_stove.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Baseball 01 (slug polyhaven-baseball_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/baseball_01
+- 저장: assets-3d-lowpoly-3 polyhaven-baseball_01/polyhaven-baseball_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Baseball Bat (slug polyhaven-baseball_bat), 라이선스: CC0, 제작자: Enrique Martín
+- 출처: https://polyhaven.com/a/baseball_bat
+- 저장: assets-3d-lowpoly-3 polyhaven-baseball_bat/polyhaven-baseball_bat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Bench Vice 01 (slug polyhaven-bench_vice_01), 라이선스: CC0, 제작자: Yann Kervran, Antanas Kep
+- 출처: https://polyhaven.com/a/bench_vice_01
+- 저장: assets-3d-lowpoly-3 polyhaven-bench_vice_01/polyhaven-bench_vice_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Binder Notebook (slug polyhaven-binder_notebook), 라이선스: CC0, 제작자: DaDrood
+- 출처: https://polyhaven.com/a/binder_notebook
+- 저장: assets-3d-lowpoly-3 polyhaven-binder_notebook/polyhaven-binder_notebook.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Binoculars (slug polyhaven-binoculars), 라이선스: CC0, 제작자: Derek Wight
+- 출처: https://polyhaven.com/a/binoculars
+- 저장: assets-3d-lowpoly-3 polyhaven-binoculars/polyhaven-binoculars.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Bleach Bottle (slug polyhaven-bleach_bottle), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/bleach_bottle
+- 저장: assets-3d-lowpoly-3 polyhaven-bleach_bottle/polyhaven-bleach_bottle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Bolt Action Rifle 7.62 (slug polyhaven-bolt_action_rifle_7_62), 라이선스: CC0, 제작자: Mateusz Sadek
+- 출처: https://polyhaven.com/a/bolt_action_rifle_7_62
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-bolt_action_rifle_7_62-v1/polyhaven-bolt_action_rifle_7_62.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Bolt Cutters 01 (slug polyhaven-bolt_cutters_01), 라이선스: CC0, 제작자: Yann Kervran, Antanas Kep
+- 출처: https://polyhaven.com/a/bolt_cutters_01
+- 저장: assets-3d-lowpoly-3 polyhaven-bolt_cutters_01/polyhaven-bolt_cutters_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Book Encyclopedia Set 01 (slug polyhaven-book_encyclopedia_set_01), 라이선스: CC0, 제작자: John Malcolm
+- 출처: https://polyhaven.com/a/book_encyclopedia_set_01
+- 저장: assets-3d-lowpoly-3 polyhaven-book_encyclopedia_set_01/polyhaven-book_encyclopedia_set_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Boombox (slug polyhaven-boombox), 라이선스: CC0, 제작자: Thomas Paul Mouilleron
+- 출처: https://polyhaven.com/a/boombox
+- 저장: assets-3d-lowpoly-3 polyhaven-boombox/polyhaven-boombox.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Boulder 01 (slug polyhaven-boulder_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/boulder_01
+- 저장: assets-3d-lowpoly-3 polyhaven-boulder_01/polyhaven-boulder_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Brass Blowtorch (slug polyhaven-brass_blowtorch), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/brass_blowtorch
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_blowtorch/polyhaven-brass_blowtorch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Brass Candleholders (slug polyhaven-brass_candleholders), 라이선스: CC0, 제작자: Tina
+- 출처: https://polyhaven.com/a/brass_candleholders
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-brass_candleholders-v1/polyhaven-brass_candleholders.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Brass Diya Lantern (slug polyhaven-brass_diya_lantern), 라이선스: CC0, 제작자: Bhargav Kubal
+- 출처: https://polyhaven.com/a/brass_diya_lantern
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_diya_lantern/polyhaven-brass_diya_lantern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Brass Goblets (slug polyhaven-brass_goblets), 라이선스: CC0, 제작자: Tina
+- 출처: https://polyhaven.com/a/brass_goblets
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_goblets/polyhaven-brass_goblets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Brass Pan 01 (slug polyhaven-brass_pan_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/brass_pan_01
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_pan_01/polyhaven-brass_pan_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 팩: Poly Haven Brass Pot 01 (slug polyhaven-brass_pot_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/brass_pot_01
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_pot_01/polyhaven-brass_pot_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2795→2815, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261211-13 자동 수집 등록 (3팩, 2026-12-11 13:47 KST)
 
 - 팩: Delivery Van (slug delivery-van), 라이선스: CC-BY 4.0, 제작자: Polyfork

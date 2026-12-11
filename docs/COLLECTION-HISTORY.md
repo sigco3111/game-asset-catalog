@@ -1,5 +1,89 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261211-21 자동 수집 등록 (20팩, 2026-12-11 21:34 KST)
+
+- 팩: Poly Haven Caged Hanging Light (slug polyhaven-caged_hanging_light), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/caged_hanging_light
+- 저장: assets-3d-lowpoly-3 polyhaven-caged_hanging_light/polyhaven-caged_hanging_light.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Calathea Orbifolia 01 (slug polyhaven-calathea_orbifolia_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/calathea_orbifolia_01
+- 저장: assets-3d-lowpoly-3 polyhaven-calathea_orbifolia_01/polyhaven-calathea_orbifolia_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Can Rusted (slug polyhaven-can_rusted), 라이선스: CC0, 제작자: Rahul Chaudhary
+- 출처: https://polyhaven.com/a/can_rusted
+- 저장: assets-3d-lowpoly-3 polyhaven-can_rusted/polyhaven-can_rusted.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Cannon 01 (slug polyhaven-cannon_01), 라이선스: CC0, 제작자: Yann Kervran, James Ray Cock
+- 출처: https://polyhaven.com/a/cannon_01
+- 저장: assets-3d-lowpoly-3 polyhaven-cannon_01/polyhaven-cannon_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Cardboard Box 01 (slug polyhaven-cardboard_box_01), 라이선스: CC0, 제작자: Rahul Chaudhary
+- 출처: https://polyhaven.com/a/cardboard_box_01
+- 저장: assets-3d-lowpoly-3 polyhaven-cardboard_box_01/polyhaven-cardboard_box_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Carrot Cake (slug polyhaven-carrot_cake), 라이선스: CC0, 제작자: Greg Zaal, James Ray Cock
+- 출처: https://polyhaven.com/a/carrot_cake
+- 저장: assets-3d-lowpoly-3 polyhaven-carrot_cake/polyhaven-carrot_cake.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Carved Wooden Elephant (slug polyhaven-carved_wooden_elephant), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/carved_wooden_elephant
+- 저장: assets-3d-lowpoly-3 polyhaven-carved_wooden_elephant/polyhaven-carved_wooden_elephant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Carved Wooden Plate (slug polyhaven-carved_wooden_plate), 라이선스: CC0, 제작자: Jan Martens
+- 출처: https://polyhaven.com/a/carved_wooden_plate
+- 저장: assets-3d-lowpoly-3 polyhaven-carved_wooden_plate/polyhaven-carved_wooden_plate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Cassette Player (slug polyhaven-cassette_player), 라이선스: CC0, 제작자: Oday Abuzaeed
+- 출처: https://polyhaven.com/a/cassette_player
+- 저장: assets-3d-lowpoly-3 polyhaven-cassette_player/polyhaven-cassette_player.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Ceiling Fan (slug polyhaven-ceiling_fan), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/ceiling_fan
+- 저장: assets-3d-lowpoly-3 polyhaven-ceiling_fan/polyhaven-ceiling_fan.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Celandine 01 (slug polyhaven-celandine_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/celandine_01
+- 저장: assets-3d-lowpoly-3 polyhaven-celandine_01/polyhaven-celandine_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Cement Bag (slug polyhaven-cement_bag), 라이선스: CC0, 제작자: PierreB3D
+- 출처: https://polyhaven.com/a/cement_bag
+- 저장: assets-3d-lowpoly-3 polyhaven-cement_bag/polyhaven-cement_bag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Ceramic Vase 01 (slug polyhaven-ceramic_vase_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/ceramic_vase_01
+- 저장: assets-3d-lowpoly-3 polyhaven-ceramic_vase_01/polyhaven-ceramic_vase_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Ceramic Vase 02 (slug polyhaven-ceramic_vase_02), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/ceramic_vase_02
+- 저장: assets-3d-lowpoly-3 polyhaven-ceramic_vase_02/polyhaven-ceramic_vase_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Ceramic Vase 03 (slug polyhaven-ceramic_vase_03), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/ceramic_vase_03
+- 저장: assets-3d-lowpoly-3 polyhaven-ceramic_vase_03/polyhaven-ceramic_vase_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Ceramic Vase 04 (slug polyhaven-ceramic_vase_04), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/ceramic_vase_04
+- 저장: assets-3d-lowpoly-3 polyhaven-ceramic_vase_04/polyhaven-ceramic_vase_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Cheiridopsis Succulent (slug polyhaven-cheiridopsis_succulent), 라이선스: CC0, 제작자: James Ray Cock, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/cheiridopsis_succulent
+- 저장: assets-3d-lowpoly-3 polyhaven-cheiridopsis_succulent/polyhaven-cheiridopsis_succulent.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Chemistry Set (slug polyhaven-chemistry_set), 라이선스: CC0, 제작자: Jiří Ptáček
+- 출처: https://polyhaven.com/a/chemistry_set
+- 저장: assets-3d-lowpoly-3 polyhaven-chemistry_set/polyhaven-chemistry_set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Chess Set (slug polyhaven-chess_set), 라이선스: CC0, 제작자: Riley Queen
+- 출처: https://polyhaven.com/a/chess_set
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-chess_set-v1/polyhaven-chess_set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Armchair (slug polyhaven-chinese_armchair), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_armchair
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_armchair/polyhaven-chinese_armchair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2825→2845, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261211-20 자동 수집 등록 (10팩, 2026-12-11 20:27 KST)
 
 - 팩: Poly Haven Brass Pot 02 (slug polyhaven-brass_pot_02), 라이선스: CC0, 제작자: Rico Cilliers

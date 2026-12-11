@@ -1,5 +1,89 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261211-12 자동 수집 등록 (20팩, 2026-12-11 12:00 KST)
+
+- 팩: Poly Haven Adjustable Wrench (slug polyhaven-adjustable_wrench), 라이선스: CC0, 제작자: Mateusz Sadek
+- 출처: https://polyhaven.com/a/adjustable_wrench
+- 저장: assets-3d-lowpoly-3 polyhaven-adjustable_wrench/polyhaven-adjustable_wrench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Alarm Clock 01 (slug polyhaven-alarm_clock_01), 라이선스: CC0, 제작자: Yann Kervran, James Ray Cock
+- 출처: https://polyhaven.com/a/alarm_clock_01
+- 저장: assets-3d-lowpoly-3 polyhaven-alarm_clock_01/polyhaven-alarm_clock_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven All Purpose Cleaner (slug polyhaven-all_purpose_cleaner), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/all_purpose_cleaner
+- 저장: assets-3d-lowpoly-3 polyhaven-all_purpose_cleaner/polyhaven-all_purpose_cleaner.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven American Football (slug polyhaven-american_football), 라이선스: CC0, 제작자: Riley Queen
+- 출처: https://polyhaven.com/a/american_football
+- 저장: assets-3d-lowpoly-3 polyhaven-american_football/polyhaven-american_football.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Ammo Box (slug polyhaven-ammo_box), 라이선스: CC0, 제작자: DanKit
+- 출처: https://polyhaven.com/a/ammo_box
+- 저장: assets-3d-lowpoly-3 polyhaven-ammo_box/polyhaven-ammo_box.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Anthurium Botany 01 (slug polyhaven-anthurium_botany_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/anthurium_botany_01
+- 저장: assets-3d-lowpoly-3 polyhaven-anthurium_botany_01/polyhaven-anthurium_botany_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Antique Ceramic Vase 01 (slug polyhaven-antique_ceramic_vase_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/antique_ceramic_vase_01
+- 저장: assets-3d-lowpoly-3 polyhaven-antique_ceramic_vase_01/polyhaven-antique_ceramic_vase_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Antique Estoc (slug polyhaven-antique_estoc), 라이선스: CC0, 제작자: James Ray Cock, Ulan Cabanilla
+- 출처: https://polyhaven.com/a/antique_estoc
+- 저장: assets-3d-lowpoly-3 polyhaven-antique_estoc/polyhaven-antique_estoc.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Antique Katana 01 (slug polyhaven-antique_katana_01), 라이선스: CC0, 제작자: Tal Swicegood
+- 출처: https://polyhaven.com/a/antique_katana_01
+- 저장: assets-3d-lowpoly-3 polyhaven-antique_katana_01/polyhaven-antique_katana_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Bananas (slug polyhaven-bananas), 라이선스: CC0, 제작자: Alexander Shulha
+- 출처: https://polyhaven.com/a/bananas
+- 저장: assets-3d-lowpoly-3 polyhaven-bananas/polyhaven-bananas.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Bar Chair Round 01 (slug polyhaven-bar_chair_round_01), 라이선스: CC0, 제작자: Dairon Sanchez
+- 출처: https://polyhaven.com/a/bar_chair_round_01
+- 저장: assets-3d-lowpoly-3 polyhaven-bar_chair_round_01/polyhaven-bar_chair_round_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Shelf 01 (slug polyhaven-shelf_01), 라이선스: CC0, 제작자: Gabriel Radić
+- 출처: https://polyhaven.com/a/Shelf_01
+- 저장: assets-3d-lowpoly-3 polyhaven-shelf_01/polyhaven-shelf_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Sofa 01 (slug polyhaven-sofa_01), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/Sofa_01
+- 저장: assets-3d-lowpoly-3 polyhaven-sofa_01/polyhaven-sofa_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Television 01 (slug polyhaven-television_01), 라이선스: CC0, 제작자: Gabriel Radić
+- 출처: https://polyhaven.com/a/Television_01
+- 저장: assets-3d-lowpoly-3 polyhaven-television_01/polyhaven-television_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Ukulele 01 (slug polyhaven-ukulele_01), 라이선스: CC0, 제작자: Joseph Burgan
+- 출처: https://polyhaven.com/a/Ukulele_01
+- 저장: assets-3d-lowpoly-3 polyhaven-ukulele_01/polyhaven-ukulele_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Wet Floor Sign 01 (slug polyhaven-wetfloorsign_01), 라이선스: CC0, 제작자: Fran Calvente
+- 출처: https://polyhaven.com/a/WetFloorSign_01
+- 저장: assets-3d-lowpoly-3 polyhaven-wetfloorsign_01/polyhaven-wetfloorsign_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Chair 01 (slug polyhaven-woodenchair_01), 라이선스: CC0, 제작자: Jake Mobley
+- 출처: https://polyhaven.com/a/WoodenChair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-woodenchair_01/polyhaven-woodenchair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Table 01 (slug polyhaven-woodentable_01), 라이선스: CC0, 제작자: Ethan Place
+- 출처: https://polyhaven.com/a/WoodenTable_01
+- 저장: assets-3d-lowpoly-3 polyhaven-woodentable_01/polyhaven-woodentable_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Table 02 (slug polyhaven-woodentable_02), 라이선스: CC0, 제작자: Fran Calvente
+- 출처: https://polyhaven.com/a/WoodenTable_02
+- 저장: assets-3d-lowpoly-3 polyhaven-woodentable_02/polyhaven-woodentable_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Table 03 (slug polyhaven-woodentable_03), 라이선스: CC0, 제작자: Gabriel Radić
+- 출처: https://polyhaven.com/a/WoodenTable_03
+- 저장: assets-3d-lowpoly-3 polyhaven-woodentable_03/polyhaven-woodentable_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2766→2786, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### Quaternius Ultimate Modular Men Pack 수동 수집 (1팩, 2026-12-11 KST)
 
 - 팩: Ultimate Modular Men Pack (February 2022) (slug ultimate-modular-men-pack), 라이선스: CC0, 제작자: Quaternius

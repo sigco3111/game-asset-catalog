@@ -1,22 +1,42 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@c682632370ece771337801a8cad82d89d9ff82e0`
+> generated from `catalog.csv@171ed3ed47eec4964de0a136b5f9856f3e0378ed`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1023개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1043개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽**
 
-현재 쪽: 223행 (전체 1023개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 243행 (전체 1043개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Medieval Props Pack 1](https://opengameart.org/content/medieval-props-pack-1) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/medieval-props-pack-1.zip) | 2026-11-04 |
+| [Medieval Props Pack 2](https://opengameart.org/content/medieval-props-pack-2) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/medieval-props-pack-2.zip) | 2026-11-04 |
+| [Medieval Props Pack 3](https://opengameart.org/content/medieval-props-pack-3) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/medieval-props-pack-3.zip) | 2026-11-04 |
+| [Medieval Smith Pack](https://opengameart.org/content/medieval-smith-pack) | `model-3d` | MikeeUSA | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.21/medieval-smith-pack.zip) | 2026-11-04 |
+| [Medieval Statue](https://opengameart.org/content/medieval-statue) | `model-3d` | looneybits | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/medieval-statue.zip) | 2026-11-04 |
+| [Medieval Tavern](https://opengameart.org/content/medieval-tavern) | `model-3d` | karthik 2901 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.21/medieval-tavern.zip) | 2026-11-04 |
+| [Medieval Tavern Props Pack](https://opengameart.org/content/medieval-tavern-props-pack) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.31/medieval-tavern-props-pack.zip) | 2026-11-04 |
+| [Medieval Waterpowered Sawmill](https://opengameart.org/content/medieval-waterpowered-sawmill) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/medieval-waterpowered-sawmill.zip) | 2026-11-04 |
+| [Medieval Well](https://opengameart.org/content/medieval-well) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.27/medieval-well.zip) | 2026-11-04 |
+| [Merchant tent v2](https://opengameart.org/content/merchant-tent-v2) | `model-3d` | CruzR | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.29/merchant-tent-v2.zip) | 2026-11-04 |
+| [Metal Barrels Pack](https://opengameart.org/content/metal-barrels-pack) | `model-3d` | fabiosarts | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.20/metal-barrels-pack.zip) | 2026-11-04 |
+| [Mini Library](https://opengameart.org/content/mini-library) | `model-3d` | Teirdalin Shadowfall | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/mini-library.zip) | 2026-11-04 |
+| [Modular (3D) buildings](https://opengameart.org/content/modular-3d-buildings) | `model-3d` | Yorwan | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/modular-3d-buildings.zip) | 2026-11-04 |
+| [Modular building asset](https://opengameart.org/content/modular-building-asset-0) | `model-3d` | surt | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/modular-building-asset-0.zip) | 2026-11-04 |
+| [Modular Castle Level Construction Kit](https://opengameart.org/content/modular-castle-level-construction-kit) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.21/modular-castle-level-construction-kit.zip) | 2026-11-04 |
+| [Modular Dungeon - 3D Models](https://opengameart.org/content/modular-dungeon-3d-models) | `model-3d` | 불명 (OGA 계정 삭제됨) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/modular-dungeon-3d-models.zip) | 2026-11-04 |
+| [Modular Dungeon 2 - 3D Models](https://opengameart.org/content/modular-dungeon-2-3d-models) | `model-3d` | Matei511 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/modular-dungeon-2-3d-models.zip) | 2026-11-04 |
+| [Modular House - 3D Models](https://opengameart.org/content/modular-house-3d-models) | `model-3d` | Cougarmint | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.20/modular-house-3d-models.zip) | 2026-11-04 |
+| [Modular Medieval Building Pack](https://opengameart.org/content/modular-medieval-building-pack) | `model-3d` | dennydenning | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/modular-medieval-building-pack.zip) | 2026-11-04 |
+| [Modular Medieval House Pack 01](https://opengameart.org/content/modular-medieval-house-pack-01) | `model-3d` | reidh | CC0 | X | X | 2개 분할 | 2026-11-04 |
 | [Modular Medieval House Pack 02](https://opengameart.org/content/modular-medieval-house-pack-02) | `model-3d` | Chris\_M\_The\_Gam... | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.30/modular-medieval-house-pack-02.zip) | 2026-11-04 |
 | [Modular Medieval House Pack 03](https://opengameart.org/content/modular-medieval-house-pack-03) | `model-3d` | ? | CC0 | X | X | 2개 분할 | 2026-11-04 |
 | [Modular Medieval House Pack 04](https://opengameart.org/content/modular-medieval-house-pack-04) | `model-3d` | ? | CC0 | X | X | 2개 분할 | 2026-11-04 |

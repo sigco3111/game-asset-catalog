@@ -3,7 +3,7 @@
 재사용 가능한 게임 에셋 라이브러리의 중앙 카탈로그입니다.
 실제 파일은 유형별 저장소에 두고, 여기에 모든 에셋의 출처·라이선스·작가·장르 태그를 기록합니다.
 
-**총 2,845팩입니다.** (catalog.csv 기준, 아래 저장소 표의 팩 수 합계와 같습니다.)
+**총 2,855팩입니다.** (catalog.csv 기준, 아래 저장소 표의 팩 수 합계와 같습니다.)
 
 ※ Quaternius 팩: 팩 페이지는 CC0로 표기하지만 Quaternius 사이트의 공통 라이선스(QAL)는 에셋 단독 재배포를 제한합니다. 사용 전 원 사이트(quaternius.com)에서 확인해 주세요.
 
@@ -21,7 +21,7 @@
 | [assets-2d-pixel](https://github.com/sigco3111/assets-2d-pixel) | 2D 픽셀 스프라이트, 타일셋, 이펙트, 텍스처 | 742 |
 | [assets-3d-lowpoly](https://github.com/sigco3111/assets-3d-lowpoly) | 3D 로우폴리 모델 (1호, GLB·OBJ) | 516 |
 | [assets-3d-lowpoly-2](https://github.com/sigco3111/assets-3d-lowpoly-2) | 3D 로우폴리 모델 (2호) | 306 |
-| [assets-3d-lowpoly-3](https://github.com/sigco3111/assets-3d-lowpoly-3) | 3D 로우폴리 모델 (3호) | 132 |
+| [assets-3d-lowpoly-3](https://github.com/sigco3111/assets-3d-lowpoly-3) | 3D 로우폴리 모델 (3호) | 142 |
 | [assets-3d-polyfork](https://github.com/sigco3111/assets-3d-polyfork) | 3D 모델 (Polyfork 자동 수집) | 219 |
 | [assets-3d-quaternius](https://github.com/sigco3111/assets-3d-quaternius) | 3D 로우폴리 (Quaternius CC0 전용) | 1 |
 | [assets-ui-icons](https://github.com/sigco3111/assets-ui-icons) | UI 키트, 아이콘 | 268 |

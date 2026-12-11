@@ -1,5 +1,49 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261212-05 자동 수집 등록 (10팩, 2026-12-12 05:27 KST)
+
+- 팩: Poly Haven Chinese Cabinet (slug polyhaven-chinese_cabinet), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_cabinet
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_cabinet/polyhaven-chinese_cabinet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Chandelier (slug polyhaven-chinese_chandelier), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_chandelier
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_chandelier/polyhaven-chinese_chandelier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Commode (slug polyhaven-chinese_commode), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_commode
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_commode/polyhaven-chinese_commode.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Console Table (slug polyhaven-chinese_console_table), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_console_table
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_console_table/polyhaven-chinese_console_table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Screen Panels (slug polyhaven-chinese_screen_panels), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_screen_panels
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_screen_panels/polyhaven-chinese_screen_panels.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Sofa (slug polyhaven-chinese_sofa), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_sofa
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_sofa/polyhaven-chinese_sofa.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Stool (slug polyhaven-chinese_stool), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_stool
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_stool/polyhaven-chinese_stool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Tea Table (slug polyhaven-chinese_tea_table), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/chinese_tea_table
+- 저장: assets-3d-lowpoly-3 polyhaven-chinese_tea_table/polyhaven-chinese_tea_table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Cigarette Case (slug polyhaven-cigarette_case), 라이선스: CC0, 제작자: Michał Wiśniewski
+- 출처: https://polyhaven.com/a/cigarette_case
+- 저장: assets-3d-lowpoly-3 polyhaven-cigarette_case/polyhaven-cigarette_case.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 팩: Poly Haven Circuit Board (slug polyhaven-circuit_board), 라이선스: CC0, 제작자: Benny Weimer
+- 출처: https://polyhaven.com/a/circuit_board
+- 저장: assets-3d-lowpoly-3 polyhaven-circuit_board/polyhaven-circuit_board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2845→2855, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261211-21 자동 수집 등록 (20팩, 2026-12-11 21:34 KST)
 
 - 팩: Poly Haven Caged Hanging Light (slug polyhaven-caged_hanging_light), 라이선스: CC0, 제작자: Ulan Cabanilla

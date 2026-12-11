@@ -1,5 +1,49 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261211-20 자동 수집 등록 (10팩, 2026-12-11 20:27 KST)
+
+- 팩: Poly Haven Brass Pot 02 (slug polyhaven-brass_pot_02), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/brass_pot_02
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_pot_02/polyhaven-brass_pot_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Brass Vase 01 (slug polyhaven-brass_vase_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/brass_vase_01
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_vase_01/polyhaven-brass_vase_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Brass Vase 02 (slug polyhaven-brass_vase_02), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/brass_vase_02
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_vase_02/polyhaven-brass_vase_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Brass Vase 03 (slug polyhaven-brass_vase_03), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/brass_vase_03
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_vase_03/polyhaven-brass_vase_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Brass Vase 04 (slug polyhaven-brass_vase_04), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/brass_vase_04
+- 저장: assets-3d-lowpoly-3 polyhaven-brass_vase_04/polyhaven-brass_vase_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Bronze Ray Statue (slug polyhaven-bronze_ray_statue), 라이선스: CC0, 제작자: Tina
+- 출처: https://polyhaven.com/a/bronze_ray_statue
+- 저장: assets-3d-lowpoly-3 polyhaven-bronze_ray_statue/polyhaven-bronze_ray_statue.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Bronze Shark Statue (slug polyhaven-bronze_shark_statue), 라이선스: CC0, 제작자: Tina
+- 출처: https://polyhaven.com/a/bronze_shark_statue
+- 저장: assets-3d-lowpoly-3 polyhaven-bronze_shark_statue/polyhaven-bronze_shark_statue.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Bronze Whale Statue (slug polyhaven-bronze_whale_statue), 라이선스: CC0, 제작자: Tina
+- 출처: https://polyhaven.com/a/bronze_whale_statue
+- 저장: assets-3d-lowpoly-3 polyhaven-bronze_whale_statue/polyhaven-bronze_whale_statue.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Bull Head (slug polyhaven-bull_head), 라이선스: CC0, 제작자: Tina
+- 출처: https://polyhaven.com/a/bull_head
+- 저장: assets-3d-lowpoly-3 polyhaven-bull_head/polyhaven-bull_head.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 팩: Poly Haven Bunsen Burner (slug polyhaven-bunsen_burner), 라이선스: CC0, 제작자: BKS
+- 출처: https://polyhaven.com/a/bunsen_burner
+- 저장: assets-3d-lowpoly-3 polyhaven-bunsen_burner/polyhaven-bunsen_burner.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2815→2825, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261211-16 자동 수집 등록 (20팩, 2026-12-11 16:34 KST)
 
 - 팩: Poly Haven Bark Debris 01 (slug polyhaven-bark_debris_01), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden

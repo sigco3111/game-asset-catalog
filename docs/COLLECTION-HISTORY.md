@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261212-06 자동 수집 등록 (3팩, 2026-12-12 06:57 KST)
+
+- 팩: Field Tile (slug field-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/field-tile-b50daa
+- 저장: assets-3d-polyfork field-tile/field-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2855→2858, 기존 행 불변 확인
+- 팩: Lattice-Tower Steel Suspension Bridge with Trussed Side Spans (slug lattice-tower-steel-suspension-bridge-with-trussed-side-spans), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/lattice-tower-steel-suspension-973645
+- 저장: assets-3d-polyfork lattice-tower-steel-suspension-bridge-with-trussed-side-spans/lattice-tower-steel-suspension-bridge-with-trussed-side-spans.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2855→2858, 기존 행 불변 확인
+- 팩: Stone-Towered Suspension Bridge (slug stone-towered-suspension-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f
+- 저장: assets-3d-polyfork stone-towered-suspension-bridge/stone-towered-suspension-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2855→2858, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261212-05 자동 수집 등록 (10팩, 2026-12-12 05:27 KST)
 
 - 팩: Poly Haven Chinese Cabinet (slug polyhaven-chinese_cabinet), 라이선스: CC0, 제작자: Kirill Sannikov

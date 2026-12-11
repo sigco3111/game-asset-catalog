@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e3e49bcf995861ffa8f927d58cc0e26a53d82361`
+> generated from `catalog.csv@67b49ea60a76c1bbe0a5b45efa5d203dd29f58a5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/field-tile/field-tile.zip) | 2026-12-12 |
+| [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lattice-tower-steel-suspension-bridge-with-trussed-side-spans/lattice-tower-steel-suspension-bridge-with-trussed-side-spans.zip) | 2026-12-12 |
+| [Stone-Towered Suspension Bridge](https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-towered-suspension-bridge/stone-towered-suspension-bridge.zip) | 2026-12-12 |
 | [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/delivery-van/delivery-van.zip) | 2026-12-11 |
 | [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-tractor/farm-tractor.zip) | 2026-12-11 |
 | [Iconbound Free - 12 Pixel Art Skill Icons (16x16)](https://opengameart.org/content/iconbound-free-12-pixel-art-skill-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-free-12-pixel-art-skill-icons-16x16/iconbound-free-12-pixel-art-skill-icons-16x16.zip) | 2026-12-11 |
@@ -110,6 +113,3 @@
 | [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
 | [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | `music` | Lulle Music | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/free-music-pack-v1/free-music-pack.zip) | 2026-12-10 |
 | [Free Pixel Effects (폭발·히트·매직 30종)](https://store.godotengine.org/asset/cs5475/free-pixel-effects/) | `effect` | cs5475 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-effects/free-pixel-effects.zip) | 2026-12-10 |
-| [Glitch Kit (글리치 효과음 300)](https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/) | `sfx` | Vita Mirae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/glitch-kit-v1/glitch-kit.zip) | 2026-12-10 |
-| [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/releases/download/pack-king-cobra/king-cobra.zip) | 2026-12-10 |
-| [Kyle's Rock Pack (바위 612 프리팹)](https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/kyles-rock-pack-v1/kyles-rock-pack.zip) | 2026-12-10 |

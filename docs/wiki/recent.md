@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@171ed3ed47eec4964de0a136b5f9856f3e0378ed`
+> generated from `catalog.csv@d4fe082dd6499fc26fe4753c175f4781fc3ea7b5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,8 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Iconbound Free - 12 Pixel Art Skill Icons (16x16)](https://opengameart.org/content/iconbound-free-12-pixel-art-skill-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-free-12-pixel-art-skill-icons-16x16/iconbound-free-12-pixel-art-skill-icons-16x16.zip) | 2026-12-11 |
+| [Iconbound Items Free - 12 Pixel Art Item Icons (16x16)](https://opengameart.org/content/iconbound-items-free-12-pixel-art-item-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-items-free-12-pixel-art-item-icons-16x16/iconbound-items-free-12-pixel-art-item-icons-16x16.zip) | 2026-12-11 |
 | [Poly Haven Adjustable Wrench](https://polyhaven.com/a/adjustable_wrench) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-adjustable_wrench/polyhaven-adjustable_wrench.zip) | 2026-12-11 |
 | [Poly Haven Alarm Clock 01](https://polyhaven.com/a/alarm_clock_01) | `model-3d` | Yann Kervran, James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-alarm_clock_01/polyhaven-alarm_clock_01.zip) | 2026-12-11 |
 | [Poly Haven All Purpose Cleaner](https://polyhaven.com/a/all_purpose_cleaner) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-all_purpose_cleaner/polyhaven-all_purpose_cleaner.zip) | 2026-12-11 |
@@ -111,5 +113,3 @@
 | [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/location-sound-recorder-cart/location-sound-recorder-cart.zip) | 2026-12-07 |
 | [Lounging Cat](https://polyfork.dev/asset/lounging-cat-a35803) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lounging-cat/lounging-cat.zip) | 2026-12-07 |
 | [Low-poly faceted clouds, set of 3](https://www.innerscene.com/tools/library/3d-parts/low-poly-faceted-clouds-set-of-3-02c1b377) | `model-3d` | Innerscene (3D Parts Library) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/innerscene-low-poly-faceted-clouds/innerscene-low-poly-faceted-clouds.zip) | 2026-12-07 |
-| [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mended-heart/mended-heart.zip) | 2026-12-07 |
-| [Process Car Mock-up](https://polyfork.dev/asset/process-car-mock-up-066de7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/process-car-mock-up/process-car-mock-up.zip) | 2026-12-07 |

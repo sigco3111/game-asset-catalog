@@ -1,5 +1,17 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261211-13 자동 수집 등록 (2팩, 2026-12-11 13:22 KST)
+
+- 팩: Iconbound Free - 12 Pixel Art Skill Icons (16x16) (slug iconbound-free-12-pixel-art-skill-icons-16x16), 라이선스: CC0, 제작자: callmenath
+- 출처: https://opengameart.org/content/iconbound-free-12-pixel-art-skill-icons-16x16
+- 저장: assets-3d-lowpoly-2 iconbound-free-12-pixel-art-skill-icons-16x16/iconbound-free-12-pixel-art-skill-icons-16x16.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2786→2788, 기존 행 불변 확인
+- 팩: Iconbound Items Free - 12 Pixel Art Item Icons (16x16) (slug iconbound-items-free-12-pixel-art-item-icons-16x16), 라이선스: CC0, 제작자: callmenath
+- 출처: https://opengameart.org/content/iconbound-items-free-12-pixel-art-item-icons-16x16
+- 저장: assets-3d-lowpoly-2 iconbound-items-free-12-pixel-art-item-icons-16x16/iconbound-items-free-12-pixel-art-item-icons-16x16.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2786→2788, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261211-12 자동 수집 등록 (20팩, 2026-12-11 12:00 KST)
 
 - 팩: Poly Haven Adjustable Wrench (slug polyhaven-adjustable_wrench), 라이선스: CC0, 제작자: Mateusz Sadek

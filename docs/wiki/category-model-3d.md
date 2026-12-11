@@ -1,24 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@130b4db3fbf6ef846074894ce448d49c750e6de5`
+> generated from `catalog.csv@f54bf70bbf7e76a002aa900040451fc19f675237`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1046개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1048개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 1046개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1048개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/delivery-van/delivery-van.zip) | 2026-12-11 |
 | [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-tractor/farm-tractor.zip) | 2026-12-11 |
+| [PBR Arming Sword](https://store.godotengine.org/asset/vairek/pbr-arming-sword/) | `model-3d` | Vairek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/pbr-arming-sword-godot-v1/pbr-arming-sword.zip) | 2026-12-11 |
 | [Poly Haven Adjustable Wrench](https://polyhaven.com/a/adjustable_wrench) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-adjustable_wrench/polyhaven-adjustable_wrench.zip) | 2026-12-11 |
 | [Poly Haven Alarm Clock 01](https://polyhaven.com/a/alarm_clock_01) | `model-3d` | Yann Kervran, James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-alarm_clock_01/polyhaven-alarm_clock_01.zip) | 2026-12-11 |
 | [Poly Haven All Purpose Cleaner](https://polyhaven.com/a/all_purpose_cleaner) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-all_purpose_cleaner/polyhaven-all_purpose_cleaner.zip) | 2026-12-11 |
@@ -40,6 +41,7 @@
 | [Poly Haven Wooden Table 02](https://polyhaven.com/a/WoodenTable_02) | `model-3d` | Fran Calvente | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_02/polyhaven-woodentable_02.zip) | 2026-12-11 |
 | [Poly Haven Wooden Table 03](https://polyhaven.com/a/WoodenTable_03) | `model-3d` | Gabriel Radić | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_03/polyhaven-woodentable_03.zip) | 2026-12-11 |
 | [Road Sign Post](https://polyfork.dev/asset/road-sign-post-e35b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/road-sign-post/road-sign-post.zip) | 2026-12-11 |
+| [Rocks Pack (Shimon Ayalon)](https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/) | `model-3d` | Shimon Ayalon | CC0 | X | X | 7개 분할 | 2026-12-11 |
 | [Ultimate Modular Men Pack (February 2022)](https://quaternius.com/packs/ultimatemodularcharacters.html) | `model-3d` | Quaternius | CC0 | X | X | 4개 분할 | 2026-12-11 |
 | [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
 | [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
@@ -415,5 +417,3 @@
 | [Stone-Flagged Courtyard Tile](https://polyfork.dev/asset/stone-flagged-courtyard-tile-529c20) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/stone-flagged-courtyard-tile/stone-flagged-courtyard-tile.zip) | 2026-11-20 |
 | [The Lost Storm CC-BY 4.0 Models](https://github.com/sigco3111/the-lost-storm-ko) | `model-3d` | 다수(Sketchfab·PolyOne·martinjario·100STYLE) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/the-lost-storm-ccby-models/the-lost-storm-ccby-models.zip) | 2026-11-20 |
 | [Traction Trebuchet](https://polyfork.dev/asset/traction-trebuchet-1e5d18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/traction-trebuchet/traction-trebuchet.zip) | 2026-11-20 |
-| [Tree Stump](https://polyfork.dev/asset/tree-stump-00f3bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/tree-stump/tree-stump.zip) | 2026-11-20 |
-| [War Drum on a Frame](https://polyfork.dev/asset/war-drum-on-a-5fdf9d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/war-drum-on-a-frame/war-drum-on-a-frame.zip) | 2026-11-20 |

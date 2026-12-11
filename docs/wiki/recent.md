@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@130b4db3fbf6ef846074894ce448d49c750e6de5`
+> generated from `catalog.csv@f54bf70bbf7e76a002aa900040451fc19f675237`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -17,6 +17,7 @@
 | [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-tractor/farm-tractor.zip) | 2026-12-11 |
 | [Iconbound Free - 12 Pixel Art Skill Icons (16x16)](https://opengameart.org/content/iconbound-free-12-pixel-art-skill-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-free-12-pixel-art-skill-icons-16x16/iconbound-free-12-pixel-art-skill-icons-16x16.zip) | 2026-12-11 |
 | [Iconbound Items Free - 12 Pixel Art Item Icons (16x16)](https://opengameart.org/content/iconbound-items-free-12-pixel-art-item-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-items-free-12-pixel-art-item-icons-16x16/iconbound-items-free-12-pixel-art-item-icons-16x16.zip) | 2026-12-11 |
+| [PBR Arming Sword](https://store.godotengine.org/asset/vairek/pbr-arming-sword/) | `model-3d` | Vairek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/pbr-arming-sword-godot-v1/pbr-arming-sword.zip) | 2026-12-11 |
 | [Poly Haven Adjustable Wrench](https://polyhaven.com/a/adjustable_wrench) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-adjustable_wrench/polyhaven-adjustable_wrench.zip) | 2026-12-11 |
 | [Poly Haven Alarm Clock 01](https://polyhaven.com/a/alarm_clock_01) | `model-3d` | Yann Kervran, James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-alarm_clock_01/polyhaven-alarm_clock_01.zip) | 2026-12-11 |
 | [Poly Haven All Purpose Cleaner](https://polyhaven.com/a/all_purpose_cleaner) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-all_purpose_cleaner/polyhaven-all_purpose_cleaner.zip) | 2026-12-11 |
@@ -38,6 +39,9 @@
 | [Poly Haven Wooden Table 02](https://polyhaven.com/a/WoodenTable_02) | `model-3d` | Fran Calvente | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_02/polyhaven-woodentable_02.zip) | 2026-12-11 |
 | [Poly Haven Wooden Table 03](https://polyhaven.com/a/WoodenTable_03) | `model-3d` | Gabriel Radić | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_03/polyhaven-woodentable_03.zip) | 2026-12-11 |
 | [Road Sign Post](https://polyfork.dev/asset/road-sign-post-e35b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/road-sign-post/road-sign-post.zip) | 2026-12-11 |
+| [Rocks Pack (Shimon Ayalon)](https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/) | `model-3d` | Shimon Ayalon | CC0 | X | X | 7개 분할 | 2026-12-11 |
+| [Super 16-Bit Sounds](https://store.godotengine.org/asset/dylann-taylor/super-16-bit-sounds/) | `music` | Dylann Taylor | CC0 | X | X | 4개 분할 | 2026-12-11 |
+| [The World Fell Silent](https://store.godotengine.org/asset/tsorthan-grove/the-world-fell-silent/) | `music` | Tsorthan Grove | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/the-world-fell-silent-godot-v1/the-world-fell-silent.zip) | 2026-12-11 |
 | [Ultimate Modular Men Pack (February 2022)](https://quaternius.com/packs/ultimatemodularcharacters.html) | `model-3d` | Quaternius | CC0 | X | X | 4개 분할 | 2026-12-11 |
 | [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
 | [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
@@ -109,7 +113,3 @@
 | [Tiny RPG CC0 Characters and Portraits](https://opengameart.org/content/tiny-rpg-cc0-characters-and-portraits) | `sprite-2d` | tiopalada (Gabriel Lima) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/tiny-rpg-cc0-characters-and-portraits/tiny-rpg-cc0-characters-and-portraits.zip) | 2026-12-08 |
 | [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/balance-scale/balance-scale.zip) | 2026-12-07 |
 | [Camera operator](https://polyfork.dev/asset/camera-operator-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator/camera-operator.zip) | 2026-12-07 |
-| [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/desert-scorpion/desert-scorpion.zip) | 2026-12-07 |
-| [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/empty-picture-frame/empty-picture-frame.zip) | 2026-12-07 |
-| [Leading man](https://polyfork.dev/asset/leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man/leading-man.zip) | 2026-12-07 |
-| [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-man-1930s-costume/leading-man-1930s-costume.zip) | 2026-12-07 |

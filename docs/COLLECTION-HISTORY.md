@@ -1,5 +1,89 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261212-21 자동 수집 등록 (20팩, 2026-12-12 21:35 KST)
+
+- 팩: Poly Haven Dry Quiver Leaf (slug polyhaven-dry_quiver_leaf), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/dry_quiver_leaf
+- 저장: assets-3d-lowpoly-3 polyhaven-dry_quiver_leaf/polyhaven-dry_quiver_leaf.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Dustpan (slug polyhaven-dustpan), 라이선스: CC0, 제작자: Balen
+- 출처: https://polyhaven.com/a/dustpan
+- 저장: assets-3d-lowpoly-3 polyhaven-dustpan/polyhaven-dustpan.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Dutch Ship Large 01 (slug polyhaven-dutch_ship_large_01), 라이선스: CC0, 제작자: James Ray Cock, Rico Cilliers, Nicolò Zubbini
+- 출처: https://polyhaven.com/a/dutch_ship_large_01
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-dutch_ship_large_01-v1/polyhaven-dutch_ship_large_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Dutch Ship Large 02 (slug polyhaven-dutch_ship_large_02), 라이선스: CC0, 제작자: James Ray Cock, Rico Cilliers, Nicolò Zubbini
+- 출처: https://polyhaven.com/a/dutch_ship_large_02
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-dutch_ship_large_02-v1/polyhaven-dutch_ship_large_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Dutch Ship Medium (slug polyhaven-dutch_ship_medium), 라이선스: CC0, 제작자: James Ray Cock, Rico Cilliers, Nicolò Zubbini
+- 출처: https://polyhaven.com/a/dutch_ship_medium
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-dutch_ship_medium-v1/polyhaven-dutch_ship_medium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Electric Stove (slug polyhaven-electric_stove), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/electric_stove
+- 저장: assets-3d-lowpoly-3 polyhaven-electric_stove/polyhaven-electric_stove.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Exterior Aircon Unit (slug polyhaven-exterior_aircon_unit), 라이선스: CC0, 제작자: Monsta3D
+- 출처: https://polyhaven.com/a/exterior_aircon_unit
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-exterior_aircon_unit-v1/polyhaven-exterior_aircon_unit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fancy Picture Frame 01 (slug polyhaven-fancy_picture_frame_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/fancy_picture_frame_01
+- 저장: assets-3d-lowpoly-3 polyhaven-fancy_picture_frame_01/polyhaven-fancy_picture_frame_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fancy Picture Frame 02 (slug polyhaven-fancy_picture_frame_02), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/fancy_picture_frame_02
+- 저장: assets-3d-lowpoly-3 polyhaven-fancy_picture_frame_02/polyhaven-fancy_picture_frame_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fern 02 (slug polyhaven-fern_02), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/fern_02
+- 저장: assets-3d-lowpoly-3 polyhaven-fern_02/polyhaven-fern_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Filmstrip Projector 8mm (slug polyhaven-filmstrip_projector_8mm), 라이선스: CC0, 제작자: PeterM
+- 출처: https://polyhaven.com/a/filmstrip_projector_8mm
+- 저장: assets-3d-lowpoly-3 polyhaven-filmstrip_projector_8mm/polyhaven-filmstrip_projector_8mm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fir Sapling (slug polyhaven-fir_sapling), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/fir_sapling
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-fir_sapling-v1/polyhaven-fir_sapling.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fire Alarm (slug polyhaven-fire_alarm), 라이선스: CC0, 제작자: Slinc
+- 출처: https://polyhaven.com/a/fire_alarm
+- 저장: assets-3d-lowpoly-3 polyhaven-fire_alarm/polyhaven-fire_alarm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fire Hydrant (slug polyhaven-fire_hydrant), 라이선스: CC0, 제작자: Gonçalo Felício
+- 출처: https://polyhaven.com/a/fire_hydrant
+- 저장: assets-3d-lowpoly-3 polyhaven-fire_hydrant/polyhaven-fire_hydrant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fish Knife (slug polyhaven-fish_knife), 라이선스: CC0, 제작자: Mateusz Sadek
+- 출처: https://polyhaven.com/a/fish_knife
+- 저장: assets-3d-lowpoly-3 polyhaven-fish_knife/polyhaven-fish_knife.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Fishermans Hat (slug polyhaven-fishermans_hat), 라이선스: CC0, 제작자: PierreB3D
+- 출처: https://polyhaven.com/a/fishermans_hat
+- 저장: assets-3d-lowpoly-3 polyhaven-fishermans_hat/polyhaven-fishermans_hat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Flathead Screwdriver (slug polyhaven-flathead_screwdriver), 라이선스: CC0, 제작자: Dylan Detwiller
+- 출처: https://polyhaven.com/a/flathead_screwdriver
+- 저장: assets-3d-lowpoly-3 polyhaven-flathead_screwdriver/polyhaven-flathead_screwdriver.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Flower Empodium (slug polyhaven-flower_empodium), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers
+- 출처: https://polyhaven.com/a/flower_empodium
+- 저장: assets-3d-lowpoly-3 polyhaven-flower_empodium/polyhaven-flower_empodium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Flower Gazania (slug polyhaven-flower_gazania), 라이선스: CC0, 제작자: James Ray Cock, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/flower_gazania
+- 저장: assets-3d-lowpoly-3 polyhaven-flower_gazania/polyhaven-flower_gazania.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 팩: Poly Haven Flower Heliophila (slug polyhaven-flower_heliophila), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/flower_heliophila
+- 저장: assets-3d-lowpoly-3 polyhaven-flower_heliophila/polyhaven-flower_heliophila.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2901→2921, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261212-20 자동 수집 등록 (3팩, 2026-12-12 20:51 KST)
 
 - 팩: Farm worker with spade (slug farm-worker-with-spade), 라이선스: CC-BY 4.0, 제작자: Polyfork

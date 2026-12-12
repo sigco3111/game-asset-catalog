@@ -1,5 +1,49 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261212-11 자동 수집 등록 (10팩, 2026-12-12 11:33 KST)
+
+- 팩: Poly Haven Classic Laptop (slug polyhaven-classic_laptop), 라이선스: CC0, 제작자: Arrangemonk
+- 출처: https://polyhaven.com/a/classic_laptop
+- 저장: assets-3d-lowpoly-3 polyhaven-classic_laptop/polyhaven-classic_laptop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Cleaner Tin 01 (slug polyhaven-cleaner_tin_01), 라이선스: CC0, 제작자: Tom Phillips
+- 출처: https://polyhaven.com/a/cleaner_tin_01
+- 저장: assets-3d-lowpoly-3 polyhaven-cleaner_tin_01/polyhaven-cleaner_tin_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Clipboard (slug polyhaven-clipboard), 라이선스: CC0, 제작자: ProgrammerOnCoffee
+- 출처: https://polyhaven.com/a/clipboard
+- 저장: assets-3d-lowpoly-3 polyhaven-clipboard/polyhaven-clipboard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Coast Land Rocks 03 (slug polyhaven-coast_land_rocks_03), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_land_rocks_03
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_land_rocks_03-v1/polyhaven-coast_land_rocks_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Coast Land Rocks 04 (slug polyhaven-coast_land_rocks_04), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_land_rocks_04
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_land_rocks_04-v1/polyhaven-coast_land_rocks_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Coast Line 01 (slug polyhaven-coast_line_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_line_01
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_line_01-v1/polyhaven-coast_line_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Coast Line 02 (slug polyhaven-coast_line_02), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_line_02
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_line_02-v1/polyhaven-coast_line_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Coast Rocks 01 (slug polyhaven-coast_rocks_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_rocks_01
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_rocks_01-v1/polyhaven-coast_rocks_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Coast Rocks 02 (slug polyhaven-coast_rocks_02), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_rocks_02
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_rocks_02-v1/polyhaven-coast_rocks_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 팩: Poly Haven Coast Rocks 03 (slug polyhaven-coast_rocks_03), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_rocks_03
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_rocks_03-v1/polyhaven-coast_rocks_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2858→2868, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261212-06 자동 수집 등록 (3팩, 2026-12-12 06:57 KST)
 
 - 팩: Field Tile (slug field-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork

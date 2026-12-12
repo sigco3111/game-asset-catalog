@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@67b49ea60a76c1bbe0a5b45efa5d203dd29f58a5`
+> generated from `catalog.csv@a2066ae1cb1fa8f75f1ea6a6ce35e765a5696ae1`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-10.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-11.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
@@ -15,6 +15,16 @@
 |---|---|---|---|---|---|---|---|
 | [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/field-tile/field-tile.zip) | 2026-12-12 |
 | [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lattice-tower-steel-suspension-bridge-with-trussed-side-spans/lattice-tower-steel-suspension-bridge-with-trussed-side-spans.zip) | 2026-12-12 |
+| [Poly Haven Classic Laptop](https://polyhaven.com/a/classic_laptop) | `model-3d` | Arrangemonk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-classic_laptop/polyhaven-classic_laptop.zip) | 2026-12-12 |
+| [Poly Haven Cleaner Tin 01](https://polyhaven.com/a/cleaner_tin_01) | `model-3d` | Tom Phillips | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-cleaner_tin_01/polyhaven-cleaner_tin_01.zip) | 2026-12-12 |
+| [Poly Haven Clipboard](https://polyhaven.com/a/clipboard) | `model-3d` | ProgrammerOnCoffee | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-clipboard/polyhaven-clipboard.zip) | 2026-12-12 |
+| [Poly Haven Coast Land Rocks 03](https://polyhaven.com/a/coast_land_rocks_03) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coast_land_rocks_03-v1/polyhaven-coast_land_rocks_03.zip) | 2026-12-12 |
+| [Poly Haven Coast Land Rocks 04](https://polyhaven.com/a/coast_land_rocks_04) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coast_land_rocks_04-v1/polyhaven-coast_land_rocks_04.zip) | 2026-12-12 |
+| [Poly Haven Coast Line 01](https://polyhaven.com/a/coast_line_01) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coast_line_01-v1/polyhaven-coast_line_01.zip) | 2026-12-12 |
+| [Poly Haven Coast Line 02](https://polyhaven.com/a/coast_line_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coast_line_02-v1/polyhaven-coast_line_02.zip) | 2026-12-12 |
+| [Poly Haven Coast Rocks 01](https://polyhaven.com/a/coast_rocks_01) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coast_rocks_01-v1/polyhaven-coast_rocks_01.zip) | 2026-12-12 |
+| [Poly Haven Coast Rocks 02](https://polyhaven.com/a/coast_rocks_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coast_rocks_02-v1/polyhaven-coast_rocks_02.zip) | 2026-12-12 |
+| [Poly Haven Coast Rocks 03](https://polyhaven.com/a/coast_rocks_03) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-coast_rocks_03-v1/polyhaven-coast_rocks_03.zip) | 2026-12-12 |
 | [Stone-Towered Suspension Bridge](https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-towered-suspension-bridge/stone-towered-suspension-bridge.zip) | 2026-12-12 |
 | [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/delivery-van/delivery-van.zip) | 2026-12-11 |
 | [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-tractor/farm-tractor.zip) | 2026-12-11 |
@@ -103,13 +113,3 @@
 | [Poly Haven Wooden Table 03](https://polyhaven.com/a/WoodenTable_03) | `model-3d` | Gabriel Radić | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-woodentable_03/polyhaven-woodentable_03.zip) | 2026-12-11 |
 | [Road Sign Post](https://polyfork.dev/asset/road-sign-post-e35b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/road-sign-post/road-sign-post.zip) | 2026-12-11 |
 | [Rocks Pack (Shimon Ayalon)](https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/) | `model-3d` | Shimon Ayalon | CC0 | X | X | 7개 분할 | 2026-12-11 |
-| [Super 16-Bit Sounds](https://store.godotengine.org/asset/dylann-taylor/super-16-bit-sounds/) | `music` | Dylann Taylor | CC0 | X | X | 4개 분할 | 2026-12-11 |
-| [The World Fell Silent](https://store.godotengine.org/asset/tsorthan-grove/the-world-fell-silent/) | `music` | Tsorthan Grove | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/the-world-fell-silent-godot-v1/the-world-fell-silent.zip) | 2026-12-11 |
-| [Ultimate Modular Men Pack (February 2022)](https://quaternius.com/packs/ultimatemodularcharacters.html) | `model-3d` | Quaternius | CC0 | X | X | 4개 분할 | 2026-12-11 |
-| [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
-| [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
-| [Casual UI Pack (카툰 UI 600+)](https://store.godotengine.org/asset/dobo/casual-ui-pack/) | `ui` | dobo | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/casual-ui-pack/casual-ui-pack.zip) | 2026-12-10 |
-| [Colossal Copper Statue on a Star-Fort Pedestal](https://polyfork.dev/asset/colossal-copper-statue-on-cc6995) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/colossal-copper-statue-on-a-star-fort-pedestal/colossal-copper-statue-on-a-star-fort-pedestal.zip) | 2026-12-10 |
-| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
-| [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | `music` | Lulle Music | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/free-music-pack-v1/free-music-pack.zip) | 2026-12-10 |
-| [Free Pixel Effects (폭발·히트·매직 30종)](https://store.godotengine.org/asset/cs5475/free-pixel-effects/) | `effect` | cs5475 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-effects/free-pixel-effects.zip) | 2026-12-10 |

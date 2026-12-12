@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261212-20 자동 수집 등록 (3팩, 2026-12-12 20:51 KST)
+
+- 팩: Farm worker with spade (slug farm-worker-with-spade), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/farm-worker-with-spade-base
+- 저장: assets-3d-polyfork farm-worker-with-spade/farm-worker-with-spade.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2898→2901, 기존 행 불변 확인
+- 팩: Low-Floor City Bus (slug low-floor-city-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/low-floor-city-bus-c64301
+- 저장: assets-3d-polyfork low-floor-city-bus/low-floor-city-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2898→2901, 기존 행 불변 확인
+- 팩: Triangular-to-Round Lattice Broadcast Tower (slug triangular-to-round-lattice-broadcast-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc
+- 저장: assets-3d-polyfork triangular-to-round-lattice-broadcast-tower/triangular-to-round-lattice-broadcast-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2898→2901, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261212-17 자동 수집 등록 (10팩, 2026-12-12 17:52 KST)
 
 - 팩: Poly Haven Dead Tree Trunk 02 (slug polyhaven-dead_tree_trunk_02), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers

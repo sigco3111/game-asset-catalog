@@ -1,24 +1,26 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d8f69cb0024de3f54bf11ec03b47c304034dd80`
+> generated from `catalog.csv@09b0d88238551473ee6d0b3f3201d4321aed389a`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1151개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1154개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md)
 
-현재 쪽: 400행 (전체 1151개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1154개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-worker-with-spade/farm-worker-with-spade.zip) | 2026-12-12 |
 | [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/field-tile/field-tile.zip) | 2026-12-12 |
 | [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lattice-tower-steel-suspension-bridge-with-trussed-side-spans/lattice-tower-steel-suspension-bridge-with-trussed-side-spans.zip) | 2026-12-12 |
+| [Low-Floor City Bus](https://polyfork.dev/asset/low-floor-city-bus-c64301) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/low-floor-city-bus/low-floor-city-bus.zip) | 2026-12-12 |
 | [Poly Haven Classic Laptop](https://polyhaven.com/a/classic_laptop) | `model-3d` | Arrangemonk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-classic_laptop/polyhaven-classic_laptop.zip) | 2026-12-12 |
 | [Poly Haven Cleaner Tin 01](https://polyhaven.com/a/cleaner_tin_01) | `model-3d` | Tom Phillips | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-cleaner_tin_01/polyhaven-cleaner_tin_01.zip) | 2026-12-12 |
 | [Poly Haven Clipboard](https://polyhaven.com/a/clipboard) | `model-3d` | ProgrammerOnCoffee | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-clipboard/polyhaven-clipboard.zip) | 2026-12-12 |
@@ -60,6 +62,7 @@
 | [Poly Haven Drill Press 01](https://polyhaven.com/a/drill_press_01) | `model-3d` | Viktor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drill_press_01/polyhaven-drill_press_01.zip) | 2026-12-12 |
 | [Poly Haven Dry Branches Medium 01](https://polyhaven.com/a/dry_branches_medium_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dry_branches_medium_01/polyhaven-dry_branches_medium_01.zip) | 2026-12-12 |
 | [Stone-Towered Suspension Bridge](https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-towered-suspension-bridge/stone-towered-suspension-bridge.zip) | 2026-12-12 |
+| [Triangular-to-Round Lattice Broadcast Tower](https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/triangular-to-round-lattice-broadcast-tower/triangular-to-round-lattice-broadcast-tower.zip) | 2026-12-12 |
 | [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/delivery-van/delivery-van.zip) | 2026-12-11 |
 | [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-tractor/farm-tractor.zip) | 2026-12-11 |
 | [PBR Arming Sword](https://store.godotengine.org/asset/vairek/pbr-arming-sword/) | `model-3d` | Vairek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/pbr-arming-sword-godot-v1/pbr-arming-sword.zip) | 2026-12-11 |
@@ -414,6 +417,3 @@
 | [Court jester](https://polyfork.dev/asset/court-jester-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/court-jester/court-jester.zip) | 2026-11-24 |
 | [Hisar 중세 공성전 3D 모델 12종 (권리 미확인)](https://github.com/Furkiozknn/kale-savunmasi) | `model-3d` | Furkiozknn | 알 수 없음 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/hisar-siege-models/hisar-siege-models.zip) | 2026-11-24 |
 | [Hung Stocking Set](https://polyfork.dev/asset/hung-stocking-set-6191aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hung-stocking-set/hung-stocking-set.zip) | 2026-11-24 |
-| [Kervan 아나톨리아 도시·카라반 3D 모델 11종](https://github.com/Furkiozknn/kervan) | `model-3d` | Furkiozknn | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/kervan-anatolia-models/kervan-anatolia-models.zip) | 2026-11-24 |
-| [Labyrinth Wall Run](https://polyfork.dev/asset/labyrinth-wall-run-d111fb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/labyrinth-wall-run/labyrinth-wall-run.zip) | 2026-11-24 |
-| [Long Wind Poly Haven 바위 모델 9종 (glTF 1K)](https://polyhaven.com) | `model-3d` | Poly Haven | CC0 | X | X | 3개 분할 | 2026-11-24 |

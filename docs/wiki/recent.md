@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6d8f69cb0024de3f54bf11ec03b47c304034dd80`
+> generated from `catalog.csv@09b0d88238551473ee6d0b3f3201d4321aed389a`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,8 +13,10 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-worker-with-spade/farm-worker-with-spade.zip) | 2026-12-12 |
 | [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/field-tile/field-tile.zip) | 2026-12-12 |
 | [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lattice-tower-steel-suspension-bridge-with-trussed-side-spans/lattice-tower-steel-suspension-bridge-with-trussed-side-spans.zip) | 2026-12-12 |
+| [Low-Floor City Bus](https://polyfork.dev/asset/low-floor-city-bus-c64301) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/low-floor-city-bus/low-floor-city-bus.zip) | 2026-12-12 |
 | [Poly Haven Classic Laptop](https://polyhaven.com/a/classic_laptop) | `model-3d` | Arrangemonk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-classic_laptop/polyhaven-classic_laptop.zip) | 2026-12-12 |
 | [Poly Haven Cleaner Tin 01](https://polyhaven.com/a/cleaner_tin_01) | `model-3d` | Tom Phillips | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-cleaner_tin_01/polyhaven-cleaner_tin_01.zip) | 2026-12-12 |
 | [Poly Haven Clipboard](https://polyhaven.com/a/clipboard) | `model-3d` | ProgrammerOnCoffee | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-clipboard/polyhaven-clipboard.zip) | 2026-12-12 |
@@ -56,6 +58,7 @@
 | [Poly Haven Drill Press 01](https://polyhaven.com/a/drill_press_01) | `model-3d` | Viktor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drill_press_01/polyhaven-drill_press_01.zip) | 2026-12-12 |
 | [Poly Haven Dry Branches Medium 01](https://polyhaven.com/a/dry_branches_medium_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dry_branches_medium_01/polyhaven-dry_branches_medium_01.zip) | 2026-12-12 |
 | [Stone-Towered Suspension Bridge](https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-towered-suspension-bridge/stone-towered-suspension-bridge.zip) | 2026-12-12 |
+| [Triangular-to-Round Lattice Broadcast Tower](https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/triangular-to-round-lattice-broadcast-tower/triangular-to-round-lattice-broadcast-tower.zip) | 2026-12-12 |
 | [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/delivery-van/delivery-van.zip) | 2026-12-11 |
 | [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-tractor/farm-tractor.zip) | 2026-12-11 |
 | [Iconbound Free - 12 Pixel Art Skill Icons (16x16)](https://opengameart.org/content/iconbound-free-12-pixel-art-skill-icons-16x16) | `ui` | callmenath | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/iconbound-free-12-pixel-art-skill-icons-16x16/iconbound-free-12-pixel-art-skill-icons-16x16.zip) | 2026-12-11 |
@@ -110,6 +113,3 @@
 | [Poly Haven Carrot Cake](https://polyhaven.com/a/carrot_cake) | `model-3d` | Greg Zaal, James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-carrot_cake/polyhaven-carrot_cake.zip) | 2026-12-11 |
 | [Poly Haven Carved Wooden Elephant](https://polyhaven.com/a/carved_wooden_elephant) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-carved_wooden_elephant/polyhaven-carved_wooden_elephant.zip) | 2026-12-11 |
 | [Poly Haven Carved Wooden Plate](https://polyhaven.com/a/carved_wooden_plate) | `model-3d` | Jan Martens | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-carved_wooden_plate/polyhaven-carved_wooden_plate.zip) | 2026-12-11 |
-| [Poly Haven Cassette Player](https://polyhaven.com/a/cassette_player) | `model-3d` | Oday Abuzaeed | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-cassette_player/polyhaven-cassette_player.zip) | 2026-12-11 |
-| [Poly Haven Ceiling Fan](https://polyhaven.com/a/ceiling_fan) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-ceiling_fan/polyhaven-ceiling_fan.zip) | 2026-12-11 |
-| [Poly Haven Celandine 01](https://polyhaven.com/a/celandine_01) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-celandine_01/polyhaven-celandine_01.zip) | 2026-12-11 |

@@ -1,5 +1,49 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261212-17 자동 수집 등록 (10팩, 2026-12-12 17:52 KST)
+
+- 팩: Poly Haven Dead Tree Trunk 02 (slug polyhaven-dead_tree_trunk_02), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers
+- 출처: https://polyhaven.com/a/dead_tree_trunk_02
+- 저장: assets-3d-lowpoly-3 polyhaven-dead_tree_trunk_02/polyhaven-dead_tree_trunk_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Desk Lamp Arm 01 (slug polyhaven-desk_lamp_arm_01), 라이선스: CC0, 제작자: Yann Kervran, Kuutti Siitonen
+- 출처: https://polyhaven.com/a/desk_lamp_arm_01
+- 저장: assets-3d-lowpoly-3 polyhaven-desk_lamp_arm_01/polyhaven-desk_lamp_arm_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Didelta Spinosa (slug polyhaven-didelta_spinosa), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/didelta_spinosa
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-didelta_spinosa-v1/polyhaven-didelta_spinosa.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Digital Wrist Watch (slug polyhaven-digital_wrist_watch), 라이선스: CC0, 제작자: Adrian C
+- 출처: https://polyhaven.com/a/digital_wrist_watch
+- 저장: assets-3d-lowpoly-3 polyhaven-digital_wrist_watch/polyhaven-digital_wrist_watch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Dining Chair 02 (slug polyhaven-dining_chair_02), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/dining_chair_02
+- 저장: assets-3d-lowpoly-3 polyhaven-dining_chair_02/polyhaven-dining_chair_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Dirty Football (slug polyhaven-dirty_football), 라이선스: CC0, 제작자: Rohit Seervi
+- 출처: https://polyhaven.com/a/dirty_football
+- 저장: assets-3d-lowpoly-3 polyhaven-dirty_football/polyhaven-dirty_football.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Drain Cleaner (slug polyhaven-drain_cleaner), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/drain_cleaner
+- 저장: assets-3d-lowpoly-3 polyhaven-drain_cleaner/polyhaven-drain_cleaner.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Drawer Cabinet (slug polyhaven-drawer_cabinet), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/drawer_cabinet
+- 저장: assets-3d-lowpoly-3 polyhaven-drawer_cabinet/polyhaven-drawer_cabinet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Drill Press 01 (slug polyhaven-drill_press_01), 라이선스: CC0, 제작자: Viktor
+- 출처: https://polyhaven.com/a/drill_press_01
+- 저장: assets-3d-lowpoly-3 polyhaven-drill_press_01/polyhaven-drill_press_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 팩: Poly Haven Dry Branches Medium 01 (slug polyhaven-dry_branches_medium_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/dry_branches_medium_01
+- 저장: assets-3d-lowpoly-3 polyhaven-dry_branches_medium_01/polyhaven-dry_branches_medium_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2888→2898, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261212-16 자동 수집 등록 (20팩, 2026-12-12 16:35 KST)
 
 - 팩: Poly Haven Coast Rocks 05 (slug polyhaven-coast_rocks_05), 라이선스: CC0, 제작자: Rob Tuytel

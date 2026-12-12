@@ -1,5 +1,89 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261212-16 자동 수집 등록 (20팩, 2026-12-12 16:35 KST)
+
+- 팩: Poly Haven Coast Rocks 05 (slug polyhaven-coast_rocks_05), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/coast_rocks_05
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coast_rocks_05-v1/polyhaven-coast_rocks_05.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Coastal Cliff 01 (slug polyhaven-coastal_cliff_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coastal_cliff_01
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coastal_cliff_01-v1/polyhaven-coastal_cliff_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Coastal Cliff 02 (slug polyhaven-coastal_cliff_02), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/coastal_cliff_02
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-coastal_cliff_02-v1/polyhaven-coastal_cliff_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Coffee Table Round 01 (slug polyhaven-coffee_table_round_01), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/coffee_table_round_01
+- 저장: assets-3d-lowpoly-3 polyhaven-coffee_table_round_01/polyhaven-coffee_table_round_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Compost Bag 02 (slug polyhaven-compost_bag_02), 라이선스: CC0, 제작자: Satyaki Mandal
+- 출처: https://polyhaven.com/a/compost_bag_02
+- 저장: assets-3d-lowpoly-3 polyhaven-compost_bag_02/polyhaven-compost_bag_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Compost Bags (slug polyhaven-compost_bags), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/compost_bags
+- 저장: assets-3d-lowpoly-3 polyhaven-compost_bags/polyhaven-compost_bags.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Concrete Cat Statue (slug polyhaven-concrete_cat_statue), 라이선스: CC0, 제작자: Rico Cilliers, Riley Queen
+- 출처: https://polyhaven.com/a/concrete_cat_statue
+- 저장: assets-3d-lowpoly-3 polyhaven-concrete_cat_statue/polyhaven-concrete_cat_statue.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Concrete Road Barrier (slug polyhaven-concrete_road_barrier), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/concrete_road_barrier
+- 저장: assets-3d-lowpoly-3 polyhaven-concrete_road_barrier/polyhaven-concrete_road_barrier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Concrete Road Barrier 02 (slug polyhaven-concrete_road_barrier_02), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/concrete_road_barrier_02
+- 저장: assets-3d-lowpoly-3 polyhaven-concrete_road_barrier_02/polyhaven-concrete_road_barrier_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Covered Car (slug polyhaven-covered_car), 라이선스: CC0, 제작자: MP
+- 출처: https://polyhaven.com/a/covered_car
+- 저장: assets-3d-lowpoly-3 polyhaven-covered_car/polyhaven-covered_car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Croissant (slug polyhaven-croissant), 라이선스: CC0, 제작자: Greg Zaal, Dario Barresi
+- 출처: https://polyhaven.com/a/croissant
+- 저장: assets-3d-lowpoly-3 polyhaven-croissant/polyhaven-croissant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Cross Pein Hammer (slug polyhaven-cross_pein_hammer), 라이선스: CC0, 제작자: Tics
+- 출처: https://polyhaven.com/a/cross_pein_hammer
+- 저장: assets-3d-lowpoly-3 polyhaven-cross_pein_hammer/polyhaven-cross_pein_hammer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Crowbar 01 (slug polyhaven-crowbar_01), 라이선스: CC0, 제작자: Alexander Otterbeck
+- 출처: https://polyhaven.com/a/crowbar_01
+- 저장: assets-3d-lowpoly-3 polyhaven-crowbar_01/polyhaven-crowbar_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Crystalline Iceplant (slug polyhaven-crystalline_iceplant), 라이선스: CC0, 제작자: James Ray Cock, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/crystalline_iceplant
+- 저장: assets-3d-lowpoly-3 polyhaven-crystalline_iceplant/polyhaven-crystalline_iceplant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Dandelion 01 (slug polyhaven-dandelion_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/dandelion_01
+- 저장: assets-3d-lowpoly-3 polyhaven-dandelion_01/polyhaven-dandelion_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Dartboard (slug polyhaven-dartboard), 라이선스: CC0, 제작자: Satyaki Mandal
+- 출처: https://polyhaven.com/a/dartboard
+- 저장: assets-3d-lowpoly-3 polyhaven-dartboard/polyhaven-dartboard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Dead Quiver Branch 01 (slug polyhaven-dead_quiver_branch_01), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/dead_quiver_branch_01
+- 저장: assets-3d-lowpoly-3 polyhaven-dead_quiver_branch_01/polyhaven-dead_quiver_branch_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Dead Quiver Branch 02 (slug polyhaven-dead_quiver_branch_02), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/dead_quiver_branch_02
+- 저장: assets-3d-lowpoly-3 polyhaven-dead_quiver_branch_02/polyhaven-dead_quiver_branch_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Dead Quiver Trunk (slug polyhaven-dead_quiver_trunk), 라이선스: CC0, 제작자: James Ray Cock, Dario Barresi, Rico Cilliers
+- 출처: https://polyhaven.com/a/dead_quiver_trunk
+- 저장: assets-3d-lowpoly-3 polyhaven-dead_quiver_trunk/polyhaven-dead_quiver_trunk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 팩: Poly Haven Dead Tree Trunk (slug polyhaven-dead_tree_trunk), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/dead_tree_trunk
+- 저장: assets-3d-lowpoly-3 polyhaven-dead_tree_trunk/polyhaven-dead_tree_trunk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2868→2888, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261212-11 자동 수집 등록 (10팩, 2026-12-12 11:33 KST)
 
 - 팩: Poly Haven Classic Laptop (slug polyhaven-classic_laptop), 라이선스: CC0, 제작자: Arrangemonk

@@ -1,22 +1,43 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b4d1ff90e665d50885b002f3880a13d7ccada7b6`
+> generated from `catalog.csv@b4b50c01d2a8cba01d26bbe372a0228cb3c587ba`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1174개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1195개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽**
 
-현재 쪽: 374행 (전체 1174개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 395행 (전체 1195개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Junk Food Pack](https://quaternius.com/packs/junkfood.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/junk-food-pack/junk-food-pack.zip) | 2026-11-09 |
+| [Mini Shop](https://kenney.nl/assets/mini-shop) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/mini-shop/kenney_mini-shop_2.1.zip) | 2026-11-09 |
+| [Cube World Kit (Aug 2023)](https://quaternius.com/packs/cubeworldkit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/cube-world-kit/cube-world-kit.zip) | 2026-11-07 |
+| [Cyberpunk Game Kit (July 2022)](https://quaternius.com/packs/cyberpunkgamekit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/cyberpunk-game-kit/cyberpunk-game-kit-part1.zip) | 2026-11-07 |
+| [Full Dice Set](https://opengameart.org/content/full-dice-set) | `model-3d` | rehcub | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/full-dice-set/full-dice-set.zip) | 2026-11-07 |
+| [Human Token](https://opengameart.org/content/human-token) | `model-3d` | Clint Bellanger | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/human-token/human-token.zip) | 2026-11-07 |
+| [Medieval Town Base](https://kenney.nl/assets/medieval-town-base) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/medieval-town-base/medieval-town-base.zip) | 2026-11-07 |
+| [Sushi Restaurant Kit (May 2023)](https://quaternius.com/packs/sushirestaurantkit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/sushi-restaurant-kit/sushi-restaurant-kit-part1.zip) | 2026-11-07 |
+| [Ultimate Fantasy RTS (August 2022)](https://quaternius.com/packs/ultimatefantasyrts.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/ultimate-fantasy-rts/ultimate-fantasy-rts-part1.zip) | 2026-11-07 |
+| [Ultimate Modular Ruins Pack (August 2021)](https://quaternius.com/packs/ultimatemodularruins.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/ultimate-modular-ruins-pack/ultimate-modular-ruins-pack-part1.zip) | 2026-11-07 |
+| [Ultimate Modular Women Pack (February 2022)](https://quaternius.com/packs/ultimatemodularwomen.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/ultimate-modular-women-pack/ultimate-modular-women-pack-part1.zip) | 2026-11-07 |
+| [Ultimate Monsters (October 2022)](https://quaternius.com/packs/ultimatemonsters.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/ultimate-monsters/ultimate-monsters-part1.zip) | 2026-11-07 |
+| [Ultimate Nature Pack (June 2019)](https://quaternius.com/packs/ultimatenature.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/ultimate-nature-pack/ultimate-nature-pack-part1.zip) | 2026-11-07 |
+| [Weapon Pack](https://kenney.nl/assets/weapon-pack) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/weapon-pack/weapon-pack.zip) | 2026-11-07 |
+| [Zombie Apocalypse Kit (March 2024)](https://quaternius.com/packs/zombieapocalypsekit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/zombie-apocalypse-kit/zombie-apocalypse-kit-part1.zip) | 2026-11-07 |
+| [CyberCity Hover Car](https://github.com/achrefelouafi/CyberCityThreeJS) | `model-3d` | Chiro Studio (achrefelouafi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v9.0/cybercity-hover-car.zip) | 2026-11-06 |
+| [Magical Gyroscope](https://sketchfab.com/3d-models/magical-gyroscope-a3f110c0d2944a2dbff78709eb8f3984) | `model-3d` | reddification | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v9.0/magical-gyroscope.zip) | 2026-11-06 |
+| [Phoenix Bird](https://sketchfab.com/3d-models/phoenix-bird-844ba0cf144a413ea92c779f18912042) | `model-3d` | NORBERTO-3D | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v9.0/phoenix-bird.zip) | 2026-11-06 |
+| [Robot Expressive](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive) | `model-3d` | Tomás Laulhé (Quaternius) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v9.0/robot-expressive.zip) | 2026-11-06 |
+| [Two-Headed Snake](https://sketchfab.com/3d-models/two-headed-snake-fbx-2154cfc2e43f4f959b917f4e1a1fa935) | `model-3d` | Providence Secretary (NIEZDE) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v9.0/two-headed-snake.zip) | 2026-11-06 |
+| [19 Low-Poly Fantasy Weapons](https://opengameart.org/content/19-low-poly-fantasy-weapons) | `model-3d` | Tabasco | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.27/19-low-poly-fantasy-weapons.zip) | 2026-11-04 |
 | [3D City](https://opengameart.org/content/3d-city) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.31/3d-city.zip) | 2026-11-04 |
 | [3d Greek Weapons Set](https://opengameart.org/content/3d-greek-weapons-set) | `model-3d` | raymoohawk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.30/3d-greek-weapons-set.zip) | 2026-11-04 |
 | [3D Gum Bot](https://opengameart.org/content/3d-gum-bot) | `model-3d` | surt | CC0 | X | X | 2개 분할 | 2026-11-04 |

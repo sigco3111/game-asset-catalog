@@ -1,5 +1,93 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261213-06 자동 수집 등록 (21팩, 2026-12-13 06:27 KST)
+
+- 팩: Poly Haven Flower Stinkkruid (slug polyhaven-flower_stinkkruid), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers
+- 출처: https://polyhaven.com/a/flower_stinkkruid
+- 저장: assets-3d-lowpoly-3 polyhaven-flower_stinkkruid/polyhaven-flower_stinkkruid.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Flower Ursinia (slug polyhaven-flower_ursinia), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers
+- 출처: https://polyhaven.com/a/flower_ursinia
+- 저장: assets-3d-lowpoly-3 polyhaven-flower_ursinia/polyhaven-flower_ursinia.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Folding Wooden Stool (slug polyhaven-folding_wooden_stool), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/folding_wooden_stool
+- 저장: assets-3d-lowpoly-3 polyhaven-folding_wooden_stool/polyhaven-folding_wooden_stool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Food Apple 01 (slug polyhaven-food_apple_01), 라이선스: CC0, 제작자: Oliver Harries
+- 출처: https://polyhaven.com/a/food_apple_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_apple_01/polyhaven-food_apple_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Food Avocado 01 (slug polyhaven-food_avocado_01), 라이선스: CC0, 제작자: Oliver Harries
+- 출처: https://polyhaven.com/a/food_avocado_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_avocado_01/polyhaven-food_avocado_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Food Ginger 01 (slug polyhaven-food_ginger_01), 라이선스: CC0, 제작자: Oliver Harries
+- 출처: https://polyhaven.com/a/food_ginger_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_ginger_01/polyhaven-food_ginger_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Food Kiwi 01 (slug polyhaven-food_kiwi_01), 라이선스: CC0, 제작자: Oliver Harries
+- 출처: https://polyhaven.com/a/food_kiwi_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_kiwi_01/polyhaven-food_kiwi_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Food Lime 01 (slug polyhaven-food_lime_01), 라이선스: CC0, 제작자: Oliver Harries
+- 출처: https://polyhaven.com/a/food_lime_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_lime_01/polyhaven-food_lime_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Food Lychee 01 (slug polyhaven-food_lychee_01), 라이선스: CC0, 제작자: Oliver Harries
+- 출처: https://polyhaven.com/a/food_lychee_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_lychee_01/polyhaven-food_lychee_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Pears Asian 01 (slug polyhaven-food_pears_asian_01), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/food_pears_asian_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_pears_asian_01/polyhaven-food_pears_asian_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Food Pomegranate 01 (slug polyhaven-food_pomegranate_01), 라이선스: CC0, 제작자: Oliver Harries
+- 출처: https://polyhaven.com/a/food_pomegranate_01
+- 저장: assets-3d-lowpoly-3 polyhaven-food_pomegranate_01/polyhaven-food_pomegranate_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Football (slug polyhaven-football), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/football
+- 저장: assets-3d-lowpoly-3 polyhaven-football/polyhaven-football.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Gallinera Chair (slug polyhaven-gallinera_chair), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/gallinera_chair
+- 저장: assets-3d-lowpoly-3 polyhaven-gallinera_chair/polyhaven-gallinera_chair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Gallinera Table (slug polyhaven-gallinera_table), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/gallinera_table
+- 저장: assets-3d-lowpoly-3 polyhaven-gallinera_table/polyhaven-gallinera_table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Gamepad (slug polyhaven-gamepad), 라이선스: CC0, 제작자: Josh Dean
+- 출처: https://polyhaven.com/a/gamepad
+- 저장: assets-3d-lowpoly-3 polyhaven-gamepad/polyhaven-gamepad.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Gaming Console (slug polyhaven-gaming_console), 라이선스: CC0, 제작자: Sean Buckley
+- 출처: https://polyhaven.com/a/gaming_console
+- 저장: assets-3d-lowpoly-3 polyhaven-gaming_console/polyhaven-gaming_console.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Garden Gloves 01 (slug polyhaven-garden_gloves_01), 라이선스: CC0, 제작자: Satyaki Mandal
+- 출처: https://polyhaven.com/a/garden_gloves_01
+- 저장: assets-3d-lowpoly-3 polyhaven-garden_gloves_01/polyhaven-garden_gloves_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Garden Gnome (slug polyhaven-garden_gnome), 라이선스: CC0, 제작자: Bhargav Kubal
+- 출처: https://polyhaven.com/a/garden_gnome
+- 저장: assets-3d-lowpoly-3 polyhaven-garden_gnome/polyhaven-garden_gnome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Garden Hose Wall Mounted 01 (slug polyhaven-garden_hose_wall_mounted_01), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/garden_hose_wall_mounted_01
+- 저장: assets-3d-lowpoly-3 polyhaven-garden_hose_wall_mounted_01/polyhaven-garden_hose_wall_mounted_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Garden Sprinkler 01 (slug polyhaven-garden_sprinkler_01), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/garden_sprinkler_01
+- 저장: assets-3d-lowpoly-3 polyhaven-garden_sprinkler_01/polyhaven-garden_sprinkler_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 팩: Poly Haven Gate Latch 01 (slug polyhaven-gate_latch_01), 라이선스: CC0, 제작자: Desktoy
+- 출처: https://polyhaven.com/a/gate_latch_01
+- 저장: assets-3d-lowpoly-3 polyhaven-gate_latch_01/polyhaven-gate_latch_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2921→2942, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261212-21 자동 수집 등록 (20팩, 2026-12-12 21:35 KST)
 
 - 팩: Poly Haven Dry Quiver Leaf (slug polyhaven-dry_quiver_leaf), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers

@@ -1,5 +1,49 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261213-10 자동 수집 등록 (10팩, 2026-12-13 10:22 KST)
+
+- 팩: Poly Haven Gothic Coffee Table (slug polyhaven-gothic_coffee_table), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/gothic_coffee_table
+- 저장: assets-3d-lowpoly-3 polyhaven-gothic_coffee_table/polyhaven-gothic_coffee_table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Gothic Statue (slug polyhaven-gothic_statue), 라이선스: CC0, 제작자: Benny Weimer
+- 출처: https://polyhaven.com/a/gothic_statue
+- 저장: assets-3d-lowpoly-3 polyhaven-gothic_statue/polyhaven-gothic_statue.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Grass Bermuda 01 (slug polyhaven-grass_bermuda_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/grass_bermuda_01
+- 저장: assets-3d-lowpoly-3 polyhaven-grass_bermuda_01/polyhaven-grass_bermuda_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Grass Medium 02 (slug polyhaven-grass_medium_02), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/grass_medium_02
+- 저장: assets-3d-lowpoly-3 polyhaven-grass_medium_02/polyhaven-grass_medium_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Hamburger Buns (slug polyhaven-hamburger_buns), 라이선스: CC0, 제작자: Alexander Shulha
+- 출처: https://polyhaven.com/a/hamburger_buns
+- 저장: assets-3d-lowpoly-3 polyhaven-hamburger_buns/polyhaven-hamburger_buns.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Hand Plane No4 (slug polyhaven-hand_plane_no4), 라이선스: CC0, 제작자: Satyaki Mandal
+- 출처: https://polyhaven.com/a/hand_plane_no4
+- 저장: assets-3d-lowpoly-3 polyhaven-hand_plane_no4/polyhaven-hand_plane_no4.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Hand Truck (slug polyhaven-hand_truck), 라이선스: CC0, 제작자: Mutanzom3D
+- 출처: https://polyhaven.com/a/hand_truck
+- 저장: assets-3d-lowpoly-3 polyhaven-hand_truck/polyhaven-hand_truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Handsaw Wood (slug polyhaven-handsaw_wood), 라이선스: CC0, 제작자: Konrad Szałankiewicz
+- 출처: https://polyhaven.com/a/handsaw_wood
+- 저장: assets-3d-lowpoly-3 polyhaven-handsaw_wood/polyhaven-handsaw_wood.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Hanging Industrial Lamp (slug polyhaven-hanging_industrial_lamp), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/hanging_industrial_lamp
+- 저장: assets-3d-lowpoly-3 polyhaven-hanging_industrial_lamp/polyhaven-hanging_industrial_lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 팩: Poly Haven Hanging Picture Frame 01 (slug polyhaven-hanging_picture_frame_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/hanging_picture_frame_01
+- 저장: assets-3d-lowpoly-3 polyhaven-hanging_picture_frame_01/polyhaven-hanging_picture_frame_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2942→2952, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261213-06 자동 수집 등록 (21팩, 2026-12-13 06:27 KST)
 
 - 팩: Poly Haven Flower Stinkkruid (slug polyhaven-flower_stinkkruid), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers

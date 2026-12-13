@@ -1,22 +1,32 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b4b50c01d2a8cba01d26bbe372a0228cb3c587ba`
+> generated from `catalog.csv@bd0a4f22e6b2f746d75d2043a5f400ab451462a5`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1195개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1205개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-이 목록은 3쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽**
+이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽** · [4쪽](category-model-3d-4.md)
 
-현재 쪽: 395행 (전체 1195개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1205개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Pine Tree](https://opengameart.org/content/pine-tree) | `model-3d` | trent\_taray | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/pine-tree/pine-tree.zip) | 2026-11-12 |
+| [Sci-Fi Rotary Turret](https://opengameart.org/content/sci-fi-rotary-turret) | `model-3d` | David W CG | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v9.1/sci-fi-rotary-turret.zip) | 2026-11-12 |
+| [Sci-Fi Shipping Crate](https://opengameart.org/content/sci-fi-shipping-crate) | `model-3d` | David W CG | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/sci-fi-shipping-crate/sci-fi-shipping-crate.zip) | 2026-11-12 |
+| [Swinging blade trap](https://opengameart.org/content/swinging-blade-trap) | `model-3d` | Q2DENJINDREW | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/swinging-blade-trap/swinging-blade-trap.zip) | 2026-11-12 |
+| [Wooden crate](https://opengameart.org/content/wooden-crate-0) | `model-3d` | EmoPreben | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v9.1/wooden-crate.zip) | 2026-11-12 |
+| [Modular Streets Pack (March 2018)](https://quaternius.com/packs/modularstreets.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/modular-streets-pack/modular-streets-pack.zip) | 2026-11-10 |
+| [Modular Train Pack (April 2019)](https://quaternius.com/packs/modulartrain.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/modular-train-pack/modular-train-pack.zip) | 2026-11-10 |
+| [Simple Buildings Pack (August 2017)](https://quaternius.com/packs/simplebuildings.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/simple-buildings-pack/simple-buildings-pack.zip) | 2026-11-10 |
+| [Ultimate Guns Pack (July 2019)](https://quaternius.com/packs/ultimategun.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/ultimate-guns-pack/ultimate-guns-pack.zip) | 2026-11-10 |
+| [Fish Model Gallery](https://cda-social.github.io/fish/gallery.html) | `model-3d` | なちゃっと | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/fish-model-gallery/fish-kit.zip) | 2026-11-09 |
 | [Junk Food Pack](https://quaternius.com/packs/junkfood.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/junk-food-pack/junk-food-pack.zip) | 2026-11-09 |
 | [Mini Shop](https://kenney.nl/assets/mini-shop) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/mini-shop/kenney_mini-shop_2.1.zip) | 2026-11-09 |
 | [Cube World Kit (Aug 2023)](https://quaternius.com/packs/cubeworldkit.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/cube-world-kit/cube-world-kit.zip) | 2026-11-07 |
@@ -407,8 +417,3 @@
 | [Stylized Boxes](https://opengameart.org/content/stylized-boxes) | `model-3d` | rubberduck | CC0 | X | X | 5개 분할 | 2026-10-28 |
 | [Stylized Hand-Painted Stone Blocks](https://opengameart.org/content/stylized-hand-painted-stone-blocks) | `model-3d` | rubberduck | CC0 | X | X | 4개 분할 | 2026-10-28 |
 | [Stylized Nature MegaKit](https://opengameart.org/content/stylized-nature-megakit) | `model-3d` | Quaternius | CC0 | X | X | 10개 분할 | 2026-10-28 |
-| [Tower Defense Kit](https://kenney.nl/assets/tower-defense-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v3.0/tower-defense-kit.zip) | 2026-10-28 |
-| [Universal Animation Library](https://opengameart.org/content/universal-animation-library) | `model-3d` | Quaternius | CC0 | X | X | 2개 분할 | 2026-10-28 |
-| [Universal Animation Library 2](https://opengameart.org/content/universal-animation-library-2) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v6.0/universal-animation-library-2.zip) | 2026-10-28 |
-| [Vegetation Asset Pack](https://opengameart.org/content/free-vegetation-asset-pack) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v7.0/free-vegetation-asset-pack.zip) | 2026-10-28 |
-| [Voxel Low Poly Hybrid Cave Pack](https://opengameart.org/content/voxel-low-poly-hybrid-cave-pack) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.5/voxel-low-poly-hybrid-cave-pack.zip) | 2026-10-28 |

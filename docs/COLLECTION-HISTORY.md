@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261214-04 자동 수집 등록 (3팩, 2026-12-14 04:32 KST)
+
+- 팩: Child (slug child), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/child-base
+- 저장: assets-3d-polyfork child/child.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3000→3003, 기존 행 불변 확인
+- 팩: Low Wooden Fence Run (slug low-wooden-fence-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/low-wooden-fence-run-33d96a
+- 저장: assets-3d-polyfork low-wooden-fence-run/low-wooden-fence-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3000→3003, 기존 행 불변 확인
+- 팩: Standing Rune Stone (slug standing-rune-stone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/standing-rune-stone-fe9c7e
+- 저장: assets-3d-polyfork standing-rune-stone/standing-rune-stone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3000→3003, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261213-23 자동 수집 등록 (23팩, 2026-12-13 23:42 KST)
 
 - 팩: Poly Haven Large Iron Gate (slug polyhaven-large_iron_gate), 라이선스: CC0, 제작자: Josh Dean

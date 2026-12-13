@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2a5a527a5fe0180a4cc50285f504f470b4030057`
+> generated from `catalog.csv@9a2c76f74d6203affd08ca3e2273ac45ef37dbfb`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,7 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Child](https://polyfork.dev/asset/child-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/child/child.zip) | 2026-12-13 |
 | [Leafy Branch](https://polyfork.dev/asset/leafy-branch-627a55) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leafy-branch/leafy-branch.zip) | 2026-12-13 |
+| [Low Wooden Fence Run](https://polyfork.dev/asset/low-wooden-fence-run-33d96a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/low-wooden-fence-run/low-wooden-fence-run.zip) | 2026-12-13 |
 | [Pet Playpen Run](https://polyfork.dev/asset/pet-playpen-run-638f80) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-playpen-run/pet-playpen-run.zip) | 2026-12-13 |
 | [Pet Steps](https://polyfork.dev/asset/pet-steps-bcaf7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-steps/pet-steps.zip) | 2026-12-13 |
 | [Poly Haven Gothic Coffee Table](https://polyhaven.com/a/gothic_coffee_table) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothic_coffee_table/polyhaven-gothic_coffee_table.zip) | 2026-12-13 |
@@ -71,6 +73,7 @@
 | [Poly Haven Metal Jug](https://polyhaven.com/a/metal_jug) | `model-3d` | Anzor Lezhava | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_jug/polyhaven-metal_jug.zip) | 2026-12-13 |
 | [Poly Haven Metal Office Desk](https://polyhaven.com/a/metal_office_desk) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_office_desk/polyhaven-metal_office_desk.zip) | 2026-12-13 |
 | [Poly Haven Metal Stool 01](https://polyhaven.com/a/metal_stool_01) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_stool_01/polyhaven-metal_stool_01.zip) | 2026-12-13 |
+| [Standing Rune Stone](https://polyfork.dev/asset/standing-rune-stone-fe9c7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/standing-rune-stone/standing-rune-stone.zip) | 2026-12-13 |
 | [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-worker-with-spade/farm-worker-with-spade.zip) | 2026-12-12 |
 | [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/field-tile/field-tile.zip) | 2026-12-12 |
 | [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lattice-tower-steel-suspension-bridge-with-trussed-side-spans/lattice-tower-steel-suspension-bridge-with-trussed-side-spans.zip) | 2026-12-12 |
@@ -110,6 +113,3 @@
 | [Poly Haven Didelta Spinosa](https://polyhaven.com/a/didelta_spinosa) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-didelta_spinosa-v1/polyhaven-didelta_spinosa.zip) | 2026-12-12 |
 | [Poly Haven Digital Wrist Watch](https://polyhaven.com/a/digital_wrist_watch) | `model-3d` | Adrian C | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-digital_wrist_watch/polyhaven-digital_wrist_watch.zip) | 2026-12-12 |
 | [Poly Haven Dining Chair 02](https://polyhaven.com/a/dining_chair_02) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dining_chair_02/polyhaven-dining_chair_02.zip) | 2026-12-12 |
-| [Poly Haven Dirty Football](https://polyhaven.com/a/dirty_football) | `model-3d` | Rohit Seervi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dirty_football/polyhaven-dirty_football.zip) | 2026-12-12 |
-| [Poly Haven Drain Cleaner](https://polyhaven.com/a/drain_cleaner) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drain_cleaner/polyhaven-drain_cleaner.zip) | 2026-12-12 |
-| [Poly Haven Drawer Cabinet](https://polyhaven.com/a/drawer_cabinet) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drawer_cabinet/polyhaven-drawer_cabinet.zip) | 2026-12-12 |

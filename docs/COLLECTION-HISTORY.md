@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261213-13 자동 수집 등록 (3팩, 2026-12-13 13:25 KST)
+
+- 팩: Leafy Branch (slug leafy-branch), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/leafy-branch-627a55
+- 저장: assets-3d-polyfork leafy-branch/leafy-branch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2952→2955, 기존 행 불변 확인
+- 팩: Pet Playpen Run (slug pet-playpen-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/pet-playpen-run-638f80
+- 저장: assets-3d-polyfork pet-playpen-run/pet-playpen-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2952→2955, 기존 행 불변 확인
+- 팩: Pet Steps (slug pet-steps), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/pet-steps-bcaf7a
+- 저장: assets-3d-polyfork pet-steps/pet-steps.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 2952→2955, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261213-10 자동 수집 등록 (10팩, 2026-12-13 10:22 KST)
 
 - 팩: Poly Haven Gothic Coffee Table (slug polyhaven-gothic_coffee_table), 라이선스: CC0, 제작자: Ulan Cabanilla

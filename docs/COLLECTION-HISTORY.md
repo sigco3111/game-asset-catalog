@@ -1,5 +1,49 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261214-05 자동 수집 등록 (10팩, 2026-12-14 05:28 KST)
+
+- 팩: Poly Haven Metal Stool 02 (slug polyhaven-metal_stool_02), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/metal_stool_02
+- 저장: assets-3d-lowpoly-3 polyhaven-metal_stool_02/polyhaven-metal_stool_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Metal Stool 03 (slug polyhaven-metal_stool_03), 라이선스: CC0, 제작자: Flo Tasser
+- 출처: https://polyhaven.com/a/metal_stool_03
+- 저장: assets-3d-lowpoly-3 polyhaven-metal_stool_03/polyhaven-metal_stool_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Metal Tool Chest (slug polyhaven-metal_tool_chest), 라이선스: CC0, 제작자: Yann Kervran, John Hutcheson
+- 출처: https://polyhaven.com/a/metal_tool_chest
+- 저장: assets-3d-lowpoly-3 polyhaven-metal_tool_chest/polyhaven-metal_tool_chest.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Metal Toolbox (slug polyhaven-metal_toolbox), 라이선스: CC0, 제작자: Mateusz Sadek
+- 출처: https://polyhaven.com/a/metal_toolbox
+- 저장: assets-3d-lowpoly-3 polyhaven-metal_toolbox/polyhaven-metal_toolbox.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Metal Trash Can (slug polyhaven-metal_trash_can), 라이선스: CC0, 제작자: GurJas Studios
+- 출처: https://polyhaven.com/a/metal_trash_can
+- 저장: assets-3d-lowpoly-3 polyhaven-metal_trash_can/polyhaven-metal_trash_can.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Mid Century Lounge Chair (slug polyhaven-mid_century_lounge_chair), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/mid_century_lounge_chair
+- 저장: assets-3d-lowpoly-3 polyhaven-mid_century_lounge_chair/polyhaven-mid_century_lounge_chair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Modern Arm Chair 01 (slug polyhaven-modern_arm_chair_01), 라이선스: CC0, 제작자: Vibrant Nordic
+- 출처: https://polyhaven.com/a/modern_arm_chair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-modern_arm_chair_01/polyhaven-modern_arm_chair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Modern Ceiling Lamp 01 (slug polyhaven-modern_ceiling_lamp_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/modern_ceiling_lamp_01
+- 저장: assets-3d-lowpoly-3 polyhaven-modern_ceiling_lamp_01/polyhaven-modern_ceiling_lamp_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Modern Coffee Table 01 (slug polyhaven-modern_coffee_table_01), 라이선스: CC0, 제작자: Amin
+- 출처: https://polyhaven.com/a/modern_coffee_table_01
+- 저장: assets-3d-lowpoly-3 polyhaven-modern_coffee_table_01/polyhaven-modern_coffee_table_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 팩: Poly Haven Modern Coffee Table 02 (slug polyhaven-modern_coffee_table_02), 라이선스: CC0, 제작자: Amin
+- 출처: https://polyhaven.com/a/modern_coffee_table_02
+- 저장: assets-3d-lowpoly-3 polyhaven-modern_coffee_table_02/polyhaven-modern_coffee_table_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3003→3013, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261214-04 자동 수집 등록 (3팩, 2026-12-14 04:32 KST)
 
 - 팩: Child (slug child), 라이선스: CC-BY 4.0, 제작자: Polyfork

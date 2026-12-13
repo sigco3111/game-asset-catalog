@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a2c76f74d6203affd08ca3e2273ac45ef37dbfb`
+> generated from `catalog.csv@6069888e0935fd55298047253407c605dcbffd45`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1256개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1266개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md)
 
-현재 쪽: 400행 (전체 1256개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1266개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -77,6 +77,16 @@
 | [Poly Haven Metal Jug](https://polyhaven.com/a/metal_jug) | `model-3d` | Anzor Lezhava | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_jug/polyhaven-metal_jug.zip) | 2026-12-13 |
 | [Poly Haven Metal Office Desk](https://polyhaven.com/a/metal_office_desk) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_office_desk/polyhaven-metal_office_desk.zip) | 2026-12-13 |
 | [Poly Haven Metal Stool 01](https://polyhaven.com/a/metal_stool_01) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_stool_01/polyhaven-metal_stool_01.zip) | 2026-12-13 |
+| [Poly Haven Metal Stool 02](https://polyhaven.com/a/metal_stool_02) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_stool_02/polyhaven-metal_stool_02.zip) | 2026-12-13 |
+| [Poly Haven Metal Stool 03](https://polyhaven.com/a/metal_stool_03) | `model-3d` | Flo Tasser | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_stool_03/polyhaven-metal_stool_03.zip) | 2026-12-13 |
+| [Poly Haven Metal Tool Chest](https://polyhaven.com/a/metal_tool_chest) | `model-3d` | Yann Kervran, John Hutcheson | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_tool_chest/polyhaven-metal_tool_chest.zip) | 2026-12-13 |
+| [Poly Haven Metal Toolbox](https://polyhaven.com/a/metal_toolbox) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_toolbox/polyhaven-metal_toolbox.zip) | 2026-12-13 |
+| [Poly Haven Metal Trash Can](https://polyhaven.com/a/metal_trash_can) | `model-3d` | GurJas Studios | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-metal_trash_can/polyhaven-metal_trash_can.zip) | 2026-12-13 |
+| [Poly Haven Mid Century Lounge Chair](https://polyhaven.com/a/mid_century_lounge_chair) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-mid_century_lounge_chair/polyhaven-mid_century_lounge_chair.zip) | 2026-12-13 |
+| [Poly Haven Modern Arm Chair 01](https://polyhaven.com/a/modern_arm_chair_01) | `model-3d` | Vibrant Nordic | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_arm_chair_01/polyhaven-modern_arm_chair_01.zip) | 2026-12-13 |
+| [Poly Haven Modern Ceiling Lamp 01](https://polyhaven.com/a/modern_ceiling_lamp_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_ceiling_lamp_01/polyhaven-modern_ceiling_lamp_01.zip) | 2026-12-13 |
+| [Poly Haven Modern Coffee Table 01](https://polyhaven.com/a/modern_coffee_table_01) | `model-3d` | Amin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_coffee_table_01/polyhaven-modern_coffee_table_01.zip) | 2026-12-13 |
+| [Poly Haven Modern Coffee Table 02](https://polyhaven.com/a/modern_coffee_table_02) | `model-3d` | Amin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_coffee_table_02/polyhaven-modern_coffee_table_02.zip) | 2026-12-13 |
 | [Standing Rune Stone](https://polyfork.dev/asset/standing-rune-stone-fe9c7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/standing-rune-stone/standing-rune-stone.zip) | 2026-12-13 |
 | [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-worker-with-spade/farm-worker-with-spade.zip) | 2026-12-12 |
 | [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/field-tile/field-tile.zip) | 2026-12-12 |
@@ -407,13 +417,3 @@
 | [The Blue Hour 1920s Characters](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | Patch (blendi) | CC0 | X | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip) | 2026-11-30 |
 | [The Blue Hour Art Deco Props](https://patch.gg/games/blendi/the-blue-hour) | `model-3d` | farhad.Guli, shakiller, AllQuad, eccwng, Saandy (수정: Patch) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-hour-artdeco-props/blue-hour-artdeco-props.zip) | 2026-11-30 |
 | [Chinese Garden Wall](https://polyfork.dev/asset/chinese-garden-wall-d2f1a1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-garden-wall/chinese-garden-wall.zip) | 2026-11-29 |
-| [Chinese Octagonal Pagoda](https://polyfork.dev/asset/chinese-octagonal-pagoda-e8d7aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-octagonal-pagoda/chinese-octagonal-pagoda.zip) | 2026-11-29 |
-| [Chinese Paifang Archway](https://polyfork.dev/asset/chinese-paifang-archway-8a9e41) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-paifang-archway/chinese-paifang-archway.zip) | 2026-11-29 |
-| [Chinese Zigzag Bridge](https://polyfork.dev/asset/chinese-zigzag-bridge-d8519e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-zigzag-bridge/chinese-zigzag-bridge.zip) | 2026-11-29 |
-| [Cotton Candy Cart](https://polyfork.dev/asset/cotton-candy-cart-b6ab7d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cotton-candy-cart/cotton-candy-cart.zip) | 2026-11-29 |
-| [Drop Tower Ride](https://polyfork.dev/asset/drop-tower-ride-9e616a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/drop-tower-ride/drop-tower-ride.zip) | 2026-11-29 |
-| [Fairy-Tale Castle Wall](https://polyfork.dev/asset/fairy-tale-castle-wall-c4cd8f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-castle-wall/fairy-tale-castle-wall.zip) | 2026-11-29 |
-| [Fairy-Tale Palace Keep](https://polyfork.dev/asset/fairy-tale-palace-keep-1e5165) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fairy-tale-palace-keep/fairy-tale-palace-keep.zip) | 2026-11-29 |
-| [Helter Skelter](https://polyfork.dev/asset/helter-skelter-013f44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/helter-skelter/helter-skelter.zip) | 2026-11-29 |
-| [Open Stable](https://polyfork.dev/asset/open-stable-dbf2d5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/open-stable/open-stable.zip) | 2026-11-29 |
-| [Toy Town Hospital](https://polyfork.dev/asset/toy-town-hospital-81dd0c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/toy-town-hospital/toy-town-hospital.zip) | 2026-11-29 |

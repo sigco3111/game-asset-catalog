@@ -1,5 +1,149 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261214-21 자동 수집 등록 (35팩, 2026-12-14 21:27 KST)
+
+- 팩: Poly Haven Moss 01 (slug polyhaven-moss_01), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/moss_01
+- 저장: assets-3d-lowpoly-3 polyhaven-moss_01/polyhaven-moss_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Mountainside (slug polyhaven-mountainside), 라이선스: CC0, 제작자: Dario Barresi, Rico Cilliers
+- 출처: https://polyhaven.com/a/mountainside
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-mountainside-v1/polyhaven-mountainside.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Mounted Fluorescent Lights (slug polyhaven-mounted_fluorescent_lights), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/mounted_fluorescent_lights
+- 저장: assets-3d-lowpoly-3 polyhaven-mounted_fluorescent_lights/polyhaven-mounted_fluorescent_lights.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Mousetrap (slug polyhaven-mousetrap), 라이선스: CC0, 제작자: GreenPixel
+- 출처: https://polyhaven.com/a/mousetrap
+- 저장: assets-3d-lowpoly-3 polyhaven-mousetrap/polyhaven-mousetrap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Multi Cleaner 5 Litre (slug polyhaven-multi_cleaner_5_litre), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/multi_cleaner_5_litre
+- 저장: assets-3d-lowpoly-3 polyhaven-multi_cleaner_5_litre/polyhaven-multi_cleaner_5_litre.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Multi Cleaner Bottle (slug polyhaven-multi_cleaner_bottle), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/multi_cleaner_bottle
+- 저장: assets-3d-lowpoly-3 polyhaven-multi_cleaner_bottle/polyhaven-multi_cleaner_bottle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Boulder 02 (slug polyhaven-namaqualand_boulder_02), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/namaqualand_boulder_02
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_boulder_02/polyhaven-namaqualand_boulder_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Boulder 03 (slug polyhaven-namaqualand_boulder_03), 라이선스: CC0, 제작자: Jenelle van Heerden, Dario Barresi
+- 출처: https://polyhaven.com/a/namaqualand_boulder_03
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_boulder_03/polyhaven-namaqualand_boulder_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Boulder 04 (slug polyhaven-namaqualand_boulder_04), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/namaqualand_boulder_04
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_boulder_04/polyhaven-namaqualand_boulder_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Boulder 05 (slug polyhaven-namaqualand_boulder_05), 라이선스: CC0, 제작자: Jenelle van Heerden, Dario Barresi
+- 출처: https://polyhaven.com/a/namaqualand_boulder_05
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_boulder_05/polyhaven-namaqualand_boulder_05.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Boulder 06 (slug polyhaven-namaqualand_boulder_06), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/namaqualand_boulder_06
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_boulder_06/polyhaven-namaqualand_boulder_06.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Boulders 01 (slug polyhaven-namaqualand_boulders_01), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/namaqualand_boulders_01
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_boulders_01/polyhaven-namaqualand_boulders_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Cliff 01 (slug polyhaven-namaqualand_cliff_01), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers
+- 출처: https://polyhaven.com/a/namaqualand_cliff_01
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_cliff_01/polyhaven-namaqualand_cliff_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Cliff 02 (slug polyhaven-namaqualand_cliff_02), 라이선스: CC0, 제작자: Dario Barresi, Rico Cilliers
+- 출처: https://polyhaven.com/a/namaqualand_cliff_02
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-namaqualand_cliff_02-v1/polyhaven-namaqualand_cliff_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Rocks 01 (slug polyhaven-namaqualand_rocks_01), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/namaqualand_rocks_01
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_rocks_01/polyhaven-namaqualand_rocks_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Namaqualand Stones 01 (slug polyhaven-namaqualand_stones_01), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/namaqualand_stones_01
+- 저장: assets-3d-lowpoly-3 polyhaven-namaqualand_stones_01/polyhaven-namaqualand_stones_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Nettle Plant (slug polyhaven-nettle_plant), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/nettle_plant
+- 저장: assets-3d-lowpoly-3 polyhaven-nettle_plant/polyhaven-nettle_plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Ocean Buoy (slug polyhaven-ocean_buoy), 라이선스: CC0, 제작자: Mateusz Sadek
+- 출처: https://polyhaven.com/a/ocean_buoy
+- 저장: assets-3d-lowpoly-3 polyhaven-ocean_buoy/polyhaven-ocean_buoy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Office Notepads (slug polyhaven-office_notepads), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/office_notepads
+- 저장: assets-3d-lowpoly-3 polyhaven-office_notepads/polyhaven-office_notepads.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Oil Tin (slug polyhaven-oil_tin), 라이선스: CC0, 제작자: Niklas
+- 출처: https://polyhaven.com/a/oil_tin
+- 저장: assets-3d-lowpoly-3 polyhaven-oil_tin/polyhaven-oil_tin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Old Bed Frame (slug polyhaven-old_bed_frame), 라이선스: CC0, 제작자: Luca B
+- 출처: https://polyhaven.com/a/old_bed_frame
+- 저장: assets-3d-lowpoly-3 polyhaven-old_bed_frame/polyhaven-old_bed_frame.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Old Military Crate (slug polyhaven-old_military_crate), 라이선스: CC0, 제작자: Jack Mava
+- 출처: https://polyhaven.com/a/old_military_crate
+- 저장: assets-3d-lowpoly-3 polyhaven-old_military_crate/polyhaven-old_military_crate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Old Tyre (slug polyhaven-old_tyre), 라이선스: CC0, 제작자: MP
+- 출처: https://polyhaven.com/a/old_tyre
+- 저장: assets-3d-lowpoly-3 polyhaven-old_tyre/polyhaven-old_tyre.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Ornate Medieval Dagger (slug polyhaven-ornate_medieval_dagger), 라이선스: CC0, 제작자: Sofia Pahaoja
+- 출처: https://polyhaven.com/a/ornate_medieval_dagger
+- 저장: assets-3d-lowpoly-3 polyhaven-ornate_medieval_dagger/polyhaven-ornate_medieval_dagger.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Ornate Medieval Mace (slug polyhaven-ornate_medieval_mace), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/ornate_medieval_mace
+- 저장: assets-3d-lowpoly-3 polyhaven-ornate_medieval_mace/polyhaven-ornate_medieval_mace.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Ornate Mirror 01 (slug polyhaven-ornate_mirror_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/ornate_mirror_01
+- 저장: assets-3d-lowpoly-3 polyhaven-ornate_mirror_01/polyhaven-ornate_mirror_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Ornate War Hammer (slug polyhaven-ornate_war_hammer), 라이선스: CC0, 제작자: James Ray Cock, Ulan Cabanilla
+- 출처: https://polyhaven.com/a/ornate_war_hammer
+- 저장: assets-3d-lowpoly-3 polyhaven-ornate_war_hammer/polyhaven-ornate_war_hammer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Othonna Cerarioides (slug polyhaven-othonna_cerarioides), 라이선스: CC0, 제작자: James Ray Cock, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/othonna_cerarioides
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-othonna_cerarioides-v1/polyhaven-othonna_cerarioides.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Outdoor Table Chair Set 01 (slug polyhaven-outdoor_table_chair_set_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/outdoor_table_chair_set_01
+- 저장: assets-3d-lowpoly-3 polyhaven-outdoor_table_chair_set_01/polyhaven-outdoor_table_chair_set_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Pachira Aquatica 01 (slug polyhaven-pachira_aquatica_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/pachira_aquatica_01
+- 저장: assets-3d-lowpoly-3 polyhaven-pachira_aquatica_01/polyhaven-pachira_aquatica_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Bench (slug polyhaven-painted_wooden_bench), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_bench
+- 저장: assets-3d-lowpoly-3 polyhaven-painted_wooden_bench/polyhaven-painted_wooden_bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Cabinet (slug polyhaven-painted_wooden_cabinet), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_cabinet
+- 저장: assets-3d-lowpoly-3 polyhaven-painted_wooden_cabinet/polyhaven-painted_wooden_cabinet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Cabinet 02 (slug polyhaven-painted_wooden_cabinet_02), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_cabinet_02
+- 저장: assets-3d-lowpoly-3 polyhaven-painted_wooden_cabinet_02/polyhaven-painted_wooden_cabinet_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Chair 01 (slug polyhaven-painted_wooden_chair_01), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/painted_wooden_chair_01
+- 저장: assets-3d-lowpoly-3 polyhaven-painted_wooden_chair_01/polyhaven-painted_wooden_chair_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Chair 02 (slug polyhaven-painted_wooden_chair_02), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_chair_02
+- 저장: assets-3d-lowpoly-3 polyhaven-painted_wooden_chair_02/polyhaven-painted_wooden_chair_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3040→3075, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261214-17 자동 수집 등록 (3팩, 2026-12-14 17:46 KST)
 
 - 팩: Leading Lady, 1930s Costume (slug leading-lady-1930s-costume), 라이선스: CC-BY 4.0, 제작자: Polyfork

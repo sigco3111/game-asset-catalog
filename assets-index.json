@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@db6c0bba6ad60647c8bca002599f6007a4011fb4",
-  "count": 3075,
+  "generated_from": "catalog.csv@a3c845129b5a10900ee8c373a5dac4ad58edea9a",
+  "count": 3076,
   "assets": [
     {
       "id": "assets-2d-pixel/micro-roguelike-1-2",
@@ -112899,6 +112899,44 @@
       "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-painted_wooden_chair_02/polyhaven-painted_wooden_chair_02.zip",
       "download_urls": [
         "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-painted_wooden_chair_02/polyhaven-painted_wooden_chair_02.zip"
+      ],
+      "sample": null,
+      "multipart": false,
+      "split_parts": []
+    },
+    {
+      "id": "assets-2d-pixel/일식의-성당-sun-knight-석재-pbr-텍스처-3종",
+      "name": "일식의 성당 (Sun Knight) 석재 PBR 텍스처 3종",
+      "repo": "assets-2d-pixel",
+      "file": "sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip",
+      "type": "2D 텍스처",
+      "category": "texture",
+      "tags": [
+        "texture",
+        "pbr",
+        "stone",
+        "cobblestone",
+        "polyhaven",
+        "sun-knight",
+        "1k"
+      ],
+      "effect_kind": [],
+      "author": "Rob Tuytel; Charlotte Baglioni; Dario Barresi; Dimitrios Savva",
+      "source_url": "https://polyhaven.com/a/cobblestone_floor_03",
+      "license": "CC0",
+      "license_note": null,
+      "license_family": "cc0",
+      "attribution": "optional: Poly Haven and named creators",
+      "attribution_required": false,
+      "ai_generated": false,
+      "added": "2026-12-15",
+      "added_at": "2026-12-15T08:34:46+09:00",
+      "notes": "Poly Haven 공식 1K JPG 3종: Cobblestone Floor 03 / Stone Wall 02 / Rock Face 04. 각 4맵(diff/nor_gl/arm/disp). ZIP README에 원본 3개 링크와 CC0 근거 수록.",
+      "preview": null,
+      "download_path": "sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip",
+      "download_urls": [
+        "https://github.com/sigco3111/assets-2d-pixel/raw/main/sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip"
       ],
       "sample": null,
       "multipart": false,

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@691c07855f315a164ff09020abdd4e2a60091540`
+> generated from `catalog.csv@d74d19340263c277deb57978924d9e9703f18a06`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Leading Lady, 1930s Costume](https://polyfork.dev/asset/leading-lady-196f04) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady-1930s-costume/leading-lady-1930s-costume.zip) | 2026-12-14 |
 | [Poly Haven Modern Wooden Cabinet](https://polyhaven.com/a/modern_wooden_cabinet) | `model-3d` | Patrik Pangerl | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_wooden_cabinet/polyhaven-modern_wooden_cabinet.zip) | 2026-12-14 |
 | [Poly Haven Modified Thermos](https://polyhaven.com/a/modified_thermos) | `model-3d` | Alex Weber | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modified_thermos/polyhaven-modified_thermos.zip) | 2026-12-14 |
 | [Poly Haven Modular Airduct Circular 01](https://polyhaven.com/a/modular_airduct_circular_01) | `model-3d` | Riley Queen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modular_airduct_circular_01/polyhaven-modular_airduct_circular_01.zip) | 2026-12-14 |
@@ -37,6 +38,8 @@
 | [Poly Haven Moon Rock 05](https://polyhaven.com/a/moon_rock_05) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_05/polyhaven-moon_rock_05.zip) | 2026-12-14 |
 | [Poly Haven Moon Rock 06](https://polyhaven.com/a/moon_rock_06) | `model-3d` | Greg Zaal, Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_06/polyhaven-moon_rock_06.zip) | 2026-12-14 |
 | [Poly Haven Moon Rock 07](https://polyhaven.com/a/moon_rock_07) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_07/polyhaven-moon_rock_07.zip) | 2026-12-14 |
+| [Serpentine S-Curved Brise-Soleil Modernist Slab](https://polyfork.dev/asset/serpentine-s-curved-brise-1b2282) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/serpentine-s-curved-brise-soleil-modernist-slab/serpentine-s-curved-brise-soleil-modernist-slab.zip) | 2026-12-14 |
+| [X-Pylon Twin-Deck Cable-Stayed River Bridge](https://polyfork.dev/asset/x-pylon-twin-deck-504b9d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/x-pylon-twin-deck-cable-stayed-river-bridge/x-pylon-twin-deck-cable-stayed-river-bridge.zip) | 2026-12-14 |
 | [Child](https://polyfork.dev/asset/child-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/child/child.zip) | 2026-12-13 |
 | [Leafy Branch](https://polyfork.dev/asset/leafy-branch-627a55) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leafy-branch/leafy-branch.zip) | 2026-12-13 |
 | [Low Wooden Fence Run](https://polyfork.dev/asset/low-wooden-fence-run-33d96a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/low-wooden-fence-run/low-wooden-fence-run.zip) | 2026-12-13 |
@@ -110,6 +113,3 @@
 | [Standing Rune Stone](https://polyfork.dev/asset/standing-rune-stone-fe9c7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/standing-rune-stone/standing-rune-stone.zip) | 2026-12-13 |
 | [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/farm-worker-with-spade/farm-worker-with-spade.zip) | 2026-12-12 |
 | [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/field-tile/field-tile.zip) | 2026-12-12 |
-| [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/lattice-tower-steel-suspension-bridge-with-trussed-side-spans/lattice-tower-steel-suspension-bridge-with-trussed-side-spans.zip) | 2026-12-12 |
-| [Low-Floor City Bus](https://polyfork.dev/asset/low-floor-city-bus-c64301) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/low-floor-city-bus/low-floor-city-bus.zip) | 2026-12-12 |
-| [Poly Haven Classic Laptop](https://polyhaven.com/a/classic_laptop) | `model-3d` | Arrangemonk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-classic_laptop/polyhaven-classic_laptop.zip) | 2026-12-12 |

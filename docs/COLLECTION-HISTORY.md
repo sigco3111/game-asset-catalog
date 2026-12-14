@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261214-17 자동 수집 등록 (3팩, 2026-12-14 17:46 KST)
+
+- 팩: Leading Lady, 1930s Costume (slug leading-lady-1930s-costume), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/leading-lady-196f04
+- 저장: assets-3d-polyfork leading-lady-1930s-costume/leading-lady-1930s-costume.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3037→3040, 기존 행 불변 확인
+- 팩: Serpentine S-Curved Brise-Soleil Modernist Slab (slug serpentine-s-curved-brise-soleil-modernist-slab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/serpentine-s-curved-brise-1b2282
+- 저장: assets-3d-polyfork serpentine-s-curved-brise-soleil-modernist-slab/serpentine-s-curved-brise-soleil-modernist-slab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3037→3040, 기존 행 불변 확인
+- 팩: X-Pylon Twin-Deck Cable-Stayed River Bridge (slug x-pylon-twin-deck-cable-stayed-river-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/x-pylon-twin-deck-504b9d
+- 저장: assets-3d-polyfork x-pylon-twin-deck-cable-stayed-river-bridge/x-pylon-twin-deck-cable-stayed-river-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3037→3040, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261214-11 자동 수집 등록 (24팩, 2026-12-14 11:12 KST)
 
 - 팩: Poly Haven Modern Wooden Cabinet (slug polyhaven-modern_wooden_cabinet), 라이선스: CC0, 제작자: Patrik Pangerl

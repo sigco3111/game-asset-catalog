@@ -1,5 +1,105 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261214-11 자동 수집 등록 (24팩, 2026-12-14 11:12 KST)
+
+- 팩: Poly Haven Modern Wooden Cabinet (slug polyhaven-modern_wooden_cabinet), 라이선스: CC0, 제작자: Patrik Pangerl
+- 출처: https://polyhaven.com/a/modern_wooden_cabinet
+- 저장: assets-3d-lowpoly-3 polyhaven-modern_wooden_cabinet/polyhaven-modern_wooden_cabinet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modified Thermos (slug polyhaven-modified_thermos), 라이선스: CC0, 제작자: Alex Weber
+- 출처: https://polyhaven.com/a/modified_thermos
+- 저장: assets-3d-lowpoly-3 polyhaven-modified_thermos/polyhaven-modified_thermos.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Airduct Circular 01 (slug polyhaven-modular_airduct_circular_01), 라이선스: CC0, 제작자: Riley Queen
+- 출처: https://polyhaven.com/a/modular_airduct_circular_01
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_airduct_circular_01/polyhaven-modular_airduct_circular_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Airduct Rectangular 01 (slug polyhaven-modular_airduct_rectangular_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/modular_airduct_rectangular_01
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_airduct_rectangular_01/polyhaven-modular_airduct_rectangular_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Chainlink Fence (slug polyhaven-modular_chainlink_fence), 라이선스: CC0, 제작자: James Ray Cock, Amal Kumar
+- 출처: https://polyhaven.com/a/modular_chainlink_fence
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_chainlink_fence/polyhaven-modular_chainlink_fence.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Electric Cables (slug polyhaven-modular_electric_cables), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/modular_electric_cables
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_electric_cables/polyhaven-modular_electric_cables.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Electricity Poles (slug polyhaven-modular_electricity_poles), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/modular_electricity_poles
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-modular_electricity_poles-v1/polyhaven-modular_electricity_poles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Factory Facade (slug polyhaven-modular_factory_facade), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/modular_factory_facade
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-modular_factory_facade-v1/polyhaven-modular_factory_facade.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Fire Escape (slug polyhaven-modular_fire_escape), 라이선스: CC0, 제작자: Juniix
+- 출처: https://polyhaven.com/a/modular_fire_escape
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_fire_escape/polyhaven-modular_fire_escape.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Fort 01 (slug polyhaven-modular_fort_01), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/modular_fort_01
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-modular_fort_01-v1/polyhaven-modular_fort_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Industrial Pipes 01 (slug polyhaven-modular_industrial_pipes_01), 라이선스: CC0, 제작자: Jorge Camacho
+- 출처: https://polyhaven.com/a/modular_industrial_pipes_01
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_industrial_pipes_01/polyhaven-modular_industrial_pipes_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Metal Gutter (slug polyhaven-modular_metal_gutter), 라이선스: CC0, 제작자: Maxim Domnin
+- 출처: https://polyhaven.com/a/modular_metal_gutter
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_metal_gutter/polyhaven-modular_metal_gutter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Pipes (slug polyhaven-modular_pipes), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/modular_pipes
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_pipes/polyhaven-modular_pipes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Pipes Plastic 01 (slug polyhaven-modular_pipes_plastic_01), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/modular_pipes_plastic_01
+- 저장: assets-3d-lowpoly-3 polyhaven-modular_pipes_plastic_01/polyhaven-modular_pipes_plastic_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Street Seating (slug polyhaven-modular_street_seating), 라이선스: CC0, 제작자: Stuart Attenborrow
+- 출처: https://polyhaven.com/a/modular_street_seating
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-modular_street_seating-v1/polyhaven-modular_street_seating.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Urban Apartments Facade (slug polyhaven-modular_urban_apartments_facade), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/modular_urban_apartments_facade
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-modular_urban_apartments_facade-v1/polyhaven-modular_urban_apartments_facade.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Modular Wooden Pier (slug polyhaven-modular_wooden_pier), 라이선스: CC0, 제작자: Rico Cilliers
+- 출처: https://polyhaven.com/a/modular_wooden_pier
+- 저장: assets-3d-lowpoly-3 releases/download/polyhaven-modular_wooden_pier-v1/polyhaven-modular_wooden_pier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Moon Rock 01 (slug polyhaven-moon_rock_01), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi
+- 출처: https://polyhaven.com/a/moon_rock_01
+- 저장: assets-3d-lowpoly-3 polyhaven-moon_rock_01/polyhaven-moon_rock_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Moon Rock 02 (slug polyhaven-moon_rock_02), 라이선스: CC0, 제작자: Rico Cilliers, Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/moon_rock_02
+- 저장: assets-3d-lowpoly-3 polyhaven-moon_rock_02/polyhaven-moon_rock_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Moon Rock 03 (slug polyhaven-moon_rock_03), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/moon_rock_03
+- 저장: assets-3d-lowpoly-3 polyhaven-moon_rock_03/polyhaven-moon_rock_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Moon Rock 04 (slug polyhaven-moon_rock_04), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/moon_rock_04
+- 저장: assets-3d-lowpoly-3 polyhaven-moon_rock_04/polyhaven-moon_rock_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Moon Rock 05 (slug polyhaven-moon_rock_05), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/moon_rock_05
+- 저장: assets-3d-lowpoly-3 polyhaven-moon_rock_05/polyhaven-moon_rock_05.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Moon Rock 06 (slug polyhaven-moon_rock_06), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden, Rico Cilliers
+- 출처: https://polyhaven.com/a/moon_rock_06
+- 저장: assets-3d-lowpoly-3 polyhaven-moon_rock_06/polyhaven-moon_rock_06.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 팩: Poly Haven Moon Rock 07 (slug polyhaven-moon_rock_07), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/moon_rock_07
+- 저장: assets-3d-lowpoly-3 polyhaven-moon_rock_07/polyhaven-moon_rock_07.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3013→3037, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261214-05 자동 수집 등록 (10팩, 2026-12-14 05:28 KST)
 
 - 팩: Poly Haven Metal Stool 02 (slug polyhaven-metal_stool_02), 라이선스: CC0, 제작자: Ulan Cabanilla

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@13720ee60f14059fb54260fcfd85c7532421645e`
+> generated from `catalog.csv@3d55346547ce59c146124328318b98415008396e`
 
 # 마법 이펙트 모음
 

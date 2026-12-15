@@ -1,5 +1,12 @@
 # 수집 이력 (라운드별 상세)
 
+### MANUAL-20261215 Nova Football 26 출처 항목 등록 (파일 미수록, 2026-12-15 KST)
+
+- 대상: coco3271/nova-football-26 (https://github.com/coco3271/nova-football-26) — three.js 3D 아케이드 축구 웹게임, LICENSE 없음(미라이선스)
+- 파일 미수록 등록: 선수 3D 모델(nova-player 4종 + nova-athlete·Blender 원본), 비CMU 사람형 동작 57종, 관중 효과음 7종 — 사용·재배포 권한 미확인이라 docs/external-only-registrations.md에만 기록, 팩 수에 불포함
+- 제외: anim-cmu-* 7종(CMU 모캡 유래, 재배포 제한), 실존 구단 크레스트(ESPN 캐시·상표), 국기(Flagpedia), 로스터 데이터, 중계 음성, 트로피·잔디·팬 모델(이번 범위 밖), 앱 아이콘·번들 산출물
+- 규칙 메모: 사용자 요청·승인(iMessage 2026-12-15)에 따른 메타데이터 등록. catalog.csv·README 변동 없음
+
 ### AUTO-20261215-11 자동 수집 등록 (25팩, 2026-12-15 11:57 KST)
 
 - 팩: Poly Haven Coast Land Rocks 02 (slug polyhaven-coast_land_rocks_02), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers

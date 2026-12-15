@@ -1,5 +1,109 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261215-11 자동 수집 등록 (25팩, 2026-12-15 11:57 KST)
+
+- 팩: Poly Haven Coast Land Rocks 02 (slug polyhaven-coast_land_rocks_02), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coast_land_rocks_02
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-coast_land_rocks_02-v1/polyhaven-coast_land_rocks_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Coastal Cliff 04 (slug polyhaven-coastal_cliff_04), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/coastal_cliff_04
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-coastal_cliff_04-v1/polyhaven-coastal_cliff_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Fir Sapling Medium (slug polyhaven-fir_sapling_medium), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/fir_sapling_medium
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-fir_sapling_medium-v1/polyhaven-fir_sapling_medium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Fir Tree 01 (slug polyhaven-fir_tree_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/fir_tree_01
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-fir_tree_01-v1/polyhaven-fir_tree_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Island Tree 01 (slug polyhaven-island_tree_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/island_tree_01
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-island_tree_01-v1/polyhaven-island_tree_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Island Tree 02 (slug polyhaven-island_tree_02), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/island_tree_02
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-island_tree_02-v1/polyhaven-island_tree_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Island Tree 03 (slug polyhaven-island_tree_03), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/island_tree_03
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-island_tree_03-v1/polyhaven-island_tree_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Jacaranda Tree (slug polyhaven-jacaranda_tree), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/jacaranda_tree
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-jacaranda_tree-v1/polyhaven-jacaranda_tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Nightstand (slug polyhaven-painted_wooden_nightstand), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_nightstand
+- 저장: assets-3d-lowpoly-4 polyhaven-painted_wooden_nightstand/polyhaven-painted_wooden_nightstand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Shelves (slug polyhaven-painted_wooden_shelves), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_shelves
+- 저장: assets-3d-lowpoly-4 polyhaven-painted_wooden_shelves/polyhaven-painted_wooden_shelves.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Sofa (slug polyhaven-painted_wooden_sofa), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_sofa
+- 저장: assets-3d-lowpoly-4 polyhaven-painted_wooden_sofa/polyhaven-painted_wooden_sofa.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Stool (slug polyhaven-painted_wooden_stool), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_stool
+- 저장: assets-3d-lowpoly-4 polyhaven-painted_wooden_stool/polyhaven-painted_wooden_stool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Painted Wooden Table (slug polyhaven-painted_wooden_table), 라이선스: CC0, 제작자: Kirill Sannikov
+- 출처: https://polyhaven.com/a/painted_wooden_table
+- 저장: assets-3d-lowpoly-4 polyhaven-painted_wooden_table/polyhaven-painted_wooden_table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Periwinkle Plant (slug polyhaven-periwinkle_plant), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/periwinkle_plant
+- 저장: assets-3d-lowpoly-4 polyhaven-periwinkle_plant/polyhaven-periwinkle_plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Picke Dirty 01 (slug polyhaven-picke_dirty_01), 라이선스: CC0, 제작자: Dennis Halbeck
+- 출처: https://polyhaven.com/a/picke_dirty_01
+- 저장: assets-3d-lowpoly-4 polyhaven-picke_dirty_01/polyhaven-picke_dirty_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Pine Roots (slug polyhaven-pine_roots), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/pine_roots
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-pine_roots-v1/polyhaven-pine_roots.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Pine Sapling Medium (slug polyhaven-pine_sapling_medium), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/pine_sapling_medium
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-pine_sapling_medium-v1/polyhaven-pine_sapling_medium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Pine Sapling Small (slug polyhaven-pine_sapling_small), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/pine_sapling_small
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-pine_sapling_small-v1/polyhaven-pine_sapling_small.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Pine Tree 01 (slug polyhaven-pine_tree_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/pine_tree_01
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-pine_tree_01-v1/polyhaven-pine_tree_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Pipe Wrench (slug polyhaven-pipe_wrench), 라이선스: CC0, 제작자: Will Evarts
+- 출처: https://polyhaven.com/a/pipe_wrench
+- 저장: assets-3d-lowpoly-4 polyhaven-pipe_wrench/polyhaven-pipe_wrench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Planter Box 01 (slug polyhaven-planter_box_01), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/planter_box_01
+- 저장: assets-3d-lowpoly-4 polyhaven-planter_box_01/polyhaven-planter_box_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Planter Box 02 (slug polyhaven-planter_box_02), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/planter_box_02
+- 저장: assets-3d-lowpoly-4 polyhaven-planter_box_02/polyhaven-planter_box_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Planter Box 03 (slug polyhaven-planter_box_03), 라이선스: CC0, 제작자: James Ray Cock
+- 출처: https://polyhaven.com/a/planter_box_03
+- 저장: assets-3d-lowpoly-4 polyhaven-planter_box_03/polyhaven-planter_box_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Planter Pot Clay (slug polyhaven-planter_pot_clay), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/planter_pot_clay
+- 저장: assets-3d-lowpoly-4 polyhaven-planter_pot_clay/polyhaven-planter_pot_clay.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 팩: Poly Haven Plastic Bottle Gallon (slug polyhaven-plastic_bottle_gallon), 라이선스: CC0, 제작자: Rahul Chaudhary
+- 출처: https://polyhaven.com/a/plastic_bottle_gallon
+- 저장: assets-3d-lowpoly-4 polyhaven-plastic_bottle_gallon/polyhaven-plastic_bottle_gallon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3076→3101, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261214-21 자동 수집 등록 (35팩, 2026-12-14 21:27 KST)
 
 - 팩: Poly Haven Moss 01 (slug polyhaven-moss_01), 라이선스: CC0, 제작자: Rob Tuytel

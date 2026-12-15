@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cb179d99e896eb308d906c9d46e862aa8694e600`
+> generated from `catalog.csv@6a5b7be12064f181acbb57f1672504483b9571fd`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-audio-synth/cinderwatch-audio-synth.zip) | 2026-12-15 |
+| [Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-creatures-towers/cinderwatch-creatures-towers.zip) | 2026-12-15 |
+| [Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-world-fx/cinderwatch-world-fx.zip) | 2026-12-15 |
 | [Poly Haven Coast Land Rocks 02](https://polyhaven.com/a/coast_land_rocks_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coast_land_rocks_02-v1/polyhaven-coast_land_rocks_02.zip) | 2026-12-15 |
 | [Poly Haven Coastal Cliff 04](https://polyhaven.com/a/coastal_cliff_04) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coastal_cliff_04-v1/polyhaven-coastal_cliff_04.zip) | 2026-12-15 |
 | [Poly Haven Fir Sapling Medium](https://polyhaven.com/a/fir_sapling_medium) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-fir_sapling_medium-v1/polyhaven-fir_sapling_medium.zip) | 2026-12-15 |
@@ -110,6 +113,3 @@
 | [Poly Haven Gothic Statue](https://polyhaven.com/a/gothic_statue) | `model-3d` | Benny Weimer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothic_statue/polyhaven-gothic_statue.zip) | 2026-12-13 |
 | [Poly Haven Grass Bermuda 01](https://polyhaven.com/a/grass_bermuda_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-grass_bermuda_01/polyhaven-grass_bermuda_01.zip) | 2026-12-13 |
 | [Poly Haven Grass Medium 02](https://polyhaven.com/a/grass_medium_02) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-grass_medium_02/polyhaven-grass_medium_02.zip) | 2026-12-13 |
-| [Poly Haven Hamburger Buns](https://polyhaven.com/a/hamburger_buns) | `model-3d` | Alexander Shulha | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hamburger_buns/polyhaven-hamburger_buns.zip) | 2026-12-13 |
-| [Poly Haven Hand Plane No4](https://polyhaven.com/a/hand_plane_no4) | `model-3d` | Satyaki Mandal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hand_plane_no4/polyhaven-hand_plane_no4.zip) | 2026-12-13 |
-| [Poly Haven Hand Truck](https://polyhaven.com/a/hand_truck) | `model-3d` | Mutanzom3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hand_truck/polyhaven-hand_truck.zip) | 2026-12-13 |

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@801e25f41fbcf650e5790eae632e0991f6fa5acb`
+> generated from `catalog.csv@3a8b30949fff4af3b36fef20ca79e43b01f26154`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-14.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-15.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
@@ -103,13 +103,13 @@
 | [Poly Haven Security Camera 02](https://polyhaven.com/a/security_camera_02) | `model-3d` | Garrison Gager, Yann Kervran | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-security_camera_02/polyhaven-security_camera_02.zip) | 2026-12-15 |
 | [Poly Haven Security Light](https://polyhaven.com/a/security_light) | `model-3d` | Maximilian Schuster | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-security_light/polyhaven-security_light.zip) | 2026-12-15 |
 | [Poly Haven Seedling Tray 01](https://polyhaven.com/a/seeding_tray_01) | `model-3d` | Satyaki Mandal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-seeding_tray_01/polyhaven-seeding_tray_01.zip) | 2026-12-15 |
-| [Round Pet Bed](https://polyfork.dev/asset/round-pet-bed-08831e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/round-pet-bed/round-pet-bed.zip) | 2026-12-15 |
-| [일식의 성당 (Sun Knight) 석재 PBR 텍스처 3종](https://polyhaven.com/a/cobblestone_floor_03) | `texture` | Rob Tuytel; Charlotte Baglioni; Dario Barresi; Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip) | 2026-12-15 |
-| [픽셀 무기 상점 오리지널 무기 스프라이트 3종 (P-9·SMG-12·RPG-X)](https://github.com/sigco3111/assets-2d-pixel/tree/main/pixel-arms-depot-sprites) | `sprite-2d` | sigco3111 (제작: Instinct) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/pixel-arms-depot-sprites/1-pixel-arms-depot-sprites.zip) | 2026-12-15 |
-| [Leading Lady, 1930s Costume](https://polyfork.dev/asset/leading-lady-196f04) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady-1930s-costume/leading-lady-1930s-costume.zip) | 2026-12-14 |
-| [Poly Haven Modern Wooden Cabinet](https://polyhaven.com/a/modern_wooden_cabinet) | `model-3d` | Patrik Pangerl | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_wooden_cabinet/polyhaven-modern_wooden_cabinet.zip) | 2026-12-14 |
-| [Poly Haven Modified Thermos](https://polyhaven.com/a/modified_thermos) | `model-3d` | Alex Weber | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modified_thermos/polyhaven-modified_thermos.zip) | 2026-12-14 |
-| [Poly Haven Modular Airduct Circular 01](https://polyhaven.com/a/modular_airduct_circular_01) | `model-3d` | Riley Queen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modular_airduct_circular_01/polyhaven-modular_airduct_circular_01.zip) | 2026-12-14 |
-| [Poly Haven Modular Airduct Rectangular 01](https://polyhaven.com/a/modular_airduct_rectangular_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modular_airduct_rectangular_01/polyhaven-modular_airduct_rectangular_01.zip) | 2026-12-14 |
-| [Poly Haven Modular Chainlink Fence](https://polyhaven.com/a/modular_chainlink_fence) | `model-3d` | James Ray Cock, Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modular_chainlink_fence/polyhaven-modular_chainlink_fence.zip) | 2026-12-14 |
-| [Poly Haven Modular Electric Cables](https://polyhaven.com/a/modular_electric_cables) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modular_electric_cables/polyhaven-modular_electric_cables.zip) | 2026-12-14 |
+| [Poly Haven Service Pistol](https://polyhaven.com/a/service_pistol) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-service_pistol/polyhaven-service_pistol.zip) | 2026-12-15 |
+| [Poly Haven Ship Pinnace](https://polyhaven.com/a/ship_pinnace) | `model-3d` | James Ray Cock, Rico Cilliers, Nicolò Zubbini, Yann Kervran | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-ship_pinnace-v1/polyhaven-ship_pinnace.zip) | 2026-12-15 |
+| [Poly Haven Shrub 01](https://polyhaven.com/a/shrub_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_01/polyhaven-shrub_01.zip) | 2026-12-15 |
+| [Poly Haven Shrub 02](https://polyhaven.com/a/shrub_02) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_02/polyhaven-shrub_02.zip) | 2026-12-15 |
+| [Poly Haven Shrub 03](https://polyhaven.com/a/shrub_03) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_03/polyhaven-shrub_03.zip) | 2026-12-15 |
+| [Poly Haven Shrub 04](https://polyhaven.com/a/shrub_04) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_04/polyhaven-shrub_04.zip) | 2026-12-15 |
+| [Poly Haven Shrub Sorrel 01](https://polyhaven.com/a/shrub_sorrel_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_sorrel_01/polyhaven-shrub_sorrel_01.zip) | 2026-12-15 |
+| [Poly Haven Side Table 01](https://polyhaven.com/a/side_table_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-side_table_01/polyhaven-side_table_01.zip) | 2026-12-15 |
+| [Poly Haven Side Table Tall 01](https://polyhaven.com/a/side_table_tall_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-side_table_tall_01/polyhaven-side_table_tall_01.zip) | 2026-12-15 |
+| [Poly Haven Signal Flashlight](https://polyhaven.com/a/signal_flashlight) | `model-3d` | Jiří Ptáček | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-signal_flashlight/polyhaven-signal_flashlight.zip) | 2026-12-15 |

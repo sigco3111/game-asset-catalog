@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@228bb1d9b9f0967d6e20ad26650ad230a5e7616e`
+> generated from `catalog.csv@dfb6c598d4f9928b8e540f169679c59f6226f496`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -45,6 +45,7 @@
 | [Poly Haven Plastic Bottle Gallon](https://polyhaven.com/a/plastic_bottle_gallon) | `model-3d` | Rahul Chaudhary | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_bottle_gallon/polyhaven-plastic_bottle_gallon.zip) | 2026-12-15 |
 | [Round Pet Bed](https://polyfork.dev/asset/round-pet-bed-08831e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/round-pet-bed/round-pet-bed.zip) | 2026-12-15 |
 | [일식의 성당 (Sun Knight) 석재 PBR 텍스처 3종](https://polyhaven.com/a/cobblestone_floor_03) | `texture` | Rob Tuytel; Charlotte Baglioni; Dario Barresi; Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip) | 2026-12-15 |
+| [픽셀 무기 상점 오리지널 무기 스프라이트 3종 (P-9·SMG-12·RPG-X)](https://github.com/sigco3111/assets-2d-pixel/tree/main/pixel-arms-depot-sprites) | `sprite-2d` | sigco3111 (제작: Instinct) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/pixel-arms-depot-sprites/1-pixel-arms-depot-sprites.zip) | 2026-12-15 |
 | [Leading Lady, 1930s Costume](https://polyfork.dev/asset/leading-lady-196f04) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady-1930s-costume/leading-lady-1930s-costume.zip) | 2026-12-14 |
 | [Poly Haven Modern Wooden Cabinet](https://polyhaven.com/a/modern_wooden_cabinet) | `model-3d` | Patrik Pangerl | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_wooden_cabinet/polyhaven-modern_wooden_cabinet.zip) | 2026-12-14 |
 | [Poly Haven Modified Thermos](https://polyhaven.com/a/modified_thermos) | `model-3d` | Alex Weber | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modified_thermos/polyhaven-modified_thermos.zip) | 2026-12-14 |
@@ -112,4 +113,3 @@
 | [Low Wooden Fence Run](https://polyfork.dev/asset/low-wooden-fence-run-33d96a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/low-wooden-fence-run/low-wooden-fence-run.zip) | 2026-12-13 |
 | [Pet Playpen Run](https://polyfork.dev/asset/pet-playpen-run-638f80) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-playpen-run/pet-playpen-run.zip) | 2026-12-13 |
 | [Pet Steps](https://polyfork.dev/asset/pet-steps-bcaf7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-steps/pet-steps.zip) | 2026-12-13 |
-| [Poly Haven Gothic Coffee Table](https://polyhaven.com/a/gothic_coffee_table) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothic_coffee_table/polyhaven-gothic_coffee_table.zip) | 2026-12-13 |

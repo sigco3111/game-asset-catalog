@@ -5,6 +5,7 @@ on:
     paths:
       - catalog.csv
       - tools/build_index.py
+      - tools/build_download_sizes.py
       - tools/build_wiki.py
   schedule:
     # 6시간마다: push 때 건너뛰었거나 실패한 갱신을 나중에 맞춰 줌
@@ -48,6 +49,13 @@ jobs:
         run: |
           python3 tools/build_index.py
           python3 tools/build_wiki.py
+
+      - name: 다운로드 용량 갱신
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true # GitHub API가 실패하면 마지막 용량 색인을 유지
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/build_download_sizes.py
 
       - name: 변경이 있으면 커밋
         if: steps.guard.outputs.skip != 'true'

@@ -1,6 +1,7 @@
 (function(){
 'use strict';
 var OWNER='sigco3111',PAGE=60,INDEX='assets-index.min.json',CSV='catalog.csv';
+var DOWNLOAD_PREFIX='https://github.com/'+OWNER+'/', DOWNLOAD_SIZES=null;
 var REPOS=[['','','전체'],['2d','assets-2d-pixel','2D·텍스처'],['3d','assets-3d-lowpoly','3D'],['ui','assets-ui-icons','UI·아이콘'],['audio','assets-audio','오디오'],['portrait','assets-2d-portraits','초상화'],['code','assets-code','코드']];
 var REPO_BY_KEY={},KEY_BY_REPO={},SHORT={'assets-2d-pixel':'2D','assets-3d-lowpoly':'3D','assets-ui-icons':'UI','assets-audio':'오디오','assets-2d-portraits':'초상화','assets-code':'코드','assets-3d-lowpoly-2':'3D','assets-3d-polyfork':'3D'};
 REPOS.forEach(function(r,i){if(r[0]){REPO_BY_KEY[r[0]]=r[1];KEY_BY_REPO[r[1]]=r[0]}});
@@ -46,9 +47,9 @@ function famOf(l){l=l||'';if(/^CC0/i.test(l))return 'cc0';if(/CC[- ]?BY/i.test(l
 function csvToAsset(r){
   var f=r.file||'',url=/^https?:/.test(f)?f:(f?'https://github.com/'+OWNER+'/'+r.repo+(f.indexOf('releases/')===0?'/'+f:'/raw/main/'+f):'');
   var urls=url?[url]:[];
-  if(r.split&&url){var b=url.replace(/[^\/]*$/,'');urls=r.split.split(';').map(function(x){return x.trim()}).filter(Boolean).map(function(x){return b+x})}
+  if(r.split&&r.split.toUpperCase()!=='Y'&&url){var b=url.replace(/[^\/]*$/,'');urls=r.split.split(';').map(function(x){return x.trim()}).filter(Boolean).map(function(x){return b+x})}
   var fam=famOf(r.license);
-  return {id:r.repo+'/'+r.name,name:r.name,repo:r.repo,file:f,type:r.type,category:'other',tags:(r.tags||'').split(',').map(function(t){return t.trim()}).filter(Boolean),effect_kind:[],author:r.author,source_url:r.source_url,license:r.license,license_family:fam,license_note:null,attribution:r.attribution,attribution_required:fam!=='cc0'&&!/^optional/i.test(r.attribution||''),ai_generated:false,added:r.added,notes:r.notes,preview:r.preview||null,sample:r.sample||null,multipart:urls.length>1,split_parts:[],download_path:f,download_url:urls.length===1?urls[0]:null,download_urls:urls};
+  return {id:r.repo+'/'+r.name,name:r.name,repo:r.repo,file:f,type:r.type,category:'other',tags:(r.tags||'').split(',').map(function(t){return t.trim()}).filter(Boolean),effect_kind:[],author:r.author,source_url:r.source_url,license:r.license,license_family:fam,license_note:null,attribution:r.attribution,attribution_required:fam!=='cc0'&&!/^optional/i.test(r.attribution||''),ai_generated:false,added:r.added,notes:r.notes,preview:r.preview||null,sample:r.sample||null,multipart:!!r.split||urls.length>1,split_parts:[],download_path:f,download_url:urls.length===1?urls[0]:null,download_urls:urls};
 }
 function prep(a){
   var rows=(Array.isArray(a)?a:[]).filter(function(r){return r&&(r.name||r.file)});
@@ -77,7 +78,15 @@ function getCSV(){
 function load(){
   $('loading').hidden=false;$('error').hidden=true;$('sub').textContent='불러오는 중…';
   document.body.setAttribute('aria-busy','true');
-  getJSON().catch(function(e){console.warn('assets-index.min.json 실패, catalog.csv로 대체',e);return getCSV()}).then(function(a){
+  var sizeWait;
+  var sizes=Promise.race([
+    fetch('download-sizes.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+    new Promise(function(resolve){sizeWait=setTimeout(function(){resolve(null)},3500)})
+  ]).then(function(d){clearTimeout(sizeWait);return d});
+  var catalog=getJSON().catch(function(e){console.warn('assets-index.min.json 실패, catalog.csv로 대체',e);return getCSV()});
+  Promise.all([catalog,sizes]).then(function(data){
+    var a=data[0];
+    DOWNLOAD_SIZES=data[1]&&typeof data[1]==='object'&&!Array.isArray(data[1])?data[1]:null;
     all=prep(a);init();
   }).catch(function(e){
     console.error(e);
@@ -169,6 +178,30 @@ function dlHtml(r){
   var one=safeUrl(r.download_url)||u[0];
   return one?'<a class="act pri" href="'+esc(one)+'" target="_blank" rel="noopener" aria-label="'+esc(r.name)+' 다운로드">다운로드</a>':''}
 function addedAt(r){var t=r.added_at;if(!t||!/^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(t))return '';return ' · 등록 '+(t.slice(0,10)===r.added?'':t.slice(0,10)+' ')+t.slice(11,16)}
+function formatBytes(n){
+  var units=['B','KB','MB','GB','TB'],i=0;
+  while(n>=1000&&i<units.length-1){n/=1000;i++}
+  return n.toLocaleString('ko-KR',{maximumFractionDigits:i===0?0:n<10?2:1})+' '+units[i];
+}
+function downloadSize(r){
+  var urls=r.download_urls;
+  if(!DOWNLOAD_SIZES||!urls.length||(r.multipart&&urls.length<2)||new Set(urls).size!==urls.length)return null;
+  var total=0;
+  for(var i=0;i<urls.length;i++){
+    if(urls[i].indexOf(DOWNLOAD_PREFIX)!==0)return null;
+    var n=DOWNLOAD_SIZES[urls[i].slice(DOWNLOAD_PREFIX.length)];
+    if(!Number.isSafeInteger(n)||n<0)return null;
+    total+=n;
+  }
+  return Number.isSafeInteger(total)?total:null;
+}
+function sizeBadge(r){
+  if(!DOWNLOAD_SIZES||!r.download_urls.length)return '';
+  var n=downloadSize(r);
+  if(n===null)return '<span class="badge gray size-label" title="다운로드 파일의 전체 용량을 확인하지 못했습니다">용량 미확인</span>';
+  var label=(r.download_urls.length>1?'합계 ':'용량 ')+formatBytes(n);
+  return '<span class="badge gray size-label" title="다운로드 '+fmt(n)+'바이트">'+esc(label)+'</span>';
+}
 function card(r){
   var img=imgOf(r),ph=(audioOf(r)||r.repo==='assets-audio')?'🔊':(r.repo==='assets-code'?'💻':'🖼');
   var th=img?'<button type="button" class="thumb'+(isPx(r)?' px':'')+'" data-act="zoom" data-i="'+r._i+'" aria-label="'+esc(r.name)+' 미리보기 크게 보기"><img loading="lazy" decoding="async" alt="" src="'+esc(img)+'"></button>'
@@ -177,7 +210,7 @@ function card(r){
     +'<span class="badge'+(r.license_family==='cc0'?'':' by')+'" title="'+esc(licTitle(r))+'">'+esc(licShort(r))+'</span>'
     +(r.attribution_required?'<span class="badge by">표기 필요</span>':'<span class="badge">표기 불필요</span>')
     +(r.ai_generated?'<span class="badge ai">AI 생성</span>':'')
-    +(r.download_urls.length>1?'<span class="badge by">분할 파일</span>':'');
+    +(r.download_urls.length>1?'<span class="badge by">분할 파일</span>':'')+sizeBadge(r);
   var tags=r.tags.slice(0,5).map(function(t){return '<span class="badge gray">'+esc(t)+'</span>'}).join('');
   var src=safeUrl(r.source_url);
   return '<article class="card">'+th+'<div class="meta"><h3 class="name">'+esc(r.name)+'</h3><div class="line">'+esc(r.type)+' · '+esc(SHORT[r.repo]||'')+' · '+esc(r.author)+'</div>'
@@ -193,6 +226,8 @@ function detailHtml(r){
   if(r.notes)rows.push('<dt>구성</dt><dd>'+esc(r.notes)+'</dd>');
   if(r.effect_kind.length)rows.push('<dt>효과</dt><dd>'+esc(r.effect_kind.map(function(k){return FX_KO[k]?FX_KO[k]+'('+k+')':k}).join(', '))+'</dd>');
   rows.push('<dt>파일</dt><dd><code>'+esc(r.repo+'/'+(r.download_path||r.file))+'</code></dd>');
+  var n=downloadSize(r);
+  if(DOWNLOAD_SIZES&&r.download_urls.length)rows.push('<dt>다운로드 용량</dt><dd>'+(n===null?'미확인':fmt(n)+'바이트'+(r.download_urls.length>1?' (분할 파일 합계)':''))+'</dd>');
   if(r.tags.length>5)rows.push('<dt>태그</dt><dd>'+esc(r.tags.join(', '))+'</dd>');
   rows.push('<dt>저장소</dt><dd><a href="https://github.com/'+OWNER+'/'+esc(r.repo)+'" target="_blank" rel="noopener">'+esc(r.repo)+'</a></dd>');
   return '<dl>'+rows.join('')+'</dl>'+(a?'<audio controls preload="none" src="'+esc(a)+'"></audio>':'')}

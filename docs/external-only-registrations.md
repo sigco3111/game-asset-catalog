@@ -28,3 +28,29 @@
 - 출처: https://anoisek.itch.io/rpg-mega-pack
 - 취득 방법: itch.io 페이지에서 각자 직접 내려받아 자기 게임에만 포함. 이 저장소에는 파일을 올리지 않음.
 - 등록 경위: 2026-12-08 사용자 요청으로 메타데이터만 등록(팩 수에 불포함).
+
+## Nova Football 26 (coco3271, GitHub)
+
+- 조건: 원 저장소에 LICENSE 파일 없음(미라이선스, 저작권 유보). THIRD_PARTY_NOTICES.txt는 제3자 출처 고지일 뿐 에셋 전체의 재사용을 허용하는 문서가 아님. 사용·재배포 권한 미확인 — 게임에 쓰기 전 원 저장소 소유자의 허락 필요. 파일은 이 저장소에 보관하지 않음.
+- 출처: https://github.com/coco3271/nova-football-26 (three.js 3D 아케이드 축구 웹게임, 소스 없이 빌드 산출물만 공개), 고지문: https://github.com/coco3271/nova-football-26/blob/main/THIRD_PARTY_NOTICES.txt
+- 취득 방법: 권한을 확인한 뒤 원 저장소에서 각자 직접 내려받아 사용. 이 저장소에는 파일을 올리지 않음.
+
+등록 후보 (2026-12-15 원 저장소 파일 목록 기준):
+
+| 항목 | 내용 | 위치 |
+| --- | --- | --- |
+| 사람형 동작 57종 | 애니메이션 전용 GLB(메시 없음, 사용하려면 리타깃 필요). idle·jog·sprint·walk·kick·slide·jump·turn 등 이동·킥 동작, cheer·fistpump·victory·backflip·despair 등 세리머니, 드리블 계열(anim-video-*) 18종 포함. 출처 표기 없음 | assets/anim/ |
+| 선수 3D 모델 | nova-player.glb 기본·b·c·d 4종(텍스처 포함), nova-athlete.glb + Blender 원본 nova-athlete.blend | assets/ |
+| 관중 효과음 7종 | crowd-applause·crowd-bed·crowd-boo·crowd-chant·crowd-goal·crowd-ooh + whistle.mp3. 출처 표기 없음 | audio/ |
+
+등록에서 제외한 항목:
+
+- anim-cmu-* 7종: CMU 모캡 변환물. CMU 약관(https://mocap.cs.cmu.edu/)이 변환 형태의 데이터 재배포를 금지해 후보에서도 제외.
+- 실존 구단 크레스트 339종(assets/team-badges/): 고지문상 ESPN 로고 캐시 출처, 상표권 문제로 제외.
+- 국기 25종: Flagpedia webp. 원천에서 직접 받는 편이 나음.
+- world-clubs.json: ESPN 로스터 스냅샷(실존 선수 실명). 에셋이 아닌 데이터.
+- 선수 이름·중계 음성(오디오 총 16,720개 중 대부분): Qwen3-TTS 생성(모델은 Apache-2.0)이나 축구 중계 전용이라 범용성 낮음.
+- nova-trophy.glb(Tripo3D AI 생성 표기)·nova-turf.webp(사진풍 잔디 텍스처)·nova-fan.glb(관중 모델): 이번 등록 범위(선수 모델·모션·관중 효과음) 밖이라 미등록.
+- 전용 앱 아이콘(icons/nova-*), 번들 JS·WASM·CSS(빌드 산출물).
+
+- 등록 경위: 2026-12-15 사용자가 원 저장소 링크를 보내 활용 가능 에셋을 물었고("이 저장소에 활용 가능한 에셋이 있나?"), "픽셀 상점과 별개로 쓸만한 것이 있다면 에셋저장소에 추가하려함"에 따라 선수 모델·비CMU 모션·관중 효과음을 출처 항목으로 등록하는 안을 "Ok"로 승인. 메타데이터만 등록(팩 수에 불포함). Pixel Arms 프로젝트와 무관.

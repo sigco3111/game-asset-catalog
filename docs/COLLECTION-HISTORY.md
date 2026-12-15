@@ -1,5 +1,129 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261215-17 자동 수집 등록 (30팩, 2026-12-15 17:27 KST)
+
+- 팩: Poly Haven Rock Face 02 (slug polyhaven-rock_face_02), 라이선스: CC0, 제작자: Dario Barresi, Rico Cilliers
+- 출처: https://polyhaven.com/a/rock_face_02
+- 저장: assets-3d-lowpoly-4 polyhaven-rock_face_02/polyhaven-rock_face_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rock Moss Set 01 (slug polyhaven-rock_moss_set_01), 라이선스: CC0, 제작자: Kless Gyzen
+- 출처: https://polyhaven.com/a/rock_moss_set_01
+- 저장: assets-3d-lowpoly-4 polyhaven-rock_moss_set_01/polyhaven-rock_moss_set_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rock Moss Set 02 (slug polyhaven-rock_moss_set_02), 라이선스: CC0, 제작자: Kless Gyzen
+- 출처: https://polyhaven.com/a/rock_moss_set_02
+- 저장: assets-3d-lowpoly-4 polyhaven-rock_moss_set_02/polyhaven-rock_moss_set_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rollershutter Door (slug polyhaven-rollershutter_door), 라이선스: CC0, 제작자: MP
+- 출처: https://polyhaven.com/a/rollershutter_door
+- 저장: assets-3d-lowpoly-4 polyhaven-rollershutter_door/polyhaven-rollershutter_door.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rollershutter Window 01 (slug polyhaven-rollershutter_window_01), 라이선스: CC0, 제작자: MP
+- 출처: https://polyhaven.com/a/rollershutter_window_01
+- 저장: assets-3d-lowpoly-4 polyhaven-rollershutter_window_01/polyhaven-rollershutter_window_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rollershutter Window 02 (slug polyhaven-rollershutter_window_02), 라이선스: CC0, 제작자: MP
+- 출처: https://polyhaven.com/a/rollershutter_window_02
+- 저장: assets-3d-lowpoly-4 polyhaven-rollershutter_window_02/polyhaven-rollershutter_window_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rollershutter Window 03 (slug polyhaven-rollershutter_window_03), 라이선스: CC0, 제작자: MP
+- 출처: https://polyhaven.com/a/rollershutter_window_03
+- 저장: assets-3d-lowpoly-4 polyhaven-rollershutter_window_03/polyhaven-rollershutter_window_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Root Cluster 01 (slug polyhaven-root_cluster_01), 라이선스: CC0, 제작자: Jenelle van Heerden, Rico Cilliers
+- 출처: https://polyhaven.com/a/root_cluster_01
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-root_cluster_01-v1/polyhaven-root_cluster_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Root Cluster 02 (slug polyhaven-root_cluster_02), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/root_cluster_02
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-root_cluster_02-v1/polyhaven-root_cluster_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Round Spectacles (slug polyhaven-round_spectacles), 라이선스: CC0, 제작자: Sean Buckley
+- 출처: https://polyhaven.com/a/round_spectacles
+- 저장: assets-3d-lowpoly-4 polyhaven-round_spectacles/polyhaven-round_spectacles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Round Wooden Table 01 (slug polyhaven-round_wooden_table_01), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/round_wooden_table_01
+- 저장: assets-3d-lowpoly-4 polyhaven-round_wooden_table_01/polyhaven-round_wooden_table_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Round Wooden Table 02 (slug polyhaven-round_wooden_table_02), 라이선스: CC0, 제작자: Ulan Cabanilla
+- 출처: https://polyhaven.com/a/round_wooden_table_02
+- 저장: assets-3d-lowpoly-4 polyhaven-round_wooden_table_02/polyhaven-round_wooden_table_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rubber Boots (slug polyhaven-rubber_boots), 라이선스: CC0, 제작자: L
+- 출처: https://polyhaven.com/a/rubber_boots
+- 저장: assets-3d-lowpoly-4 polyhaven-rubber_boots/polyhaven-rubber_boots.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rubber Duck Toy (slug polyhaven-rubber_duck_toy), 라이선스: CC0, 제작자: Plat251
+- 출처: https://polyhaven.com/a/rubber_duck_toy
+- 저장: assets-3d-lowpoly-4 polyhaven-rubber_duck_toy/polyhaven-rubber_duck_toy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Russian Food Cans 01 (slug polyhaven-russian_food_cans_01), 라이선스: CC0, 제작자: Kosan Aziz
+- 출처: https://polyhaven.com/a/russian_food_cans_01
+- 저장: assets-3d-lowpoly-4 polyhaven-russian_food_cans_01/polyhaven-russian_food_cans_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rusted Hacksaw (slug polyhaven-rusted_hacksaw), 라이선스: CC0, 제작자: Dabou Master
+- 출처: https://polyhaven.com/a/rusted_hacksaw
+- 저장: assets-3d-lowpoly-4 polyhaven-rusted_hacksaw/polyhaven-rusted_hacksaw.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rusted Spade 01 (slug polyhaven-rusted_spade_01), 라이선스: CC0, 제작자: Blemonade
+- 출처: https://polyhaven.com/a/rusted_spade_01
+- 저장: assets-3d-lowpoly-4 polyhaven-rusted_spade_01/polyhaven-rusted_spade_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rusted Wheel Rim 01 (slug polyhaven-rusted_wheel_rim_01), 라이선스: CC0, 제작자: John Hutcheson
+- 출처: https://polyhaven.com/a/rusted_wheel_rim_01
+- 저장: assets-3d-lowpoly-4 polyhaven-rusted_wheel_rim_01/polyhaven-rusted_wheel_rim_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Rusted Wheel Rim 02 (slug polyhaven-rusted_wheel_rim_02), 라이선스: CC0, 제작자: John Hutcheson
+- 출처: https://polyhaven.com/a/rusted_wheel_rim_02
+- 저장: assets-3d-lowpoly-4 polyhaven-rusted_wheel_rim_02/polyhaven-rusted_wheel_rim_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Sand Rocks Small 01 (slug polyhaven-sand_rocks_small_01), 라이선스: CC0, 제작자: Rob Tuytel, Rico Cilliers
+- 출처: https://polyhaven.com/a/sand_rocks_small_01
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-sand_rocks_small_01-v1/polyhaven-sand_rocks_small_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Scandinavian Masonry Heater (slug polyhaven-scandinavian_masonry_heater), 라이선스: CC0, 제작자: Kuutti Siitonen
+- 출처: https://polyhaven.com/a/scandinavian_masonry_heater
+- 저장: assets-3d-lowpoly-4 polyhaven-scandinavian_masonry_heater/polyhaven-scandinavian_masonry_heater.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Screwdriver (slug polyhaven-screwdriver), 라이선스: CC0, 제작자: PierreB3D
+- 출처: https://polyhaven.com/a/screwdriver
+- 저장: assets-3d-lowpoly-4 polyhaven-screwdriver/polyhaven-screwdriver.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Screwdrivers 02 (slug polyhaven-screwdrivers_02), 라이선스: CC0, 제작자: BKS
+- 출처: https://polyhaven.com/a/screwdrivers_02
+- 저장: assets-3d-lowpoly-4 polyhaven-screwdrivers_02/polyhaven-screwdrivers_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Seadogs Compass (slug polyhaven-seadogs_compass), 라이선스: CC0, 제작자: Benny Weimer
+- 출처: https://polyhaven.com/a/seadogs_compass
+- 저장: assets-3d-lowpoly-4 polyhaven-seadogs_compass/polyhaven-seadogs_compass.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Searsia Burchellii (slug polyhaven-searsia_burchellii), 라이선스: CC0, 제작자: James Ray Cock, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/searsia_burchellii
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-searsia_burchellii-v1/polyhaven-searsia_burchellii.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Searsia Lucida (slug polyhaven-searsia_lucida), 라이선스: CC0, 제작자: James Ray Cock, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/searsia_lucida
+- 저장: assets-3d-lowpoly-4 releases/download/polyhaven-searsia_lucida-v1/polyhaven-searsia_lucida.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Security Camera 01 (slug polyhaven-security_camera_01), 라이선스: CC0, 제작자: Alexander Otterbeck, Yann Kervran
+- 출처: https://polyhaven.com/a/security_camera_01
+- 저장: assets-3d-lowpoly-4 polyhaven-security_camera_01/polyhaven-security_camera_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Security Camera 02 (slug polyhaven-security_camera_02), 라이선스: CC0, 제작자: Garrison Gager, Yann Kervran
+- 출처: https://polyhaven.com/a/security_camera_02
+- 저장: assets-3d-lowpoly-4 polyhaven-security_camera_02/polyhaven-security_camera_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Security Light (slug polyhaven-security_light), 라이선스: CC0, 제작자: Maximilian Schuster
+- 출처: https://polyhaven.com/a/security_light
+- 저장: assets-3d-lowpoly-4 polyhaven-security_light/polyhaven-security_light.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 팩: Poly Haven Seedling Tray 01 (slug polyhaven-seeding_tray_01), 라이선스: CC0, 제작자: Satyaki Mandal
+- 출처: https://polyhaven.com/a/seeding_tray_01
+- 저장: assets-3d-lowpoly-4 polyhaven-seeding_tray_01/polyhaven-seeding_tray_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3138→3168, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261215-16 자동 수집 등록 (30팩, 2026-12-15 16:32 KST)
 
 - 팩: Poly Haven Plastic Broom (slug polyhaven-plastic_broom), 라이선스: CC0, 제작자: L

@@ -195,12 +195,11 @@ function downloadSize(r){
   }
   return Number.isSafeInteger(total)?total:null;
 }
-function sizeBadge(r){
+function sizeText(r){
   if(!DOWNLOAD_SIZES||!r.download_urls.length)return '';
   var n=downloadSize(r);
-  if(n===null)return '<span class="badge gray size-label" title="다운로드 파일의 전체 용량을 확인하지 못했습니다">용량 미확인</span>';
-  var label=(r.download_urls.length>1?'합계 ':'용량 ')+formatBytes(n);
-  return '<span class="badge gray size-label" title="다운로드 '+fmt(n)+'바이트">'+esc(label)+'</span>';
+  if(n===null)return '용량 미확인';
+  return (r.download_urls.length>1?'합계 ':'용량 ')+formatBytes(n);
 }
 function card(r){
   var img=imgOf(r),ph=(audioOf(r)||r.repo==='assets-audio')?'🔊':(r.repo==='assets-code'?'💻':'🖼');
@@ -210,12 +209,13 @@ function card(r){
     +'<span class="badge'+(r.license_family==='cc0'?'':' by')+'" title="'+esc(licTitle(r))+'">'+esc(licShort(r))+'</span>'
     +(r.attribution_required?'<span class="badge by">표기 필요</span>':'<span class="badge">표기 불필요</span>')
     +(r.ai_generated?'<span class="badge ai">AI 생성</span>':'')
-    +(r.download_urls.length>1?'<span class="badge by">분할 파일</span>':'')+sizeBadge(r);
+    +(r.download_urls.length>1?'<span class="badge by">분할 파일</span>':'');
   var tags=r.tags.slice(0,5).map(function(t){return '<span class="badge gray">'+esc(t)+'</span>'}).join('');
   var src=safeUrl(r.source_url);
   return '<article class="card">'+th+'<div class="meta"><h3 class="name">'+esc(r.name)+'</h3><div class="line">'+esc(r.type)+' · '+esc(SHORT[r.repo]||'')+' · '+esc(r.author)+'</div>'
     +'<div class="badges">'+b+'</div>'+(tags?'<div class="tags">'+tags+'</div>':'')
     +'<div class="line">추가 '+esc(r.added)+addedAt(r)+'</div>'
+    +(sizeText(r)?'<div class="line size-text">'+esc(sizeText(r))+'</div>':'')
     +'<div class="acts">'+dlHtml(r)+(src?'<a class="act" href="'+esc(src)+'" target="_blank" rel="noopener" aria-label="'+esc(r.name)+' 원본 출처">출처</a>':'')+'</div>'
     +'<div class="acts"><button type="button" class="act" data-act="credit" data-i="'+r._i+'">크레딧 복사</button><button type="button" class="act" data-act="link" data-i="'+r._i+'">링크 복사</button><button type="button" class="act" data-act="detail" data-i="'+r._i+'" aria-expanded="false">상세</button></div>'
     +'<div class="det" hidden></div></div></article>'}

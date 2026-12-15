@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6a5b7be12064f181acbb57f1672504483b9571fd`
+> generated from `catalog.csv@228bb1d9b9f0967d6e20ad26650ad230a5e7616e`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1353개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1356개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md)
 
-현재 쪽: 400행 (전체 1353개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1356개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Female Horse Archer](https://polyfork.dev/asset/female-horse-archer-3bf6b8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/female-horse-archer/female-horse-archer.zip) | 2026-12-06 |
+| [Forklift mechanic](https://polyfork.dev/asset/forklift-mechanic-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/forklift-mechanic/forklift-mechanic.zip) | 2026-12-06 |
+| [Makeup Table](https://polyfork.dev/asset/makeup-table-9d92a0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/makeup-table/makeup-table.zip) | 2026-12-06 |
 | [Order picker](https://polyfork.dev/asset/order-picker-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/order-picker/order-picker.zip) | 2026-12-06 |
 | [Shift supervisor](https://polyfork.dev/asset/shift-supervisor-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shift-supervisor/shift-supervisor.zip) | 2026-12-06 |
 | [Studio Main Gate](https://polyfork.dev/asset/studio-main-gate-58d7a2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/studio-main-gate/studio-main-gate.zip) | 2026-12-06 |
@@ -414,6 +417,3 @@
 | [Pack of extremly low poly soviet vehicles in pixel art style.](https://opengameart.org/content/pack-of-extremly-low-poly-soviet-vehicles-in-pixel-art-style) | `model-3d` | madmedicsoft | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/pack-of-extremly-low-poly-soviet-vehicles-in-pixel-art-style/pack-of-extremly-low-poly-soviet-vehicles-in-pixel-art-style.zip) | 2026-11-19 |
 | [Pirate](https://opengameart.org/content/pirate) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/pirate/pirate.zip) | 2026-11-19 |
 | [Porta Potty / Portable Toilet / Mobile Toilet](https://opengameart.org/content/porta-potty-portable-toilet-mobile-toilet) | `model-3d` | mubble | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/porta-potty-portable-toilet-mobile-toilet/porta-potty-portable-toilet-mobile-toilet.zip) | 2026-11-19 |
-| [PS2 Styled Characters](https://opengameart.org/content/ps2-styled-characters) | `model-3d` | Wobble Blocks | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/ps2-styled-characters/ps2-styled-characters.zip) | 2026-11-19 |
-| [PSX style medieval house](https://opengameart.org/content/psx-style-medieval-house) | `model-3d` | \_Creature\_ | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/psx-style-medieval-house/psx-style-medieval-house.zip) | 2026-11-19 |
-| [PSX style medieval keep](https://opengameart.org/content/psx-style-medieval-keep) | `model-3d` | \_Creature\_ | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/psx-style-medieval-keep/psx-style-medieval-keep.zip) | 2026-11-19 |

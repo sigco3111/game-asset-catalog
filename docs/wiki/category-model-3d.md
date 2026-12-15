@@ -1,22 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6a5b7be12064f181acbb57f1672504483b9571fd`
+> generated from `catalog.csv@228bb1d9b9f0967d6e20ad26650ad230a5e7616e`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1353개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1356개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md)
 
-현재 쪽: 400행 (전체 1353개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1356개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Iron Trail Signpost](https://polyfork.dev/asset/iron-trail-signpost-f85f4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/iron-trail-signpost/iron-trail-signpost.zip) | 2026-12-15 |
+| [Overgrown Ruin Wall Run](https://polyfork.dev/asset/overgrown-ruin-wall-run-2a7254) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/overgrown-ruin-wall-run/overgrown-ruin-wall-run.zip) | 2026-12-15 |
 | [Poly Haven Coast Land Rocks 02](https://polyhaven.com/a/coast_land_rocks_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coast_land_rocks_02-v1/polyhaven-coast_land_rocks_02.zip) | 2026-12-15 |
 | [Poly Haven Coastal Cliff 04](https://polyhaven.com/a/coastal_cliff_04) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coastal_cliff_04-v1/polyhaven-coastal_cliff_04.zip) | 2026-12-15 |
 | [Poly Haven Fir Sapling Medium](https://polyhaven.com/a/fir_sapling_medium) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-fir_sapling_medium-v1/polyhaven-fir_sapling_medium.zip) | 2026-12-15 |
@@ -42,6 +44,7 @@
 | [Poly Haven Planter Box 03](https://polyhaven.com/a/planter_box_03) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-planter_box_03/polyhaven-planter_box_03.zip) | 2026-12-15 |
 | [Poly Haven Planter Pot Clay](https://polyhaven.com/a/planter_pot_clay) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-planter_pot_clay/polyhaven-planter_pot_clay.zip) | 2026-12-15 |
 | [Poly Haven Plastic Bottle Gallon](https://polyhaven.com/a/plastic_bottle_gallon) | `model-3d` | Rahul Chaudhary | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_bottle_gallon/polyhaven-plastic_bottle_gallon.zip) | 2026-12-15 |
+| [Round Pet Bed](https://polyfork.dev/asset/round-pet-bed-08831e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/round-pet-bed/round-pet-bed.zip) | 2026-12-15 |
 | [Leading Lady, 1930s Costume](https://polyfork.dev/asset/leading-lady-196f04) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady-1930s-costume/leading-lady-1930s-costume.zip) | 2026-12-14 |
 | [Poly Haven Modern Wooden Cabinet](https://polyhaven.com/a/modern_wooden_cabinet) | `model-3d` | Patrik Pangerl | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_wooden_cabinet/polyhaven-modern_wooden_cabinet.zip) | 2026-12-14 |
 | [Poly Haven Modified Thermos](https://polyhaven.com/a/modified_thermos) | `model-3d` | Alex Weber | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modified_thermos/polyhaven-modified_thermos.zip) | 2026-12-14 |
@@ -414,6 +417,3 @@
 | [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-colour-tv-studio-camera/1960s-colour-tv-studio-camera.zip) | 2026-12-06 |
 | [Chain Segment](https://polyfork.dev/asset/chain-segment-0ef5e7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-segment/chain-segment.zip) | 2026-12-06 |
 | [Crescent Moon](https://polyfork.dev/asset/crescent-moon-460c02) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crescent-moon/crescent-moon.zip) | 2026-12-06 |
-| [Female Horse Archer](https://polyfork.dev/asset/female-horse-archer-3bf6b8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/female-horse-archer/female-horse-archer.zip) | 2026-12-06 |
-| [Forklift mechanic](https://polyfork.dev/asset/forklift-mechanic-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/forklift-mechanic/forklift-mechanic.zip) | 2026-12-06 |
-| [Makeup Table](https://polyfork.dev/asset/makeup-table-9d92a0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/makeup-table/makeup-table.zip) | 2026-12-06 |

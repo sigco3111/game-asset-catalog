@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6a5b7be12064f181acbb57f1672504483b9571fd`
+> generated from `catalog.csv@228bb1d9b9f0967d6e20ad26650ad230a5e7616e`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -16,6 +16,8 @@
 | [Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-audio-synth/cinderwatch-audio-synth.zip) | 2026-12-15 |
 | [Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-creatures-towers/cinderwatch-creatures-towers.zip) | 2026-12-15 |
 | [Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-world-fx/cinderwatch-world-fx.zip) | 2026-12-15 |
+| [Iron Trail Signpost](https://polyfork.dev/asset/iron-trail-signpost-f85f4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/iron-trail-signpost/iron-trail-signpost.zip) | 2026-12-15 |
+| [Overgrown Ruin Wall Run](https://polyfork.dev/asset/overgrown-ruin-wall-run-2a7254) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/overgrown-ruin-wall-run/overgrown-ruin-wall-run.zip) | 2026-12-15 |
 | [Poly Haven Coast Land Rocks 02](https://polyhaven.com/a/coast_land_rocks_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coast_land_rocks_02-v1/polyhaven-coast_land_rocks_02.zip) | 2026-12-15 |
 | [Poly Haven Coastal Cliff 04](https://polyhaven.com/a/coastal_cliff_04) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coastal_cliff_04-v1/polyhaven-coastal_cliff_04.zip) | 2026-12-15 |
 | [Poly Haven Fir Sapling Medium](https://polyhaven.com/a/fir_sapling_medium) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-fir_sapling_medium-v1/polyhaven-fir_sapling_medium.zip) | 2026-12-15 |
@@ -41,6 +43,7 @@
 | [Poly Haven Planter Box 03](https://polyhaven.com/a/planter_box_03) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-planter_box_03/polyhaven-planter_box_03.zip) | 2026-12-15 |
 | [Poly Haven Planter Pot Clay](https://polyhaven.com/a/planter_pot_clay) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-planter_pot_clay/polyhaven-planter_pot_clay.zip) | 2026-12-15 |
 | [Poly Haven Plastic Bottle Gallon](https://polyhaven.com/a/plastic_bottle_gallon) | `model-3d` | Rahul Chaudhary | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_bottle_gallon/polyhaven-plastic_bottle_gallon.zip) | 2026-12-15 |
+| [Round Pet Bed](https://polyfork.dev/asset/round-pet-bed-08831e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/round-pet-bed/round-pet-bed.zip) | 2026-12-15 |
 | [일식의 성당 (Sun Knight) 석재 PBR 텍스처 3종](https://polyhaven.com/a/cobblestone_floor_03) | `texture` | Rob Tuytel; Charlotte Baglioni; Dario Barresi; Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip) | 2026-12-15 |
 | [Leading Lady, 1930s Costume](https://polyfork.dev/asset/leading-lady-196f04) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/leading-lady-1930s-costume/leading-lady-1930s-costume.zip) | 2026-12-14 |
 | [Poly Haven Modern Wooden Cabinet](https://polyhaven.com/a/modern_wooden_cabinet) | `model-3d` | Patrik Pangerl | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modern_wooden_cabinet/polyhaven-modern_wooden_cabinet.zip) | 2026-12-14 |
@@ -110,6 +113,3 @@
 | [Pet Playpen Run](https://polyfork.dev/asset/pet-playpen-run-638f80) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-playpen-run/pet-playpen-run.zip) | 2026-12-13 |
 | [Pet Steps](https://polyfork.dev/asset/pet-steps-bcaf7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/pet-steps/pet-steps.zip) | 2026-12-13 |
 | [Poly Haven Gothic Coffee Table](https://polyhaven.com/a/gothic_coffee_table) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothic_coffee_table/polyhaven-gothic_coffee_table.zip) | 2026-12-13 |
-| [Poly Haven Gothic Statue](https://polyhaven.com/a/gothic_statue) | `model-3d` | Benny Weimer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-gothic_statue/polyhaven-gothic_statue.zip) | 2026-12-13 |
-| [Poly Haven Grass Bermuda 01](https://polyhaven.com/a/grass_bermuda_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-grass_bermuda_01/polyhaven-grass_bermuda_01.zip) | 2026-12-13 |
-| [Poly Haven Grass Medium 02](https://polyhaven.com/a/grass_medium_02) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-grass_medium_02/polyhaven-grass_medium_02.zip) | 2026-12-13 |

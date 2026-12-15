@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261215-15 자동 수집 등록 (3팩, 2026-12-15 15:38 KST)
+
+- 팩: Iron Trail Signpost (slug iron-trail-signpost), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/iron-trail-signpost-f85f4f
+- 저장: assets-3d-polyfork iron-trail-signpost/iron-trail-signpost.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3104→3107, 기존 행 불변 확인
+- 팩: Overgrown Ruin Wall Run (slug overgrown-ruin-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/overgrown-ruin-wall-run-2a7254
+- 저장: assets-3d-polyfork overgrown-ruin-wall-run/overgrown-ruin-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3104→3107, 기존 행 불변 확인
+- 팩: Round Pet Bed (slug round-pet-bed), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/round-pet-bed-08831e
+- 저장: assets-3d-polyfork round-pet-bed/round-pet-bed.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3104→3107, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### MANUAL-20261215 Nova Football 26 출처 항목 등록 (파일 미수록, 2026-12-15 KST)
 
 - 대상: coco3271/nova-football-26 (https://github.com/coco3271/nova-football-26) — three.js 3D 아케이드 축구 웹게임, LICENSE 없음(미라이선스)

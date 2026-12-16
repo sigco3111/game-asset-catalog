@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2db2ed3e13878070cfaece4022b453d935bd02e4`
+> generated from `catalog.csv@a52d06302563497de8acb3b0a7e8c73017099ae2`
 
 # 연기 이펙트 모음
 

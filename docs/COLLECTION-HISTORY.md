@@ -1,5 +1,89 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261216-15 자동 수집 등록 (20팩, 2026-12-16 15:28 KST)
+
+- 팩: 10x Blocky Character Bundle (slug oga-10x-blocky-character-bundle), 라이선스: CC0, 제작자: Lyricsz
+- 출처: https://opengameart.org/content/10x-blocky-character-bundle
+- 저장: assets-3d-lowpoly-4 oga-10x-blocky-character-bundle/oga-10x-blocky-character-bundle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: 3TD Fantasy Ruins Pack for Blender (slug oga-3td-fantasy-ruins-pack-for-blender), 라이선스: CC0, 제작자: velocirection
+- 출처: https://opengameart.org/content/3td-fantasy-ruins-pack-for-blender
+- 저장: assets-3d-lowpoly-4 releases/download/oga-3td-fantasy-ruins-pack-for-blender-v1/oga-3td-fantasy-ruins-pack-for-blender.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Chess board & pieces (slug oga-chess-board-pieces), 라이선스: CC0, 제작자: KillGorack
+- 출처: https://opengameart.org/content/chess-board-pieces
+- 저장: assets-3d-lowpoly-4 releases/download/oga-chess-board-pieces-v1/oga-chess-board-pieces.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Crate and barrel (no pun intended) (slug oga-crate-and-barrel-no-pun-intended), 라이선스: CC0, 제작자: KillGorack
+- 출처: https://opengameart.org/content/crate-and-barrel-no-pun-intended
+- 저장: assets-3d-lowpoly-4 releases/download/oga-crate-and-barrel-no-pun-intended-v1/oga-crate-and-barrel-no-pun-intended.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Fantasy weapons (slug oga-fantasy-weapons-2), 라이선스: CC0, 제작자: KillGorack
+- 출처: https://opengameart.org/content/fantasy-weapons-2
+- 저장: assets-3d-lowpoly-4 releases/download/oga-fantasy-weapons-2-v1/oga-fantasy-weapons-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Frog low poly animated 3d model (slug oga-frog-low-poly-animated-3d-model), 라이선스: CC0, 제작자: methodical pixel
+- 출처: https://opengameart.org/content/frog-low-poly-animated-3d-model
+- 저장: assets-3d-lowpoly-4 oga-frog-low-poly-animated-3d-model/oga-frog-low-poly-animated-3d-model.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: HDRI Environment Maps (slug oga-hdri-environment-maps), 라이선스: CC0, 제작자: KillGorack
+- 출처: https://opengameart.org/content/hdri-environment-maps
+- 저장: assets-3d-lowpoly-4 releases/download/oga-hdri-environment-maps-v1/oga-hdri-environment-maps.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Home bedroom (slug oga-home-bedroom), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/home-bedroom
+- 저장: assets-3d-lowpoly-4 releases/download/oga-home-bedroom-v1/oga-home-bedroom.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: home - Kitchen (slug oga-home-kitchen), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/home-kitchen
+- 저장: assets-3d-lowpoly-4 releases/download/oga-home-kitchen-v1/oga-home-kitchen.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: inflatables (slug oga-inflatables), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/inflatables
+- 저장: assets-3d-lowpoly-4 releases/download/oga-inflatables-v1/oga-inflatables.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Mushroom Creature (slug oga-mushroom-creature), 라이선스: CC0, 제작자: methodical pixel
+- 출처: https://opengameart.org/content/mushroom-creature
+- 저장: assets-3d-lowpoly-4 oga-mushroom-creature/oga-mushroom-creature.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Park Furniture (slug oga-park-furniture), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/park-furniture
+- 저장: assets-3d-lowpoly-4 releases/download/oga-park-furniture-v1/oga-park-furniture.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: PBR Industrial Asset Pack (slug oga-pbr-industrial-asset-pack), 라이선스: CC0, 제작자: a52
+- 출처: https://opengameart.org/content/pbr-industrial-asset-pack
+- 저장: assets-3d-lowpoly-4 releases/download/oga-pbr-industrial-asset-pack-v1/oga-pbr-industrial-asset-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: PBR Materials (Rocks) (slug oga-pbr-materials-rocks), 라이선스: CC0, 제작자: KillGorack
+- 출처: https://opengameart.org/content/pbr-materials-rocks
+- 저장: assets-3d-lowpoly-4 releases/download/oga-pbr-materials-rocks-v1/oga-pbr-materials-rocks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Penguin low poly animated 3d model (slug oga-penguin-low-poly-animated-3d-model), 라이선스: CC0, 제작자: methodical pixel
+- 출처: https://opengameart.org/content/penguin-low-poly-animated-3d-model
+- 저장: assets-3d-lowpoly-4 oga-penguin-low-poly-animated-3d-model/oga-penguin-low-poly-animated-3d-model.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Pixel Houses 3D (slug oga-pixel-houses-3d), 라이선스: CC0, 제작자: methodical pixel
+- 출처: https://opengameart.org/content/pixel-houses-3d
+- 저장: assets-3d-lowpoly-4 oga-pixel-houses-3d/oga-pixel-houses-3d.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Snake low poly animated 3d model (slug oga-snake-low-poly-animated-3d-model), 라이선스: CC0, 제작자: methodical pixel
+- 출처: https://opengameart.org/content/snake-low-poly-animated-3d-model
+- 저장: assets-3d-lowpoly-4 oga-snake-low-poly-animated-3d-model/oga-snake-low-poly-animated-3d-model.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Spinning pharaoh (slug oga-spinning-pharaoh), 라이선스: CC0, 제작자: Bobjt
+- 출처: https://opengameart.org/content/spinning-pharaoh
+- 저장: assets-3d-lowpoly-4 oga-spinning-pharaoh/oga-spinning-pharaoh.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Tool Pack 2 (slug oga-tool-pack-2), 라이선스: CC0, 제작자: LonesomeDucky
+- 출처: https://opengameart.org/content/tool-pack-2
+- 저장: assets-3d-lowpoly-4 releases/download/oga-tool-pack-2-v1/oga-tool-pack-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 팩: Warehouse building, low poly (slug oga-warehouse-building-low-poly), 라이선스: CC0, 제작자: 32kda
+- 출처: https://opengameart.org/content/warehouse-building-low-poly
+- 저장: assets-3d-lowpoly-4 releases/download/oga-warehouse-building-low-poly-v1/oga-warehouse-building-low-poly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3383→3403, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-14 자동 수집 등록 (60팩, 2026-12-16 14:28 KST)
 
 - 팩: Poly Haven Bamboo Veneer (Texture) (slug polyhaven-bamboo_veneer), 라이선스: CC0, 제작자: Jenelle van Heerden

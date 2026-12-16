@@ -42,6 +42,7 @@
 | [assets-3d-lowpoly-2](https://github.com/sigco3111/assets-3d-lowpoly-2) | 3D 로우폴리 모델 (2호) | 306 |
 | [assets-3d-lowpoly-3](https://github.com/sigco3111/assets-3d-lowpoly-3) | 3D 로우폴리 모델 (3호) | 347 |
 | [assets-3d-lowpoly-4](https://github.com/sigco3111/assets-3d-lowpoly-4) | 3D 로우폴리 모델 (4호) | 727 |
+| [assets-3d-lowpoly-5](https://github.com/sigco3111/assets-3d-lowpoly-5) | 3D 로우폴리 모델 (5호) | 0 |
 | [assets-3d-polyfork](https://github.com/sigco3111/assets-3d-polyfork) | 3D 모델 (Polyfork 자동 수집) | 240 |
 | [assets-3d-quaternius](https://github.com/sigco3111/assets-3d-quaternius) | 3D 로우폴리 (Quaternius CC0 전용) | 1 |
 | [assets-ui-icons](https://github.com/sigco3111/assets-ui-icons) | UI 키트, 아이콘 | 268 |

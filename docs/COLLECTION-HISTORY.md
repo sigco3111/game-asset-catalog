@@ -1,5 +1,1209 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261216-20 자동 수집 등록 (300팩, 2026-12-16 20:27 KST)
+
+- 팩: Poly Haven Abandoned Hopper Terminal 01 (HDRI) (slug polyhaven-abandoned_hopper_terminal_01), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_hopper_terminal_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_hopper_terminal_01-v1/polyhaven-abandoned_hopper_terminal_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Hopper Terminal 02 (HDRI) (slug polyhaven-abandoned_hopper_terminal_02), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_hopper_terminal_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_hopper_terminal_02-v1/polyhaven-abandoned_hopper_terminal_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Hopper Terminal 03 (HDRI) (slug polyhaven-abandoned_hopper_terminal_03), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_hopper_terminal_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_hopper_terminal_03-v1/polyhaven-abandoned_hopper_terminal_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Hopper Terminal 04 (HDRI) (slug polyhaven-abandoned_hopper_terminal_04), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_hopper_terminal_04
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_hopper_terminal_04-v1/polyhaven-abandoned_hopper_terminal_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Parking (HDRI) (slug polyhaven-abandoned_parking), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_parking
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_parking-v1/polyhaven-abandoned_parking.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Pathway (HDRI) (slug polyhaven-abandoned_pathway), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_pathway
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_pathway-v1/polyhaven-abandoned_pathway.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Slipway (HDRI) (slug polyhaven-abandoned_slipway), 라이선스: CC0, 제작자: Philip Modin
+- 출처: https://polyhaven.com/a/abandoned_slipway
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_slipway-v1/polyhaven-abandoned_slipway.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Tank Farm 01 (HDRI) (slug polyhaven-abandoned_tank_farm_01), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_tank_farm_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_tank_farm_01-v1/polyhaven-abandoned_tank_farm_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Tank Farm 02 (HDRI) (slug polyhaven-abandoned_tank_farm_02), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_tank_farm_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_tank_farm_02-v1/polyhaven-abandoned_tank_farm_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Tank Farm 03 (HDRI) (slug polyhaven-abandoned_tank_farm_03), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_tank_farm_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_tank_farm_03-v1/polyhaven-abandoned_tank_farm_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Tank Farm 04 (HDRI) (slug polyhaven-abandoned_tank_farm_04), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_tank_farm_04
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_tank_farm_04-v1/polyhaven-abandoned_tank_farm_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Tank Farm 05 (HDRI) (slug polyhaven-abandoned_tank_farm_05), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_tank_farm_05
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_tank_farm_05-v1/polyhaven-abandoned_tank_farm_05.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Tiled Room (HDRI) (slug polyhaven-abandoned_tiled_room), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_tiled_room
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_tiled_room-v1/polyhaven-abandoned_tiled_room.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Waterworks (HDRI) (slug polyhaven-abandoned_waterworks), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_waterworks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_waterworks-v1/polyhaven-abandoned_waterworks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned workshop (HDRI) (slug polyhaven-abandoned_workshop), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_workshop
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_workshop-v1/polyhaven-abandoned_workshop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Abandoned Workshop 02 (HDRI) (slug polyhaven-abandoned_workshop_02), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/abandoned_workshop_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-abandoned_workshop_02-v1/polyhaven-abandoned_workshop_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Acoustical Shell (HDRI) (slug polyhaven-acoustical_shell), 라이선스: CC0, 제작자: Alexander Scholten
+- 출처: https://polyhaven.com/a/acoustical_shell
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-acoustical_shell-v1/polyhaven-acoustical_shell.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Adams Place Bridge (HDRI) (slug polyhaven-adams_place_bridge), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/adams_place_bridge
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-adams_place_bridge-v1/polyhaven-adams_place_bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aerodynamics Workshop (HDRI) (slug polyhaven-aerodynamics_workshop), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/aerodynamics_workshop
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aerodynamics_workshop-v1/polyhaven-aerodynamics_workshop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Afrikaans Church Exterior (HDRI) (slug polyhaven-afrikaans_church_exterior), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/afrikaans_church_exterior
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-afrikaans_church_exterior-v1/polyhaven-afrikaans_church_exterior.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Afrikaans Church Interior (HDRI) (slug polyhaven-afrikaans_church_interior), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/afrikaans_church_interior
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-afrikaans_church_interior-v1/polyhaven-afrikaans_church_interior.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aft Lounge (HDRI) (slug polyhaven-aft_lounge), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/aft_lounge
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aft_lounge-v1/polyhaven-aft_lounge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Ahornsteig (HDRI) (slug polyhaven-ahornsteig), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/ahornsteig
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-ahornsteig-v1/polyhaven-ahornsteig.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Air Museum Playground (HDRI) (slug polyhaven-air_museum_playground), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/air_museum_playground
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-air_museum_playground-v1/polyhaven-air_museum_playground.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aircraft Workshop 01 (HDRI) (slug polyhaven-aircraft_workshop_01), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/aircraft_workshop_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aircraft_workshop_01-v1/polyhaven-aircraft_workshop_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aloe Farm Shade House (HDRI) (slug polyhaven-aloe_farm_shade_house), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/aloe_farm_shade_house
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aloe_farm_shade_house-v1/polyhaven-aloe_farm_shade_house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Alps Field (HDRI) (slug polyhaven-alps_field), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/alps_field
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-alps_field-v1/polyhaven-alps_field.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Altanka (HDRI) (slug polyhaven-altanka), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/altanka
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-altanka-v1/polyhaven-altanka.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Alte Veste Station (HDRI) (slug polyhaven-alte_veste_station), 라이선스: CC0, 제작자: Elvis Posa
+- 출처: https://polyhaven.com/a/alte_veste_station
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-alte_veste_station-v1/polyhaven-alte_veste_station.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Amphitheatre Zanzibar Fort (HDRI) (slug polyhaven-amphitheatre_zanzibar_fort), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/amphitheatre_zanzibar_fort
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-amphitheatre_zanzibar_fort-v1/polyhaven-amphitheatre_zanzibar_fort.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Anniversary Lounge (HDRI) (slug polyhaven-anniversary_lounge), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/anniversary_lounge
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-anniversary_lounge-v1/polyhaven-anniversary_lounge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Approaching Storm (HDRI) (slug polyhaven-approaching_storm), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/approaching_storm
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-approaching_storm-v1/polyhaven-approaching_storm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Arboretum (HDRI) (slug polyhaven-arboretum), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/arboretum
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-arboretum-v1/polyhaven-arboretum.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aristea Wreck (HDRI) (slug polyhaven-aristea_wreck), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/aristea_wreck
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aristea_wreck-v1/polyhaven-aristea_wreck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aristea Wreck (Pure Sky) (HDRI) (slug polyhaven-aristea_wreck_puresky), 라이선스: CC0, 제작자: Greg Zaal, Jarod Guest
+- 출처: https://polyhaven.com/a/aristea_wreck_puresky
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aristea_wreck_puresky-v1/polyhaven-aristea_wreck_puresky.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Art Studio (HDRI) (slug polyhaven-art_studio), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/art_studio
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-art_studio-v1/polyhaven-art_studio.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Artist Workshop (HDRI) (slug polyhaven-artist_workshop), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/artist_workshop
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-artist_workshop-v1/polyhaven-artist_workshop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Auto Service (HDRI) (slug polyhaven-auto_service), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/auto_service
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-auto_service-v1/polyhaven-auto_service.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autoshop 01 (HDRI) (slug polyhaven-autoshop_01), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/autoshop_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autoshop_01-v1/polyhaven-autoshop_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Crossing (HDRI) (slug polyhaven-autumn_crossing), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/autumn_crossing
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_crossing-v1/polyhaven-autumn_crossing.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Field (HDRI) (slug polyhaven-autumn_field), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/autumn_field
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_field-v1/polyhaven-autumn_field.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Field (Pure Sky) (HDRI) (slug polyhaven-autumn_field_puresky), 라이선스: CC0, 제작자: Jarod Guest, Sergej Majboroda
+- 출처: https://polyhaven.com/a/autumn_field_puresky
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_field_puresky-v1/polyhaven-autumn_field_puresky.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Forest 01 (HDRI) (slug polyhaven-autumn_forest_01), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/autumn_forest_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_forest_01-v1/polyhaven-autumn_forest_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Forest 02 (HDRI) (slug polyhaven-autumn_forest_02), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/autumn_forest_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_forest_02-v1/polyhaven-autumn_forest_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Forest 03 (HDRI) (slug polyhaven-autumn_forest_03), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/autumn_forest_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_forest_03-v1/polyhaven-autumn_forest_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Forest 04 (HDRI) (slug polyhaven-autumn_forest_04), 라이선스: CC0, 제작자: Alexander Scholten
+- 출처: https://polyhaven.com/a/autumn_forest_04
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_forest_04-v1/polyhaven-autumn_forest_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Ground (HDRI) (slug polyhaven-autumn_ground), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/autumn_ground
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_ground-v1/polyhaven-autumn_ground.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Hill View (HDRI) (slug polyhaven-autumn_hill_view), 라이선스: CC0, 제작자: Grzegorz Wronkowski
+- 출처: https://polyhaven.com/a/autumn_hill_view
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_hill_view-v1/polyhaven-autumn_hill_view.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Hilly Field (HDRI) (slug polyhaven-autumn_hilly_field), 라이선스: CC0, 제작자: Grzegorz Wronkowski
+- 출처: https://polyhaven.com/a/autumn_hilly_field
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_hilly_field-v1/polyhaven-autumn_hilly_field.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Hockey (HDRI) (slug polyhaven-autumn_hockey), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/autumn_hockey
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_hockey-v1/polyhaven-autumn_hockey.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Meadow (HDRI) (slug polyhaven-autumn_meadow), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/autumn_meadow
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_meadow-v1/polyhaven-autumn_meadow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Park (HDRI) (slug polyhaven-autumn_park), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/autumn_park
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_park-v1/polyhaven-autumn_park.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Autumn Road (HDRI) (slug polyhaven-autumn_road), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/autumn_road
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-autumn_road-v1/polyhaven-autumn_road.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aviation Museum (HDRI) (slug polyhaven-aviation_museum), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/aviation_museum
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aviation_museum-v1/polyhaven-aviation_museum.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Aviation Museum Hill (HDRI) (slug polyhaven-aviation_museum_hill), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/aviation_museum_hill
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-aviation_museum_hill-v1/polyhaven-aviation_museum_hill.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Balcony (HDRI) (slug polyhaven-balcony), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/balcony
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-balcony-v1/polyhaven-balcony.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Ballawley Park (HDRI) (slug polyhaven-ballawley_park), 라이선스: CC0, 제작자: Savva Zakharov
+- 출처: https://polyhaven.com/a/ballawley_park
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-ballawley_park-v1/polyhaven-ballawley_park.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Ballroom (HDRI) (slug polyhaven-ballroom), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/ballroom
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-ballroom-v1/polyhaven-ballroom.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bambanani Sunset (HDRI) (slug polyhaven-bambanani_sunset), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/bambanani_sunset
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bambanani_sunset-v1/polyhaven-bambanani_sunset.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bamboo Tunnel (HDRI) (slug polyhaven-bamboo_tunnel), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/bamboo_tunnel
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bamboo_tunnel-v1/polyhaven-bamboo_tunnel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bank Vault (HDRI) (slug polyhaven-bank_vault), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/bank_vault
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bank_vault-v1/polyhaven-bank_vault.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Barnaslingan 01 (HDRI) (slug polyhaven-barnaslingan_01), 라이선스: CC0, 제작자: Savva Zakharov
+- 출처: https://polyhaven.com/a/barnaslingan_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-barnaslingan_01-v1/polyhaven-barnaslingan_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Barnaslingan 02 (HDRI) (slug polyhaven-barnaslingan_02), 라이선스: CC0, 제작자: Savva Zakharov
+- 출처: https://polyhaven.com/a/barnaslingan_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-barnaslingan_02-v1/polyhaven-barnaslingan_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Basement Boxing Ring (HDRI) (slug polyhaven-basement_boxing_ring), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/basement_boxing_ring
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-basement_boxing_ring-v1/polyhaven-basement_boxing_ring.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bathroom (HDRI) (slug polyhaven-bathroom), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/bathroom
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bathroom-v1/polyhaven-bathroom.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Beach Cloudy Bridge (HDRI) (slug polyhaven-beach_cloudy_bridge), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/beach_cloudy_bridge
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-beach_cloudy_bridge-v1/polyhaven-beach_cloudy_bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Beach Parking (HDRI) (slug polyhaven-beach_parking), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/beach_parking
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-beach_parking-v1/polyhaven-beach_parking.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Belfast Farmhouse (HDRI) (slug polyhaven-belfast_farmhouse), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/belfast_farmhouse
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-belfast_farmhouse-v1/polyhaven-belfast_farmhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Belfast Open Field (HDRI) (slug polyhaven-belfast_open_field), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/belfast_open_field
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-belfast_open_field-v1/polyhaven-belfast_open_field.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Belfast Sunset (HDRI) (slug polyhaven-belfast_sunset), 라이선스: CC0, 제작자: Greg Zaal, Dimitrios Savva
+- 출처: https://polyhaven.com/a/belfast_sunset
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-belfast_sunset-v1/polyhaven-belfast_sunset.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Belfast Sunset (Pure Sky) (HDRI) (slug polyhaven-belfast_sunset_puresky), 라이선스: CC0, 제작자: Greg Zaal, Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/belfast_sunset_puresky
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-belfast_sunset_puresky-v1/polyhaven-belfast_sunset_puresky.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bell Park Dawn (HDRI) (slug polyhaven-bell_park_dawn), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/bell_park_dawn
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bell_park_dawn-v1/polyhaven-bell_park_dawn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bell Park Pier (HDRI) (slug polyhaven-bell_park_pier), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/bell_park_pier
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bell_park_pier-v1/polyhaven-bell_park_pier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bell Tower (HDRI) (slug polyhaven-bell_tower), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/bell_tower
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bell_tower-v1/polyhaven-bell_tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bellapais Abbey Cloister (HDRI) (slug polyhaven-bellapais_abbey_cloister), 라이선스: CC0, 제작자: Jarod Guest, Dimitrios Savva
+- 출처: https://polyhaven.com/a/bellapais_abbey_cloister
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bellapais_abbey_cloister-v1/polyhaven-bellapais_abbey_cloister.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bellapais Abbey Ruins (HDRI) (slug polyhaven-bellapais_abbey_ruins), 라이선스: CC0, 제작자: Jarod Guest, Dimitrios Savva
+- 출처: https://polyhaven.com/a/bellapais_abbey_ruins
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bellapais_abbey_ruins-v1/polyhaven-bellapais_abbey_ruins.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Belvedere (HDRI) (slug polyhaven-belvedere), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/belvedere
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-belvedere-v1/polyhaven-belvedere.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bergen (HDRI) (slug polyhaven-bergen), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/bergen
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bergen-v1/polyhaven-bergen.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bethnal Green Entrance (HDRI) (slug polyhaven-bethnal_green_entrance), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/bethnal_green_entrance
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bethnal_green_entrance-v1/polyhaven-bethnal_green_entrance.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Between Bridges (HDRI) (slug polyhaven-between_bridges), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/between_bridges
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-between_bridges-v1/polyhaven-between_bridges.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Billiard Hall (HDRI) (slug polyhaven-billiard_hall), 라이선스: CC0, 제작자: Greg Zaal, Jarod Guest
+- 출처: https://polyhaven.com/a/billiard_hall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-billiard_hall-v1/polyhaven-billiard_hall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Binnenalster (HDRI) (slug polyhaven-binnenalster), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/binnenalster
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-binnenalster-v1/polyhaven-binnenalster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Birbeck Street Underpass (HDRI) (slug polyhaven-birbeck_street_underpass), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/birbeck_street_underpass
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-birbeck_street_underpass-v1/polyhaven-birbeck_street_underpass.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Birchwood (HDRI) (slug polyhaven-birchwood), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/birchwood
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-birchwood-v1/polyhaven-birchwood.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bismarckturm (HDRI) (slug polyhaven-bismarckturm), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/bismarckturm
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bismarckturm-v1/polyhaven-bismarckturm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bismarckturm Hillside (HDRI) (slug polyhaven-bismarckturm_hillside), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/bismarckturm_hillside
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bismarckturm_hillside-v1/polyhaven-bismarckturm_hillside.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blau River (HDRI) (slug polyhaven-blau_river), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/blau_river
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blau_river-v1/polyhaven-blau_river.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blaubeuren Church Square (HDRI) (slug polyhaven-blaubeuren_church_square), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/blaubeuren_church_square
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blaubeuren_church_square-v1/polyhaven-blaubeuren_church_square.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blaubeuren Hillside (HDRI) (slug polyhaven-blaubeuren_hillside), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/blaubeuren_hillside
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blaubeuren_hillside-v1/polyhaven-blaubeuren_hillside.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blaubeuren Night (HDRI) (slug polyhaven-blaubeuren_night), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/blaubeuren_night
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blaubeuren_night-v1/polyhaven-blaubeuren_night.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blaubeuren Outskirts (HDRI) (slug polyhaven-blaubeuren_outskirts), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/blaubeuren_outskirts
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blaubeuren_outskirts-v1/polyhaven-blaubeuren_outskirts.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blender Institute (HDRI) (slug polyhaven-blender_institute), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/blender_institute
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blender_institute-v1/polyhaven-blender_institute.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blinds (HDRI) (slug polyhaven-blinds), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/blinds
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blinds-v1/polyhaven-blinds.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blocky Photo Studio (HDRI) (slug polyhaven-blocky_photo_studio), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/blocky_photo_studio
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blocky_photo_studio-v1/polyhaven-blocky_photo_studio.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bloem Field Sunrise (HDRI) (slug polyhaven-bloem_field_sunrise), 라이선스: CC0, 제작자: Jenelle van Heerden, Greg Zaal
+- 출처: https://polyhaven.com/a/bloem_field_sunrise
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bloem_field_sunrise-v1/polyhaven-bloem_field_sunrise.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bloem Hill 01 (HDRI) (slug polyhaven-bloem_hill_01), 라이선스: CC0, 제작자: Jenelle van Heerden, Greg Zaal
+- 출처: https://polyhaven.com/a/bloem_hill_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bloem_hill_01-v1/polyhaven-bloem_hill_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bloem Hill 02 (HDRI) (slug polyhaven-bloem_hill_02), 라이선스: CC0, 제작자: Jenelle van Heerden, Greg Zaal
+- 출처: https://polyhaven.com/a/bloem_hill_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bloem_hill_02-v1/polyhaven-bloem_hill_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bloem Hill 03 (HDRI) (slug polyhaven-bloem_hill_03), 라이선스: CC0, 제작자: Jenelle van Heerden, Greg Zaal
+- 출처: https://polyhaven.com/a/bloem_hill_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bloem_hill_03-v1/polyhaven-bloem_hill_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bloem Olive House (HDRI) (slug polyhaven-bloem_olive_house), 라이선스: CC0, 제작자: Jenelle van Heerden, Greg Zaal
+- 출처: https://polyhaven.com/a/bloem_olive_house
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bloem_olive_house-v1/polyhaven-bloem_olive_house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bloem Train Track Clear (HDRI) (slug polyhaven-bloem_train_track_clear), 라이선스: CC0, 제작자: Jenelle van Heerden, Greg Zaal
+- 출처: https://polyhaven.com/a/bloem_train_track_clear
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bloem_train_track_clear-v1/polyhaven-bloem_train_track_clear.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bloem Train Track Cloudy (HDRI) (slug polyhaven-bloem_train_track_cloudy), 라이선스: CC0, 제작자: Jenelle van Heerden, Greg Zaal
+- 출처: https://polyhaven.com/a/bloem_train_track_cloudy
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bloem_train_track_cloudy-v1/polyhaven-bloem_train_track_cloudy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blouberg Sunrise 1 (HDRI) (slug polyhaven-blouberg_sunrise_1), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/blouberg_sunrise_1
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blouberg_sunrise_1-v1/polyhaven-blouberg_sunrise_1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blouberg Sunrise 2 (HDRI) (slug polyhaven-blouberg_sunrise_2), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/blouberg_sunrise_2
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blouberg_sunrise_2-v1/polyhaven-blouberg_sunrise_2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blue Grotto (HDRI) (slug polyhaven-blue_grotto), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/blue_grotto
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blue_grotto-v1/polyhaven-blue_grotto.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blue Lagoon (HDRI) (slug polyhaven-blue_lagoon), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/blue_lagoon
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blue_lagoon-v1/polyhaven-blue_lagoon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blue Lagoon Night (HDRI) (slug polyhaven-blue_lagoon_night), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/blue_lagoon_night
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blue_lagoon_night-v1/polyhaven-blue_lagoon_night.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Blue Photo Studio (HDRI) (slug polyhaven-blue_photo_studio), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/blue_photo_studio
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-blue_photo_studio-v1/polyhaven-blue_photo_studio.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Boiler Room (HDRI) (slug polyhaven-boiler_room), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/boiler_room
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-boiler_room-v1/polyhaven-boiler_room.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Boma (HDRI) (slug polyhaven-boma), 라이선스: CC0, 제작자: Greg Zaal, Jarod Guest
+- 출처: https://polyhaven.com/a/boma
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-boma-v1/polyhaven-boma.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Borghese Gardens (HDRI) (slug polyhaven-borghese_gardens), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/borghese_gardens
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-borghese_gardens-v1/polyhaven-borghese_gardens.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Braustuble Alley (HDRI) (slug polyhaven-braustuble_alley), 라이선스: CC0, 제작자: Elvis Posa
+- 출처: https://polyhaven.com/a/braustuble_alley
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-braustuble_alley-v1/polyhaven-braustuble_alley.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brick Factory 01 (HDRI) (slug polyhaven-brick_factory_01), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brick_factory_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brick_factory_01-v1/polyhaven-brick_factory_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brick Factory 02 (HDRI) (slug polyhaven-brick_factory_02), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brick_factory_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brick_factory_02-v1/polyhaven-brick_factory_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brown Photostudio 01 (HDRI) (slug polyhaven-brown_photostudio_01), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brown_photostudio_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brown_photostudio_01-v1/polyhaven-brown_photostudio_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brown Photostudio 02 (HDRI) (slug polyhaven-brown_photostudio_02), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brown_photostudio_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brown_photostudio_02-v1/polyhaven-brown_photostudio_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brown Photostudio 03 (HDRI) (slug polyhaven-brown_photostudio_03), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brown_photostudio_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brown_photostudio_03-v1/polyhaven-brown_photostudio_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brown Photostudio 04 (HDRI) (slug polyhaven-brown_photostudio_04), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brown_photostudio_04
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brown_photostudio_04-v1/polyhaven-brown_photostudio_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brown Photostudio 05 (HDRI) (slug polyhaven-brown_photostudio_05), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brown_photostudio_05
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brown_photostudio_05-v1/polyhaven-brown_photostudio_05.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brown Photostudio 06 (HDRI) (slug polyhaven-brown_photostudio_06), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brown_photostudio_06
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brown_photostudio_06-v1/polyhaven-brown_photostudio_06.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brown Photostudio 07 (HDRI) (slug polyhaven-brown_photostudio_07), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/brown_photostudio_07
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-brown_photostudio_07-v1/polyhaven-brown_photostudio_07.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bryanston Park Sunrise (HDRI) (slug polyhaven-bryanston_park_sunrise), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/bryanston_park_sunrise
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bryanston_park_sunrise-v1/polyhaven-bryanston_park_sunrise.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Buikslotermeerplein (HDRI) (slug polyhaven-buikslotermeerplein), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/buikslotermeerplein
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-buikslotermeerplein-v1/polyhaven-buikslotermeerplein.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Burnt Warehouse (HDRI) (slug polyhaven-burnt_warehouse), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/burnt_warehouse
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-burnt_warehouse-v1/polyhaven-burnt_warehouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Bush Restaurant (HDRI) (slug polyhaven-bush_restaurant), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/bush_restaurant
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-bush_restaurant-v1/polyhaven-bush_restaurant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cabin (HDRI) (slug polyhaven-cabin), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cabin
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cabin-v1/polyhaven-cabin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cambridge (HDRI) (slug polyhaven-cambridge), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/cambridge
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cambridge-v1/polyhaven-cambridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Camdeboo Road (HDRI) (slug polyhaven-camdeboo_road), 라이선스: CC0, 제작자: Dario Barresi, Jarod Guest
+- 출처: https://polyhaven.com/a/camdeboo_road
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-camdeboo_road-v1/polyhaven-camdeboo_road.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Canary Wharf (HDRI) (slug polyhaven-canary_wharf), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/canary_wharf
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-canary_wharf-v1/polyhaven-canary_wharf.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cape Hill (HDRI) (slug polyhaven-cape_hill), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/cape_hill
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cape_hill-v1/polyhaven-cape_hill.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Carpentry Shop 01 (HDRI) (slug polyhaven-carpentry_shop_01), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/carpentry_shop_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-carpentry_shop_01-v1/polyhaven-carpentry_shop_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Carpentry Shop 02 (HDRI) (slug polyhaven-carpentry_shop_02), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/carpentry_shop_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-carpentry_shop_02-v1/polyhaven-carpentry_shop_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Castel St. Angelo Roof (HDRI) (slug polyhaven-castel_st_angelo_roof), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/castel_st_angelo_roof
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-castel_st_angelo_roof-v1/polyhaven-castel_st_angelo_roof.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Castle Zavelstein Cellar (HDRI) (slug polyhaven-castle_zavelstein_cellar), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/castle_zavelstein_cellar
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-castle_zavelstein_cellar-v1/polyhaven-castle_zavelstein_cellar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cave Wall (HDRI) (slug polyhaven-cave_wall), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cave_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cave_wall-v1/polyhaven-cave_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cayley Interior (HDRI) (slug polyhaven-cayley_interior), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cayley_interior
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cayley_interior-v1/polyhaven-cayley_interior.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cayley Lookout (HDRI) (slug polyhaven-cayley_lookout), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cayley_lookout
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cayley_lookout-v1/polyhaven-cayley_lookout.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cedar Bridge (HDRI) (slug polyhaven-cedar_bridge), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cedar_bridge
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cedar_bridge-v1/polyhaven-cedar_bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cedar Bridge 2 (HDRI) (slug polyhaven-cedar_bridge_2), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/cedar_bridge_2
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cedar_bridge_2-v1/polyhaven-cedar_bridge_2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cedar Bridge Sunset 1 (HDRI) (slug polyhaven-cedar_bridge_sunset_1), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/cedar_bridge_sunset_1
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cedar_bridge_sunset_1-v1/polyhaven-cedar_bridge_sunset_1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cedar Bridge Sunset 2 (HDRI) (slug polyhaven-cedar_bridge_sunset_2), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/cedar_bridge_sunset_2
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cedar_bridge_sunset_2-v1/polyhaven-cedar_bridge_sunset_2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Champagne Castle 1 (HDRI) (slug polyhaven-champagne_castle_1), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/champagne_castle_1
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-champagne_castle_1-v1/polyhaven-champagne_castle_1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Chapel Day (HDRI) (slug polyhaven-chapel_day), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/chapel_day
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-chapel_day-v1/polyhaven-chapel_day.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Chapman's Drive (HDRI) (slug polyhaven-chapmans_drive), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/chapmans_drive
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-chapmans_drive-v1/polyhaven-chapmans_drive.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Charolettenbrunn Park (HDRI) (slug polyhaven-charolettenbrunn_park), 라이선스: CC0, 제작자: Grzegorz Wronkowski
+- 출처: https://polyhaven.com/a/charolettenbrunn_park
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-charolettenbrunn_park-v1/polyhaven-charolettenbrunn_park.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Children's Hospital (HDRI) (slug polyhaven-childrens_hospital), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/childrens_hospital
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-childrens_hospital-v1/polyhaven-childrens_hospital.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Chinese Garden (HDRI) (slug polyhaven-chinese_garden), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/chinese_garden
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-chinese_garden-v1/polyhaven-chinese_garden.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Christmas Photo Studio 01 (HDRI) (slug polyhaven-christmas_photo_studio_01), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/christmas_photo_studio_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-christmas_photo_studio_01-v1/polyhaven-christmas_photo_studio_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Christmas Photo Studio 02 (HDRI) (slug polyhaven-christmas_photo_studio_02), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/christmas_photo_studio_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-christmas_photo_studio_02-v1/polyhaven-christmas_photo_studio_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Christmas Photo Studio 03 (HDRI) (slug polyhaven-christmas_photo_studio_03), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/christmas_photo_studio_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-christmas_photo_studio_03-v1/polyhaven-christmas_photo_studio_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Christmas Photo Studio 04 (HDRI) (slug polyhaven-christmas_photo_studio_04), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/christmas_photo_studio_04
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-christmas_photo_studio_04-v1/polyhaven-christmas_photo_studio_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Christmas Photo Studio 05 (HDRI) (slug polyhaven-christmas_photo_studio_05), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/christmas_photo_studio_05
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-christmas_photo_studio_05-v1/polyhaven-christmas_photo_studio_05.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Christmas Photo Studio 06 (HDRI) (slug polyhaven-christmas_photo_studio_06), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/christmas_photo_studio_06
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-christmas_photo_studio_06-v1/polyhaven-christmas_photo_studio_06.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Christmas Photo Studio 07 (HDRI) (slug polyhaven-christmas_photo_studio_07), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/christmas_photo_studio_07
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-christmas_photo_studio_07-v1/polyhaven-christmas_photo_studio_07.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Church Meeting Room (HDRI) (slug polyhaven-church_meeting_room), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/church_meeting_room
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-church_meeting_room-v1/polyhaven-church_meeting_room.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Church Museum (HDRI) (slug polyhaven-church_museum), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/church_museum
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-church_museum-v1/polyhaven-church_museum.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Church Museum Table (HDRI) (slug polyhaven-church_museum_table), 라이선스: CC0, 제작자: Jarod Guest, Greg Zaal
+- 출처: https://polyhaven.com/a/church_museum_table
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-church_museum_table-v1/polyhaven-church_museum_table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Church Stairway (HDRI) (slug polyhaven-church_stairway), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/church_stairway
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-church_stairway-v1/polyhaven-church_stairway.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cinema Hall (HDRI) (slug polyhaven-cinema_hall), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/cinema_hall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cinema_hall-v1/polyhaven-cinema_hall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cinema Lobby (HDRI) (slug polyhaven-cinema_lobby), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/cinema_lobby
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cinema_lobby-v1/polyhaven-cinema_lobby.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Circus Arena (HDRI) (slug polyhaven-circus_arena), 라이선스: CC0, 제작자: Oliksiy Yakovlyev
+- 출처: https://polyhaven.com/a/circus_arena
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-circus_arena-v1/polyhaven-circus_arena.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Circus Maximus 1 (HDRI) (slug polyhaven-circus_maximus_1), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/circus_maximus_1
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-circus_maximus_1-v1/polyhaven-circus_maximus_1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Circus Maximus 2 (HDRI) (slug polyhaven-circus_maximus_2), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/circus_maximus_2
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-circus_maximus_2-v1/polyhaven-circus_maximus_2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Citrus Orchard (HDRI) (slug polyhaven-citrus_orchard), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/citrus_orchard
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-citrus_orchard-v1/polyhaven-citrus_orchard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Citrus Orchard (Pure Sky) (HDRI) (slug polyhaven-citrus_orchard_puresky), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/citrus_orchard_puresky
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-citrus_orchard_puresky-v1/polyhaven-citrus_orchard_puresky.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Citrus Orchard Road (HDRI) (slug polyhaven-citrus_orchard_road), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/citrus_orchard_road
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-citrus_orchard_road-v1/polyhaven-citrus_orchard_road.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Citrus Orchard Road (Pure Sky) (HDRI) (slug polyhaven-citrus_orchard_road_puresky), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/citrus_orchard_road_puresky
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-citrus_orchard_road_puresky-v1/polyhaven-citrus_orchard_road_puresky.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Clarens Midday (HDRI) (slug polyhaven-clarens_midday), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/clarens_midday
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-clarens_midday-v1/polyhaven-clarens_midday.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Clarens Night 01 (HDRI) (slug polyhaven-clarens_night_01), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/clarens_night_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-clarens_night_01-v1/polyhaven-clarens_night_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Clarens Night 02 (HDRI) (slug polyhaven-clarens_night_02), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/clarens_night_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-clarens_night_02-v1/polyhaven-clarens_night_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cliffside (HDRI) (slug polyhaven-cliffside), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cliffside
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cliffside-v1/polyhaven-cliffside.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Climbing Gym (HDRI) (slug polyhaven-climbing_gym), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/climbing_gym
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-climbing_gym-v1/polyhaven-climbing_gym.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cloud Layers (HDRI) (slug polyhaven-cloud_layers), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cloud_layers
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cloud_layers-v1/polyhaven-cloud_layers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cloudy Cliffside Road (HDRI) (slug polyhaven-cloudy_cliffside_road), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/cloudy_cliffside_road
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cloudy_cliffside_road-v1/polyhaven-cloudy_cliffside_road.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cloudy Netted Nursery (HDRI) (slug polyhaven-cloudy_netted_nursery), 라이선스: CC0, 제작자: Dimitrios Savva, Jarod Guest
+- 출처: https://polyhaven.com/a/cloudy_netted_nursery
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cloudy_netted_nursery-v1/polyhaven-cloudy_netted_nursery.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cloudy Vondelpark (HDRI) (slug polyhaven-cloudy_vondelpark), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/cloudy_vondelpark
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cloudy_vondelpark-v1/polyhaven-cloudy_vondelpark.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cobblestone Parish Road (HDRI) (slug polyhaven-cobblestone_parish_road), 라이선스: CC0, 제작자: Elvis Posa
+- 출처: https://polyhaven.com/a/cobblestone_parish_road
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cobblestone_parish_road-v1/polyhaven-cobblestone_parish_road.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Cobblestone Street Night (HDRI) (slug polyhaven-cobblestone_street_night), 라이선스: CC0, 제작자: Greg Zaal, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/cobblestone_street_night
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-cobblestone_street_night-v1/polyhaven-cobblestone_street_night.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Colorful Studio (HDRI) (slug polyhaven-colorful_studio), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/colorful_studio
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-colorful_studio-v1/polyhaven-colorful_studio.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Colosseum (HDRI) (slug polyhaven-colosseum), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers
+- 출처: https://polyhaven.com/a/colosseum
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-colosseum-v1/polyhaven-colosseum.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Combination Room (HDRI) (slug polyhaven-combination_room), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/combination_room
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-combination_room-v1/polyhaven-combination_room.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Comfy Café (HDRI) (slug polyhaven-comfy_cafe), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/comfy_cafe
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-comfy_cafe-v1/polyhaven-comfy_cafe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Concrete Tunnel (HDRI) (slug polyhaven-concrete_tunnel), 라이선스: CC0, 제작자: Greg Zaal
+- 출처: https://polyhaven.com/a/concrete_tunnel
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-concrete_tunnel-v1/polyhaven-concrete_tunnel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Concrete Tunnel 02 (HDRI) (slug polyhaven-concrete_tunnel_02), 라이선스: CC0, 제작자: Andreas Mischok
+- 출처: https://polyhaven.com/a/concrete_tunnel_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-concrete_tunnel_02-v1/polyhaven-concrete_tunnel_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Construction Yard (HDRI) (slug polyhaven-construction_yard), 라이선스: CC0, 제작자: Sergej Majboroda
+- 출처: https://polyhaven.com/a/construction_yard
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-construction_yard-v1/polyhaven-construction_yard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Square Tiles 03 (Texture) (slug polyhaven-square_tiles_03), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/square_tiles_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-square_tiles_03-v1/polyhaven-square_tiles_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stacked Brick Wall (Texture) (slug polyhaven-stacked_brick_wall), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/stacked_brick_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stacked_brick_wall-v1/polyhaven-stacked_brick_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stacked Stone Wall (Texture) (slug polyhaven-stacked_stone_wall), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/stacked_stone_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stacked_stone_wall-v1/polyhaven-stacked_stone_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stadium Limestone Gravel Floor (Texture) (slug polyhaven-stadium_limestone_gravel_floor), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/stadium_limestone_gravel_floor
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stadium_limestone_gravel_floor-v1/polyhaven-stadium_limestone_gravel_floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stained Pine (Texture) (slug polyhaven-stained_pine), 라이선스: CC0, 제작자: Dario Barresi, Jenelle van Heerden
+- 출처: https://polyhaven.com/a/stained_pine
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stained_pine-v1/polyhaven-stained_pine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stair Planks (Texture) (slug polyhaven-stair_planks), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/stair_planks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stair_planks-v1/polyhaven-stair_planks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stenciled Brick Floor (Texture) (slug polyhaven-stenciled_brick_floor), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/stenciled_brick_floor
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stenciled_brick_floor-v1/polyhaven-stenciled_brick_floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Block Wall (Texture) (slug polyhaven-stone_block_wall), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/stone_block_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_block_wall-v1/polyhaven-stone_block_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Brick Wall 001 (Texture) (slug polyhaven-stone_brick_wall_001), 라이선스: CC0, 제작자: Dimitrios Savva, Rico Cilliers
+- 출처: https://polyhaven.com/a/stone_brick_wall_001
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_brick_wall_001-v1/polyhaven-stone_brick_wall_001.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Embedded Concrete (Texture) (slug polyhaven-stone_embedded_concrete), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/stone_embedded_concrete
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_embedded_concrete-v1/polyhaven-stone_embedded_concrete.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Embedded Tiles (Texture) (slug polyhaven-stone_embedded_tiles), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/stone_embedded_tiles
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_embedded_tiles-v1/polyhaven-stone_embedded_tiles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Floor (Texture) (slug polyhaven-stone_floor), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/stone_floor
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_floor-v1/polyhaven-stone_floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Pathway (Texture) (slug polyhaven-stone_pathway), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/stone_pathway
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_pathway-v1/polyhaven-stone_pathway.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Pathway 02 (Texture) (slug polyhaven-stone_pathway_02), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/stone_pathway_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_pathway_02-v1/polyhaven-stone_pathway_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Pavers (Texture) (slug polyhaven-stone_pavers), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/stone_pavers
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_pavers-v1/polyhaven-stone_pavers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Tile Wall (Texture) (slug polyhaven-stone_tile_wall), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/stone_tile_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_tile_wall-v1/polyhaven-stone_tile_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Tiles (Texture) (slug polyhaven-stone_tiles), 라이선스: CC0, 제작자: Christopher Melani
+- 출처: https://polyhaven.com/a/stone_tiles
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_tiles-v1/polyhaven-stone_tiles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Tiles 02 (Texture) (slug polyhaven-stone_tiles_02), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/stone_tiles_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_tiles_02-v1/polyhaven-stone_tiles_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Tiles 03 (Texture) (slug polyhaven-stone_tiles_03), 라이선스: CC0, 제작자: eye-candy.xyz
+- 출처: https://polyhaven.com/a/stone_tiles_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_tiles_03-v1/polyhaven-stone_tiles_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Wall (Texture) (slug polyhaven-stone_wall), 라이선스: CC0, 제작자: Dario Barresi, Charlotte Baglioni
+- 출처: https://polyhaven.com/a/stone_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_wall-v1/polyhaven-stone_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Wall 02 (Texture) (slug polyhaven-stone_wall_02), 라이선스: CC0, 제작자: Dario Barresi, Charlotte Baglioni
+- 출처: https://polyhaven.com/a/stone_wall_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_wall_02-v1/polyhaven-stone_wall_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Wall 03 (Texture) (slug polyhaven-stone_wall_03), 라이선스: CC0, 제작자: eye-candy.xyz
+- 출처: https://polyhaven.com/a/stone_wall_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_wall_03-v1/polyhaven-stone_wall_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Wall 04 (Texture) (slug polyhaven-stone_wall_04), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/stone_wall_04
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_wall_04-v1/polyhaven-stone_wall_04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stone Wall 05 (Texture) (slug polyhaven-stone_wall_05), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/stone_wall_05
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stone_wall_05-v1/polyhaven-stone_wall_05.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stony Dirt Path (Texture) (slug polyhaven-stony_dirt_path), 라이선스: CC0, 제작자: eye-candy.xyz
+- 출처: https://polyhaven.com/a/stony_dirt_path
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stony_dirt_path-v1/polyhaven-stony_dirt_path.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Stretch Poplin (Texture) (slug polyhaven-stretch_poplin), 라이선스: CC0, 제작자: colormass, Rico Cilliers
+- 출처: https://polyhaven.com/a/stretch_poplin
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-stretch_poplin-v1/polyhaven-stretch_poplin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Synthetic Wood (Texture) (slug polyhaven-synthetic_wood), 라이선스: CC0, 제작자: Dario Barresi, Charlotte Baglioni
+- 출처: https://polyhaven.com/a/synthetic_wood
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-synthetic_wood-v1/polyhaven-synthetic_wood.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Brick Floor 002 (Texture) (slug polyhaven-t_brick_floor_002), 라이선스: CC0, 제작자: Dimitrios Savva, Rico Cilliers
+- 출처: https://polyhaven.com/a/t_brick_floor_002
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-t_brick_floor_002-v1/polyhaven-t_brick_floor_002.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Concrete Wall 002 (Texture) (slug polyhaven-t_concrete_wall_002), 라이선스: CC0, 제작자: Dimitrios Savva, Rico Cilliers
+- 출처: https://polyhaven.com/a/t_concrete_wall_002
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-t_concrete_wall_002-v1/polyhaven-t_concrete_wall_002.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Tarred Gravel (Texture) (slug polyhaven-tarred_gravel), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/tarred_gravel
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-tarred_gravel-v1/polyhaven-tarred_gravel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Teak Veneer (Texture) (slug polyhaven-teak_veneer), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/teak_veneer
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-teak_veneer-v1/polyhaven-teak_veneer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Terlenka (Texture) (slug polyhaven-terlenka), 라이선스: CC0, 제작자: colormass, Rico Cilliers
+- 출처: https://polyhaven.com/a/terlenka
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-terlenka-v1/polyhaven-terlenka.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Terracotta Floor Tiles (Texture) (slug polyhaven-terracotta_floor_tiles), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/terracotta_floor_tiles
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-terracotta_floor_tiles-v1/polyhaven-terracotta_floor_tiles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Terrain Red 01 (Texture) (slug polyhaven-terrain_red_01), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/terrain_red_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-terrain_red_01-v1/polyhaven-terrain_red_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Terrazzo Tiles (Texture) (slug polyhaven-terrazzo_tiles), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/terrazzo_tiles
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-terrazzo_tiles-v1/polyhaven-terrazzo_tiles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Terry Cloth (Texture) (slug polyhaven-terry_cloth), 라이선스: CC0, 제작자: colormass, Rico Cilliers
+- 출처: https://polyhaven.com/a/terry_cloth
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-terry_cloth-v1/polyhaven-terry_cloth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Thatch Roof Angled (Texture) (slug polyhaven-thatch_roof_angled), 라이선스: CC0, 제작자: Rob Tuytel, Dimitrios Savva
+- 출처: https://polyhaven.com/a/thatch_roof_angled
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-thatch_roof_angled-v1/polyhaven-thatch_roof_angled.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Tiger Rock (Texture) (slug polyhaven-tiger_rock), 라이선스: CC0, 제작자: Dario Barresi
+- 출처: https://polyhaven.com/a/tiger_rock
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-tiger_rock-v1/polyhaven-tiger_rock.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Tiled Floor 001 (Texture) (slug polyhaven-tiled_floor_001), 라이선스: CC0, 제작자: Rob Tuytel, Dimitrios Savva
+- 출처: https://polyhaven.com/a/tiled_floor_001
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-tiled_floor_001-v1/polyhaven-tiled_floor_001.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Tree Bark 03 (Texture) (slug polyhaven-tree_bark_03), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/tree_bark_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-tree_bark_03-v1/polyhaven-tree_bark_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Trident Maple Bark (Texture) (slug polyhaven-trident_maple_bark), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/trident_maple_bark
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-trident_maple_bark-v1/polyhaven-trident_maple_bark.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Velour Velvet (Texture) (slug polyhaven-velour_velvet), 라이선스: CC0, 제작자: colormass, Rico Cilliers
+- 출처: https://polyhaven.com/a/velour_velvet
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-velour_velvet-v1/polyhaven-velour_velvet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Volcanic Herringbone 01 (Texture) (slug polyhaven-volcanic_herringbone_01), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/volcanic_herringbone_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-volcanic_herringbone_01-v1/polyhaven-volcanic_herringbone_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Volcanic Rock Tiles (Texture) (slug polyhaven-volcanic_rock_tiles), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/volcanic_rock_tiles
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-volcanic_rock_tiles-v1/polyhaven-volcanic_rock_tiles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Waffle Pique Cotton (Texture) (slug polyhaven-waffle_pique_cotton), 라이선스: CC0, 제작자: colormass, Rico Cilliers
+- 출처: https://polyhaven.com/a/waffle_pique_cotton
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-waffle_pique_cotton-v1/polyhaven-waffle_pique_cotton.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wall Bricks Plaster (Texture) (slug polyhaven-wall_bricks_plaster), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/wall_bricks_plaster
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wall_bricks_plaster-v1/polyhaven-wall_bricks_plaster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Walnut Veneer (Texture) (slug polyhaven-walnut_veneer), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/walnut_veneer
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-walnut_veneer-v1/polyhaven-walnut_veneer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Walnut Veneer 02 (Texture) (slug polyhaven-walnut_veneer_02), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/walnut_veneer_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-walnut_veneer_02-v1/polyhaven-walnut_veneer_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Washed Grey Oak Veneer (Texture) (slug polyhaven-washed_grey_oak_veneer), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/washed_grey_oak_veneer
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-washed_grey_oak_veneer-v1/polyhaven-washed_grey_oak_veneer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Weathered Brown Planks (Texture) (slug polyhaven-weathered_brown_planks), 라이선스: CC0, 제작자: Dimitrios Savva, Rico Cilliers
+- 출처: https://polyhaven.com/a/weathered_brown_planks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-weathered_brown_planks-v1/polyhaven-weathered_brown_planks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Weathered Peeling Timber (Texture) (slug polyhaven-weathered_peeling_timber), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/weathered_peeling_timber
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-weathered_peeling_timber-v1/polyhaven-weathered_peeling_timber.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Weathered Plank Siding (Texture) (slug polyhaven-weathered_plank_siding), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/weathered_plank_siding
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-weathered_plank_siding-v1/polyhaven-weathered_plank_siding.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Weathered Planks (Texture) (slug polyhaven-weathered_planks), 라이선스: CC0, 제작자: Dario Barresi, Dimitrios Savva
+- 출처: https://polyhaven.com/a/weathered_planks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-weathered_planks-v1/polyhaven-weathered_planks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Bricks (Texture) (slug polyhaven-white_bricks), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_bricks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_bricks-v1/polyhaven-white_bricks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Maple Veneer (Texture) (slug polyhaven-white_maple_veneer), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/white_maple_veneer
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_maple_veneer-v1/polyhaven-white_maple_veneer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Oak Veneer (Texture) (slug polyhaven-white_oak_veneer), 라이선스: CC0, 제작자: Jenelle van Heerden
+- 출처: https://polyhaven.com/a/white_oak_veneer
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_oak_veneer-v1/polyhaven-white_oak_veneer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Planks Clean (Texture) (slug polyhaven-white_planks_clean), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_planks_clean
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_planks_clean-v1/polyhaven-white_planks_clean.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Plaster 02 (Texture) (slug polyhaven-white_plaster_02), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_plaster_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_plaster_02-v1/polyhaven-white_plaster_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Plaster Rough 01 (Texture) (slug polyhaven-white_plaster_rough_01), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_plaster_rough_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_plaster_rough_01-v1/polyhaven-white_plaster_rough_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Plaster Rough 02 (Texture) (slug polyhaven-white_plaster_rough_02), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_plaster_rough_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_plaster_rough_02-v1/polyhaven-white_plaster_rough_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Rough Plaster (Texture) (slug polyhaven-white_rough_plaster), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_rough_plaster
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_rough_plaster-v1/polyhaven-white_rough_plaster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Sandstone Blocks 02 (Texture) (slug polyhaven-white_sandstone_blocks_02), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_sandstone_blocks_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_sandstone_blocks_02-v1/polyhaven-white_sandstone_blocks_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Sandstone Bricks (Texture) (slug polyhaven-white_sandstone_bricks), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_sandstone_bricks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_sandstone_bricks-v1/polyhaven-white_sandstone_bricks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven White Sandstone Bricks 03 (Texture) (slug polyhaven-white_sandstone_bricks_03), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/white_sandstone_bricks_03
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-white_sandstone_bricks_03-v1/polyhaven-white_sandstone_bricks_03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Whitewashed Brick (Texture) (slug polyhaven-whitewashed_brick), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/whitewashed_brick
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-whitewashed_brick-v1/polyhaven-whitewashed_brick.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Winter Leaves (Texture) (slug polyhaven-winter_leaves), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/winter_leaves
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-winter_leaves-v1/polyhaven-winter_leaves.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Withered Grass (Texture) (slug polyhaven-withered_grass), 라이선스: CC0, 제작자: Charlotte Baglioni
+- 출처: https://polyhaven.com/a/withered_grass
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-withered_grass-v1/polyhaven-withered_grass.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Cabinet Worn Long (Texture) (slug polyhaven-wood_cabinet_worn_long), 라이선스: CC0, 제작자: Dimitrios Savva, Rico Cilliers
+- 출처: https://polyhaven.com/a/wood_cabinet_worn_long
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_cabinet_worn_long-v1/polyhaven-wood_cabinet_worn_long.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Chip Path (Texture) (slug polyhaven-wood_chip_path), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_chip_path
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_chip_path-v1/polyhaven-wood_chip_path.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Chips (Texture) (slug polyhaven-wood_chips), 라이선스: CC0, 제작자: eye-candy.xyz
+- 출처: https://polyhaven.com/a/wood_chips
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_chips-v1/polyhaven-wood_chips.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Floor (Texture) (slug polyhaven-wood_floor), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_floor
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_floor-v1/polyhaven-wood_floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Floor Deck (Texture) (slug polyhaven-wood_floor_deck), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_floor_deck
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_floor_deck-v1/polyhaven-wood_floor_deck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Floor Worn (Texture) (slug polyhaven-wood_floor_worn), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_floor_worn
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_floor_worn-v1/polyhaven-wood_floor_worn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Inlaid Concrete Wall (Texture) (slug polyhaven-wood_inlaid_concrete_wall), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/wood_inlaid_concrete_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_inlaid_concrete_wall-v1/polyhaven-wood_inlaid_concrete_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Inlaid Stone Wall (Texture) (slug polyhaven-wood_inlaid_stone_wall), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/wood_inlaid_stone_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_inlaid_stone_wall-v1/polyhaven-wood_inlaid_stone_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Peeling Paint Weathered (Texture) (slug polyhaven-wood_peeling_paint_weathered), 라이선스: CC0, 제작자: Rob Tuytel, Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_peeling_paint_weathered
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_peeling_paint_weathered-v1/polyhaven-wood_peeling_paint_weathered.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Plank Wall (Texture) (slug polyhaven-wood_plank_wall), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_plank_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_plank_wall-v1/polyhaven-wood_plank_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Planks (Texture) (slug polyhaven-wood_planks), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/wood_planks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_planks-v1/polyhaven-wood_planks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Planks Dirt (Texture) (slug polyhaven-wood_planks_dirt), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/wood_planks_dirt
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_planks_dirt-v1/polyhaven-wood_planks_dirt.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Planks Grey (Texture) (slug polyhaven-wood_planks_grey), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/wood_planks_grey
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_planks_grey-v1/polyhaven-wood_planks_grey.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Shutter (Texture) (slug polyhaven-wood_shutter), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_shutter
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_shutter-v1/polyhaven-wood_shutter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Stone Pathway (Texture) (slug polyhaven-wood_stone_pathway), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_stone_pathway
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_stone_pathway-v1/polyhaven-wood_stone_pathway.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Table (Texture) (slug polyhaven-wood_table), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_table
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_table-v1/polyhaven-wood_table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Table 001 (Texture) (slug polyhaven-wood_table_001), 라이선스: CC0, 제작자: Dimitrios Savva, Rico Cilliers
+- 출처: https://polyhaven.com/a/wood_table_001
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_table_001-v1/polyhaven-wood_table_001.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Table Large (Texture) (slug polyhaven-wood_table_large), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_table_large
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_table_large-v1/polyhaven-wood_table_large.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Table Worn (Texture) (slug polyhaven-wood_table_worn), 라이선스: CC0, 제작자: Dimitrios Savva, Rico Cilliers
+- 출처: https://polyhaven.com/a/wood_table_worn
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_table_worn-v1/polyhaven-wood_table_worn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Textured Concrete (Texture) (slug polyhaven-wood_textured_concrete), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wood_textured_concrete
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_textured_concrete-v1/polyhaven-wood_textured_concrete.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wood Trunk Wall (Texture) (slug polyhaven-wood_trunk_wall), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/wood_trunk_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wood_trunk_wall-v1/polyhaven-wood_trunk_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Floor 01 (Texture) (slug polyhaven-wooden_floor_01), 라이선스: CC0, 제작자: Charlotte Baglioni, Rico Cilliers
+- 출처: https://polyhaven.com/a/wooden_floor_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wooden_floor_01-v1/polyhaven-wooden_floor_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Floor 02 (Texture) (slug polyhaven-wooden_floor_02), 라이선스: CC0, 제작자: Charlotte Baglioni, Rico Cilliers
+- 출처: https://polyhaven.com/a/wooden_floor_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wooden_floor_02-v1/polyhaven-wooden_floor_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Garage Door (Texture) (slug polyhaven-wooden_garage_door), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wooden_garage_door
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wooden_garage_door-v1/polyhaven-wooden_garage_door.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Gate (Texture) (slug polyhaven-wooden_gate), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/wooden_gate
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wooden_gate-v1/polyhaven-wooden_gate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Panels (Texture) (slug polyhaven-wooden_panels), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/wooden_panels
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wooden_panels-v1/polyhaven-wooden_panels.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Planks (Texture) (slug polyhaven-wooden_planks), 라이선스: CC0, 제작자: Dario Barresi, Charlotte Baglioni
+- 출처: https://polyhaven.com/a/wooden_planks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wooden_planks-v1/polyhaven-wooden_planks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wooden Rough Planks (Texture) (slug polyhaven-wooden_rough_planks), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/wooden_rough_planks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wooden_rough_planks-v1/polyhaven-wooden_rough_planks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Wool Boucle (Texture) (slug polyhaven-wool_boucle), 라이선스: CC0, 제작자: colormass, Rico Cilliers
+- 출처: https://polyhaven.com/a/wool_boucle
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-wool_boucle-v1/polyhaven-wool_boucle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Asphalt (Texture) (slug polyhaven-worn_asphalt), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/worn_asphalt
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_asphalt-v1/polyhaven-worn_asphalt.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Brick Floor (Texture) (slug polyhaven-worn_brick_floor), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/worn_brick_floor
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_brick_floor-v1/polyhaven-worn_brick_floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Brick Path (Texture) (slug polyhaven-worn_brick_path), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/worn_brick_path
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_brick_path-v1/polyhaven-worn_brick_path.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Brick Wall (Texture) (slug polyhaven-worn_brick_wall), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/worn_brick_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_brick_wall-v1/polyhaven-worn_brick_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Concrete Floor (Texture) (slug polyhaven-worn_concrete_floor), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/worn_concrete_floor
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_concrete_floor-v1/polyhaven-worn_concrete_floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Corrugated Iron (Texture) (slug polyhaven-worn_corrugated_iron), 라이선스: CC0, 제작자: Jenelle van Heerden, Dimitrios Savva
+- 출처: https://polyhaven.com/a/worn_corrugated_iron
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_corrugated_iron-v1/polyhaven-worn_corrugated_iron.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Cracked Plaster (Texture) (slug polyhaven-worn_cracked_plaster), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/worn_cracked_plaster
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_cracked_plaster-v1/polyhaven-worn_cracked_plaster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Mossy Plasterwall (Texture) (slug polyhaven-worn_mossy_plasterwall), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/worn_mossy_plasterwall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_mossy_plasterwall-v1/polyhaven-worn_mossy_plasterwall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Patterned Pavers (Texture) (slug polyhaven-worn_patterned_pavers), 라이선스: CC0, 제작자: Amal Kumar
+- 출처: https://polyhaven.com/a/worn_patterned_pavers
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_patterned_pavers-v1/polyhaven-worn_patterned_pavers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Planks (Texture) (slug polyhaven-worn_planks), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/worn_planks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_planks-v1/polyhaven-worn_planks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Plaster Wall (Texture) (slug polyhaven-worn_plaster_wall), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/worn_plaster_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_plaster_wall-v1/polyhaven-worn_plaster_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Rock Natural 01 (Texture) (slug polyhaven-worn_rock_natural_01), 라이선스: CC0, 제작자: Rob Tuytel, Dimitrios Savva
+- 출처: https://polyhaven.com/a/worn_rock_natural_01
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_rock_natural_01-v1/polyhaven-worn_rock_natural_01.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Shutter (Texture) (slug polyhaven-worn_shutter), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/worn_shutter
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_shutter-v1/polyhaven-worn_shutter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Worn Tile Floor (Texture) (slug polyhaven-worn_tile_floor), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/worn_tile_floor
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-worn_tile_floor-v1/polyhaven-worn_tile_floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Yellow Brick (Texture) (slug polyhaven-yellow_brick), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/yellow_brick
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-yellow_brick-v1/polyhaven-yellow_brick.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Yellow Bricks (Texture) (slug polyhaven-yellow_bricks), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/yellow_bricks
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-yellow_bricks-v1/polyhaven-yellow_bricks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Yellow Flower Mulch (Texture) (slug polyhaven-yellow_flower_mulch), 라이선스: CC0, 제작자: Dimitrios Savva
+- 출처: https://polyhaven.com/a/yellow_flower_mulch
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-yellow_flower_mulch-v1/polyhaven-yellow_flower_mulch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Yellow Plaster (Texture) (slug polyhaven-yellow_plaster), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/yellow_plaster
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-yellow_plaster-v1/polyhaven-yellow_plaster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Yellow Plaster 02 (Texture) (slug polyhaven-yellow_plaster_02), 라이선스: CC0, 제작자: Rob Tuytel
+- 출처: https://polyhaven.com/a/yellow_plaster_02
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-yellow_plaster_02-v1/polyhaven-yellow_plaster_02.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 팩: Poly Haven Yellow Stone Wall (Texture) (slug polyhaven-yellow_stone_wall), 라이선스: CC0, 제작자: Sơn Nguyễn
+- 출처: https://polyhaven.com/a/yellow_stone_wall
+- 저장: assets-3d-lowpoly-5 releases/download/polyhaven-yellow_stone_wall-v1/polyhaven-yellow_stone_wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4155→4455, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-19 자동 수집 등록 (40팩, 2026-12-16 19:42 KST)
 
 - 팩: 3D Male Base Model (Work in Progress): Feel Free to Modify and Improve (slug oga-3d-male-base-model-work-in-progress-feel-free-to-modify-and-improve), 라이선스: CC0, 제작자: byzmod3d

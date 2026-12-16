@@ -1,5 +1,169 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261216-19 자동 수집 등록 (40팩, 2026-12-16 19:42 KST)
+
+- 팩: 3D Male Base Model (Work in Progress): Feel Free to Modify and Improve (slug oga-3d-male-base-model-work-in-progress-feel-free-to-modify-and-improve), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/3d-male-base-model-work-in-progress-feel-free-to-modify-and-improve
+- 저장: assets-3d-lowpoly-4 oga-3d-male-base-model-work-in-progress-feel-free-to-modify-and-improve/oga-3d-male-base-model-work-in-progress-feel-free-to-modify-and-improve.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: An-2 Airplane Lowpoly (slug oga-an-2-airplane-lowpoly), 라이선스: CC0, 제작자: Mehozavr
+- 출처: https://opengameart.org/content/an-2-airplane-lowpoly
+- 저장: assets-3d-lowpoly-4 releases/download/oga-an-2-airplane-lowpoly-v1/oga-an-2-airplane-lowpoly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Bowl with ravioli (slug oga-bowl-with-ravioli), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/bowl-with-ravioli
+- 저장: assets-3d-lowpoly-4 oga-bowl-with-ravioli/oga-bowl-with-ravioli.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: britan_pack (slug oga-britanpack), 라이선스: CC0, 제작자: Fre_167
+- 출처: https://opengameart.org/content/britanpack
+- 저장: assets-3d-lowpoly-4 releases/download/oga-britanpack-v1/oga-britanpack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Building 2 (slug oga-building-2), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/building-2
+- 저장: assets-3d-lowpoly-4 oga-building-2/oga-building-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Candle (slug oga-candle-0), 라이선스: CC0, 제작자: Zxelt
+- 출처: https://opengameart.org/content/candle-0
+- 저장: assets-3d-lowpoly-4 oga-candle-0/oga-candle-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Chicken breast and potatoes (slug oga-chicken-breast-and-potatoes), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/chicken-breast-and-potatoes
+- 저장: assets-3d-lowpoly-4 oga-chicken-breast-and-potatoes/oga-chicken-breast-and-potatoes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Chocolate dessert (slug oga-chocolate-dessert), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/chocolate-dessert
+- 저장: assets-3d-lowpoly-4 oga-chocolate-dessert/oga-chocolate-dessert.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Computer Screen Low Poly (slug oga-computer-screen-low-poly-0), 라이선스: CC0, 제작자: Zxelt
+- 출처: https://opengameart.org/content/computer-screen-low-poly-0
+- 저장: assets-3d-lowpoly-4 oga-computer-screen-low-poly-0/oga-computer-screen-low-poly-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: cross-country vehicle 3D model (slug oga-cross-country-vehicle-3d-model), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/cross-country-vehicle-3d-model
+- 저장: assets-3d-lowpoly-4 oga-cross-country-vehicle-3d-model/oga-cross-country-vehicle-3d-model.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Fruit salads (slug oga-fruit-salads), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/fruit-salads
+- 저장: assets-3d-lowpoly-4 releases/download/oga-fruit-salads-v1/oga-fruit-salads.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Human and Furry Base Meshes - DaemonBase (slug oga-human-and-furry-base-meshes-daemonbase), 라이선스: CC0, 제작자: DaemonOutcast
+- 출처: https://opengameart.org/content/human-and-furry-base-meshes-daemonbase
+- 저장: assets-3d-lowpoly-4 oga-human-and-furry-base-meshes-daemonbase/oga-human-and-furry-base-meshes-daemonbase.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Jar with sauce. (slug oga-jar-with-sauce), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/jar-with-sauce
+- 저장: assets-3d-lowpoly-4 releases/download/oga-jar-with-sauce-v1/oga-jar-with-sauce.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Little sweet pack. (slug oga-little-sweet-pack), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/little-sweet-pack
+- 저장: assets-3d-lowpoly-4 releases/download/oga-little-sweet-pack-v1/oga-little-sweet-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Low Poly Toothbrushes (slug oga-low-poly-toothbrushes), 라이선스: CC0, 제작자: Hoplite Game Dev
+- 출처: https://opengameart.org/content/low-poly-toothbrushes
+- 저장: assets-3d-lowpoly-4 oga-low-poly-toothbrushes/oga-low-poly-toothbrushes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: mines and cave set (slug oga-mines-and-cave-set), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/mines-and-cave-set
+- 저장: assets-3d-lowpoly-4 releases/download/oga-mines-and-cave-set-v1/oga-mines-and-cave-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: My birthday cake. (slug oga-my-birthday-cake), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/my-birthday-cake
+- 저장: assets-3d-lowpoly-4 releases/download/oga-my-birthday-cake-v1/oga-my-birthday-cake.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Polygon World (slug oga-polygon-world-0), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/polygon-world-0
+- 저장: assets-3d-lowpoly-4 oga-polygon-world-0/oga-polygon-world-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Pot with meat (slug oga-pot-with-meat), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/pot-with-meat
+- 저장: assets-3d-lowpoly-4 releases/download/oga-pot-with-meat-v1/oga-pot-with-meat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Pot with ravioli (slug oga-pot-with-ravioli), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/pot-with-ravioli
+- 저장: assets-3d-lowpoly-4 releases/download/oga-pot-with-ravioli-v1/oga-pot-with-ravioli.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Pot with soup (slug oga-pot-with-soup), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/pot-with-soup
+- 저장: assets-3d-lowpoly-4 releases/download/oga-pot-with-soup-v1/oga-pot-with-soup.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Pseudo‑Antiquity (slug oga-pseudo%e2%80%91antiquity), 라이선스: CC0, 제작자: Fre_167
+- 출처: https://opengameart.org/content/pseudo%E2%80%91antiquity
+- 저장: assets-3d-lowpoly-4 releases/download/oga-pseudo%e2%80%91antiquity-v1/oga-pseudo%e2%80%91antiquity.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Ramen (slug oga-ramen), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/ramen
+- 저장: assets-3d-lowpoly-4 releases/download/oga-ramen-v1/oga-ramen.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Ravioli with tomato sauce and cheese. (slug oga-ravioli-with-tomato-sauce-and-cheese), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/ravioli-with-tomato-sauce-and-cheese
+- 저장: assets-3d-lowpoly-4 oga-ravioli-with-tomato-sauce-and-cheese/oga-ravioli-with-tomato-sauce-and-cheese.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Retro World 64 (slug oga-retro-world-64), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/retro-world-64
+- 저장: assets-3d-lowpoly-4 oga-retro-world-64/oga-retro-world-64.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Sandwich (slug oga-sandwich), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/sandwich
+- 저장: assets-3d-lowpoly-4 releases/download/oga-sandwich-v1/oga-sandwich.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Security camera (slug oga-security-camera-cctv), 라이선스: CC0, 제작자: Zxelt
+- 출처: https://opengameart.org/content/security-camera-cctv
+- 저장: assets-3d-lowpoly-4 oga-security-camera-cctv/oga-security-camera-cctv.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: small food pack. (slug oga-small-food-pack), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/small-food-pack
+- 저장: assets-3d-lowpoly-4 oga-small-food-pack/oga-small-food-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: snacks (slug oga-snacks-0), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/snacks-0
+- 저장: assets-3d-lowpoly-4 releases/download/oga-snacks-0-v1/oga-snacks-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Some more random food. (slug oga-some-more-random-food), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/some-more-random-food
+- 저장: assets-3d-lowpoly-4 releases/download/oga-some-more-random-food-v1/oga-some-more-random-food.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Spaghetti with bolognese (slug oga-spaghetti-with-bolognese), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/spaghetti-with-bolognese
+- 저장: assets-3d-lowpoly-4 oga-spaghetti-with-bolognese/oga-spaghetti-with-bolognese.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Stews (slug oga-stews), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/stews
+- 저장: assets-3d-lowpoly-4 releases/download/oga-stews-v1/oga-stews.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: The Art Block (slug oga-the-art-block), 라이선스: CC0, 제작자: Hoplite Game Dev
+- 출처: https://opengameart.org/content/the-art-block
+- 저장: assets-3d-lowpoly-4 oga-the-art-block/oga-the-art-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Tiny Treats - Bubbly Bathroom set (slug oga-tiny-treats-bubbly-bathroom-set), 라이선스: CC0, 제작자: Isa Lousberg
+- 출처: https://opengameart.org/content/tiny-treats-bubbly-bathroom-set
+- 저장: assets-3d-lowpoly-4 oga-tiny-treats-bubbly-bathroom-set/oga-tiny-treats-bubbly-bathroom-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Tiny Treats - Homely House set (slug oga-tiny-treats-homely-house-set), 라이선스: CC0, 제작자: Isa Lousberg
+- 출처: https://opengameart.org/content/tiny-treats-homely-house-set
+- 저장: assets-3d-lowpoly-4 oga-tiny-treats-homely-house-set/oga-tiny-treats-homely-house-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Toilets (slug oga-toilets), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/toilets
+- 저장: assets-3d-lowpoly-4 releases/download/oga-toilets-v1/oga-toilets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Tomato (slug oga-tomato-cc0), 라이선스: CC0, 제작자: Zxelt
+- 출처: https://opengameart.org/content/tomato-cc0
+- 저장: assets-3d-lowpoly-4 oga-tomato-cc0/oga-tomato-cc0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: UAZ-452 Utility Van Lowpoly (slug oga-uaz-452-utility-van-lowpoly), 라이선스: CC0, 제작자: Mehozavr
+- 출처: https://opengameart.org/content/uaz-452-utility-van-lowpoly
+- 저장: assets-3d-lowpoly-4 oga-uaz-452-utility-van-lowpoly/oga-uaz-452-utility-van-lowpoly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: UPDATE FACE (slug oga-update-face), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/update-face
+- 저장: assets-3d-lowpoly-4 oga-update-face/oga-update-face.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 팩: Very Low Poly Humanoïd (slug oga-very-low-poly-humano%c3%afd), 라이선스: CC0, 제작자: Zxelt
+- 출처: https://opengameart.org/content/very-low-poly-humano%C3%AFd
+- 저장: assets-3d-lowpoly-4 oga-very-low-poly-humano%c3%afd/oga-very-low-poly-humano%c3%afd.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4115→4155, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-19 자동 수집 등록 (300팩, 2026-12-16 19:28 KST)
 
 - 팩: Poly Haven Moon Dusted 01 (Texture) (slug polyhaven-moon_dusted_01), 라이선스: CC0, 제작자: Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi

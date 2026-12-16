@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261216-22 자동 수집 등록 (3팩, 2026-12-16 22:45 KST)
+
+- 팩: Monumental Arched Cast-Iron-and-Glass Railway Terminus (slug monumental-arched-cast-iron-and-glass-railway-terminus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/monumental-arched-cast-iron-7aee74
+- 저장: assets-3d-polyfork monumental-arched-cast-iron-and-glass-railway-terminus/monumental-arched-cast-iron-and-glass-railway-terminus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4494→4497, 기존 행 불변 확인
+- 팩: Triple-Domed White Art Deco Hilltop Observatory (slug triple-domed-white-art-deco-hilltop-observatory), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/triple-domed-white-art-dfcf04
+- 저장: assets-3d-polyfork triple-domed-white-art-deco-hilltop-observatory/triple-domed-white-art-deco-hilltop-observatory.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4494→4497, 기존 행 불변 확인
+- 팩: White Neoclassical Two-Storey Courtyard Civic Palace (slug white-neoclassical-two-storey-courtyard-civic-palace), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/white-neoclassical-two-storey-4ae35b
+- 저장: assets-3d-polyfork white-neoclassical-two-storey-courtyard-civic-palace/white-neoclassical-two-storey-courtyard-civic-palace.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4494→4497, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-21 자동 수집 등록 (39팩, 2026-12-16 21:10 KST)
 
 - 팩: 3D Angler man (slug oga-3d-angler-man), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT

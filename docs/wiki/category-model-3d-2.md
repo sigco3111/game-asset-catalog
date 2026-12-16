@@ -1,22 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a69ee273b54286f18277f28fdf036b92f7775e8a`
+> generated from `catalog.csv@8996e4f5a3fff714b51f67c6853f4fe2f91986d8`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **2740개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **2743개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 7쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md)
 
-현재 쪽: 400행 (전체 2740개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 2743개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Cinema Hall (HDRI)](https://polyhaven.com/a/cinema_hall) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cinema_hall-v1/polyhaven-cinema_hall.zip) | 2026-12-16 |
 | [Poly Haven Cinema Lobby (HDRI)](https://polyhaven.com/a/cinema_lobby) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cinema_lobby-v1/polyhaven-cinema_lobby.zip) | 2026-12-16 |
 | [Poly Haven Circus Arena (HDRI)](https://polyhaven.com/a/circus_arena) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-circus_arena-v1/polyhaven-circus_arena.zip) | 2026-12-16 |
 | [Poly Haven Circus Maximus 1 (HDRI)](https://polyhaven.com/a/circus_maximus_1) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-circus_maximus_1-v1/polyhaven-circus_maximus_1.zip) | 2026-12-16 |
@@ -416,4 +417,3 @@
 | [Poly Haven Painted Worn Brick (Texture)](https://polyhaven.com/a/painted_worn_brick) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-painted_worn_brick-v1/polyhaven-painted_worn_brick.zip) | 2026-12-16 |
 | [Poly Haven Palm Bark (Texture)](https://polyhaven.com/a/palm_bark) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-palm_bark-v1/polyhaven-palm_bark.zip) | 2026-12-16 |
 | [Poly Haven Palm Tree Bark (Texture)](https://polyhaven.com/a/palm_tree_bark) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-palm_tree_bark-v1/polyhaven-palm_tree_bark.zip) | 2026-12-16 |
-| [Poly Haven Park Dirt (Texture)](https://polyhaven.com/a/park_dirt) | `model-3d` | Christopher Melani | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-park_dirt-v1/polyhaven-park_dirt.zip) | 2026-12-16 |

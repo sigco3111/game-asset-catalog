@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a69ee273b54286f18277f28fdf036b92f7775e8a`
+> generated from `catalog.csv@8996e4f5a3fff714b51f67c6853f4fe2f91986d8`
 
 # 효과음 모음
 

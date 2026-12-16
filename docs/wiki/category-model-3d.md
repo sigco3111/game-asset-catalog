@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a69ee273b54286f18277f28fdf036b92f7775e8a`
+> generated from `catalog.csv@8996e4f5a3fff714b51f67c6853f4fe2f91986d8`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **2740개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **2743개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 7쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md)
 
-현재 쪽: 400행 (전체 2740개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 2743개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -121,6 +121,7 @@
 | [Medieval Chair PBR](https://opengameart.org/content/medieval-chair-pbr) | `model-3d` | Unseeliefae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-medieval-chair-pbr-v1/oga-medieval-chair-pbr.zip) | 2026-12-16 |
 | [medieval dungeon interior](https://opengameart.org/content/medieval-dungeon-interior) | `model-3d` | cheerful sprite | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-medieval-dungeon-interior-v1/oga-medieval-dungeon-interior.zip) | 2026-12-16 |
 | [mines and cave set](https://opengameart.org/content/mines-and-cave-set) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-mines-and-cave-set-v1/oga-mines-and-cave-set.zip) | 2026-12-16 |
+| [Monumental Arched Cast-Iron-and-Glass Railway Terminus](https://polyfork.dev/asset/monumental-arched-cast-iron-7aee74) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/monumental-arched-cast-iron-and-glass-railway-terminus/monumental-arched-cast-iron-and-glass-railway-terminus.zip) | 2026-12-16 |
 | [Mushroom Creature](https://opengameart.org/content/mushroom-creature) | `model-3d` | methodical pixel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-mushroom-creature/oga-mushroom-creature.zip) | 2026-12-16 |
 | [My birthday cake.](https://opengameart.org/content/my-birthday-cake) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-my-birthday-cake-v1/oga-my-birthday-cake.zip) | 2026-12-16 |
 | [Park Furniture](https://opengameart.org/content/park-furniture) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-park-furniture-v1/oga-park-furniture.zip) | 2026-12-16 |
@@ -416,4 +417,3 @@
 | [Poly Haven Church Museum (HDRI)](https://polyhaven.com/a/church_museum) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-church_museum-v1/polyhaven-church_museum.zip) | 2026-12-16 |
 | [Poly Haven Church Museum Table (HDRI)](https://polyhaven.com/a/church_museum_table) | `model-3d` | Jarod Guest, Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-church_museum_table-v1/polyhaven-church_museum_table.zip) | 2026-12-16 |
 | [Poly Haven Church Stairway (HDRI)](https://polyhaven.com/a/church_stairway) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-church_stairway-v1/polyhaven-church_stairway.zip) | 2026-12-16 |
-| [Poly Haven Cinema Hall (HDRI)](https://polyhaven.com/a/cinema_hall) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cinema_hall-v1/polyhaven-cinema_hall.zip) | 2026-12-16 |

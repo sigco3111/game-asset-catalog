@@ -68526,7 +68526,7 @@
       "id": "assets-3d-lowpoly-2/low-poly-stalls",
       "name": "Low Poly Stalls",
       "repo": "assets-3d-lowpoly-2",
-      "file": "lightdreamerlabs-3d-stalls.zip",
+      "file": "low-poly-stalls/lightdreamerlabs-3d-stalls.zip",
       "type": "3D 소품",
       "category": "model-3d",
       "tags": [
@@ -68548,10 +68548,10 @@
       "added_at": "2026-11-14T07:28:16+09:00",
       "notes": "zip 1개 703.1KB(출처 페이지 zip 그대로); A88 라운드 수집; AI 생성 언급 없음",
       "preview": "previews/low-poly-stalls.png",
-      "download_path": "lightdreamerlabs-3d-stalls.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/lightdreamerlabs-3d-stalls.zip",
+      "download_path": "low-poly-stalls/lightdreamerlabs-3d-stalls.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-stalls/lightdreamerlabs-3d-stalls.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/lightdreamerlabs-3d-stalls.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-stalls/lightdreamerlabs-3d-stalls.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -68561,7 +68561,7 @@
       "id": "assets-3d-lowpoly-2/low-poly-swords",
       "name": "low_poly_swords",
       "repo": "assets-3d-lowpoly-2",
-      "file": "swords_obj.zip",
+      "file": "low-poly-swords/swords_obj.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -68583,10 +68583,10 @@
       "added_at": "2026-11-14T08:01:38+09:00",
       "notes": "OBJ 로우폴리 검 모음; zip 원본 그대로",
       "preview": "previews/low-poly-swords.png",
-      "download_path": "swords_obj.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/swords_obj.zip",
+      "download_path": "low-poly-swords/swords_obj.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-swords/swords_obj.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/swords_obj.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-swords/swords_obj.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -68596,7 +68596,7 @@
       "id": "assets-3d-lowpoly-2/3d-character-pack",
       "name": "3D Character Pack",
       "repo": "assets-3d-lowpoly-2",
-      "file": "bravos_game_br_2024.zip",
+      "file": "3d-character-pack/bravos_game_br_2024.zip",
       "type": "3D 캐릭터",
       "category": "character-3d",
       "tags": [
@@ -68618,10 +68618,10 @@
       "added_at": "2026-11-14T08:01:38+09:00",
       "notes": "zip 원본 그대로",
       "preview": "previews/3d-character-pack.png",
-      "download_path": "bravos_game_br_2024.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bravos_game_br_2024.zip",
+      "download_path": "3d-character-pack/bravos_game_br_2024.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-character-pack/bravos_game_br_2024.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bravos_game_br_2024.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-character-pack/bravos_game_br_2024.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -68631,7 +68631,7 @@
       "id": "assets-3d-lowpoly-2/3d-human-parts-pack",
       "name": "3D Human Parts Pack",
       "repo": "assets-3d-lowpoly-2",
-      "file": "3d_human_parts_pack.zip",
+      "file": "3d-human-parts-pack/3d_human_parts_pack.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -68654,10 +68654,10 @@
       "added_at": "2026-11-14T08:01:38+09:00",
       "notes": "zip 원본 그대로",
       "preview": "previews/3d-human-parts-pack.png",
-      "download_path": "3d_human_parts_pack.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d_human_parts_pack.zip",
+      "download_path": "3d-human-parts-pack/3d_human_parts_pack.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-human-parts-pack/3d_human_parts_pack.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d_human_parts_pack.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-human-parts-pack/3d_human_parts_pack.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -94695,7 +94695,7 @@
       "id": "assets-3d-lowpoly-3/animated-tanks-pack",
       "name": "Animated Tanks Pack",
       "repo": "assets-3d-lowpoly-3",
-      "file": "animated-tanks-pack.zip",
+      "file": "animated-tanks-pack/animated-tanks-pack.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -94716,10 +94716,10 @@
       "added_at": "2026-12-02T17:29:27+09:00",
       "notes": "Quaternius CC0 pack",
       "preview": "animated-tanks-pack/preview.png",
-      "download_path": "animated-tanks-pack.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack.zip",
+      "download_path": "animated-tanks-pack/animated-tanks-pack.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack/animated-tanks-pack.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack/animated-tanks-pack.zip"
       ],
       "sample": null,
       "multipart": false,

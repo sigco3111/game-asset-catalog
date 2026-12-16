@@ -1,21 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@921c2f56827c0aceed56cab37d2441331862d2b1`
+> generated from `catalog.csv@ad7a5572cfd850814b42a7584be85f925073f76a`
 
 # 불 이펙트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-효과 종류 `fire`(불)에 해당하는 에셋 **73개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
+효과 종류 `fire`(불)에 해당하는 에셋 **74개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
 라이브러리에서 보기: [?fx=fire](https://sigco3111.github.io/game-asset-catalog/?fx=fire)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 73행 (전체 73개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 74행 (전체 74개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Burned Ground 01 (Texture)](https://polyhaven.com/a/burned_ground_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-burned_ground_01-v1/polyhaven-burned_ground_01.zip) | 2026-12-16 |
 | [Poly Haven Stone Fire Pit](https://polyhaven.com/a/stone_fire_pit) | `model-3d` | Sebastian Platen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-stone_fire_pit/polyhaven-stone_fire_pit.zip) | 2026-12-15 |
 | [Poly Haven Modular Fire Escape](https://polyhaven.com/a/modular_fire_escape) | `model-3d` | Juniix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-modular_fire_escape/polyhaven-modular_fire_escape.zip) | 2026-12-14 |
 | [Poly Haven Korean Fire Extinguisher 01](https://polyhaven.com/a/korean_fire_extinguisher_01) | `model-3d` | UM JOORIN | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-korean_fire_extinguisher_01/polyhaven-korean_fire_extinguisher_01.zip) | 2026-12-13 |

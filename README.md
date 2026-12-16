@@ -3,7 +3,7 @@
 재사용 가능한 게임 에셋 라이브러리의 중앙 카탈로그이자 검색 사이트입니다.
 실제 파일은 유형별 저장소에 두고, 여기에 모든 에셋의 출처·라이선스·작가·장르 태그를 기록합니다.
 
-**총 3,403팩입니다.** (catalog.csv 기준, 아래 저장소 표의 팩 수 합계와 같습니다.)
+**총 3,404팩입니다.** (catalog.csv 기준, 아래 저장소 표의 팩 수 합계와 같습니다.)
 
 - 카탈로그 사이트: https://sigco3111.github.io/game-asset-catalog/
 - 전체 목록: [catalog.csv](catalog.csv)
@@ -37,7 +37,7 @@
 
 | 저장소 | 내용 | 팩 수 |
 | --- | --- | ---: |
-| [assets-2d-pixel](https://github.com/sigco3111/assets-2d-pixel) | 2D 픽셀 스프라이트, 타일셋, 이펙트, 텍스처 | 744 |
+| [assets-2d-pixel](https://github.com/sigco3111/assets-2d-pixel) | 2D 픽셀 스프라이트, 타일셋, 이펙트, 텍스처 | 745 |
 | [assets-3d-lowpoly](https://github.com/sigco3111/assets-3d-lowpoly) | 3D 로우폴리 모델 (1호, GLB·OBJ) | 516 |
 | [assets-3d-lowpoly-2](https://github.com/sigco3111/assets-3d-lowpoly-2) | 3D 로우폴리 모델 (2호) | 306 |
 | [assets-3d-lowpoly-3](https://github.com/sigco3111/assets-3d-lowpoly-3) | 3D 로우폴리 모델 (3호) | 347 |
@@ -48,7 +48,7 @@
 | [assets-audio](https://github.com/sigco3111/assets-audio) | 효과음, 배경음악 (OGG) | 600 |
 | [assets-2d-portraits](https://github.com/sigco3111/assets-2d-portraits) | 2D 초상화 | 3 |
 | [assets-code](https://github.com/sigco3111/assets-code) | 재사용 코드 모듈 (TypeScript·JavaScript) | 61 |
-| **합계** | | **3,277** |
+| **합계** | | **3,404** |
 
 ## 사이트 사용 방법
 

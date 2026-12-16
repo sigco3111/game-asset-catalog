@@ -1,5 +1,14 @@
 # 수집 이력 (라운드별 상세)
 
+### 수동 등록 (1팩, 2026-12-16 KST)
+
+- 팩: 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels) (slug mykonos-island-sprites), 라이선스: MIT, 제작자: boona13
+- 출처: https://github.com/boona13/mykonos-island-voxels
+- 저장: assets-2d-pixel mykonos-island-sprites/1-mykonos-island-sprites.zip (78.9MB, PNG 111개: 게임용 가공 54 + raw 원본 54 + newAsset 3)
+- 포털 등록: catalog.csv 3403→3404, 기존 행 불변 확인
+- 규칙 메모: 원저장소 README "The PNG asset pack in assets/ is released under the same license (MIT), generated for this project" 확인. AI 생성 이미지 명시. OGG 효과음·음악 8개는 권리 정보 없어 수집 제외. 게임 코드(아이소메트릭 렌더러, MIT)는 이번 등록에서 제외하고 별도 제안 예정
+- 사용자 요청: "활용할 수 있는 에셋이 있으면 에셋 저장소에 추가해줘" (2026-12-16 16:46)
+
 ### AUTO-20261216-15 자동 수집 등록 (20팩, 2026-12-16 15:28 KST)
 
 - 팩: 10x Blocky Character Bundle (slug oga-10x-blocky-character-bundle), 라이선스: CC0, 제작자: Lyricsz

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261216-11 자동 수집 등록 (3팩, 2026-12-16 11:40 KST)
+
+- 팩: Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal (slug hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e
+- 저장: assets-3d-polyfork hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal/hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3277→3280, 기존 행 불변 확인
+- 팩: Sculptural Multi-Arch White Concrete River Viaduct (slug sculptural-multi-arch-white-concrete-river-viaduct), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sculptural-multi-arch-white-641710
+- 저장: assets-3d-polyfork sculptural-multi-arch-white-concrete-river-viaduct/sculptural-multi-arch-white-concrete-river-viaduct.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3277→3280, 기존 행 불변 확인
+- 팩: Space-Age Crossed Parabolic-Arch Airport Pavilion (slug space-age-crossed-parabolic-arch-airport-pavilion), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9
+- 저장: assets-3d-polyfork space-age-crossed-parabolic-arch-airport-pavilion/space-age-crossed-parabolic-arch-airport-pavilion.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3277→3280, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-04 자동 수집 등록 (49팩, 2026-12-16 04:27 KST)
 
 - 팩: Poly Haven Vintage Lighter (slug polyhaven-vintage_lighter), 라이선스: CC0, 제작자: Slinc

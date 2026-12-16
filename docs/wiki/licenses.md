@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@12d2940fe89d2257789b946ff37961d03f3eddce`
+> generated from `catalog.csv@ba804285813fb93b73bc0bcea7af305f39ee6755`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **3277개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **3280개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 2623 | 0 | 예 |
-| cc-by | CC-BY | 515 | 515 | 예 |
+| cc-by | CC-BY | 518 | 518 | 예 |
 | mit | MIT | 84 | 83 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 43 | 40 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 2611 |
-| CC-BY 4.0 | cc-by | O | 369 |
+| CC-BY 4.0 | cc-by | O | 372 |
 | CC-BY 3.0 | cc-by | O | 127 |
 | MIT | mit | O | 83 |
 | 알 수 없음 | other | O | 15 |
@@ -58,10 +58,13 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 650개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 653개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal](https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e) | Polyfork | CC-BY 4.0 | Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal by Polyfork (https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e), CC BY 4.0 | 2026-12-16 |
+| [Sculptural Multi-Arch White Concrete River Viaduct](https://polyfork.dev/asset/sculptural-multi-arch-white-641710) | Polyfork | CC-BY 4.0 | Sculptural Multi-Arch White Concrete River Viaduct by Polyfork (https://polyfork.dev/asset/sculptural-multi-arch-white-641710), CC BY 4.0 | 2026-12-16 |
+| [Space-Age Crossed Parabolic-Arch Airport Pavilion](https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9) | Polyfork | CC-BY 4.0 | Space-Age Crossed Parabolic-Arch Airport Pavilion by Polyfork (https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9), CC BY 4.0 | 2026-12-16 |
 | [Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드](https://github.com/kevintngo/cinderwatch) | kevintngo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo) | 2026-12-15 |
 | [Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | kevintngo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo) | 2026-12-15 |
 | [Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | kevintngo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo) | 2026-12-15 |

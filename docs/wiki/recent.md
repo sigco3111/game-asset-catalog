@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@12d2940fe89d2257789b946ff37961d03f3eddce`
+> generated from `catalog.csv@ba804285813fb93b73bc0bcea7af305f39ee6755`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal](https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal/hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal.zip) | 2026-12-16 |
+| [Sculptural Multi-Arch White Concrete River Viaduct](https://polyfork.dev/asset/sculptural-multi-arch-white-641710) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sculptural-multi-arch-white-concrete-river-viaduct/sculptural-multi-arch-white-concrete-river-viaduct.zip) | 2026-12-16 |
+| [Space-Age Crossed Parabolic-Arch Airport Pavilion](https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/space-age-crossed-parabolic-arch-airport-pavilion/space-age-crossed-parabolic-arch-airport-pavilion.zip) | 2026-12-16 |
 | [Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-audio-synth/cinderwatch-audio-synth.zip) | 2026-12-15 |
 | [Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-creatures-towers/cinderwatch-creatures-towers.zip) | 2026-12-15 |
 | [Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-world-fx/cinderwatch-world-fx.zip) | 2026-12-15 |
@@ -110,6 +113,3 @@
 | [Poly Haven Shrub 03](https://polyhaven.com/a/shrub_03) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_03/polyhaven-shrub_03.zip) | 2026-12-15 |
 | [Poly Haven Shrub 04](https://polyhaven.com/a/shrub_04) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_04/polyhaven-shrub_04.zip) | 2026-12-15 |
 | [Poly Haven Shrub Sorrel 01](https://polyhaven.com/a/shrub_sorrel_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-shrub_sorrel_01/polyhaven-shrub_sorrel_01.zip) | 2026-12-15 |
-| [Poly Haven Side Table 01](https://polyhaven.com/a/side_table_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-side_table_01/polyhaven-side_table_01.zip) | 2026-12-15 |
-| [Poly Haven Side Table Tall 01](https://polyhaven.com/a/side_table_tall_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-side_table_tall_01/polyhaven-side_table_tall_01.zip) | 2026-12-15 |
-| [Poly Haven Signal Flashlight](https://polyhaven.com/a/signal_flashlight) | `model-3d` | Jiří Ptáček | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-signal_flashlight/polyhaven-signal_flashlight.zip) | 2026-12-15 |

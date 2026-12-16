@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@12d2940fe89d2257789b946ff37961d03f3eddce`
+> generated from `catalog.csv@ba804285813fb93b73bc0bcea7af305f39ee6755`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1525개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1528개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md)
 
-현재 쪽: 400행 (전체 1525개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1528개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal](https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal/hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal.zip) | 2026-12-16 |
+| [Sculptural Multi-Arch White Concrete River Viaduct](https://polyfork.dev/asset/sculptural-multi-arch-white-641710) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sculptural-multi-arch-white-concrete-river-viaduct/sculptural-multi-arch-white-concrete-river-viaduct.zip) | 2026-12-16 |
+| [Space-Age Crossed Parabolic-Arch Airport Pavilion](https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/space-age-crossed-parabolic-arch-airport-pavilion/space-age-crossed-parabolic-arch-airport-pavilion.zip) | 2026-12-16 |
 | [Iron Trail Signpost](https://polyfork.dev/asset/iron-trail-signpost-f85f4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/iron-trail-signpost/iron-trail-signpost.zip) | 2026-12-15 |
 | [Overgrown Ruin Wall Run](https://polyfork.dev/asset/overgrown-ruin-wall-run-2a7254) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/overgrown-ruin-wall-run/overgrown-ruin-wall-run.zip) | 2026-12-15 |
 | [Poly Haven Coast Land Rocks 02](https://polyhaven.com/a/coast_land_rocks_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coast_land_rocks_02-v1/polyhaven-coast_land_rocks_02.zip) | 2026-12-15 |
@@ -414,6 +417,3 @@
 | [Poly Haven Flower Stinkkruid](https://polyhaven.com/a/flower_stinkkruid) | `model-3d` | Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_stinkkruid/polyhaven-flower_stinkkruid.zip) | 2026-12-12 |
 | [Poly Haven Flower Ursinia](https://polyhaven.com/a/flower_ursinia) | `model-3d` | Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_ursinia/polyhaven-flower_ursinia.zip) | 2026-12-12 |
 | [Poly Haven Folding Wooden Stool](https://polyhaven.com/a/folding_wooden_stool) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-folding_wooden_stool/polyhaven-folding_wooden_stool.zip) | 2026-12-12 |
-| [Poly Haven Food Apple 01](https://polyhaven.com/a/food_apple_01) | `model-3d` | Oliver Harries | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-food_apple_01/polyhaven-food_apple_01.zip) | 2026-12-12 |
-| [Poly Haven Food Avocado 01](https://polyhaven.com/a/food_avocado_01) | `model-3d` | Oliver Harries | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-food_avocado_01/polyhaven-food_avocado_01.zip) | 2026-12-12 |
-| [Poly Haven Food Ginger 01](https://polyhaven.com/a/food_ginger_01) | `model-3d` | Oliver Harries | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-food_ginger_01/polyhaven-food_ginger_01.zip) | 2026-12-12 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@31074ac2a1effeb6e3f736c83c8accb1c554e842`
+> generated from `catalog.csv@731fdcfd3b2ce0238bb3e9b27f5b6b2e82e6b1a0`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cast-iron-domed-neoclassical-central-market-hall/cast-iron-domed-neoclassical-central-market-hall.zip) | 2026-12-17 |
+| [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/joy-light-cluster/joy-light-cluster.zip) | 2026-12-17 |
+| [White Wedge Modernist Auditorium with Red Canopy](https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/white-wedge-modernist-auditorium-with-red-canopy/white-wedge-modernist-auditorium-with-red-canopy.zip) | 2026-12-17 |
 | ["Professional Speaker"](https://opengameart.org/content/professional-speaker) | `model-3d` | PushDXT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-professional-speaker/oga-professional-speaker.zip) | 2026-12-16 |
 | [10x Blocky Character Bundle](https://opengameart.org/content/10x-blocky-character-bundle) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-10x-blocky-character-bundle/oga-10x-blocky-character-bundle.zip) | 2026-12-16 |
 | [16 Rigged Anime Cat Characters](https://opengameart.org/content/16-rigged-anime-cat-characters) | `model-3d` | Vector Meldrew | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-16-rigged-anime-cat-characters-v1/oga-16-rigged-anime-cat-characters.zip) | 2026-12-16 |
@@ -110,6 +113,3 @@
 | [Low-poly porcelain terrain dioramas (6 tiles)](https://opengameart.org/content/low-poly-porcelain-terrain-dioramas-6-tiles) | `model-3d` | Mathieu Mari | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-porcelain-terrain-dioramas-6-tiles/oga-low-poly-porcelain-terrain-dioramas-6-tiles.zip) | 2026-12-16 |
 | [low-poly PSX Style Medieval Soldier \[Rigged + Animated\]](https://opengameart.org/content/low-poly-psx-style-medieval-soldier-rigged-animated) | `model-3d` | mujtaba-io | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-psx-style-medieval-soldier-rigged-animated/oga-low-poly-psx-style-medieval-soldier-rigged-animated.zip) | 2026-12-16 |
 | [Lowpoly pixelart vehicle.](https://opengameart.org/content/lowpoly-pixelart-vehicle) | `model-3d` | glebster51 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-pixelart-vehicle/oga-lowpoly-pixelart-vehicle.zip) | 2026-12-16 |
-| [Make up](https://opengameart.org/content/make-up) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-make-up-v1/oga-make-up.zip) | 2026-12-16 |
-| [Mast (Blender 4.2.5)](https://opengameart.org/content/mast-blender-425) | `model-3d` | Djsedj | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-mast-blender-425/oga-mast-blender-425.zip) | 2026-12-16 |
-| [Medications pack 1 flatboxes.](https://opengameart.org/content/medications-pack-1-flatboxes) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-medications-pack-1-flatboxes-v1/oga-medications-pack-1-flatboxes.zip) | 2026-12-16 |

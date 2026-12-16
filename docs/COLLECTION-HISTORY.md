@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261217-07 자동 수집 등록 (3팩, 2026-12-17 07:12 KST)
+
+- 팩: Cast-Iron Domed Neoclassical Central Market Hall (slug cast-iron-domed-neoclassical-central-market-hall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191
+- 저장: assets-3d-polyfork cast-iron-domed-neoclassical-central-market-hall/cast-iron-domed-neoclassical-central-market-hall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4497→4500, 기존 행 불변 확인
+- 팩: Joy Light Cluster (slug joy-light-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/joy-light-cluster-3de7eb
+- 저장: assets-3d-polyfork joy-light-cluster/joy-light-cluster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4497→4500, 기존 행 불변 확인
+- 팩: White Wedge Modernist Auditorium with Red Canopy (slug white-wedge-modernist-auditorium-with-red-canopy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44
+- 저장: assets-3d-polyfork white-wedge-modernist-auditorium-with-red-canopy/white-wedge-modernist-auditorium-with-red-canopy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4497→4500, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-22 자동 수집 등록 (3팩, 2026-12-16 22:45 KST)
 
 - 팩: Monumental Arched Cast-Iron-and-Glass Railway Terminus (slug monumental-arched-cast-iron-and-glass-railway-terminus), 라이선스: CC-BY 4.0, 제작자: Polyfork

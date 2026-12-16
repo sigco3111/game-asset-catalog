@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@31074ac2a1effeb6e3f736c83c8accb1c554e842`
+> generated from `catalog.csv@731fdcfd3b2ce0238bb3e9b27f5b6b2e82e6b1a0`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **2743개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **2746개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 7쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md)
 
-현재 쪽: 400행 (전체 2743개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 2746개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Toilets](https://opengameart.org/content/toilets) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-toilets-v1/oga-toilets.zip) | 2026-12-16 |
+| [Tomato](https://opengameart.org/content/tomato-cc0) | `model-3d` | Zxelt | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-tomato-cc0/oga-tomato-cc0.zip) | 2026-12-16 |
+| [Tool Pack 2](https://opengameart.org/content/tool-pack-2) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-tool-pack-2-v1/oga-tool-pack-2.zip) | 2026-12-16 |
 | [Transparent Plastic Bucket](https://opengameart.org/content/transparent-plastic-bucket) | `model-3d` | neincenets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-transparent-plastic-bucket/oga-transparent-plastic-bucket.zip) | 2026-12-16 |
 | [Triple-Domed White Art Deco Hilltop Observatory](https://polyfork.dev/asset/triple-domed-white-art-dfcf04) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/triple-domed-white-art-deco-hilltop-observatory/triple-domed-white-art-deco-hilltop-observatory.zip) | 2026-12-16 |
 | [UAZ-452 Utility Van Lowpoly](https://opengameart.org/content/uaz-452-utility-van-lowpoly) | `model-3d` | Mehozavr | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-uaz-452-utility-van-lowpoly/oga-uaz-452-utility-van-lowpoly.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Dutch Ship Large 01](https://polyhaven.com/a/dutch_ship_large_01) | `model-3d` | James Ray Cock, Rico Cilliers, Nicolò Zubbini | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-dutch_ship_large_01-v1/polyhaven-dutch_ship_large_01.zip) | 2026-12-12 |
 | [Poly Haven Dutch Ship Large 02](https://polyhaven.com/a/dutch_ship_large_02) | `model-3d` | James Ray Cock, Rico Cilliers, Nicolò Zubbini | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-dutch_ship_large_02-v1/polyhaven-dutch_ship_large_02.zip) | 2026-12-12 |
 | [Poly Haven Dutch Ship Medium](https://polyhaven.com/a/dutch_ship_medium) | `model-3d` | James Ray Cock, Rico Cilliers, Nicolò Zubbini | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-dutch_ship_medium-v1/polyhaven-dutch_ship_medium.zip) | 2026-12-12 |
-| [Poly Haven Electric Stove](https://polyhaven.com/a/electric_stove) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-electric_stove/polyhaven-electric_stove.zip) | 2026-12-12 |
-| [Poly Haven Exterior Aircon Unit](https://polyhaven.com/a/exterior_aircon_unit) | `model-3d` | Monsta3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-exterior_aircon_unit-v1/polyhaven-exterior_aircon_unit.zip) | 2026-12-12 |
-| [Poly Haven Fancy Picture Frame 01](https://polyhaven.com/a/fancy_picture_frame_01) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fancy_picture_frame_01/polyhaven-fancy_picture_frame_01.zip) | 2026-12-12 |

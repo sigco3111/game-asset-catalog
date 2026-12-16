@@ -1,22 +1,52 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ba804285813fb93b73bc0bcea7af305f39ee6755`
+> generated from `catalog.csv@aba71dcfeb2f74c2922bd8b03ac2279e582f718a`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1528개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1558개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md)
 
-현재 쪽: 400행 (전체 1528개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1558개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Digital Wrist Watch](https://polyhaven.com/a/digital_wrist_watch) | `model-3d` | Adrian C | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-digital_wrist_watch/polyhaven-digital_wrist_watch.zip) | 2026-12-12 |
+| [Poly Haven Dining Chair 02](https://polyhaven.com/a/dining_chair_02) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dining_chair_02/polyhaven-dining_chair_02.zip) | 2026-12-12 |
+| [Poly Haven Dirty Football](https://polyhaven.com/a/dirty_football) | `model-3d` | Rohit Seervi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dirty_football/polyhaven-dirty_football.zip) | 2026-12-12 |
+| [Poly Haven Drain Cleaner](https://polyhaven.com/a/drain_cleaner) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drain_cleaner/polyhaven-drain_cleaner.zip) | 2026-12-12 |
+| [Poly Haven Drawer Cabinet](https://polyhaven.com/a/drawer_cabinet) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drawer_cabinet/polyhaven-drawer_cabinet.zip) | 2026-12-12 |
+| [Poly Haven Drill Press 01](https://polyhaven.com/a/drill_press_01) | `model-3d` | Viktor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-drill_press_01/polyhaven-drill_press_01.zip) | 2026-12-12 |
+| [Poly Haven Dry Branches Medium 01](https://polyhaven.com/a/dry_branches_medium_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dry_branches_medium_01/polyhaven-dry_branches_medium_01.zip) | 2026-12-12 |
+| [Poly Haven Dry Quiver Leaf](https://polyhaven.com/a/dry_quiver_leaf) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dry_quiver_leaf/polyhaven-dry_quiver_leaf.zip) | 2026-12-12 |
+| [Poly Haven Dustpan](https://polyhaven.com/a/dustpan) | `model-3d` | Balen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dustpan/polyhaven-dustpan.zip) | 2026-12-12 |
+| [Poly Haven Dutch Ship Large 01](https://polyhaven.com/a/dutch_ship_large_01) | `model-3d` | James Ray Cock, Rico Cilliers, Nicolò Zubbini | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-dutch_ship_large_01-v1/polyhaven-dutch_ship_large_01.zip) | 2026-12-12 |
+| [Poly Haven Dutch Ship Large 02](https://polyhaven.com/a/dutch_ship_large_02) | `model-3d` | James Ray Cock, Rico Cilliers, Nicolò Zubbini | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-dutch_ship_large_02-v1/polyhaven-dutch_ship_large_02.zip) | 2026-12-12 |
+| [Poly Haven Dutch Ship Medium](https://polyhaven.com/a/dutch_ship_medium) | `model-3d` | James Ray Cock, Rico Cilliers, Nicolò Zubbini | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-dutch_ship_medium-v1/polyhaven-dutch_ship_medium.zip) | 2026-12-12 |
+| [Poly Haven Electric Stove](https://polyhaven.com/a/electric_stove) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-electric_stove/polyhaven-electric_stove.zip) | 2026-12-12 |
+| [Poly Haven Exterior Aircon Unit](https://polyhaven.com/a/exterior_aircon_unit) | `model-3d` | Monsta3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-exterior_aircon_unit-v1/polyhaven-exterior_aircon_unit.zip) | 2026-12-12 |
+| [Poly Haven Fancy Picture Frame 01](https://polyhaven.com/a/fancy_picture_frame_01) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fancy_picture_frame_01/polyhaven-fancy_picture_frame_01.zip) | 2026-12-12 |
+| [Poly Haven Fancy Picture Frame 02](https://polyhaven.com/a/fancy_picture_frame_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fancy_picture_frame_02/polyhaven-fancy_picture_frame_02.zip) | 2026-12-12 |
+| [Poly Haven Fern 02](https://polyhaven.com/a/fern_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fern_02/polyhaven-fern_02.zip) | 2026-12-12 |
+| [Poly Haven Filmstrip Projector 8mm](https://polyhaven.com/a/filmstrip_projector_8mm) | `model-3d` | PeterM | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-filmstrip_projector_8mm/polyhaven-filmstrip_projector_8mm.zip) | 2026-12-12 |
+| [Poly Haven Fir Sapling](https://polyhaven.com/a/fir_sapling) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-fir_sapling-v1/polyhaven-fir_sapling.zip) | 2026-12-12 |
+| [Poly Haven Fire Alarm](https://polyhaven.com/a/fire_alarm) | `model-3d` | Slinc | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fire_alarm/polyhaven-fire_alarm.zip) | 2026-12-12 |
+| [Poly Haven Fire Hydrant](https://polyhaven.com/a/fire_hydrant) | `model-3d` | Gonçalo Felício | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fire_hydrant/polyhaven-fire_hydrant.zip) | 2026-12-12 |
+| [Poly Haven Fish Knife](https://polyhaven.com/a/fish_knife) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fish_knife/polyhaven-fish_knife.zip) | 2026-12-12 |
+| [Poly Haven Fishermans Hat](https://polyhaven.com/a/fishermans_hat) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-fishermans_hat/polyhaven-fishermans_hat.zip) | 2026-12-12 |
+| [Poly Haven Flathead Screwdriver](https://polyhaven.com/a/flathead_screwdriver) | `model-3d` | Dylan Detwiller | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flathead_screwdriver/polyhaven-flathead_screwdriver.zip) | 2026-12-12 |
+| [Poly Haven Flower Empodium](https://polyhaven.com/a/flower_empodium) | `model-3d` | Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_empodium/polyhaven-flower_empodium.zip) | 2026-12-12 |
+| [Poly Haven Flower Gazania](https://polyhaven.com/a/flower_gazania) | `model-3d` | James Ray Cock, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_gazania/polyhaven-flower_gazania.zip) | 2026-12-12 |
+| [Poly Haven Flower Heliophila](https://polyhaven.com/a/flower_heliophila) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_heliophila/polyhaven-flower_heliophila.zip) | 2026-12-12 |
+| [Poly Haven Flower Stinkkruid](https://polyhaven.com/a/flower_stinkkruid) | `model-3d` | Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_stinkkruid/polyhaven-flower_stinkkruid.zip) | 2026-12-12 |
+| [Poly Haven Flower Ursinia](https://polyhaven.com/a/flower_ursinia) | `model-3d` | Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-flower_ursinia/polyhaven-flower_ursinia.zip) | 2026-12-12 |
+| [Poly Haven Folding Wooden Stool](https://polyhaven.com/a/folding_wooden_stool) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-folding_wooden_stool/polyhaven-folding_wooden_stool.zip) | 2026-12-12 |
 | [Poly Haven Food Apple 01](https://polyhaven.com/a/food_apple_01) | `model-3d` | Oliver Harries | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-food_apple_01/polyhaven-food_apple_01.zip) | 2026-12-12 |
 | [Poly Haven Food Avocado 01](https://polyhaven.com/a/food_avocado_01) | `model-3d` | Oliver Harries | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-food_avocado_01/polyhaven-food_avocado_01.zip) | 2026-12-12 |
 | [Poly Haven Food Ginger 01](https://polyhaven.com/a/food_ginger_01) | `model-3d` | Oliver Harries | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-food_ginger_01/polyhaven-food_ginger_01.zip) | 2026-12-12 |
@@ -387,33 +417,3 @@
 | [Striped River Lighthouse](https://polyfork.dev/asset/striped-river-lighthouse-90d74d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/striped-river-lighthouse/striped-river-lighthouse.zip) | 2026-11-25 |
 | [Swing Chair Ride](https://polyfork.dev/asset/swing-chair-ride-fc55fc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/swing-chair-ride/swing-chair-ride.zip) | 2026-11-25 |
 | [Yellow Brick Path Slab](https://polyfork.dev/asset/yellow-brick-path-slab-9e8acd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/yellow-brick-path-slab/yellow-brick-path-slab.zip) | 2026-11-25 |
-| [Child at the fun fair](https://polyfork.dev/asset/child-at-the-fun-fair-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/child-at-the-fun-fair/child-at-the-fun-fair.zip) | 2026-11-24 |
-| [Court jester](https://polyfork.dev/asset/court-jester-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/court-jester/court-jester.zip) | 2026-11-24 |
-| [Hisar 중세 공성전 3D 모델 12종 (권리 미확인)](https://github.com/Furkiozknn/kale-savunmasi) | `model-3d` | Furkiozknn | 알 수 없음 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/hisar-siege-models/hisar-siege-models.zip) | 2026-11-24 |
-| [Hung Stocking Set](https://polyfork.dev/asset/hung-stocking-set-6191aa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hung-stocking-set/hung-stocking-set.zip) | 2026-11-24 |
-| [Kervan 아나톨리아 도시·카라반 3D 모델 11종](https://github.com/Furkiozknn/kervan) | `model-3d` | Furkiozknn | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/kervan-anatolia-models/kervan-anatolia-models.zip) | 2026-11-24 |
-| [Labyrinth Wall Run](https://polyfork.dev/asset/labyrinth-wall-run-d111fb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/labyrinth-wall-run/labyrinth-wall-run.zip) | 2026-11-24 |
-| [Long Wind Poly Haven 바위 모델 9종 (glTF 1K)](https://polyhaven.com) | `model-3d` | Poly Haven | CC0 | X | X | 3개 분할 | 2026-11-24 |
-| [Medieval 3D drain](https://opengameart.org/content/medieval-3d-drain) | `model-3d` | ShggothSlave | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/medieval-3d-drain/medieval-3d-drain.zip) | 2026-11-24 |
-| [MilitaryBackPacks](https://opengameart.org/content/militarybackpacks) | `model-3d` | Septh | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/militarybackpacks/militarybackpacks.zip) | 2026-11-24 |
-| [Mole Lighthouse](https://polyfork.dev/asset/mole-lighthouse-c690b4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mole-lighthouse/mole-lighthouse.zip) | 2026-11-24 |
-| [Octopus Drying Line](https://polyfork.dev/asset/octopus-drying-line-750d63) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/octopus-drying-line/octopus-drying-line.zip) | 2026-11-24 |
-| [Olympian Throne](https://polyfork.dev/asset/olympian-throne-b31426) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/olympian-throne/olympian-throne.zip) | 2026-11-24 |
-| [Propylon Gateway](https://polyfork.dev/asset/propylon-gateway-8ce9dd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/propylon-gateway/propylon-gateway.zip) | 2026-11-24 |
-| [Raccoon](https://polyfork.dev/asset/raccoon-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/raccoon/raccoon.zip) | 2026-11-24 |
-| [Santa's Workshop](https://polyfork.dev/asset/santa-s-workshop-58f43b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/santa-s-workshop/santa-s-workshop.zip) | 2026-11-24 |
-| [Snowy Owl](https://polyfork.dev/asset/snowy-owl-9e83d6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/snowy-owl/snowy-owl.zip) | 2026-11-24 |
-| [Zeus](https://polyfork.dev/asset/zeus-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/zeus/zeus.zip) | 2026-11-24 |
-| [AbilityCasting 결투장·생물·소품 3D 모델 5종 (GLB)](https://github.com/achrefelouafi/AbilityCastingThreeJS) | `model-3d` | mohamedachrefelouafi | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/abilitycasting-models/abilitycasting-models.zip) | 2026-11-23 |
-| [AbilityCasting 상어·드래곤·자이로스코프 모델·환경 텍스처 (권리 미확인)](https://github.com/achrefelouafi/AbilityCastingThreeJS) | `model-3d` | mohamedachrefelouafi (서드파티 원권리자 불명) | 알 수 없음 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/abilitycasting-unverified/abilitycasting-unverified.zip) | 2026-11-23 |
-| [anymove Centaur](https://patch.gg/create/toolbox/assets/anymove:centaur) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-centaur.zip) | 2026-11-23 |
-| [anymove Giant Ape](https://patch.gg/create/toolbox/assets/anymove:ape) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-ape.zip) | 2026-11-23 |
-| [anymove Horse](https://patch.gg/create/toolbox/assets/anymove:horse) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-horse.zip) | 2026-11-23 |
-| [anymove Knight](https://patch.gg/create/toolbox/assets/anymove:knight) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-knight.zip) | 2026-11-23 |
-| [anymove Mech](https://patch.gg/create/toolbox/assets/anymove:mech) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-mech.zip) | 2026-11-23 |
-| [anymove Ogre](https://patch.gg/create/toolbox/assets/anymove:ogre) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-ogre.zip) | 2026-11-23 |
-| [anymove Scorpion](https://patch.gg/create/toolbox/assets/anymove:scorpion) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-scorpion.zip) | 2026-11-23 |
-| [anymove T-Rex](https://patch.gg/create/toolbox/assets/anymove:trex) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-trex.zip) | 2026-11-23 |
-| [anymove Woman](https://patch.gg/create/toolbox/assets/anymove:woman) | `model-3d` | Patch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/anymove/anymove-woman.zip) | 2026-11-23 |
-| [Baby Pram](https://polyfork.dev/asset/baby-pram-73d9f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/baby-pram/baby-pram.zip) | 2026-11-23 |
-| [Christmas Market Stall](https://polyfork.dev/asset/christmas-market-stall-e0ebe9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/christmas-market-stall/christmas-market-stall.zip) | 2026-11-23 |

@@ -1,22 +1,52 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ba804285813fb93b73bc0bcea7af305f39ee6755`
+> generated from `catalog.csv@aba71dcfeb2f74c2922bd8b03ac2279e582f718a`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1528개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1558개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽**
 
-현재 쪽: 328행 (전체 1528개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 358행 (전체 1558개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [3TD Tropical Environment Pack v2.0](https://opengameart.org/content/3td-tropical-environment-pack-v20) | `model-3d` | sysgod | CC0 | X | X | 2개 분할 | 2026-11-04 |
+| [86 Household items](https://opengameart.org/content/86-household-items) | `model-3d` | vlandemart | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.31/86-household-items.zip) | 2026-11-04 |
+| [\[Free\] HandPainted Plants 2](https://opengameart.org/content/free-handpainted-plants-2) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.15/free-handpainted-plants-2.zip) | 2026-11-04 |
+| [Abstract City](https://opengameart.org/content/abstract-city) | `model-3d` | Mumu | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.19/abstract-city.zip) | 2026-11-04 |
+| [Ammo Box Pack](https://opengameart.org/content/ammo-box-pack) | `model-3d` | biglew | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.30/ammo-box-pack.zip) | 2026-11-04 |
+| [Animated Characters 1](https://opengameart.org/content/animated-characters-1) | `model-3d` | netgfx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/animated-characters-1.zip) | 2026-11-04 |
+| [Animated Characters 2](https://opengameart.org/content/animated-characters-2) | `model-3d` | Moviemake | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.28/animated-characters-2.zip) | 2026-11-04 |
+| [Animated Longbow](https://opengameart.org/content/animated-longbow) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/animated-longbow.zip) | 2026-11-04 |
+| [Archery Set](https://opengameart.org/content/archery-set) | `model-3d` | Mophs | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/archery-set.zip) | 2026-11-04 |
+| [BA-2 (Blast All Bot Mark 2)](https://opengameart.org/content/ba-2-blast-all-bot-mark-2) | `model-3d` | Julius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/ba-2-blast-all-bot-mark-2.zip) | 2026-11-04 |
+| [Bag of coins](https://opengameart.org/content/bag-of-coins) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.31/bag-of-coins.zip) | 2026-11-04 |
+| [Basic Wooden Fence](https://opengameart.org/content/basic-wooden-fence) | `model-3d` | Taldor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.29/basic-wooden-fence.zip) | 2026-11-04 |
+| [Bed (low poly)](https://opengameart.org/content/bed-low-poly) | `model-3d` | ceninan | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.28/bed-low-poly.zip) | 2026-11-04 |
+| [Big LowPoly Environment Pack](https://opengameart.org/content/big-lowpoly-environment-pack) | `model-3d` | Pong Man | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/big-lowpoly-environment-pack.zip) | 2026-11-04 |
+| [Bird (Yellow-Billed Shrike)](https://opengameart.org/content/bird-yellow-billed-shrike) | `model-3d` | pistachio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/bird-yellow-billed-shrike.zip) | 2026-11-04 |
+| [Blender models for Freeciv units](https://opengameart.org/content/blender-models-for-freeciv-units) | `model-3d` | verbalshadow | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.19/blender-models-for-freeciv-units.zip) | 2026-11-04 |
+| [Book](https://opengameart.org/content/book) | `model-3d` | Unavailable | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.27/book.zip) | 2026-11-04 |
+| [Bushes](https://opengameart.org/content/bushes) | `model-3d` | TylerJessilynn | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/bushes.zip) | 2026-11-04 |
+| [Butterfly (animated)](https://opengameart.org/content/butterfly-animated) | `model-3d` | Zuxal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/butterfly-animated.zip) | 2026-11-04 |
+| [Cannabis plants](https://opengameart.org/content/cannabis-plants) | `model-3d` | Julius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.18/cannabis-plants.zip) | 2026-11-04 |
+| [Cardboards Pack](https://opengameart.org/content/cardboards-pack) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/cardboards-pack.zip) | 2026-11-04 |
+| [Cethiel's Dragon 3D](https://opengameart.org/content/cethiels-dragon-3d) | `model-3d` | kooow | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/cethiels-dragon-3d.zip) | 2026-11-04 |
+| [Cethiel's Weapons 3D](https://opengameart.org/content/cethiels-weapons-3d) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/cethiels-weapons-3d.zip) | 2026-11-04 |
+| [Chest (Animated)](https://opengameart.org/content/chest-animated) | `model-3d` | wobba89 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.19/chest-animated.zip) | 2026-11-04 |
+| [Chest Blizzard style](https://opengameart.org/content/chest-blizzard-style) | `model-3d` | Beast | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/chest-blizzard-style.zip) | 2026-11-04 |
+| [Chicken (animated)](https://opengameart.org/content/chicken-animated) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/chicken-animated.zip) | 2026-11-04 |
+| [Concrete barriers](https://opengameart.org/content/concrete-barriers) | `model-3d` | Julius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.18/concrete-barriers.zip) | 2026-11-04 |
+| [Concrete pipes](https://opengameart.org/content/concrete-pipes) | `model-3d` | Julius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.21/concrete-pipes.zip) | 2026-11-04 |
+| [Covered well](https://opengameart.org/content/covered-well) | `model-3d` | qubodup | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.15/covered-well.zip) | 2026-11-04 |
+| [Crate & Barrel bundle](https://opengameart.org/content/crate-barrel-bundle) | `model-3d` | smoke\_th | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/crate-barrel-bundle.zip) | 2026-11-04 |
 | [Cute prop models](https://opengameart.org/content/cute-prop-models) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/cute-prop-models.zip) | 2026-11-04 |
 | [Daemon statue with rig+animations](https://opengameart.org/content/daemon-statue-with-riganimations) | `model-3d` | ryan.dansie | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.30/daemon-statue-with-riganimations.zip) | 2026-11-04 |
 | [Death Book](https://opengameart.org/content/death-book) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.25/death-book.zip) | 2026-11-04 |

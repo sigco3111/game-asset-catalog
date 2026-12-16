@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3d55346547ce59c146124328318b98415008396e`
+> generated from `catalog.csv@12d2940fe89d2257789b946ff37961d03f3eddce`
 
 # 3D 모델 모음 (2쪽)
 
@@ -234,7 +234,7 @@
 | [ambientCG Bricks112B](https://ambientcg.com/a/Bricks112B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks112b/ambientcg-bricks112b.zip) | 2026-12-02 |
 | [ambientCG Clay007](https://ambientcg.com/a/Clay007) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay007/ambientcg-clay007.zip) | 2026-12-02 |
 | [ambientCG Clay008](https://ambientcg.com/a/Clay008) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay008/ambientcg-clay008.zip) | 2026-12-02 |
-| [Animated Tanks Pack](https://quaternius.com/packs/animatedtanks.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack.zip) | 2026-12-02 |
+| [Animated Tanks Pack](https://quaternius.com/packs/animatedtanks.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack/animated-tanks-pack.zip) | 2026-12-02 |
 | [Animated Woman Pack](https://quaternius.com/packs/animatedwoman.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/animated-woman-pack-v1/animated-woman-pack.zip) | 2026-12-02 |
 | [Chestnut Cavalry Horse](https://polyfork.dev/asset/chestnut-cavalry-horse-d12395) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chestnut-cavalry-horse/chestnut-cavalry-horse.zip) | 2026-12-02 |
 | [Grey Officer's Charger](https://polyfork.dev/asset/grey-officer-s-charger-fc0ddd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/grey-officer-s-charger/grey-officer-s-charger.zip) | 2026-12-02 |

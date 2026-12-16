@@ -1,5 +1,165 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261216-21 자동 수집 등록 (39팩, 2026-12-16 21:10 KST)
+
+- 팩: 3D Angler man (slug oga-3d-angler-man), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/3d-angler-man
+- 저장: assets-3d-lowpoly-5 oga-3d-angler-man/oga-3d-angler-man.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: A room's needs (slug oga-a-rooms-needs), 라이선스: CC0, 제작자: cottonball
+- 출처: https://opengameart.org/content/a-rooms-needs
+- 저장: assets-3d-lowpoly-5 releases/download/oga-a-rooms-needs-v1/oga-a-rooms-needs.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Ant 3D Model + Rigging + Animated (Low-poly-ish) (slug oga-ant-3d-model-rigging-animated-low-poly-ish), 라이선스: CC0, 제작자: mujtaba-io
+- 출처: https://opengameart.org/content/ant-3d-model-rigging-animated-low-poly-ish
+- 저장: assets-3d-lowpoly-5 oga-ant-3d-model-rigging-animated-low-poly-ish/oga-ant-3d-model-rigging-animated-low-poly-ish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Buffet Table (slug oga-buffet-table), 라이선스: CC0, 제작자: oceancucumber
+- 출처: https://opengameart.org/content/buffet-table
+- 저장: assets-3d-lowpoly-5 oga-buffet-table/oga-buffet-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Building 1 (slug oga-building-1), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/building-1
+- 저장: assets-3d-lowpoly-5 oga-building-1/oga-building-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Chainlink Fence Modular Kit (slug oga-chainlink-fence-modular-kit), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/chainlink-fence-modular-kit
+- 저장: assets-3d-lowpoly-5 releases/download/oga-chainlink-fence-modular-kit-v1/oga-chainlink-fence-modular-kit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: character bases Model Lowpoly (slug oga-character-bases-model-lowpoly), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/character-bases-model-lowpoly
+- 저장: assets-3d-lowpoly-5 oga-character-bases-model-lowpoly/oga-character-bases-model-lowpoly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: cool low poly tonk (slug oga-cool-low-poly-tonk), 라이선스: CC0, 제작자: Adalbertus Michael Georgios Bydgostiensis
+- 출처: https://opengameart.org/content/cool-low-poly-tonk
+- 저장: assets-3d-lowpoly-5 oga-cool-low-poly-tonk/oga-cool-low-poly-tonk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Egg (slug oga-egg-3), 라이선스: CC0, 제작자: Blocky Modeler
+- 출처: https://opengameart.org/content/egg-3
+- 저장: assets-3d-lowpoly-5 oga-egg-3/oga-egg-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Face 2 Female (slug oga-face-2-female), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/face-2-female
+- 저장: assets-3d-lowpoly-5 oga-face-2-female/oga-face-2-female.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: FACE BASE Woman (slug oga-face-base-woman), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/face-base-woman
+- 저장: assets-3d-lowpoly-5 oga-face-base-woman/oga-face-base-woman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: female 3d part2 (slug oga-female-3d-part2), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/female-3d-part2
+- 저장: assets-3d-lowpoly-5 oga-female-3d-part2/oga-female-3d-part2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Female model updateFemale model update (slug oga-female-model-updatefemale-model-update), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/female-model-updatefemale-model-update
+- 저장: assets-3d-lowpoly-5 oga-female-model-updatefemale-model-update/oga-female-model-updatefemale-model-update.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Fish (slug oga-fish-1), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/fish-1
+- 저장: assets-3d-lowpoly-5 oga-fish-1/oga-fish-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Futuristic weapons (slug oga-futuristic-weapons), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/futuristic-weapons
+- 저장: assets-3d-lowpoly-5 oga-futuristic-weapons/oga-futuristic-weapons.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Grape Arbor (slug oga-grape-arbor), 라이선스: CC0, 제작자: Mish7913
+- 출처: https://opengameart.org/content/grape-arbor
+- 저장: assets-3d-lowpoly-5 oga-grape-arbor/oga-grape-arbor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Habitable House (slug oga-habitable-house), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/habitable-house
+- 저장: assets-3d-lowpoly-5 oga-habitable-house/oga-habitable-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Hay Bale (slug oga-hay-bale-0), 라이선스: CC0, 제작자: Mish7913
+- 출처: https://opengameart.org/content/hay-bale-0
+- 저장: assets-3d-lowpoly-5 oga-hay-bale-0/oga-hay-bale-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Healthy & Junk Food Asset Pack (slug oga-healthy-junk-food-asset-pack), 라이선스: CC0, 제작자: KloWorks
+- 출처: https://opengameart.org/content/healthy-junk-food-asset-pack
+- 저장: assets-3d-lowpoly-5 releases/download/oga-healthy-junk-food-asset-pack-v1/oga-healthy-junk-food-asset-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Homemade Pizza (slug oga-homemade-pizza), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/homemade-pizza
+- 저장: assets-3d-lowpoly-5 oga-homemade-pizza/oga-homemade-pizza.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: human (slug oga-human-0), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/human-0
+- 저장: assets-3d-lowpoly-5 oga-human-0/oga-human-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: katar (slug oga-katar), 라이선스: CC0, 제작자: tbbk
+- 출처: https://opengameart.org/content/katar
+- 저장: assets-3d-lowpoly-5 oga-katar/oga-katar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: low poly coconut tree (slug oga-low-poly-coconut-tree), 라이선스: CC0, 제작자: mujtaba-io
+- 출처: https://opengameart.org/content/low-poly-coconut-tree
+- 저장: assets-3d-lowpoly-5 oga-low-poly-coconut-tree/oga-low-poly-coconut-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: low poly fokker triplane (slug oga-low-poly-fokker-triplane), 라이선스: CC0, 제작자: mujtaba-io
+- 출처: https://opengameart.org/content/low-poly-fokker-triplane
+- 저장: assets-3d-lowpoly-5 oga-low-poly-fokker-triplane/oga-low-poly-fokker-triplane.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Low Poly Papaya (slug oga-low-poly-papaya), 라이선스: CC0, 제작자: JellyLion
+- 출처: https://opengameart.org/content/low-poly-papaya
+- 저장: assets-3d-lowpoly-5 oga-low-poly-papaya/oga-low-poly-papaya.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Low Poly Simple Roulette Wheel (slug oga-low-poly-simple-roulette-wheel), 라이선스: CC0, 제작자: oceancucumber
+- 출처: https://opengameart.org/content/low-poly-simple-roulette-wheel
+- 저장: assets-3d-lowpoly-5 releases/download/oga-low-poly-simple-roulette-wheel-v1/oga-low-poly-simple-roulette-wheel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Low Poly Woman (slug oga-low-poly-woman), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-woman
+- 저장: assets-3d-lowpoly-5 oga-low-poly-woman/oga-low-poly-woman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Low Spec Burger Demon (slug oga-low-spec-burger-demon), 라이선스: CC0, 제작자: pistachio
+- 출처: https://opengameart.org/content/low-spec-burger-demon
+- 저장: assets-3d-lowpoly-5 oga-low-spec-burger-demon/oga-low-spec-burger-demon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Lowpoly pixelart vehicle. (slug oga-lowpoly-pixelart-vehicle), 라이선스: CC0, 제작자: glebster51
+- 출처: https://opengameart.org/content/lowpoly-pixelart-vehicle
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-pixelart-vehicle/oga-lowpoly-pixelart-vehicle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Medieval Chair PBR (slug oga-medieval-chair-pbr), 라이선스: CC0, 제작자: Unseeliefae
+- 출처: https://opengameart.org/content/medieval-chair-pbr
+- 저장: assets-3d-lowpoly-5 releases/download/oga-medieval-chair-pbr-v1/oga-medieval-chair-pbr.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: PoopWars Hooman (slug oga-poopwars-hooman), 라이선스: CC0, 제작자: cottonball
+- 출처: https://opengameart.org/content/poopwars-hooman
+- 저장: assets-3d-lowpoly-5 oga-poopwars-hooman/oga-poopwars-hooman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Ps1 Trees (slug oga-ps1-trees), 라이선스: CC0, 제작자: Starry Skydancer
+- 출처: https://opengameart.org/content/ps1-trees
+- 저장: assets-3d-lowpoly-5 oga-ps1-trees/oga-ps1-trees.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Steak and salad (slug oga-steak-and-salad), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/steak-and-salad
+- 저장: assets-3d-lowpoly-5 oga-steak-and-salad/oga-steak-and-salad.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Strong Man (slug oga-strong-man), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/strong-man
+- 저장: assets-3d-lowpoly-5 oga-strong-man/oga-strong-man.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Stump (slug oga-stump), 라이선스: CC0, 제작자: Mish7913
+- 출처: https://opengameart.org/content/stump
+- 저장: assets-3d-lowpoly-5 oga-stump/oga-stump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Update Face woman (slug oga-update-face-woman), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/update-face-woman
+- 저장: assets-3d-lowpoly-5 oga-update-face-woman/oga-update-face-woman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: voxel roboter (slug oga-voxel-roboter), 라이선스: CC0, 제작자: mattn
+- 출처: https://opengameart.org/content/voxel-roboter
+- 저장: assets-3d-lowpoly-5 oga-voxel-roboter/oga-voxel-roboter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Warrior Female - 3D model (slug oga-warrior-female-3d-model), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/warrior-female-3d-model
+- 저장: assets-3d-lowpoly-5 releases/download/oga-warrior-female-3d-model-v1/oga-warrior-female-3d-model.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 팩: Wooden Logs (slug oga-wooden-logs), 라이선스: CC0, 제작자: Mish7913
+- 출처: https://opengameart.org/content/wooden-logs
+- 저장: assets-3d-lowpoly-5 oga-wooden-logs/oga-wooden-logs.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4455→4494, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-20 자동 수집 등록 (300팩, 2026-12-16 20:27 KST)
 
 - 팩: Poly Haven Abandoned Hopper Terminal 01 (HDRI) (slug polyhaven-abandoned_hopper_terminal_01), 라이선스: CC0, 제작자: Sergej Majboroda

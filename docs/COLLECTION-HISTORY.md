@@ -1,5 +1,61 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261216-13 자동 수집 등록 (13팩, 2026-12-16 13:39 KST)
+
+- 팩: 16 Rigged Anime Cat Characters (slug oga-16-rigged-anime-cat-characters), 라이선스: CC0, 제작자: Vector Meldrew
+- 출처: https://opengameart.org/content/16-rigged-anime-cat-characters
+- 저장: assets-3d-lowpoly-4 releases/download/oga-16-rigged-anime-cat-characters-v1/oga-16-rigged-anime-cat-characters.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: backrooms builder kit (slug oga-backrooms-builder-kit), 라이선스: CC0, 제작자: cheerful sprite
+- 출처: https://opengameart.org/content/backrooms-builder-kit
+- 저장: assets-3d-lowpoly-4 releases/download/oga-backrooms-builder-kit-v1/oga-backrooms-builder-kit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Base Rigged Stylized Humanoid Character (YW) (slug oga-base-rigged-stylized-humanoid-character-yw), 라이선스: CC0, 제작자: Girush
+- 출처: https://opengameart.org/content/base-rigged-stylized-humanoid-character-yw
+- 저장: assets-3d-lowpoly-4 oga-base-rigged-stylized-humanoid-character-yw/oga-base-rigged-stylized-humanoid-character-yw.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Chess/Checkers Board (slug oga-chesscheckers-board), 라이선스: CC0, 제작자: optimuspryne
+- 출처: https://opengameart.org/content/chesscheckers-board
+- 저장: assets-3d-lowpoly-4 oga-chesscheckers-board/oga-chesscheckers-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Dungeon Building Kit (slug oga-dungeon-building-kit), 라이선스: CC0, 제작자: cheerful sprite
+- 출처: https://opengameart.org/content/dungeon-building-kit
+- 저장: assets-3d-lowpoly-4 releases/download/oga-dungeon-building-kit-v1/oga-dungeon-building-kit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Futuristic Hover Tanks (slug oga-futuristic-hover-tanks), 라이선스: CC0, 제작자: KillGorack
+- 출처: https://opengameart.org/content/futuristic-hover-tanks
+- 저장: assets-3d-lowpoly-4 releases/download/oga-futuristic-hover-tanks-v1/oga-futuristic-hover-tanks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: gas giant (slug oga-gas-giant), 라이선스: CC0, 제작자: johndekale
+- 출처: https://opengameart.org/content/gas-giant
+- 저장: assets-3d-lowpoly-4 oga-gas-giant/oga-gas-giant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Low Poly Arena Assets (slug oga-low-poly-arena-assets), 라이선스: CC0, 제작자: KillGorack
+- 출처: https://opengameart.org/content/low-poly-arena-assets
+- 저장: assets-3d-lowpoly-4 releases/download/oga-low-poly-arena-assets-v1/oga-low-poly-arena-assets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Low-poly porcelain terrain dioramas (6 tiles) (slug oga-low-poly-porcelain-terrain-dioramas-6-tiles), 라이선스: CC0, 제작자: Mathieu Mari
+- 출처: https://opengameart.org/content/low-poly-porcelain-terrain-dioramas-6-tiles
+- 저장: assets-3d-lowpoly-4 oga-low-poly-porcelain-terrain-dioramas-6-tiles/oga-low-poly-porcelain-terrain-dioramas-6-tiles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: medieval dungeon interior (slug oga-medieval-dungeon-interior), 라이선스: CC0, 제작자: cheerful sprite
+- 출처: https://opengameart.org/content/medieval-dungeon-interior
+- 저장: assets-3d-lowpoly-4 releases/download/oga-medieval-dungeon-interior-v1/oga-medieval-dungeon-interior.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Spaceship Interior (slug oga-spaceship-interior-0), 라이선스: CC0, 제작자: cheerful sprite
+- 출처: https://opengameart.org/content/spaceship-interior-0
+- 저장: assets-3d-lowpoly-4 releases/download/oga-spaceship-interior-0-v1/oga-spaceship-interior-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Tail Chair (slug oga-tail-chair), 라이선스: CC0, 제작자: AvWulf
+- 출처: https://opengameart.org/content/tail-chair
+- 저장: assets-3d-lowpoly-4 oga-tail-chair/oga-tail-chair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 팩: Umbrella (slug oga-umbrella-1), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/umbrella-1
+- 저장: assets-3d-lowpoly-4 releases/download/oga-umbrella-1-v1/oga-umbrella-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 3310→3323, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261216-13 자동 수집 등록 (30팩, 2026-12-16 13:27 KST)
 
 - 팩: Poly Haven Aerial Asphalt 01 (Texture) (slug polyhaven-aerial_asphalt_01), 라이선스: CC0, 제작자: Rob Tuytel

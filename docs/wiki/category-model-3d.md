@@ -1,23 +1,33 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@aba71dcfeb2f74c2922bd8b03ac2279e582f718a`
+> generated from `catalog.csv@e6349db077c5329eebf4bfaf68cbfa3ee2dd204d`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **1558개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **1571개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 4쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md)
 
-현재 쪽: 400행 (전체 1558개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 1571개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [16 Rigged Anime Cat Characters](https://opengameart.org/content/16-rigged-anime-cat-characters) | `model-3d` | Vector Meldrew | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-16-rigged-anime-cat-characters-v1/oga-16-rigged-anime-cat-characters.zip) | 2026-12-16 |
+| [backrooms builder kit](https://opengameart.org/content/backrooms-builder-kit) | `model-3d` | cheerful sprite | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-backrooms-builder-kit-v1/oga-backrooms-builder-kit.zip) | 2026-12-16 |
+| [Base Rigged Stylized Humanoid Character (YW)](https://opengameart.org/content/base-rigged-stylized-humanoid-character-yw) | `model-3d` | Girush | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-base-rigged-stylized-humanoid-character-yw/oga-base-rigged-stylized-humanoid-character-yw.zip) | 2026-12-16 |
+| [Chess/Checkers Board](https://opengameart.org/content/chesscheckers-board) | `model-3d` | optimuspryne | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-chesscheckers-board/oga-chesscheckers-board.zip) | 2026-12-16 |
+| [Dungeon Building Kit](https://opengameart.org/content/dungeon-building-kit) | `model-3d` | cheerful sprite | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-dungeon-building-kit-v1/oga-dungeon-building-kit.zip) | 2026-12-16 |
+| [Futuristic Hover Tanks](https://opengameart.org/content/futuristic-hover-tanks) | `model-3d` | KillGorack | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-futuristic-hover-tanks-v1/oga-futuristic-hover-tanks.zip) | 2026-12-16 |
+| [gas giant](https://opengameart.org/content/gas-giant) | `model-3d` | johndekale | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-gas-giant/oga-gas-giant.zip) | 2026-12-16 |
 | [Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal](https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal/hilltop-white-robed-sanctuary-statue-on-cylindrical-chapel-pedestal.zip) | 2026-12-16 |
+| [Low Poly Arena Assets](https://opengameart.org/content/low-poly-arena-assets) | `model-3d` | KillGorack | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-low-poly-arena-assets-v1/oga-low-poly-arena-assets.zip) | 2026-12-16 |
+| [Low-poly porcelain terrain dioramas (6 tiles)](https://opengameart.org/content/low-poly-porcelain-terrain-dioramas-6-tiles) | `model-3d` | Mathieu Mari | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-porcelain-terrain-dioramas-6-tiles/oga-low-poly-porcelain-terrain-dioramas-6-tiles.zip) | 2026-12-16 |
+| [medieval dungeon interior](https://opengameart.org/content/medieval-dungeon-interior) | `model-3d` | cheerful sprite | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-medieval-dungeon-interior-v1/oga-medieval-dungeon-interior.zip) | 2026-12-16 |
 | [Poly Haven Aerial Asphalt 01 (Texture)](https://polyhaven.com/a/aerial_asphalt_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-aerial_asphalt_01-v1/polyhaven-aerial_asphalt_01.zip) | 2026-12-16 |
 | [Poly Haven Aerial Beach 01 (Texture)](https://polyhaven.com/a/aerial_beach_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-aerial_beach_01-v1/polyhaven-aerial_beach_01.zip) | 2026-12-16 |
 | [Poly Haven Aerial Beach 02 (Texture)](https://polyhaven.com/a/aerial_beach_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-aerial_beach_02-v1/polyhaven-aerial_beach_02.zip) | 2026-12-16 |
@@ -50,6 +60,9 @@
 | [Poly Haven Asphalt Track (Texture)](https://polyhaven.com/a/asphalt_track) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-asphalt_track-v1/polyhaven-asphalt_track.zip) | 2026-12-16 |
 | [Sculptural Multi-Arch White Concrete River Viaduct](https://polyfork.dev/asset/sculptural-multi-arch-white-641710) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sculptural-multi-arch-white-concrete-river-viaduct/sculptural-multi-arch-white-concrete-river-viaduct.zip) | 2026-12-16 |
 | [Space-Age Crossed Parabolic-Arch Airport Pavilion](https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/space-age-crossed-parabolic-arch-airport-pavilion/space-age-crossed-parabolic-arch-airport-pavilion.zip) | 2026-12-16 |
+| [Spaceship Interior](https://opengameart.org/content/spaceship-interior-0) | `model-3d` | cheerful sprite | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-spaceship-interior-0-v1/oga-spaceship-interior-0.zip) | 2026-12-16 |
+| [Tail Chair](https://opengameart.org/content/tail-chair) | `model-3d` | AvWulf | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-tail-chair/oga-tail-chair.zip) | 2026-12-16 |
+| [Umbrella](https://opengameart.org/content/umbrella-1) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-umbrella-1-v1/oga-umbrella-1.zip) | 2026-12-16 |
 | [Iron Trail Signpost](https://polyfork.dev/asset/iron-trail-signpost-f85f4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/iron-trail-signpost/iron-trail-signpost.zip) | 2026-12-15 |
 | [Overgrown Ruin Wall Run](https://polyfork.dev/asset/overgrown-ruin-wall-run-2a7254) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/overgrown-ruin-wall-run/overgrown-ruin-wall-run.zip) | 2026-12-15 |
 | [Poly Haven Coast Land Rocks 02](https://polyhaven.com/a/coast_land_rocks_02) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-coast_land_rocks_02-v1/polyhaven-coast_land_rocks_02.zip) | 2026-12-15 |
@@ -404,16 +417,3 @@
 | [Poly Haven Concrete Road Barrier](https://polyhaven.com/a/concrete_road_barrier) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-concrete_road_barrier/polyhaven-concrete_road_barrier.zip) | 2026-12-12 |
 | [Poly Haven Concrete Road Barrier 02](https://polyhaven.com/a/concrete_road_barrier_02) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-concrete_road_barrier_02/polyhaven-concrete_road_barrier_02.zip) | 2026-12-12 |
 | [Poly Haven Covered Car](https://polyhaven.com/a/covered_car) | `model-3d` | MP | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-covered_car/polyhaven-covered_car.zip) | 2026-12-12 |
-| [Poly Haven Croissant](https://polyhaven.com/a/croissant) | `model-3d` | Greg Zaal, Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-croissant/polyhaven-croissant.zip) | 2026-12-12 |
-| [Poly Haven Cross Pein Hammer](https://polyhaven.com/a/cross_pein_hammer) | `model-3d` | Tics | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-cross_pein_hammer/polyhaven-cross_pein_hammer.zip) | 2026-12-12 |
-| [Poly Haven Crowbar 01](https://polyhaven.com/a/crowbar_01) | `model-3d` | Alexander Otterbeck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-crowbar_01/polyhaven-crowbar_01.zip) | 2026-12-12 |
-| [Poly Haven Crystalline Iceplant](https://polyhaven.com/a/crystalline_iceplant) | `model-3d` | James Ray Cock, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-crystalline_iceplant/polyhaven-crystalline_iceplant.zip) | 2026-12-12 |
-| [Poly Haven Dandelion 01](https://polyhaven.com/a/dandelion_01) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dandelion_01/polyhaven-dandelion_01.zip) | 2026-12-12 |
-| [Poly Haven Dartboard](https://polyhaven.com/a/dartboard) | `model-3d` | Satyaki Mandal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dartboard/polyhaven-dartboard.zip) | 2026-12-12 |
-| [Poly Haven Dead Quiver Branch 01](https://polyhaven.com/a/dead_quiver_branch_01) | `model-3d` | Greg Zaal, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dead_quiver_branch_01/polyhaven-dead_quiver_branch_01.zip) | 2026-12-12 |
-| [Poly Haven Dead Quiver Branch 02](https://polyhaven.com/a/dead_quiver_branch_02) | `model-3d` | Greg Zaal, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dead_quiver_branch_02/polyhaven-dead_quiver_branch_02.zip) | 2026-12-12 |
-| [Poly Haven Dead Quiver Trunk](https://polyhaven.com/a/dead_quiver_trunk) | `model-3d` | James Ray Cock, Dario Barresi, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dead_quiver_trunk/polyhaven-dead_quiver_trunk.zip) | 2026-12-12 |
-| [Poly Haven Dead Tree Trunk](https://polyhaven.com/a/dead_tree_trunk) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dead_tree_trunk/polyhaven-dead_tree_trunk.zip) | 2026-12-12 |
-| [Poly Haven Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02) | `model-3d` | Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-dead_tree_trunk_02/polyhaven-dead_tree_trunk_02.zip) | 2026-12-12 |
-| [Poly Haven Desk Lamp Arm 01](https://polyhaven.com/a/desk_lamp_arm_01) | `model-3d` | Yann Kervran, Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-desk_lamp_arm_01/polyhaven-desk_lamp_arm_01.zip) | 2026-12-12 |
-| [Poly Haven Didelta Spinosa](https://polyhaven.com/a/didelta_spinosa) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-didelta_spinosa-v1/polyhaven-didelta_spinosa.zip) | 2026-12-12 |

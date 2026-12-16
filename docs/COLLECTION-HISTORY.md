@@ -1,5 +1,14 @@
 # 수집 이력 (라운드별 상세)
 
+### 수동 등록 (1팩, 2026-12-16 KST, 코드)
+
+- 팩: 미코노스 아이소메트릭 아일랜드 빌더 엔진 코드 (MIT) (slug mykonos-iso-engine-code), 라이선스: MIT, 제작자: boona13
+- 출처: https://github.com/boona13/mykonos-island-voxels
+- 저장: assets-code mykonos-iso-engine-code/mykonos-iso-engine-code.zip (순수 JS ES 모듈 ~5,200행, 아이소메트릭 격자 빌더 엔진)
+- 포털 등록: catalog.csv 3404→3405, 기존 행 불변 확인
+- 규칙 메모: MIT 확인. 스프라이트 PNG는 assets-2d-pixel mykonos-island-sprites 팩에 별도 등록(같은 날). OGG 8개 권리 불명 미수록. 디자인 목업·생성 프롬프트·netlify 설정 제외. 미리보기는 원작자 목업 사용
+- 사용자 요청: "엔진코드도 등록해" (2026-12-16 16:50)
+
 ### 수동 등록 (1팩, 2026-12-16 KST)
 
 - 팩: 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels) (slug mykonos-island-sprites), 라이선스: MIT, 제작자: boona13

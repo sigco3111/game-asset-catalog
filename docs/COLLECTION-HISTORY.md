@@ -1,5 +1,17 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261217-13 자동 수집 등록 (2팩, 2026-12-17 13:11 KST)
+
+- 팩: 구름 어딘가 항구 철물 장식 5종 (slug clouds-dock-ironwork), 라이선스: MIT, 제작자: georgevibing and contributors
+- 출처: https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/docs/ASSET_PIPELINE.md#licensing
+- 저장: assets-3d-lowpoly-5 clouds-dock-ironwork/clouds-dock-ironwork.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4844→4846, 기존 행 불변 확인
+- 팩: hifipushie 리깅 여우 (걷기·달리기) (slug hifipushie-animated-fox), 라이선스: MIT, 제작자: Joe Leaver (원본) / sigco3111 (파생 모델)
+- 출처: https://github.com/sigco3111/hifipushie-skill
+- 저장: assets-3d-lowpoly-5 hifipushie-animated-fox/hifipushie-animated-fox.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4844→4846, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261217-13 자동 수집 등록 (1팩, 2026-12-17 13:10 KST)
 
 - 팩: 구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces) (slug clouds-webfonts), 라이선스: OFL 1.1, 제작자: Adobe (Noto Serif KR) / The Fraunces Project Authors

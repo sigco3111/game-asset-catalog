@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0cf3e47accf7cf324edc641f30655ab047db1117`
+> generated from `catalog.csv@7d5b0190218af8f858b86af2b9e5bec377a48b9e`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3089개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3091개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 8쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md)
 
-현재 쪽: 400행 (전체 3089개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3091개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | [Fernet with coke](https://opengameart.org/content/fernet-with-coke) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-fernet-with-coke/oga-fernet-with-coke.zip) | 2026-12-17 |
 | [Flowers (fleabane weeds)](https://opengameart.org/content/flowers-fleabane-weeds-0) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-flowers-fleabane-weeds-0-v1/oga-flowers-fleabane-weeds-0.zip) | 2026-12-17 |
 | [Free Scanned 3D Models](https://opengameart.org/content/free-scanned-3d-models) | `model-3d` | ShareTextures | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-free-scanned-3d-models-v1/oga-free-scanned-3d-models.zip) | 2026-12-17 |
+| [hifipushie 리깅 여우 (걷기·달리기)](https://github.com/sigco3111/hifipushie-skill) | `model-3d` | Joe Leaver (원본) / sigco3111 (파생 모델) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/hifipushie-animated-fox/hifipushie-animated-fox.zip) | 2026-12-17 |
 | [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hillside-white-corrugated-block-letter-sign/hillside-white-corrugated-block-letter-sign.zip) | 2026-12-17 |
 | [HUMAN LOW POLY FEMALE GIRL](https://opengameart.org/content/human-low-poly-female-girl) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-human-low-poly-female-girl/oga-human-low-poly-female-girl.zip) | 2026-12-17 |
 | [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/joy-light-cluster/joy-light-cluster.zip) | 2026-12-17 |
@@ -363,6 +364,7 @@
 | [White Hemispherical Modernist Exhibition Dome](https://polyfork.dev/asset/white-hemispherical-modernist-exhibition-5bc217) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/white-hemispherical-modernist-exhibition-dome/white-hemispherical-modernist-exhibition-dome.zip) | 2026-12-17 |
 | [White Wedge Modernist Auditorium with Red Canopy](https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/white-wedge-modernist-auditorium-with-red-canopy/white-wedge-modernist-auditorium-with-red-canopy.zip) | 2026-12-17 |
 | [Wood Furnitures 2](https://opengameart.org/content/wood-furnitures-2) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-wood-furnitures-2-v1/oga-wood-furnitures-2.zip) | 2026-12-17 |
+| [구름 어딘가 항구 철물 장식 5종](https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/docs/ASSET_PIPELINE.md#licensing) | `model-3d` | georgevibing and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/clouds-dock-ironwork/clouds-dock-ironwork.zip) | 2026-12-17 |
 | ["Professional Speaker"](https://opengameart.org/content/professional-speaker) | `model-3d` | PushDXT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-professional-speaker/oga-professional-speaker.zip) | 2026-12-16 |
 | [10x Blocky Character Bundle](https://opengameart.org/content/10x-blocky-character-bundle) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-10x-blocky-character-bundle/oga-10x-blocky-character-bundle.zip) | 2026-12-16 |
 | [16 Rigged Anime Cat Characters](https://opengameart.org/content/16-rigged-anime-cat-characters) | `model-3d` | Vector Meldrew | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-16-rigged-anime-cat-characters-v1/oga-16-rigged-anime-cat-characters.zip) | 2026-12-16 |
@@ -415,5 +417,3 @@
 | [Face 2 Female](https://opengameart.org/content/face-2-female) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-face-2-female/oga-face-2-female.zip) | 2026-12-16 |
 | [FACE BASE Woman](https://opengameart.org/content/face-base-woman) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-face-base-woman/oga-face-base-woman.zip) | 2026-12-16 |
 | [Fantasy weapons](https://opengameart.org/content/fantasy-weapons-2) | `model-3d` | KillGorack | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-fantasy-weapons-2-v1/oga-fantasy-weapons-2.zip) | 2026-12-16 |
-| [female 3d part2](https://opengameart.org/content/female-3d-part2) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-female-3d-part2/oga-female-3d-part2.zip) | 2026-12-16 |
-| [Female model updateFemale model update](https://opengameart.org/content/female-model-updatefemale-model-update) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-female-model-updatefemale-model-update/oga-female-model-updatefemale-model-update.zip) | 2026-12-16 |

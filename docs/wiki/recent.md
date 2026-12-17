@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0cf3e47accf7cf324edc641f30655ab047db1117`
+> generated from `catalog.csv@7d5b0190218af8f858b86af2b9e5bec377a48b9e`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -31,6 +31,7 @@
 | [Fernet with coke](https://opengameart.org/content/fernet-with-coke) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-fernet-with-coke/oga-fernet-with-coke.zip) | 2026-12-17 |
 | [Flowers (fleabane weeds)](https://opengameart.org/content/flowers-fleabane-weeds-0) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-flowers-fleabane-weeds-0-v1/oga-flowers-fleabane-weeds-0.zip) | 2026-12-17 |
 | [Free Scanned 3D Models](https://opengameart.org/content/free-scanned-3d-models) | `model-3d` | ShareTextures | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-free-scanned-3d-models-v1/oga-free-scanned-3d-models.zip) | 2026-12-17 |
+| [hifipushie 리깅 여우 (걷기·달리기)](https://github.com/sigco3111/hifipushie-skill) | `model-3d` | Joe Leaver (원본) / sigco3111 (파생 모델) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/hifipushie-animated-fox/hifipushie-animated-fox.zip) | 2026-12-17 |
 | [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hillside-white-corrugated-block-letter-sign/hillside-white-corrugated-block-letter-sign.zip) | 2026-12-17 |
 | [HUMAN LOW POLY FEMALE GIRL](https://opengameart.org/content/human-low-poly-female-girl) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-human-low-poly-female-girl/oga-human-low-poly-female-girl.zip) | 2026-12-17 |
 | [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/joy-light-cluster/joy-light-cluster.zip) | 2026-12-17 |
@@ -112,4 +113,3 @@
 | [Poly Haven Epping Forest 02 (HDRI)](https://polyhaven.com/a/epping_forest_02) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-epping_forest_02-v1/polyhaven-epping_forest_02.zip) | 2026-12-17 |
 | [Poly Haven Etzwihl (HDRI)](https://polyhaven.com/a/etzwihl) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-etzwihl-v1/polyhaven-etzwihl.zip) | 2026-12-17 |
 | [Poly Haven Evening Field (HDRI)](https://polyhaven.com/a/evening_field) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-evening_field-v1/polyhaven-evening_field.zip) | 2026-12-17 |
-| [Poly Haven Evening Meadow (HDRI)](https://polyhaven.com/a/evening_meadow) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-evening_meadow-v1/polyhaven-evening_meadow.zip) | 2026-12-17 |

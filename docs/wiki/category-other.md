@@ -1,20 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3357c665a2159c1115d06a34d22ea05951bb990f`
+> generated from `catalog.csv@43e6c5b33c4351362099417a1bbbcf52e1d9a83d`
 
 # 기타 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `other`(기타)에 해당하는 에셋 **204개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
+분류 `other`(기타)에 해당하는 에셋 **205개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 204행 (전체 204개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 205행 (전체 205개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Little City 가이드 일러스트](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/guide) | `other` | Derek Yao and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip) | 2026-12-17 |
 | [클라우드 랩 볼류메트릭 구름 렌더러](https://github.com/lovisdotio/cloud-lab/tree/ca81df11147cdfc32b9a65cac83fc8c7dc6e5ba3/engine) | `other` | Lovis Odin | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cloud-lab-volumetric-renderer/cloud-lab-volumetric-renderer.zip) | 2026-12-17 |
 | [미코노스 아이소메트릭 아일랜드 빌더 엔진 코드 (MIT)](https://github.com/boona13/mykonos-island-voxels) | `other` | boona13 | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/mykonos-iso-engine-code/mykonos-iso-engine-code.zip) | 2026-12-16 |
 | [Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드](https://github.com/kevintngo/cinderwatch) | `other` | kevintngo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/cinderwatch-audio-synth/cinderwatch-audio-synth.zip) | 2026-12-15 |

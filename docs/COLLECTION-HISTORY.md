@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261217-13 자동 수집 등록 (3팩, 2026-12-17 13:27 KST)
+
+- 팩: 로우 선 클래식 쿠페 (GLB) (slug low-sun-coupe), 라이선스: MIT, 제작자: Lovis Odin
+- 출처: https://github.com/lovisdotio/low-sun/blob/c990a08d44588e50762b73651fd08497a9c27fd8/car/coupe.glb
+- 저장: assets-3d-lowpoly-5 low-sun-coupe/low-sun-coupe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4847→4850, 기존 행 불변 확인
+- 팩: 픽소르 애니메이션 야생동물 3종 (나비·까마귀·독수리) (slug pixor-animated-wildlife), 라이선스: CC0, 제작자: Pixor Library
+- 출처: https://github.com/sigco3111/arboretum/tree/45da89697e051802e06cd74d505bc7f583d8fc5e/public/models
+- 저장: assets-3d-lowpoly-5 pixor-animated-wildlife/pixor-animated-wildlife.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4847→4850, 기존 행 불변 확인
+- 팩: 수목원 로우폴리 다람쥐 (GLB) (slug simon-graff-lowpoly-squirrel), 라이선스: CC-BY 3.0, 제작자: Simon Graff
+- 출처: https://poly.pizza/m/dQdmcEiCXU3
+- 저장: assets-3d-lowpoly-5 simon-graff-lowpoly-squirrel/simon-graff-lowpoly-squirrel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4847→4850, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261217-13 자동 수집 등록 (1팩, 2026-12-17 13:13 KST)
 
 - 팩: MPFB 리깅 인간형 캐릭터 4종 (GLB 7개) (slug mpfb-rigged-characters), 라이선스: CC0, 제작자: MakeHuman Community / Quaternius / sigco3111 (데모 변경)

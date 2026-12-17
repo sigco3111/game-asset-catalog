@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9f5db5d766e8bfcbe20c28897886c81c41a9102b`
+> generated from `catalog.csv@a1ed37ac8667a770bd17f488f65986d5608b54db`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3092개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3095개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 8쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md)
 
-현재 쪽: 400행 (전체 3092개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3095개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Plastered Wall (Texture)](https://polyhaven.com/a/plastered_wall) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-plastered_wall-v1/polyhaven-plastered_wall.zip) | 2026-12-16 |
+| [Poly Haven Plastered Wall 02 (Texture)](https://polyhaven.com/a/plastered_wall_02) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-plastered_wall_02-v1/polyhaven-plastered_wall_02.zip) | 2026-12-16 |
+| [Poly Haven Plastered Wall 03 (Texture)](https://polyhaven.com/a/plastered_wall_03) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-plastered_wall_03-v1/polyhaven-plastered_wall_03.zip) | 2026-12-16 |
 | [Poly Haven Plastered Wall 04 (Texture)](https://polyhaven.com/a/plastered_wall_04) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-plastered_wall_04-v1/polyhaven-plastered_wall_04.zip) | 2026-12-16 |
 | [Poly Haven Plastered Wall 05 (Texture)](https://polyhaven.com/a/plastered_wall_05) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-plastered_wall_05-v1/polyhaven-plastered_wall_05.zip) | 2026-12-16 |
 | [Poly Haven Playground Sand (Texture)](https://polyhaven.com/a/playground_sand) | `model-3d` | eye-candy.xyz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-playground_sand-v1/polyhaven-playground_sand.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Plastic Broom](https://polyhaven.com/a/plastic_broom) | `model-3d` | L | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_broom/polyhaven-plastic_broom.zip) | 2026-12-15 |
 | [Poly Haven Plastic Container](https://polyhaven.com/a/plastic_container) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_container/polyhaven-plastic_container.zip) | 2026-12-15 |
 | [Poly Haven Plastic Crate 01](https://polyhaven.com/a/plastic_crate_01) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_crate_01/polyhaven-plastic_crate_01.zip) | 2026-12-15 |
-| [Poly Haven Plastic Crate 02](https://polyhaven.com/a/plastic_crate_02) | `model-3d` | Fabi\_G | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_crate_02/polyhaven-plastic_crate_02.zip) | 2026-12-15 |
-| [Poly Haven Plastic Jerrycan](https://polyhaven.com/a/plastic_jerrycan) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_jerrycan/polyhaven-plastic_jerrycan.zip) | 2026-12-15 |
-| [Poly Haven Plastic Monobloc Chair 01](https://polyhaven.com/a/plastic_monobloc_chair_01) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_monobloc_chair_01/polyhaven-plastic_monobloc_chair_01.zip) | 2026-12-15 |

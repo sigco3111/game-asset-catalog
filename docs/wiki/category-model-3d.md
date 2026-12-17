@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9f5db5d766e8bfcbe20c28897886c81c41a9102b`
+> generated from `catalog.csv@a1ed37ac8667a770bd17f488f65986d5608b54db`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3092개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3095개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 8쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md)
 
-현재 쪽: 400행 (전체 3092개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3095개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -366,6 +366,9 @@
 | [White Wedge Modernist Auditorium with Red Canopy](https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/white-wedge-modernist-auditorium-with-red-canopy/white-wedge-modernist-auditorium-with-red-canopy.zip) | 2026-12-17 |
 | [Wood Furnitures 2](https://opengameart.org/content/wood-furnitures-2) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-wood-furnitures-2-v1/oga-wood-furnitures-2.zip) | 2026-12-17 |
 | [구름 어딘가 항구 철물 장식 5종](https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/docs/ASSET_PIPELINE.md#licensing) | `model-3d` | georgevibing and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/clouds-dock-ironwork/clouds-dock-ironwork.zip) | 2026-12-17 |
+| [로우 선 클래식 쿠페 (GLB)](https://github.com/lovisdotio/low-sun/blob/c990a08d44588e50762b73651fd08497a9c27fd8/car/coupe.glb) | `model-3d` | Lovis Odin | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/low-sun-coupe/low-sun-coupe.zip) | 2026-12-17 |
+| [수목원 로우폴리 다람쥐 (GLB)](https://poly.pizza/m/dQdmcEiCXU3) | `model-3d` | Simon Graff | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/simon-graff-lowpoly-squirrel/simon-graff-lowpoly-squirrel.zip) | 2026-12-17 |
+| [픽소르 애니메이션 야생동물 3종 (나비·까마귀·독수리)](https://github.com/sigco3111/arboretum/tree/45da89697e051802e06cd74d505bc7f583d8fc5e/public/models) | `model-3d` | Pixor Library | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/pixor-animated-wildlife/pixor-animated-wildlife.zip) | 2026-12-17 |
 | ["Professional Speaker"](https://opengameart.org/content/professional-speaker) | `model-3d` | PushDXT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-professional-speaker/oga-professional-speaker.zip) | 2026-12-16 |
 | [10x Blocky Character Bundle](https://opengameart.org/content/10x-blocky-character-bundle) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-10x-blocky-character-bundle/oga-10x-blocky-character-bundle.zip) | 2026-12-16 |
 | [16 Rigged Anime Cat Characters](https://opengameart.org/content/16-rigged-anime-cat-characters) | `model-3d` | Vector Meldrew | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-16-rigged-anime-cat-characters-v1/oga-16-rigged-anime-cat-characters.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [display case](https://opengameart.org/content/display-case) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-display-case/oga-display-case.zip) | 2026-12-16 |
 | [DooDooWars Hooman](https://opengameart.org/content/doodoowars-hooman) | `model-3d` | cottonball | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-doodoowars-hooman/oga-doodoowars-hooman.zip) | 2026-12-16 |
 | [Dungeon Building Kit](https://opengameart.org/content/dungeon-building-kit) | `model-3d` | cheerful sprite | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-dungeon-building-kit-v1/oga-dungeon-building-kit.zip) | 2026-12-16 |
-| [Egg](https://opengameart.org/content/egg-3) | `model-3d` | Blocky Modeler | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-egg-3/oga-egg-3.zip) | 2026-12-16 |
-| [Face 2 Female](https://opengameart.org/content/face-2-female) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-face-2-female/oga-face-2-female.zip) | 2026-12-16 |
-| [FACE BASE Woman](https://opengameart.org/content/face-base-woman) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-face-base-woman/oga-face-base-woman.zip) | 2026-12-16 |

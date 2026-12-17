@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261217-11 자동 수집 등록 (3팩, 2026-12-17 11:50 KST)
+
+- 팩: Hillside White Corrugated Block-Letter Sign (slug hillside-white-corrugated-block-letter-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24
+- 저장: assets-3d-polyfork hillside-white-corrugated-block-letter-sign/hillside-white-corrugated-block-letter-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4500→4503, 기존 행 불변 확인
+- 팩: Neoclassical Stepped Stone Plinth with Bronze Equestrian Monument (slug neoclassical-stepped-stone-plinth-with-bronze-equestrian-monument), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/neoclassical-stepped-stone-plinth-64eb97
+- 저장: assets-3d-polyfork neoclassical-stepped-stone-plinth-with-bronze-equestrian-monument/neoclassical-stepped-stone-plinth-with-bronze-equestrian-monument.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4500→4503, 기존 행 불변 확인
+- 팩: White Hemispherical Modernist Exhibition Dome (slug white-hemispherical-modernist-exhibition-dome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/white-hemispherical-modernist-exhibition-5bc217
+- 저장: assets-3d-polyfork white-hemispherical-modernist-exhibition-dome/white-hemispherical-modernist-exhibition-dome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4500→4503, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261217-07 자동 수집 등록 (3팩, 2026-12-17 07:12 KST)
 
 - 팩: Cast-Iron Domed Neoclassical Central Market Hall (slug cast-iron-domed-neoclassical-central-market-hall), 라이선스: CC-BY 4.0, 제작자: Polyfork

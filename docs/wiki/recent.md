@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@731fdcfd3b2ce0238bb3e9b27f5b6b2e82e6b1a0`
+> generated from `catalog.csv@a90e73b2f3331c32d409c63da149e5524fe9d5aa`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,7 +14,10 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cast-iron-domed-neoclassical-central-market-hall/cast-iron-domed-neoclassical-central-market-hall.zip) | 2026-12-17 |
+| [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hillside-white-corrugated-block-letter-sign/hillside-white-corrugated-block-letter-sign.zip) | 2026-12-17 |
 | [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/joy-light-cluster/joy-light-cluster.zip) | 2026-12-17 |
+| [Neoclassical Stepped Stone Plinth with Bronze Equestrian Monument](https://polyfork.dev/asset/neoclassical-stepped-stone-plinth-64eb97) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/neoclassical-stepped-stone-plinth-with-bronze-equestrian-monument/neoclassical-stepped-stone-plinth-with-bronze-equestrian-monument.zip) | 2026-12-17 |
+| [White Hemispherical Modernist Exhibition Dome](https://polyfork.dev/asset/white-hemispherical-modernist-exhibition-5bc217) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/white-hemispherical-modernist-exhibition-dome/white-hemispherical-modernist-exhibition-dome.zip) | 2026-12-17 |
 | [White Wedge Modernist Auditorium with Red Canopy](https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/white-wedge-modernist-auditorium-with-red-canopy/white-wedge-modernist-auditorium-with-red-canopy.zip) | 2026-12-17 |
 | ["Professional Speaker"](https://opengameart.org/content/professional-speaker) | `model-3d` | PushDXT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-professional-speaker/oga-professional-speaker.zip) | 2026-12-16 |
 | [10x Blocky Character Bundle](https://opengameart.org/content/10x-blocky-character-bundle) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-10x-blocky-character-bundle/oga-10x-blocky-character-bundle.zip) | 2026-12-16 |
@@ -110,6 +113,3 @@
 | [Low Poly Woman](https://opengameart.org/content/low-poly-woman) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-woman/oga-low-poly-woman.zip) | 2026-12-16 |
 | [Low Quality Flashlight](https://opengameart.org/content/low-quality-flashlight) | `model-3d` | neincenets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-quality-flashlight/oga-low-quality-flashlight.zip) | 2026-12-16 |
 | [Low Spec Burger Demon](https://opengameart.org/content/low-spec-burger-demon) | `model-3d` | pistachio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-spec-burger-demon/oga-low-spec-burger-demon.zip) | 2026-12-16 |
-| [Low-poly porcelain terrain dioramas (6 tiles)](https://opengameart.org/content/low-poly-porcelain-terrain-dioramas-6-tiles) | `model-3d` | Mathieu Mari | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-porcelain-terrain-dioramas-6-tiles/oga-low-poly-porcelain-terrain-dioramas-6-tiles.zip) | 2026-12-16 |
-| [low-poly PSX Style Medieval Soldier \[Rigged + Animated\]](https://opengameart.org/content/low-poly-psx-style-medieval-soldier-rigged-animated) | `model-3d` | mujtaba-io | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-psx-style-medieval-soldier-rigged-animated/oga-low-poly-psx-style-medieval-soldier-rigged-animated.zip) | 2026-12-16 |
-| [Lowpoly pixelart vehicle.](https://opengameart.org/content/lowpoly-pixelart-vehicle) | `model-3d` | glebster51 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-pixelart-vehicle/oga-lowpoly-pixelart-vehicle.zip) | 2026-12-16 |

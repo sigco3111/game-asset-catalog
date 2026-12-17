@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261217-18 자동 수집 등록 (3팩, 2026-12-17 18:48 KST)
+
+- 팩: Entertainment Building (slug entertainment-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/entertainment-building-bd3eff
+- 저장: assets-3d-polyfork entertainment-building/entertainment-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5193→5196, 기존 행 불변 확인
+- 팩: Harbour Lighthouse (slug harbour-lighthouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/harbour-lighthouse-b80263
+- 저장: assets-3d-polyfork harbour-lighthouse/harbour-lighthouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5193→5196, 기존 행 불변 확인
+- 팩: Harbour Tug (slug harbour-tug), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/harbour-tug-f3931d
+- 저장: assets-3d-polyfork harbour-tug/harbour-tug.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5193→5196, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261217-17 자동 수집 등록 (340팩, 2026-12-17 17:28 KST)
 
 - 팩: 3d chess pieces (slug oga-3d-chess-pieces), 라이선스: CC0, 제작자: tunakron

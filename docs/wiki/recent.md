@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43e6c5b33c4351362099417a1bbbcf52e1d9a83d`
+> generated from `catalog.csv@0c27cd212ee4e6097c82958730ecc966eae87ca8`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -38,6 +38,7 @@
 | [Detective Bunny](https://opengameart.org/content/detective-bunny) | `model-3d` | atornity | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-detective-bunny/oga-detective-bunny.zip) | 2026-12-17 |
 | [Drawer](https://opengameart.org/content/drawer) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-drawer/oga-drawer.zip) | 2026-12-17 |
 | [empanadas](https://opengameart.org/content/empanadas) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-empanadas/oga-empanadas.zip) | 2026-12-17 |
+| [Entertainment Building](https://polyfork.dev/asset/entertainment-building-bd3eff) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/entertainment-building/entertainment-building.zip) | 2026-12-17 |
 | [Evil Lost Ark (Chest)](https://opengameart.org/content/evil-lost-ark-chest) | `model-3d` | DevMops | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-evil-lost-ark-chest/oga-evil-lost-ark-chest.zip) | 2026-12-17 |
 | [Fernet with coke](https://opengameart.org/content/fernet-with-coke) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-fernet-with-coke/oga-fernet-with-coke.zip) | 2026-12-17 |
 | [Flowers (fleabane weeds)](https://opengameart.org/content/flowers-fleabane-weeds-0) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-flowers-fleabane-weeds-0-v1/oga-flowers-fleabane-weeds-0.zip) | 2026-12-17 |
@@ -48,6 +49,8 @@
 | [Gaucho drinking mate](https://opengameart.org/content/gaucho-drinking-mate) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-gaucho-drinking-mate-v1/oga-gaucho-drinking-mate.zip) | 2026-12-17 |
 | [Gaucho playing guitar](https://opengameart.org/content/gaucho-playing-guitar) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-gaucho-playing-guitar-v1/oga-gaucho-playing-guitar.zip) | 2026-12-17 |
 | [Golgotha building 3D version](https://opengameart.org/content/golgotha-building-3d-version) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-golgotha-building-3d-version/oga-golgotha-building-3d-version.zip) | 2026-12-17 |
+| [Harbour Lighthouse](https://polyfork.dev/asset/harbour-lighthouse-b80263) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-lighthouse/harbour-lighthouse.zip) | 2026-12-17 |
+| [Harbour Tug](https://polyfork.dev/asset/harbour-tug-f3931d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-tug/harbour-tug.zip) | 2026-12-17 |
 | [hifipushie 리깅 여우 (걷기·달리기)](https://github.com/sigco3111/hifipushie-skill) | `model-3d` | Joe Leaver (원본) / sigco3111 (파생 모델) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/hifipushie-animated-fox/hifipushie-animated-fox.zip) | 2026-12-17 |
 | [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hillside-white-corrugated-block-letter-sign/hillside-white-corrugated-block-letter-sign.zip) | 2026-12-17 |
 | [HUMAN LOW POLY FEMALE GIRL](https://opengameart.org/content/human-low-poly-female-girl) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-human-low-poly-female-girl/oga-human-low-poly-female-girl.zip) | 2026-12-17 |
@@ -110,6 +113,3 @@
 | [Poly Haven Derelict Overpass (HDRI)](https://polyhaven.com/a/derelict_overpass) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_overpass-v1/polyhaven-derelict_overpass.zip) | 2026-12-17 |
 | [Poly Haven Derelict Underpass (HDRI)](https://polyhaven.com/a/derelict_underpass) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_underpass-v1/polyhaven-derelict_underpass.zip) | 2026-12-17 |
 | [Poly Haven Dikhololo Night (HDRI)](https://polyhaven.com/a/dikhololo_night) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dikhololo_night-v1/polyhaven-dikhololo_night.zip) | 2026-12-17 |
-| [Poly Haven Dikhololo Sunset (HDRI)](https://polyhaven.com/a/dikhololo_sunset) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dikhololo_sunset-v1/polyhaven-dikhololo_sunset.zip) | 2026-12-17 |
-| [Poly Haven Dirt Bike Track 01 (HDRI)](https://polyhaven.com/a/dirt_bike_track_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dirt_bike_track_01-v1/polyhaven-dirt_bike_track_01.zip) | 2026-12-17 |
-| [Poly Haven Distribution Board (HDRI)](https://polyhaven.com/a/distribution_board) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-distribution_board-v1/polyhaven-distribution_board.zip) | 2026-12-17 |

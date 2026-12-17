@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43e6c5b33c4351362099417a1bbbcf52e1d9a83d`
+> generated from `catalog.csv@0c27cd212ee4e6097c82958730ecc966eae87ca8`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3435개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3438개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 9쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md)
 
-현재 쪽: 400행 (전체 3435개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3438개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -42,6 +42,7 @@
 | [Detective Bunny](https://opengameart.org/content/detective-bunny) | `model-3d` | atornity | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-detective-bunny/oga-detective-bunny.zip) | 2026-12-17 |
 | [Drawer](https://opengameart.org/content/drawer) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-drawer/oga-drawer.zip) | 2026-12-17 |
 | [empanadas](https://opengameart.org/content/empanadas) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-empanadas/oga-empanadas.zip) | 2026-12-17 |
+| [Entertainment Building](https://polyfork.dev/asset/entertainment-building-bd3eff) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/entertainment-building/entertainment-building.zip) | 2026-12-17 |
 | [Evil Lost Ark (Chest)](https://opengameart.org/content/evil-lost-ark-chest) | `model-3d` | DevMops | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-evil-lost-ark-chest/oga-evil-lost-ark-chest.zip) | 2026-12-17 |
 | [Fernet with coke](https://opengameart.org/content/fernet-with-coke) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-fernet-with-coke/oga-fernet-with-coke.zip) | 2026-12-17 |
 | [Flowers (fleabane weeds)](https://opengameart.org/content/flowers-fleabane-weeds-0) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-flowers-fleabane-weeds-0-v1/oga-flowers-fleabane-weeds-0.zip) | 2026-12-17 |
@@ -52,6 +53,8 @@
 | [Gaucho drinking mate](https://opengameart.org/content/gaucho-drinking-mate) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-gaucho-drinking-mate-v1/oga-gaucho-drinking-mate.zip) | 2026-12-17 |
 | [Gaucho playing guitar](https://opengameart.org/content/gaucho-playing-guitar) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-gaucho-playing-guitar-v1/oga-gaucho-playing-guitar.zip) | 2026-12-17 |
 | [Golgotha building 3D version](https://opengameart.org/content/golgotha-building-3d-version) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-golgotha-building-3d-version/oga-golgotha-building-3d-version.zip) | 2026-12-17 |
+| [Harbour Lighthouse](https://polyfork.dev/asset/harbour-lighthouse-b80263) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-lighthouse/harbour-lighthouse.zip) | 2026-12-17 |
+| [Harbour Tug](https://polyfork.dev/asset/harbour-tug-f3931d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-tug/harbour-tug.zip) | 2026-12-17 |
 | [hifipushie 리깅 여우 (걷기·달리기)](https://github.com/sigco3111/hifipushie-skill) | `model-3d` | Joe Leaver (원본) / sigco3111 (파생 모델) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/hifipushie-animated-fox/hifipushie-animated-fox.zip) | 2026-12-17 |
 | [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hillside-white-corrugated-block-letter-sign/hillside-white-corrugated-block-letter-sign.zip) | 2026-12-17 |
 | [HUMAN LOW POLY FEMALE GIRL](https://opengameart.org/content/human-low-poly-female-girl) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-human-low-poly-female-girl/oga-human-low-poly-female-girl.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Newman Locker Room (HDRI)](https://polyhaven.com/a/newman_locker_room) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-newman_locker_room-v1/polyhaven-newman_locker_room.zip) | 2026-12-17 |
 | [Poly Haven Niederwihl Forest (HDRI)](https://polyhaven.com/a/niederwihl_forest) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-niederwihl_forest-v1/polyhaven-niederwihl_forest.zip) | 2026-12-17 |
 | [Poly Haven Night Bridge (HDRI)](https://polyhaven.com/a/night_bridge) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-night_bridge-v1/polyhaven-night_bridge.zip) | 2026-12-17 |
-| [Poly Haven Ninomaru Teien (HDRI)](https://polyhaven.com/a/ninomaru_teien) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-ninomaru_teien-v1/polyhaven-ninomaru_teien.zip) | 2026-12-17 |
-| [Poly Haven Nkuhlu (HDRI)](https://polyhaven.com/a/nkuhlu) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-nkuhlu-v1/polyhaven-nkuhlu.zip) | 2026-12-17 |
-| [Poly Haven Noga (HDRI)](https://polyhaven.com/a/noga) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-noga-v1/polyhaven-noga.zip) | 2026-12-17 |

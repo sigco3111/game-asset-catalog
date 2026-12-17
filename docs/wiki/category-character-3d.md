@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5ea4ffb76a6d9e311123ad71a522ac96b9aaf1dd`
+> generated from `catalog.csv@3357c665a2159c1115d06a34d22ea05951bb990f`
 
 # 3D 캐릭터 모음
 

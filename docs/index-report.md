@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@5ea4ffb76a6d9e311123ad71a522ac96b9aaf1dd`
-- 데이터 행 수: **4851**
+- 원본: `catalog.csv@3357c665a2159c1115d06a34d22ea05951bb990f`
+- 데이터 행 수: **5191**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 7,446,324 bytes, `assets-index.min.json` 5,962,415 bytes
+- 파일 크기: `assets-index.json` 7,970,226 bytes, `assets-index.min.json` 6,372,960 bytes
 
 ## 2. 집계
 
@@ -17,8 +17,8 @@
 | repo | 개수 |
 |---|---|
 | assets-3d-lowpoly-4 | 1067 |
+| assets-3d-lowpoly-5 | 1025 |
 | assets-2d-pixel | 745 |
-| assets-3d-lowpoly-5 | 685 |
 | assets-audio | 600 |
 | assets-3d-lowpoly | 516 |
 | assets-3d-lowpoly-3 | 347 |
@@ -33,7 +33,7 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 3095 |
+| model-3d | 3435 |
 | music | 324 |
 | sfx | 271 |
 | ui | 239 |
@@ -58,7 +58,7 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 2781 |
+| 3D 모델 | model-3d | 3121 |
 | 음악 | music | 301 |
 | 효과음 | sfx | 271 |
 | 3D | model-3d | 237 |
@@ -150,7 +150,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 4177 |
+| cc0 | 4517 |
 | cc-by | 528 |
 | mit | 90 |
 | other | 44 |
@@ -160,7 +160,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license | 개수 |
 |---|---|
-| CC0 | 4165 |
+| CC0 | 4505 |
 | CC-BY 4.0 | 381 |
 | CC-BY 3.0 | 128 |
 | MIT | 90 |
@@ -237,42 +237,42 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-14 | 62 |
 | 2026-12-15 | 202 |
 | 2026-12-16 | 1220 |
-| 2026-12-17 | 354 |
+| 2026-12-17 | 694 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 2843 |
-| cc0 | 2147 |
-| poly haven | 1845 |
+| 3d | 3183 |
+| cc0 | 2487 |
+| poly haven | 2145 |
+| outdoor | 1023 |
 | texture | 968 |
-| outdoor | 793 |
-| opengameart | 514 |
-| hdri | 497 |
-| lowpoly | 429 |
-| nature | 414 |
+| hdri | 797 |
+| nature | 579 |
+| opengameart | 554 |
+| lowpoly | 431 |
 | man made | 355 |
 | rough | 340 |
+| urban | 322 |
 | 2d | 283 |
+| natural light | 278 |
 | sfx | 266 |
 | polyfork | 255 |
+| indoor | 252 |
 | floor | 248 |
 | music | 247 |
-| props | 225 |
-| wall | 224 |
-| urban | 210 |
-| wood | 210 |
-| old | 200 |
-| indoor | 187 |
+| tree | 234 |
+| props | 231 |
+| wall | 226 |
+| wood | 216 |
+| old | 202 |
+| sun | 185 |
+| rock | 183 |
 | ui·아이콘 | 182 |
 | weathered | 178 |
-| rock | 171 |
-| tree | 167 |
-| natural light | 162 |
+| grass | 174 |
 | rpg | 160 |
-| terrain | 156 |
-| natural | 150 |
 
 ### effect_kind별 (키워드 일치 기준, 하나의 에셋이 여러 종류에 속할 수 있음)
 
@@ -285,7 +285,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | lightning | 40 |
 | fire | 75 |
 | ice | 28 |
-| wind | 24 |
+| wind | 25 |
 | heal | 17 |
 | laser | 18 |
 | particle | 42 |
@@ -294,9 +294,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 30 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 320 / 4851
+- effect_kind가 하나 이상인 에셋: 321 / 5191
 
-- attribution_required=true: 669, ai_generated=true: 58, preview 있음: 4271, 분할(split) 행: 154
+- attribution_required=true: 669, ai_generated=true: 58, preview 있음: 4611, 분할(split) 행: 154
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -345,7 +345,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 4786행
+- 허용 목록과 정확히 일치: 5126행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
 - 허용 목록에 해당하지 않음: **44행** (10종)
 
@@ -409,10 +409,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 4138 | releases/download/oga-pseudo%e2%80%91antiquity-v1/oga-pseudo%e2%80%91antiquity.zip | URL 예약문자(?#%) |
 | 4156 | oga-very-low-poly-humano%c3%afd/oga-very-low-poly-humano%c3%afd.zip | URL 예약문자(?#%) |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3137행, 저장소 트리 경로 1714행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3450행, 저장소 트리 경로 1741행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 154행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 4745, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 5085, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 

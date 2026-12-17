@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3357c665a2159c1115d06a34d22ea05951bb990f`
+> generated from `catalog.csv@43e6c5b33c4351362099417a1bbbcf52e1d9a83d`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5191개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5193개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 4517 | 0 | 예 |
 | cc-by | CC-BY | 528 | 528 | 예 |
-| mit | MIT | 90 | 88 | 예 |
+| mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
 
@@ -31,7 +31,7 @@
 | CC0 | cc0 | X | 4505 |
 | CC-BY 4.0 | cc-by | O | 381 |
 | CC-BY 3.0 | cc-by | O | 128 |
-| MIT | mit | O | 88 |
+| MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 669개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 671개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -67,6 +67,8 @@
 | [hifipushie 리깅 여우 (걷기·달리기)](https://github.com/sigco3111/hifipushie-skill) | Joe Leaver (원본) / sigco3111 (파생 모델) | MIT | Joe Leaver 저작권 및 MIT 전문 보존 (ZIP 동봉) | 2026-12-17 |
 | [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | Polyfork | CC-BY 4.0 | Hillside White Corrugated Block-Letter Sign by Polyfork (https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24), CC BY 4.0 | 2026-12-17 |
 | [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | Polyfork | CC-BY 4.0 | Joy Light Cluster by Polyfork (https://polyfork.dev/asset/joy-light-cluster-3de7eb), CC BY 4.0 | 2026-12-17 |
+| [Little City 가이드 일러스트](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/guide) | Derek Yao and contributors | MIT | 저작권 및 MIT 허가 고지 유지: Derek Yao and contributors | 2026-12-17 |
+| [Little City 피아노 OST](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/music) | Derek Yao and contributors | MIT | 저작권 및 MIT 허가 고지 유지: Derek Yao and contributors | 2026-12-17 |
 | [Neoclassical Stepped Stone Plinth with Bronze Equestrian Monument](https://polyfork.dev/asset/neoclassical-stepped-stone-plinth-64eb97) | Polyfork | CC-BY 4.0 | Neoclassical Stepped Stone Plinth with Bronze Equestrian Monument by Polyfork (https://polyfork.dev/asset/neoclassical-stepped-stone-plinth-64eb97), CC BY 4.0 | 2026-12-17 |
 | [White Hemispherical Modernist Exhibition Dome](https://polyfork.dev/asset/white-hemispherical-modernist-exhibition-5bc217) | Polyfork | CC-BY 4.0 | White Hemispherical Modernist Exhibition Dome by Polyfork (https://polyfork.dev/asset/white-hemispherical-modernist-exhibition-5bc217), CC BY 4.0 | 2026-12-17 |
 | [White Wedge Modernist Auditorium with Red Canopy](https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44) | Polyfork | CC-BY 4.0 | White Wedge Modernist Auditorium with Red Canopy by Polyfork (https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44), CC BY 4.0 | 2026-12-17 |

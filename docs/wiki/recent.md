@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3357c665a2159c1115d06a34d22ea05951bb990f`
+> generated from `catalog.csv@43e6c5b33c4351362099417a1bbbcf52e1d9a83d`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -53,6 +53,8 @@
 | [HUMAN LOW POLY FEMALE GIRL](https://opengameart.org/content/human-low-poly-female-girl) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-human-low-poly-female-girl/oga-human-low-poly-female-girl.zip) | 2026-12-17 |
 | [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/joy-light-cluster/joy-light-cluster.zip) | 2026-12-17 |
 | [Lily Pads](https://opengameart.org/content/lily-pads) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lily-pads/oga-lily-pads.zip) | 2026-12-17 |
+| [Little City 가이드 일러스트](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/guide) | `other` | Derek Yao and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip) | 2026-12-17 |
+| [Little City 피아노 OST](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/music) | `music` | Derek Yao and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip) | 2026-12-17 |
 | [Low Poly Arms (Rigged)](https://opengameart.org/content/low-poly-arms-rigged) | `model-3d` | DevMops | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-arms-rigged/oga-low-poly-arms-rigged.zip) | 2026-12-17 |
 | [Low Poly Barrel](https://opengameart.org/content/low-poly-barrel-1) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-barrel-1/oga-low-poly-barrel-1.zip) | 2026-12-17 |
 | [Low Poly Bucket](https://opengameart.org/content/low-poly-bucket) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-bucket/oga-low-poly-bucket.zip) | 2026-12-17 |
@@ -111,5 +113,3 @@
 | [Poly Haven Dikhololo Sunset (HDRI)](https://polyhaven.com/a/dikhololo_sunset) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dikhololo_sunset-v1/polyhaven-dikhololo_sunset.zip) | 2026-12-17 |
 | [Poly Haven Dirt Bike Track 01 (HDRI)](https://polyhaven.com/a/dirt_bike_track_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dirt_bike_track_01-v1/polyhaven-dirt_bike_track_01.zip) | 2026-12-17 |
 | [Poly Haven Distribution Board (HDRI)](https://polyhaven.com/a/distribution_board) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-distribution_board-v1/polyhaven-distribution_board.zip) | 2026-12-17 |
-| [Poly Haven Docklands 01 (HDRI)](https://polyhaven.com/a/docklands_01) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-docklands_01-v1/polyhaven-docklands_01.zip) | 2026-12-17 |
-| [Poly Haven Docklands 02 (HDRI)](https://polyhaven.com/a/docklands_02) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-docklands_02-v1/polyhaven-docklands_02.zip) | 2026-12-17 |

@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@3357c665a2159c1115d06a34d22ea05951bb990f`
-- 데이터 행 수: **5191**
+- 원본: `catalog.csv@43e6c5b33c4351362099417a1bbbcf52e1d9a83d`
+- 데이터 행 수: **5193**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 7,970,226 bytes, `assets-index.min.json` 6,372,960 bytes
+- 파일 크기: `assets-index.json` 7,981,617 bytes, `assets-index.min.json` 6,383,770 bytes
 
 ## 2. 집계
 
@@ -18,8 +18,8 @@
 |---|---|
 | assets-3d-lowpoly-4 | 1067 |
 | assets-3d-lowpoly-5 | 1025 |
-| assets-2d-pixel | 745 |
-| assets-audio | 600 |
+| assets-2d-pixel | 746 |
+| assets-audio | 601 |
 | assets-3d-lowpoly | 516 |
 | assets-3d-lowpoly-3 | 347 |
 | assets-3d-lowpoly-2 | 306 |
@@ -34,10 +34,10 @@
 | category | 개수 |
 |---|---|
 | model-3d | 3435 |
-| music | 324 |
+| music | 325 |
 | sfx | 271 |
 | ui | 239 |
-| other | 204 |
+| other | 205 |
 | sprite-2d | 180 |
 | effect | 149 |
 | tileset-2d | 146 |
@@ -59,7 +59,7 @@
 | type(원본) | category | 개수 |
 |---|---|---|
 | 3D 모델 | model-3d | 3121 |
-| 음악 | music | 301 |
+| 음악 | music | 302 |
 | 효과음 | sfx | 271 |
 | 3D | model-3d | 237 |
 | UI·아이콘 | ui | 219 |
@@ -92,12 +92,12 @@
 | 보드게임 | board | 5 |
 | 이펙트 | effect | 5 |
 | 2D | texture | 4 |
+| 2D 일러스트 | other | 4 |
 | 2D·텍스처 | other | 4 |
 | 3D 자연 | model-3d | 4 |
 | 코드 모듈 (렌더링) | other | 4 |
 | 텍스처 | other | 4 |
 | 2D 맵 | map-2d | 3 |
-| 2D 일러스트 | other | 3 |
 | 3D 동물 | model-3d | 3 |
 | 3D 애니메이션 | model-3d | 3 |
 | model-3d | other | 3 |
@@ -152,7 +152,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 |---|---|
 | cc0 | 4517 |
 | cc-by | 528 |
-| mit | 90 |
+| mit | 92 |
 | other | 44 |
 | gpl | 12 |
 
@@ -163,7 +163,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | CC0 | 4505 |
 | CC-BY 4.0 | 381 |
 | CC-BY 3.0 | 128 |
-| MIT | 90 |
+| MIT | 92 |
 | 알 수 없음 | 15 |
 | CC-BY | 11 |
 | GPL 3.0 | 11 |
@@ -237,7 +237,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-14 | 62 |
 | 2026-12-15 | 202 |
 | 2026-12-16 | 1220 |
-| 2026-12-17 | 694 |
+| 2026-12-17 | 696 |
 
 ### 상위 태그 30
 
@@ -294,9 +294,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 30 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 321 / 5191
+- effect_kind가 하나 이상인 에셋: 321 / 5193
 
-- attribution_required=true: 669, ai_generated=true: 58, preview 있음: 4611, 분할(split) 행: 154
+- attribution_required=true: 671, ai_generated=true: 58, preview 있음: 4612, 분할(split) 행: 154
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -345,7 +345,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 5126행
+- 허용 목록과 정확히 일치: 5128행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
 - 허용 목록에 해당하지 않음: **44행** (10종)
 
@@ -392,9 +392,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx, assets-2d-pixel/미코노스-아일랜드-아이소메트릭-스프라이트-111종-mykonos-island-voxels
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 333건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 14건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56, assets-2d-pixel/픽셀-무기-상점-오리지널-무기-스프라이트-3종-p-9-smg-12-rpg-x)
-- 참고: attribution_required=true인 행 669건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 671건 (cc0인데 true: 0건)
 
-### 3.6 file 열 경로 형식 이상: 10건
+### 3.6 file 열 경로 형식 이상: 12건
 
 | CSV 줄 | file | 사유 |
 |---|---|---|
@@ -408,15 +408,17 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 3419 | oga-free-low-poly-3d-race-car-model-%f0%9f%8f%8d%ef%b8%8f%f0%9f%8f%81%f0%9f%9a%a6%f0/oga-free-low-poly-3d-race-car-model-%f0%9f%8f%8d%ef%b8%8f%f0%9f%8f%81%f0%9f%9a%a6%f0.zip | URL 예약문자(?#%) |
 | 4138 | releases/download/oga-pseudo%e2%80%91antiquity-v1/oga-pseudo%e2%80%91antiquity.zip | URL 예약문자(?#%) |
 | 4156 | oga-very-low-poly-humano%c3%afd/oga-very-low-poly-humano%c3%afd.zip | URL 예약문자(?#%) |
-- file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3450행, 저장소 트리 경로 1741행
+| 5193 | https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip | 중복 슬래시 |
+| 5194 | https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip | 중복 슬래시 |
+- file 열이 저장소 상대경로가 아니라 전체 URL인 행 8건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3450행, 저장소 트리 경로 1743행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 154행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 5085, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 5087, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
-- category가 `other`인 행: 204 (원본 type 분포: 2D 120, 코드 모듈 (3D) 31, 코드 모듈 (오디오) 8, 코드 모듈 (음향) 6, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, 2D 일러스트 3, model-3d 3, 코드 모듈 (3D 월드) 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1, 코드 모듈 1, 코드 모듈 (캐릭터·타워) 1, 코드 모듈 (월드·이펙트) 1, 코드 모듈 (2D 엔진) 1, 코드 모듈 (3D 환경·이펙트) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
+- category가 `other`인 행: 205 (원본 type 분포: 2D 120, 코드 모듈 (3D) 31, 코드 모듈 (오디오) 8, 코드 모듈 (음향) 6, 2D 일러스트 4, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, model-3d 3, 코드 모듈 (3D 월드) 3, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, 코드 모듈 (캐릭터) 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (UI) 1, 코드 모듈 (도구) 1, 코드 모듈 (생성기) 1, 코드 모듈 1, 코드 모듈 (캐릭터·타워) 1, 코드 모듈 (월드·이펙트) 1, 코드 모듈 (2D 엔진) 1, 코드 모듈 (3D 환경·이펙트) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
 - notes에 `AI 생성` 문자열이 있는 행 195건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 56건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 58건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
@@ -482,7 +484,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 3405 | 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels) | assets-2d-pixel | notes `AI 생성` |
 
 - notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 17건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
-- preview가 없는 행: 580건
+- preview가 없는 행: 581건
 
 ## 4. 샘플 링크 점검 (전수 점검 아님, 표본)
 
@@ -648,6 +650,8 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 | 1927 | Low Poly Mushroom Kit | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip | releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip |
 | 1928 | Aztec Buildings | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | releases/download/a105-aztec-buildings/aztec-buildings.zip |
 | 1932 | spell set | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | releases/download/a107-spell-set/spell-set.zip |
+| 5193 | Little City 피아노 OST | https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip | releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip |
+| 5194 | Little City 가이드 일러스트 | https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip | releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip |
 
 ### (c) 허용 목록 밖의 자체 제작 라이선스 표기 (값 유지, 소유자 확인용)
 

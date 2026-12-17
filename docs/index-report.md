@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@7438cd44d9c4da4b1a07318a4f00bb8bcb4f1e31`
-- 데이터 행 수: **4843**
+- 원본: `catalog.csv@0cf3e47accf7cf324edc641f30655ab047db1117`
+- 데이터 행 수: **4844**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 7,425,399 bytes, `assets-index.min.json` 5,944,084 bytes
+- 파일 크기: `assets-index.json` 7,434,874 bytes, `assets-index.min.json` 5,953,228 bytes
 
 ## 2. 집계
 
@@ -23,7 +23,7 @@
 | assets-3d-lowpoly | 516 |
 | assets-3d-lowpoly-3 | 347 |
 | assets-3d-lowpoly-2 | 306 |
-| assets-ui-icons | 268 |
+| assets-ui-icons | 269 |
 | assets-3d-polyfork | 249 |
 | assets-code | 62 |
 | assets-2d-portraits | 3 |
@@ -36,7 +36,7 @@
 | model-3d | 3089 |
 | music | 324 |
 | sfx | 271 |
-| ui | 238 |
+| ui | 239 |
 | other | 203 |
 | sprite-2d | 180 |
 | effect | 149 |
@@ -62,7 +62,7 @@
 | 음악 | music | 301 |
 | 효과음 | sfx | 271 |
 | 3D | model-3d | 237 |
-| UI·아이콘 | ui | 218 |
+| UI·아이콘 | ui | 219 |
 | 2D 스프라이트 | sprite-2d | 135 |
 | 2D 이펙트 | effect | 124 |
 | 2D | other | 120 |
@@ -152,7 +152,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | cc0 | 4175 |
 | cc-by | 527 |
 | mit | 86 |
-| other | 43 |
+| other | 44 |
 | gpl | 12 |
 
 ### 라이선스 문자열(license)별
@@ -184,6 +184,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | CC0 (페이지에 CC-BY 3.0/4.0·CC-BY-SA·GPL 2.0/3.0·OGA-BY 3.0 병기, CC0 선택) | 1 |
 | CC0 1.0 (AI 생성, 원작자 dedication) | 1 |
 | GPL 3.0 (GPL-3.0-or-later) | 1 |
+| OFL 1.1 | 1 |
 | 원작자 허용 (수정·사용 자유; 그대로 다시 올려 파는 것 금지) | 1 |
 
 ### 추가일(added) 일자별
@@ -235,7 +236,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-14 | 62 |
 | 2026-12-15 | 202 |
 | 2026-12-16 | 1220 |
-| 2026-12-17 | 346 |
+| 2026-12-17 | 347 |
 
 ### 상위 태그 30
 
@@ -292,9 +293,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 30 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 320 / 4843
+- effect_kind가 하나 이상인 에셋: 320 / 4844
 
-- attribution_required=true: 663, ai_generated=true: 58, preview 있음: 4263, 분할(split) 행: 154
+- attribution_required=true: 664, ai_generated=true: 58, preview 있음: 4264, 분할(split) 행: 154
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -345,7 +346,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 - 허용 목록과 정확히 일치: 4779행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 21행 (11종)
-- 허용 목록에 해당하지 않음: **43행** (9종)
+- 허용 목록에 해당하지 않음: **44행** (10종)
 
 | 부가 설명이 붙은 license | 행 수 |
 |---|---|
@@ -366,6 +367,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | Apache-2.0 | 5 | assets-2d-pixel/battle-drones-키아트-가로-세로-2종, assets-2d-pixel/battle-drones-바위-타일-텍스처-5종-심리스-512, assets-2d-pixel/battle-drones-페인티드-지형-맵-7종-알베도-타일, assets-ui-icons/battle-drones-유닛-건물-아이콘-28종-변형, assets-2d-pixel/legacy-fantasy-무료-숲-사이드스크롤러-팩 |
 | CC BY 4.0 | 3 | assets-3d-lowpoly-2/the-lost-storm-cc-by-4-0-models, assets-audio/small-magic-타이틀-음악-3곡-kevin-macleod, assets-audio/solar-배경음악-2곡-kevin-macleod |
 | CC BY-SA 3.0 | 1 | assets-3d-lowpoly/level-0-survive-props |
+| OFL 1.1 | 1 | assets-ui-icons/구름-어딘가-웹폰트-2종-clouds-korean-fraunces |
 | OFL-1.1 | 6 | assets-ui-icons/afterlight-세리프-웹폰트-3족-alegreya-cinzel, assets-ui-icons/galmuri-비트맵-한글-폰트-galmuri11-galmuri14, assets-ui-icons/long-wind-수묵-세리프-폰트-4종-google-fonts-ofl, assets-ui-icons/don-t-look-away-웹폰트-cormorant-garamond-manrope-ofl, assets-ui-icons/ringfall-웹폰트-funnel-sans-funnel-display-red-hat-mono-ofl, assets-ui-icons/dead-summer-웹폰트-black-han-sans-noto-sans-kr-한글-서브셋-bebas-neue-oswald-ofl |
 | OGA-BY 3.0 | 7 | assets-ui-icons/tiny-misc-ui, assets-audio/nintendo-esque-music-2, assets-audio/generic-video-game-music, assets-audio/nintendo-esque-menu-music, assets-audio/spooky-month, assets-audio/cave-background-music, assets-audio/peaceful-adventure |
 | OGA-BY 4.0 | 3 | assets-audio/when-i-m-feeling-a-bit-snowed-in, assets-audio/gay-old-time-bounce-house, assets-audio/shells |
@@ -389,7 +391,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx, assets-2d-pixel/미코노스-아일랜드-아이소메트릭-스프라이트-111종-mykonos-island-voxels
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 331건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 14건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56, assets-2d-pixel/픽셀-무기-상점-오리지널-무기-스프라이트-3종-p-9-smg-12-rpg-x)
-- 참고: attribution_required=true인 행 663건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 664건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 10건
 
@@ -406,10 +408,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 4138 | releases/download/oga-pseudo%e2%80%91antiquity-v1/oga-pseudo%e2%80%91antiquity.zip | URL 예약문자(?#%) |
 | 4156 | oga-very-low-poly-humano%c3%afd/oga-very-low-poly-humano%c3%afd.zip | URL 예약문자(?#%) |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 6건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3137행, 저장소 트리 경로 1706행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3137행, 저장소 트리 경로 1707행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 154행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 4737, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 4738, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
@@ -648,7 +650,7 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 
 ### (c) 허용 목록 밖의 자체 제작 라이선스 표기 (값 유지, 소유자 확인용)
 
-license가 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 맞춤 문구(`own work, AI-generated …`)인 행 43건. 값은 그대로 두었고 `license_family`는 other, `ai_generated`는 true입니다.
+license가 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 맞춤 문구(`own work, AI-generated …`)인 행 44건. 값은 그대로 두었고 `license_family`는 other, `ai_generated`는 true입니다.
 
 | CSV 줄 | name | repo | attribution |
 |---|---|---|---|
@@ -695,6 +697,7 @@ license가 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 맞춤 문구(`own
 | 2568 | Level 0 Survive Props | assets-3d-lowpoly | 필수: "Level 0: Survive" Jacky Yao + Backrooms Wiki 개념(Level 0 "Threshold": DivineAtlas, DrAkimoto, RobertGoerman), CC BY-SA 3.0; 동일조건 공유(수정본도 CC BY-SA 3.0 또는 호환) |
 | 2581 | Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지(fonts/LICENSES.txt), 폰트 단독 판매 금지, 수정본 동일 라이선스 |
 | 2726 | Legacy Fantasy 무료 숲 사이드스크롤러 팩 | assets-2d-pixel | 필수: 라이선스 사본 포함 (Apache-2.0); 제작자 표기 권장: Anokolisa |
+| 4845 | 구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces) | assets-ui-icons | 각 폰트 저작권 및 OFL 1.1 고지 보존. 글꼴 단독 판매 금지. 수정본은 동일 라이선스. |
 
 ### (d) 분할 업로드 행 정책
 

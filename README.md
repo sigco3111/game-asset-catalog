@@ -3,7 +3,7 @@
 재사용 가능한 게임 에셋 라이브러리의 중앙 카탈로그이자 검색 사이트입니다.
 실제 파일은 유형별 저장소에 두고, 여기에 모든 에셋의 출처·라이선스·작가·장르 태그를 기록합니다.
 
-**총 4,843팩입니다.** (catalog.csv 기준, 아래 저장소 표의 팩 수 합계와 같습니다.)
+**총 4,844팩입니다.** (catalog.csv 기준, 아래 저장소 표의 팩 수 합계와 같습니다.)
 
 - 카탈로그 사이트: https://sigco3111.github.io/game-asset-catalog/
 - 전체 목록: [catalog.csv](catalog.csv)
@@ -45,7 +45,7 @@
 | [assets-3d-lowpoly-5](https://github.com/sigco3111/assets-3d-lowpoly-5) | 3D 로우폴리 모델 (5호) | 679 |
 | [assets-3d-polyfork](https://github.com/sigco3111/assets-3d-polyfork) | 3D 모델 (Polyfork 자동 수집) | 249 |
 | [assets-3d-quaternius](https://github.com/sigco3111/assets-3d-quaternius) | 3D 로우폴리 (Quaternius CC0 전용) | 1 |
-| [assets-ui-icons](https://github.com/sigco3111/assets-ui-icons) | UI 키트, 아이콘 | 268 |
+| [assets-ui-icons](https://github.com/sigco3111/assets-ui-icons) | UI 키트, 아이콘 | 269 |
 | [assets-audio](https://github.com/sigco3111/assets-audio) | 효과음, 배경음악 (OGG) | 600 |
 | [assets-2d-portraits](https://github.com/sigco3111/assets-2d-portraits) | 2D 초상화 | 3 |
 | [assets-code](https://github.com/sigco3111/assets-code) | 재사용 코드 모듈 (TypeScript·JavaScript) | 62 |

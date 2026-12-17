@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@73319eca4ff14811c042dad9bdb42d61211d6a11`
+> generated from `catalog.csv@708a664ed8a2cc0e8afec3683bfe84b50c082f78`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3441개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3444개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 9쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md)
 
-현재 쪽: 400행 (전체 3441개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3444개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Road Damaged 2 (Texture)](https://polyhaven.com/a/road_damaged_2) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-road_damaged_2-v1/polyhaven-road_damaged_2.zip) | 2026-12-16 |
+| [Poly Haven Road Damaged Clean (Texture)](https://polyhaven.com/a/road_damaged_clean) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-road_damaged_clean-v1/polyhaven-road_damaged_clean.zip) | 2026-12-16 |
+| [Poly Haven Rock 01 (Texture)](https://polyhaven.com/a/rock_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_01-v1/polyhaven-rock_01.zip) | 2026-12-16 |
 | [Poly Haven Rock 04 (Texture)](https://polyhaven.com/a/rock_04) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_04-v1/polyhaven-rock_04.zip) | 2026-12-16 |
 | [Poly Haven Rock 05 (Texture)](https://polyhaven.com/a/rock_05) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_05-v1/polyhaven-rock_05.zip) | 2026-12-16 |
 | [Poly Haven Rock 06 (Texture)](https://polyhaven.com/a/rock_06) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rock_06-v1/polyhaven-rock_06.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Screwdriver](https://polyhaven.com/a/screwdriver) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-screwdriver/polyhaven-screwdriver.zip) | 2026-12-15 |
 | [Poly Haven Screwdrivers 02](https://polyhaven.com/a/screwdrivers_02) | `model-3d` | BKS | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-screwdrivers_02/polyhaven-screwdrivers_02.zip) | 2026-12-15 |
 | [Poly Haven Seadogs Compass](https://polyhaven.com/a/seadogs_compass) | `model-3d` | Benny Weimer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-seadogs_compass/polyhaven-seadogs_compass.zip) | 2026-12-15 |
-| [Poly Haven Searsia Burchellii](https://polyhaven.com/a/searsia_burchellii) | `model-3d` | James Ray Cock, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-searsia_burchellii-v1/polyhaven-searsia_burchellii.zip) | 2026-12-15 |
-| [Poly Haven Searsia Lucida](https://polyhaven.com/a/searsia_lucida) | `model-3d` | James Ray Cock, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-searsia_lucida-v1/polyhaven-searsia_lucida.zip) | 2026-12-15 |
-| [Poly Haven Security Camera 01](https://polyhaven.com/a/security_camera_01) | `model-3d` | Alexander Otterbeck, Yann Kervran | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-security_camera_01/polyhaven-security_camera_01.zip) | 2026-12-15 |

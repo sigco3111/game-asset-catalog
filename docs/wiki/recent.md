@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@73319eca4ff14811c042dad9bdb42d61211d6a11`
+> generated from `catalog.csv@708a664ed8a2cc0e8afec3683bfe84b50c082f78`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Harbour Gantry Crane](https://polyfork.dev/asset/harbour-gantry-crane-69be48) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-gantry-crane/harbour-gantry-crane.zip) | 2026-12-18 |
+| [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shaggy-monster/shaggy-monster.zip) | 2026-12-18 |
+| [Shipping Container](https://polyfork.dev/asset/shipping-container-4447b5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shipping-container/shipping-container.zip) | 2026-12-18 |
 | [20's studio camera](https://opengameart.org/content/20s-studio-camera) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-20s-studio-camera-v1/oga-20s-studio-camera.zip) | 2026-12-17 |
 | [3d chess pieces](https://opengameart.org/content/3d-chess-pieces) | `model-3d` | tunakron | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-chess-pieces/oga-3d-chess-pieces.zip) | 2026-12-17 |
 | [3D Furniture Bookshelf Multicolor Blender FBX](https://opengameart.org/content/3d-furniture-bookshelf-multicolor-blender-fbx-0) | `model-3d` | nyarlko | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-3d-furniture-bookshelf-multicolor-blender-fbx-0-v1/oga-3d-furniture-bookshelf-multicolor-blender-fbx-0.zip) | 2026-12-17 |
@@ -110,6 +113,3 @@
 | [Poly Haven Decor Shop (HDRI)](https://polyhaven.com/a/decor_shop) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-decor_shop-v1/polyhaven-decor_shop.zip) | 2026-12-17 |
 | [Poly Haven Delta 2 (HDRI)](https://polyhaven.com/a/delta_2) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-delta_2-v1/polyhaven-delta_2.zip) | 2026-12-17 |
 | [Poly Haven Derelict Airfield 01 (HDRI)](https://polyhaven.com/a/derelict_airfield_01) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_airfield_01-v1/polyhaven-derelict_airfield_01.zip) | 2026-12-17 |
-| [Poly Haven Derelict Airfield 02 (HDRI)](https://polyhaven.com/a/derelict_airfield_02) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_airfield_02-v1/polyhaven-derelict_airfield_02.zip) | 2026-12-17 |
-| [Poly Haven Derelict Highway Midday (HDRI)](https://polyhaven.com/a/derelict_highway_midday) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_highway_midday-v1/polyhaven-derelict_highway_midday.zip) | 2026-12-17 |
-| [Poly Haven Derelict Highway Noon (HDRI)](https://polyhaven.com/a/derelict_highway_noon) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_highway_noon-v1/polyhaven-derelict_highway_noon.zip) | 2026-12-17 |

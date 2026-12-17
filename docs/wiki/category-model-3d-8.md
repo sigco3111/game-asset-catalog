@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@73319eca4ff14811c042dad9bdb42d61211d6a11`
+> generated from `catalog.csv@708a664ed8a2cc0e8afec3683bfe84b50c082f78`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3441개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3444개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 9쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md)
 
-현재 쪽: 400행 (전체 3441개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3444개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [20 Gases](https://opengameart.org/content/20-gases) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/20-gases/20-gases.zip) | 2026-11-19 |
+| [3D Car](https://opengameart.org/content/3d-car-0) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-car-0/3d-car-0.zip) | 2026-11-19 |
+| [3D Ceiling Fans](https://opengameart.org/content/3d-ceiling-fans) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-ceiling-fans/3d-ceiling-fans.zip) | 2026-11-19 |
 | [3d donut](https://opengameart.org/content/3d-donut) | `model-3d` | moath alkhawtani | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-donut/3d-donut.zip) | 2026-11-19 |
 | [3D Lowpoly Chair](https://opengameart.org/content/3d-lowpoly-chair) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-lowpoly-chair/3d-lowpoly-chair.zip) | 2026-11-19 |
 | [3D Piano Model](https://opengameart.org/content/3d-piano-model) | `model-3d` | pickentcode | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/3d-piano-model/3d-piano-model.zip) | 2026-11-19 |
@@ -414,6 +417,3 @@
 | [Medieval Church](https://opengameart.org/content/medieval-church) | `model-3d` | Chris\_M\_The\_Gam... | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.21/medieval-church.zip) | 2026-11-04 |
 | [Medieval Containers](https://opengameart.org/content/medieval-containers) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.15/medieval-containers.zip) | 2026-11-04 |
 | [Medieval Gatehouse](https://opengameart.org/content/medieval-gatehouse) | `model-3d` | looneybits | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/medieval-gatehouse.zip) | 2026-11-04 |
-| [Medieval House Pack](https://opengameart.org/content/medieval-house-pack) | `model-3d` | Lucian Pavel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/medieval-house-pack.zip) | 2026-11-04 |
-| [Medieval Props Pack 1](https://opengameart.org/content/medieval-props-pack-1) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/medieval-props-pack-1.zip) | 2026-11-04 |
-| [Medieval Props Pack 2](https://opengameart.org/content/medieval-props-pack-2) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/medieval-props-pack-2.zip) | 2026-11-04 |

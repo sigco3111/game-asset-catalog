@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261218-05 자동 수집 등록 (3팩, 2026-12-18 05:47 KST)
+
+- 팩: Harbour Gantry Crane (slug harbour-gantry-crane), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/harbour-gantry-crane-69be48
+- 저장: assets-3d-polyfork harbour-gantry-crane/harbour-gantry-crane.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5199→5202, 기존 행 불변 확인
+- 팩: Shaggy monster (slug shaggy-monster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shaggy-monster-base
+- 저장: assets-3d-polyfork shaggy-monster/shaggy-monster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5199→5202, 기존 행 불변 확인
+- 팩: Shipping Container (slug shipping-container), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shipping-container-4447b5
+- 저장: assets-3d-polyfork shipping-container/shipping-container.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5199→5202, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261218-01 자동 수집 등록 (3팩, 2026-12-18 01:34 KST)
 
 - 팩: Anger Light Cluster (slug anger-light-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork

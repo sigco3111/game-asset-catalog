@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d16ffc00c70d50532a51c62e3d204d8e47c61b3`
+> generated from `catalog.csv@73319eca4ff14811c042dad9bdb42d61211d6a11`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3438개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3441개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 9쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md)
 
-현재 쪽: 400행 (전체 3438개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3441개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [3d Table and Chair](https://opengameart.org/content/3d-table-and-chair) | `model-3d` | Klag | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-table-and-chair/oga-3d-table-and-chair.zip) | 2026-12-17 |
 | [6th gen barrel](https://opengameart.org/content/6th-gen-barrel) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-6th-gen-barrel/oga-6th-gen-barrel.zip) | 2026-12-17 |
 | [70's Studio camera](https://opengameart.org/content/70s-studio-camera) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-70s-studio-camera/oga-70s-studio-camera.zip) | 2026-12-17 |
+| [Anger Light Cluster](https://polyfork.dev/asset/anger-light-cluster-f13e2d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/anger-light-cluster/anger-light-cluster.zip) | 2026-12-17 |
 | [Basic 3d shapes without texture or color](https://opengameart.org/content/basic-3d-shapes-without-texture-or-color) | `model-3d` | TheNess | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basic-3d-shapes-without-texture-or-color/oga-basic-3d-shapes-without-texture-or-color.zip) | 2026-12-17 |
 | [Basic Couch](https://opengameart.org/content/basic-couch) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basic-couch/oga-basic-couch.zip) | 2026-12-17 |
 | [Basic Trees](https://opengameart.org/content/basic-trees) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basic-trees/oga-basic-trees.zip) | 2026-12-17 |
@@ -34,6 +35,8 @@
 | [Buildings pack 2](https://opengameart.org/content/buildings-pack-2) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-2-v1/oga-buildings-pack-2.zip) | 2026-12-17 |
 | [Buildings pack 3](https://opengameart.org/content/buildings-pack-3) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-3-v1/oga-buildings-pack-3.zip) | 2026-12-17 |
 | [Buildings pack 4](https://opengameart.org/content/buildings-pack-4) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-4-v1/oga-buildings-pack-4.zip) | 2026-12-17 |
+| [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burrow-cave-mound/burrow-cave-mound.zip) | 2026-12-17 |
+| [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/calm-light-cluster/calm-light-cluster.zip) | 2026-12-17 |
 | [Canyon Terrain Asset](https://opengameart.org/content/canyon-terrain-asset) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-canyon-terrain-asset-v1/oga-canyon-terrain-asset.zip) | 2026-12-17 |
 | [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cast-iron-domed-neoclassical-central-market-hall/cast-iron-domed-neoclassical-central-market-hall.zip) | 2026-12-17 |
 | [CC0 lower poly barrel](https://opengameart.org/content/cc0-lower-poly-barrel) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-lower-poly-barrel/oga-cc0-lower-poly-barrel.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Neurathen Rock Castle (HDRI)](https://polyhaven.com/a/neurathen_rock_castle) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-neurathen_rock_castle-v1/polyhaven-neurathen_rock_castle.zip) | 2026-12-17 |
 | [Poly Haven Newman Cafeteria (HDRI)](https://polyhaven.com/a/newman_cafeteria) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-newman_cafeteria-v1/polyhaven-newman_cafeteria.zip) | 2026-12-17 |
 | [Poly Haven Newman Lobby (HDRI)](https://polyhaven.com/a/newman_lobby) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-newman_lobby-v1/polyhaven-newman_lobby.zip) | 2026-12-17 |
-| [Poly Haven Newman Locker Room (HDRI)](https://polyhaven.com/a/newman_locker_room) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-newman_locker_room-v1/polyhaven-newman_locker_room.zip) | 2026-12-17 |
-| [Poly Haven Niederwihl Forest (HDRI)](https://polyhaven.com/a/niederwihl_forest) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-niederwihl_forest-v1/polyhaven-niederwihl_forest.zip) | 2026-12-17 |
-| [Poly Haven Night Bridge (HDRI)](https://polyhaven.com/a/night_bridge) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-night_bridge-v1/polyhaven-night_bridge.zip) | 2026-12-17 |

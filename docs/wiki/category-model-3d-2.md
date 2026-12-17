@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d16ffc00c70d50532a51c62e3d204d8e47c61b3`
+> generated from `catalog.csv@73319eca4ff14811c042dad9bdb42d61211d6a11`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3438개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3441개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 9쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md)
 
-현재 쪽: 400행 (전체 3438개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3441개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Newman Locker Room (HDRI)](https://polyhaven.com/a/newman_locker_room) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-newman_locker_room-v1/polyhaven-newman_locker_room.zip) | 2026-12-17 |
+| [Poly Haven Niederwihl Forest (HDRI)](https://polyhaven.com/a/niederwihl_forest) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-niederwihl_forest-v1/polyhaven-niederwihl_forest.zip) | 2026-12-17 |
+| [Poly Haven Night Bridge (HDRI)](https://polyhaven.com/a/night_bridge) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-night_bridge-v1/polyhaven-night_bridge.zip) | 2026-12-17 |
 | [Poly Haven Ninomaru Teien (HDRI)](https://polyhaven.com/a/ninomaru_teien) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-ninomaru_teien-v1/polyhaven-ninomaru_teien.zip) | 2026-12-17 |
 | [Poly Haven Nkuhlu (HDRI)](https://polyhaven.com/a/nkuhlu) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-nkuhlu-v1/polyhaven-nkuhlu.zip) | 2026-12-17 |
 | [Poly Haven Noga (HDRI)](https://polyhaven.com/a/noga) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-noga-v1/polyhaven-noga.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Medications pack 1 flatboxes.](https://opengameart.org/content/medications-pack-1-flatboxes) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-medications-pack-1-flatboxes-v1/oga-medications-pack-1-flatboxes.zip) | 2026-12-16 |
 | [Medications pack 2 Syrup boxes](https://opengameart.org/content/medications-pack-2-syrup-boxes) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-medications-pack-2-syrup-boxes-v1/oga-medications-pack-2-syrup-boxes.zip) | 2026-12-16 |
 | [Medieval Chair PBR](https://opengameart.org/content/medieval-chair-pbr) | `model-3d` | Unseeliefae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-medieval-chair-pbr-v1/oga-medieval-chair-pbr.zip) | 2026-12-16 |
-| [medieval dungeon interior](https://opengameart.org/content/medieval-dungeon-interior) | `model-3d` | cheerful sprite | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-medieval-dungeon-interior-v1/oga-medieval-dungeon-interior.zip) | 2026-12-16 |
-| [mines and cave set](https://opengameart.org/content/mines-and-cave-set) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-mines-and-cave-set-v1/oga-mines-and-cave-set.zip) | 2026-12-16 |
-| [Monumental Arched Cast-Iron-and-Glass Railway Terminus](https://polyfork.dev/asset/monumental-arched-cast-iron-7aee74) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/monumental-arched-cast-iron-and-glass-railway-terminus/monumental-arched-cast-iron-and-glass-railway-terminus.zip) | 2026-12-16 |

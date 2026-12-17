@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261218-01 자동 수집 등록 (3팩, 2026-12-18 01:34 KST)
+
+- 팩: Anger Light Cluster (slug anger-light-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anger-light-cluster-f13e2d
+- 저장: assets-3d-polyfork anger-light-cluster/anger-light-cluster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5196→5199, 기존 행 불변 확인
+- 팩: Burrow Cave Mound (slug burrow-cave-mound), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/burrow-cave-mound-73112f
+- 저장: assets-3d-polyfork burrow-cave-mound/burrow-cave-mound.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5196→5199, 기존 행 불변 확인
+- 팩: Calm Light Cluster (slug calm-light-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/calm-light-cluster-fc8db2
+- 저장: assets-3d-polyfork calm-light-cluster/calm-light-cluster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5196→5199, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261217-18 자동 수집 등록 (3팩, 2026-12-17 18:48 KST)
 
 - 팩: Entertainment Building (slug entertainment-building), 라이선스: CC-BY 4.0, 제작자: Polyfork

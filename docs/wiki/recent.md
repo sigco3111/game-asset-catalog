@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0d16ffc00c70d50532a51c62e3d204d8e47c61b3`
+> generated from `catalog.csv@73319eca4ff14811c042dad9bdb42d61211d6a11`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -21,6 +21,7 @@
 | [3d Table and Chair](https://opengameart.org/content/3d-table-and-chair) | `model-3d` | Klag | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-table-and-chair/oga-3d-table-and-chair.zip) | 2026-12-17 |
 | [6th gen barrel](https://opengameart.org/content/6th-gen-barrel) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-6th-gen-barrel/oga-6th-gen-barrel.zip) | 2026-12-17 |
 | [70's Studio camera](https://opengameart.org/content/70s-studio-camera) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-70s-studio-camera/oga-70s-studio-camera.zip) | 2026-12-17 |
+| [Anger Light Cluster](https://polyfork.dev/asset/anger-light-cluster-f13e2d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/anger-light-cluster/anger-light-cluster.zip) | 2026-12-17 |
 | [Basic 3d shapes without texture or color](https://opengameart.org/content/basic-3d-shapes-without-texture-or-color) | `model-3d` | TheNess | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basic-3d-shapes-without-texture-or-color/oga-basic-3d-shapes-without-texture-or-color.zip) | 2026-12-17 |
 | [Basic Couch](https://opengameart.org/content/basic-couch) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basic-couch/oga-basic-couch.zip) | 2026-12-17 |
 | [Basic Trees](https://opengameart.org/content/basic-trees) | `model-3d` | MarshReaper | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basic-trees/oga-basic-trees.zip) | 2026-12-17 |
@@ -30,6 +31,8 @@
 | [Buildings pack 2](https://opengameart.org/content/buildings-pack-2) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-2-v1/oga-buildings-pack-2.zip) | 2026-12-17 |
 | [Buildings pack 3](https://opengameart.org/content/buildings-pack-3) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-3-v1/oga-buildings-pack-3.zip) | 2026-12-17 |
 | [Buildings pack 4](https://opengameart.org/content/buildings-pack-4) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-4-v1/oga-buildings-pack-4.zip) | 2026-12-17 |
+| [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burrow-cave-mound/burrow-cave-mound.zip) | 2026-12-17 |
+| [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/calm-light-cluster/calm-light-cluster.zip) | 2026-12-17 |
 | [Canyon Terrain Asset](https://opengameart.org/content/canyon-terrain-asset) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-canyon-terrain-asset-v1/oga-canyon-terrain-asset.zip) | 2026-12-17 |
 | [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cast-iron-domed-neoclassical-central-market-hall/cast-iron-domed-neoclassical-central-market-hall.zip) | 2026-12-17 |
 | [CC0 lower poly barrel](https://opengameart.org/content/cc0-lower-poly-barrel) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-lower-poly-barrel/oga-cc0-lower-poly-barrel.zip) | 2026-12-17 |
@@ -110,6 +113,3 @@
 | [Poly Haven Derelict Airfield 02 (HDRI)](https://polyhaven.com/a/derelict_airfield_02) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_airfield_02-v1/polyhaven-derelict_airfield_02.zip) | 2026-12-17 |
 | [Poly Haven Derelict Highway Midday (HDRI)](https://polyhaven.com/a/derelict_highway_midday) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_highway_midday-v1/polyhaven-derelict_highway_midday.zip) | 2026-12-17 |
 | [Poly Haven Derelict Highway Noon (HDRI)](https://polyhaven.com/a/derelict_highway_noon) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_highway_noon-v1/polyhaven-derelict_highway_noon.zip) | 2026-12-17 |
-| [Poly Haven Derelict Overpass (HDRI)](https://polyhaven.com/a/derelict_overpass) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_overpass-v1/polyhaven-derelict_overpass.zip) | 2026-12-17 |
-| [Poly Haven Derelict Underpass (HDRI)](https://polyhaven.com/a/derelict_underpass) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_underpass-v1/polyhaven-derelict_underpass.zip) | 2026-12-17 |
-| [Poly Haven Dikhololo Night (HDRI)](https://polyhaven.com/a/dikhololo_night) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dikhololo_night-v1/polyhaven-dikhololo_night.zip) | 2026-12-17 |

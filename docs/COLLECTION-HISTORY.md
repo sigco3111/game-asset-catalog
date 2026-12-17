@@ -1,5 +1,13 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261217-13 자동 수집 등록 (1팩, 2026-12-17 13:13 KST)
+
+- 팩: MPFB 리깅 인간형 캐릭터 4종 (GLB 7개) (slug mpfb-rigged-characters), 라이선스: CC0, 제작자: MakeHuman Community / Quaternius / sigco3111 (데모 변경)
+- 출처: https://github.com/sigco3111/mpfb-character-skill
+- 저장: assets-3d-lowpoly-5 mpfb-rigged-characters/mpfb-rigged-characters.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 4846→4847, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261217-13 자동 수집 등록 (2팩, 2026-12-17 13:11 KST)
 
 - 팩: 구름 어딘가 항구 철물 장식 5종 (slug clouds-dock-ironwork), 라이선스: MIT, 제작자: georgevibing and contributors

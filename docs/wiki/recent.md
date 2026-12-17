@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7d5b0190218af8f858b86af2b9e5bec377a48b9e`
+> generated from `catalog.csv@9f5db5d766e8bfcbe20c28897886c81c41a9102b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -45,6 +45,7 @@
 | [Low Spec Toon Pirate Chest](https://opengameart.org/content/low-spec-toon-pirate-chest) | `model-3d` | pistachio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-spec-toon-pirate-chest/oga-low-spec-toon-pirate-chest.zip) | 2026-12-17 |
 | [Modern studio camera](https://opengameart.org/content/modern-studio-camera) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-modern-studio-camera/oga-modern-studio-camera.zip) | 2026-12-17 |
 | [Modular Wooden Docks](https://opengameart.org/content/modular-wooden-docks) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-modular-wooden-docks-v1/oga-modular-wooden-docks.zip) | 2026-12-17 |
+| [MPFB 리깅 인간형 캐릭터 4종 (GLB 7개)](https://github.com/sigco3111/mpfb-character-skill) | `model-3d` | MakeHuman Community / Quaternius / sigco3111 (데모 변경) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/mpfb-rigged-characters/mpfb-rigged-characters.zip) | 2026-12-17 |
 | [Neoclassical Stepped Stone Plinth with Bronze Equestrian Monument](https://polyfork.dev/asset/neoclassical-stepped-stone-plinth-64eb97) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/neoclassical-stepped-stone-plinth-with-bronze-equestrian-monument/neoclassical-stepped-stone-plinth-with-bronze-equestrian-monument.zip) | 2026-12-17 |
 | [Office Air Vent](https://opengameart.org/content/office-air-vent) | `model-3d` | GeekGirl.Joy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-office-air-vent/oga-office-air-vent.zip) | 2026-12-17 |
 | [Open crate](https://opengameart.org/content/open-crate) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-open-crate/oga-open-crate.zip) | 2026-12-17 |
@@ -112,4 +113,3 @@
 | [Poly Haven Epping Forest 01 (HDRI)](https://polyhaven.com/a/epping_forest_01) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-epping_forest_01-v1/polyhaven-epping_forest_01.zip) | 2026-12-17 |
 | [Poly Haven Epping Forest 02 (HDRI)](https://polyhaven.com/a/epping_forest_02) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-epping_forest_02-v1/polyhaven-epping_forest_02.zip) | 2026-12-17 |
 | [Poly Haven Etzwihl (HDRI)](https://polyhaven.com/a/etzwihl) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-etzwihl-v1/polyhaven-etzwihl.zip) | 2026-12-17 |
-| [Poly Haven Evening Field (HDRI)](https://polyhaven.com/a/evening_field) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-evening_field-v1/polyhaven-evening_field.zip) | 2026-12-17 |

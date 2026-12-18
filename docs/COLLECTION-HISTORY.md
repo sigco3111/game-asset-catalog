@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261218-21 자동 수집 등록 (3팩, 2026-12-18 21:17 KST)
+
+- 팩: Container Truck (slug container-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/container-truck-c88f08
+- 저장: assets-3d-polyfork container-truck/container-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5530→5533, 기존 행 불변 확인
+- 팩: Mooring Buoy (slug mooring-buoy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mooring-buoy-41c141
+- 저장: assets-3d-polyfork mooring-buoy/mooring-buoy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5530→5533, 기존 행 불변 확인
+- 팩: Motor Cruiser (slug motor-cruiser), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/motor-cruiser-79b1a7
+- 저장: assets-3d-polyfork motor-cruiser/motor-cruiser.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5530→5533, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261218-15 자동 수집 등록 (35팩, 2026-12-18 15:37 KST)
 
 - 팩: Air and Water Post (slug air-and-water-post), 라이선스: CC-BY 4.0, 제작자: Polyfork

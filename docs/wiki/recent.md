@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cc1400a8b730abddd425095b31f17f39ed36b110`
+> generated from `catalog.csv@bccc956f4d82cc3f15c2a953c057b579a29f43d2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -95,6 +95,7 @@
 | [Chalkboard - Pizarrron](https://opengameart.org/content/chalkboard-pizarrron) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-chalkboard-pizarrron/oga-chalkboard-pizarrron.zip) | 2026-12-18 |
 | [Character3D Lowpoly](https://opengameart.org/content/character3d-lowpoly) | `model-3d` | NephthysGameDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-character3d-lowpoly/oga-character3d-lowpoly.zip) | 2026-12-18 |
 | [Coffee Table](https://opengameart.org/content/coffee-table-0) | `model-3d` | NotionHD | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-coffee-table-0/oga-coffee-table-0.zip) | 2026-12-18 |
+| [Container Truck](https://polyfork.dev/asset/container-truck-c88f08) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/container-truck/container-truck.zip) | 2026-12-18 |
 | [creeper crawler](https://opengameart.org/content/creeper-crawler) | `model-3d` | Tim Rockk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-creeper-crawler/oga-creeper-crawler.zip) | 2026-12-18 |
 | [cup noddles - rames](https://opengameart.org/content/cup-noddles-rames) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cup-noddles-rames/oga-cup-noddles-rames.zip) | 2026-12-18 |
 | [cyclops scorpion bot](https://opengameart.org/content/cyclops-scorpion-bot) | `model-3d` | Tim Rockk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cyclops-scorpion-bot/oga-cyclops-scorpion-bot.zip) | 2026-12-18 |
@@ -112,4 +113,3 @@
 | [Lowpoly Male](https://opengameart.org/content/lowpoly-male) | `model-3d` | NotionHD | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-male/oga-lowpoly-male.zip) | 2026-12-18 |
 | [Modern Modem](https://opengameart.org/content/modern-modem) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-modern-modem/oga-modern-modem.zip) | 2026-12-18 |
 | [Monster](https://opengameart.org/content/monster-9) | `model-3d` | Eldritch Grim | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-monster-9/oga-monster-9.zip) | 2026-12-18 |
-| [N64 Style Tank Models and Textures](https://opengameart.org/content/n64-style-tank-models-and-textures) | `model-3d` | CptDrunkBear | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-n64-style-tank-models-and-textures/oga-n64-style-tank-models-and-textures.zip) | 2026-12-18 |

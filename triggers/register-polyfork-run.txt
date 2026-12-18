@@ -1,1 +1,1 @@
-register polyfork run
+go 2026-12-18 15:38

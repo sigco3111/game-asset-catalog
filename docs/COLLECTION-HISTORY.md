@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261219-06 자동 수집 등록 (3팩, 2026-12-19 06:59 KST)
+
+- 팩: Fear Light Cluster (slug fear-light-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/fear-light-cluster-192017
+- 저장: assets-3d-polyfork fear-light-cluster/fear-light-cluster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5571→5574, 기존 행 불변 확인
+- 팩: Fragmented Face Sculpture (slug fragmented-face-sculpture), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf
+- 저장: assets-3d-polyfork fragmented-face-sculpture/fragmented-face-sculpture.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5571→5574, 기존 행 불변 확인
+- 팩: Rope Knot (slug rope-knot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/rope-knot-f7b0d9
+- 저장: assets-3d-polyfork rope-knot/rope-knot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5571→5574, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261219-03 자동 수집 등록 (38팩, 2026-12-19 03:07 KST)
 
 - 팩: Amber-Eyed Root Colossus (slug amber-eyed-root-colossus), 라이선스: CC-BY 4.0, 제작자: Polyfork

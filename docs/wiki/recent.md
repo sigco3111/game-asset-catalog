@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2d41a60e9418bd8352a2b9ddb7e21fe213672a77`
+> generated from `catalog.csv@eaf994557bad976137a031d959e3d82d8a7d27f7`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fear-light-cluster/fear-light-cluster.zip) | 2026-12-19 |
+| [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fragmented-face-sculpture/fragmented-face-sculpture.zip) | 2026-12-19 |
+| [Rope Knot](https://polyfork.dev/asset/rope-knot-f7b0d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rope-knot/rope-knot.zip) | 2026-12-19 |
 | [1970s Daylight Discharge Lamp](https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-daylight-discharge-lamp/1970s-daylight-discharge-lamp.zip) | 2026-12-18 |
 | [2 Doors white placard](https://opengameart.org/content/2-doors-white-placard) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-2-doors-white-placard/oga-2-doors-white-placard.zip) | 2026-12-18 |
 | [35 mm Reflex Camera on Tripod](https://polyfork.dev/asset/35-mm-reflex-camera-dc12e7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/35-mm-reflex-camera-on-tripod/35-mm-reflex-camera-on-tripod.zip) | 2026-12-18 |
@@ -110,6 +113,3 @@
 | [Ant queen](https://polyfork.dev/asset/ant-queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ant-queen/ant-queen.zip) | 2026-12-18 |
 | [Ant Tunnel Run](https://polyfork.dev/asset/ant-tunnel-run-e4ce23) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ant-tunnel-run/ant-tunnel-run.zip) | 2026-12-18 |
 | [Antenna Mast](https://polyfork.dev/asset/antenna-mast-0954b0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/antenna-mast/antenna-mast.zip) | 2026-12-18 |
-| [Anthropoid Gilded Coffin](https://polyfork.dev/asset/anthropoid-gilded-coffin-ed7504) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/anthropoid-gilded-coffin/anthropoid-gilded-coffin.zip) | 2026-12-18 |
-| [Anti-Aircraft Gun](https://polyfork.dev/asset/anti-aircraft-gun-93cc80) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/anti-aircraft-gun/anti-aircraft-gun.zip) | 2026-12-18 |
-| [Anti-Aircraft Searchlight](https://polyfork.dev/asset/anti-aircraft-searchlight-ba3f07) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/anti-aircraft-searchlight/anti-aircraft-searchlight.zip) | 2026-12-18 |

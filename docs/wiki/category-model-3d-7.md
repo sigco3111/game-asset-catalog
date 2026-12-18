@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2d41a60e9418bd8352a2b9ddb7e21fe213672a77`
+> generated from `catalog.csv@eaf994557bad976137a031d959e3d82d8a7d27f7`
 
 # 3D 모델 모음 (7쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3813개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3816개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 10쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · **7쪽** · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md)
 
-현재 쪽: 400행 (전체 3813개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3816개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Standing Picture Frame 01](https://polyhaven.com/a/standing_picture_frame_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-standing_picture_frame_01/polyhaven-standing_picture_frame_01.zip) | 2026-12-15 |
+| [Poly Haven Standing Picture Frame 02](https://polyhaven.com/a/standing_picture_frame_02) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-standing_picture_frame_02/polyhaven-standing_picture_frame_02.zip) | 2026-12-15 |
+| [Poly Haven Stationery Supplies](https://polyhaven.com/a/stationery_supplies) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-stationery_supplies/polyhaven-stationery_supplies.zip) | 2026-12-15 |
 | [Poly Haven Steel Frame Shelves 01](https://polyhaven.com/a/steel_frame_shelves_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-steel_frame_shelves_01/polyhaven-steel_frame_shelves_01.zip) | 2026-12-15 |
 | [Poly Haven Steel Frame Shelves 02](https://polyhaven.com/a/steel_frame_shelves_02) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-steel_frame_shelves_02/polyhaven-steel_frame_shelves_02.zip) | 2026-12-15 |
 | [Poly Haven Steel Frame Shelves 03](https://polyhaven.com/a/steel_frame_shelves_03) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-steel_frame_shelves_03/polyhaven-steel_frame_shelves_03.zip) | 2026-12-15 |
@@ -414,6 +417,3 @@
 | [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
 | [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/releases/download/pack-king-cobra/king-cobra.zip) | 2026-12-10 |
 | [Kyle's Rock Pack (바위 612 프리팹)](https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/kyles-rock-pack-v1/kyles-rock-pack.zip) | 2026-12-10 |
-| [Low Poly Food Asset Pack (음식 58종)](https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/low-poly-food-asset-pack/low-poly-food-asset-pack.zip) | 2026-12-10 |
-| [OpenMMO 3D 소품·탈것 (CC BY 4.0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/props.md) | `model-3d` | MAXDESIGN-3D · Alex Gimson · effiebop · Kyan0s · DJMaesen · Nicholas-3D · Xillute \| Dev | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/openmmo-cc-by-props/openmmo-cc-by-props.zip) | 2026-12-10 |
-| [Poly Haven Arm Chair 01](https://polyhaven.com/a/ArmChair_01) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-armchair_01/polyhaven-armchair_01.zip) | 2026-12-10 |

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@dd9de7b2492a6705a8d0f50c059f56bcfab18f45`
+> generated from `catalog.csv@cc1400a8b730abddd425095b31f17f39ed36b110`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5495개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5530개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 571 | 571 | 예 |
+| cc-by | CC-BY | 606 | 606 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 424 |
+| CC-BY 4.0 | cc-by | O | 459 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,7 +59,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 714개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 749개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -91,6 +91,41 @@
 | [Agility Ladder](https://polyfork.dev/asset/agility-ladder-2a8267) | Polyfork | CC-BY 4.0 | Agility Ladder by Polyfork (https://polyfork.dev/asset/agility-ladder-2a8267), CC BY 4.0 | 2026-12-18 |
 | [Ahu Platform Bay](https://polyfork.dev/asset/ahu-platform-bay-ffe2b7) | Polyfork | CC-BY 4.0 | Ahu Platform Bay by Polyfork (https://polyfork.dev/asset/ahu-platform-bay-ffe2b7), CC BY 4.0 | 2026-12-18 |
 | [Air Ambulance Helicopter](https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc) | Polyfork | CC-BY 4.0 | Air Ambulance Helicopter by Polyfork (https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc), CC BY 4.0 | 2026-12-18 |
+| [Air and Water Post](https://polyfork.dev/asset/air-and-water-post-44487a) | Polyfork | CC-BY 4.0 | Air and Water Post by Polyfork (https://polyfork.dev/asset/air-and-water-post-44487a), CC BY 4.0 | 2026-12-18 |
+| [Air Shower Airlock Cabin](https://polyfork.dev/asset/air-shower-airlock-cabin-ed83ae) | Polyfork | CC-BY 4.0 | Air Shower Airlock Cabin by Polyfork (https://polyfork.dev/asset/air-shower-airlock-cabin-ed83ae), CC BY 4.0 | 2026-12-18 |
+| [Air Traffic Radar Mast](https://polyfork.dev/asset/air-traffic-radar-mast-3e5642) | Polyfork | CC-BY 4.0 | Air Traffic Radar Mast by Polyfork (https://polyfork.dev/asset/air-traffic-radar-mast-3e5642), CC BY 4.0 | 2026-12-18 |
+| [Air-Con Unit](https://polyfork.dev/asset/air-con-unit-9fadc2) | Polyfork | CC-BY 4.0 | Air-Con Unit by Polyfork (https://polyfork.dev/asset/air-con-unit-9fadc2), CC BY 4.0 | 2026-12-18 |
+| [Aircraft Maintenance Engineer](https://polyfork.dev/asset/aircraft-maintenance-engineer-8bd28d) | Polyfork | CC-BY 4.0 | Aircraft Maintenance Engineer by Polyfork (https://polyfork.dev/asset/aircraft-maintenance-engineer-8bd28d), CC BY 4.0 | 2026-12-18 |
+| [Aircrew Pilot](https://polyfork.dev/asset/aircrew-pilot-e6b732) | Polyfork | CC-BY 4.0 | Aircrew Pilot by Polyfork (https://polyfork.dev/asset/aircrew-pilot-e6b732), CC BY 4.0 | 2026-12-18 |
+| [Airfield Control Tower](https://polyfork.dev/asset/airfield-control-tower-ab8d3e) | Polyfork | CC-BY 4.0 | Airfield Control Tower by Polyfork (https://polyfork.dev/asset/airfield-control-tower-ab8d3e), CC BY 4.0 | 2026-12-18 |
+| [Airline Pilot](https://polyfork.dev/asset/airline-pilot-63226a) | Polyfork | CC-BY 4.0 | Airline Pilot by Polyfork (https://polyfork.dev/asset/airline-pilot-63226a), CC BY 4.0 | 2026-12-18 |
+| [Airlock End Cap](https://polyfork.dev/asset/airlock-end-cap-acee1d) | Polyfork | CC-BY 4.0 | Airlock End Cap by Polyfork (https://polyfork.dev/asset/airlock-end-cap-acee1d), CC BY 4.0 | 2026-12-18 |
+| [Airport Crash Tender](https://polyfork.dev/asset/airport-crash-tender-2422ba) | Polyfork | CC-BY 4.0 | Airport Crash Tender by Polyfork (https://polyfork.dev/asset/airport-crash-tender-2422ba), CC BY 4.0 | 2026-12-18 |
+| [Airport Fire Station](https://polyfork.dev/asset/airport-fire-station-92c6b7) | Polyfork | CC-BY 4.0 | Airport Fire Station by Polyfork (https://polyfork.dev/asset/airport-fire-station-92c6b7), CC BY 4.0 | 2026-12-18 |
+| [Airport Hotel](https://polyfork.dev/asset/airport-hotel-1a1e0a) | Polyfork | CC-BY 4.0 | Airport Hotel by Polyfork (https://polyfork.dev/asset/airport-hotel-1a1e0a), CC BY 4.0 | 2026-12-18 |
+| [Airport Security Officer](https://polyfork.dev/asset/airport-security-officer-8fd38a) | Polyfork | CC-BY 4.0 | Airport Security Officer by Polyfork (https://polyfork.dev/asset/airport-security-officer-8fd38a), CC BY 4.0 | 2026-12-18 |
+| [Airport Terrain](https://polyfork.dev/asset/airport-terrain-0871f3) | Polyfork | CC-BY 4.0 | Airport Terrain by Polyfork (https://polyfork.dev/asset/airport-terrain-0871f3), CC BY 4.0 | 2026-12-18 |
+| [Airside Service Road Tile](https://polyfork.dev/asset/airside-service-road-tile-f644dd) | Polyfork | CC-BY 4.0 | Airside Service Road Tile by Polyfork (https://polyfork.dev/asset/airside-service-road-tile-f644dd), CC BY 4.0 | 2026-12-18 |
+| [Airstairs Truck](https://polyfork.dev/asset/airstairs-truck-de0f4b) | Polyfork | CC-BY 4.0 | Airstairs Truck by Polyfork (https://polyfork.dev/asset/airstairs-truck-de0f4b), CC BY 4.0 | 2026-12-18 |
+| [Aisle Dome Safety Mirror](https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00) | Polyfork | CC-BY 4.0 | Aisle Dome Safety Mirror by Polyfork (https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00), CC BY 4.0 | 2026-12-18 |
+| [Akja Rescue Sledge](https://polyfork.dev/asset/akja-rescue-sledge-a3727f) | Polyfork | CC-BY 4.0 | Akja Rescue Sledge by Polyfork (https://polyfork.dev/asset/akja-rescue-sledge-a3727f), CC BY 4.0 | 2026-12-18 |
+| [Alchemy Flask](https://polyfork.dev/asset/alchemy-flask-b1b4fb) | Polyfork | CC-BY 4.0 | Alchemy Flask by Polyfork (https://polyfork.dev/asset/alchemy-flask-b1b4fb), CC BY 4.0 | 2026-12-18 |
+| [Alchemy Workbench](https://polyfork.dev/asset/alchemy-workbench-117b73) | Polyfork | CC-BY 4.0 | Alchemy Workbench by Polyfork (https://polyfork.dev/asset/alchemy-workbench-117b73), CC BY 4.0 | 2026-12-18 |
+| [Alcove Bookcase](https://polyfork.dev/asset/alcove-bookcase-83894d) | Polyfork | CC-BY 4.0 | Alcove Bookcase by Polyfork (https://polyfork.dev/asset/alcove-bookcase-83894d), CC BY 4.0 | 2026-12-18 |
+| [Alebrije](https://polyfork.dev/asset/alebrije-ea2ca0) | Polyfork | CC-BY 4.0 | Alebrije by Polyfork (https://polyfork.dev/asset/alebrije-ea2ca0), CC BY 4.0 | 2026-12-18 |
+| [Alien hive bug](https://polyfork.dev/asset/alien-hive-bug-base) | Polyfork | CC-BY 4.0 | Alien hive bug by Polyfork (https://polyfork.dev/asset/alien-hive-bug-base), CC BY 4.0 | 2026-12-18 |
+| [Alien Raider](https://polyfork.dev/asset/alien-raider-98249f) | Polyfork | CC-BY 4.0 | Alien Raider by Polyfork (https://polyfork.dev/asset/alien-raider-98249f), CC BY 4.0 | 2026-12-18 |
+| [Alley Bar Hut](https://polyfork.dev/asset/alley-bar-hut-3e41f8) | Polyfork | CC-BY 4.0 | Alley Bar Hut by Polyfork (https://polyfork.dev/asset/alley-bar-hut-3e41f8), CC BY 4.0 | 2026-12-18 |
+| [Alley Concrete Tile](https://polyfork.dev/asset/alley-concrete-tile-56117b) | Polyfork | CC-BY 4.0 | Alley Concrete Tile by Polyfork (https://polyfork.dev/asset/alley-concrete-tile-56117b), CC BY 4.0 | 2026-12-18 |
+| [Allotment Hut](https://polyfork.dev/asset/allotment-hut-831a0c) | Polyfork | CC-BY 4.0 | Allotment Hut by Polyfork (https://polyfork.dev/asset/allotment-hut-831a0c), CC BY 4.0 | 2026-12-18 |
+| [Alpine Bench](https://polyfork.dev/asset/alpine-bench-32fa62) | Polyfork | CC-BY 4.0 | Alpine Bench by Polyfork (https://polyfork.dev/asset/alpine-bench-32fa62), CC BY 4.0 | 2026-12-18 |
+| [Alpine Chalet](https://polyfork.dev/asset/alpine-chalet-47d59e) | Polyfork | CC-BY 4.0 | Alpine Chalet by Polyfork (https://polyfork.dev/asset/alpine-chalet-47d59e), CC BY 4.0 | 2026-12-18 |
+| [Alpine Fingerpost](https://polyfork.dev/asset/alpine-fingerpost-d47349) | Polyfork | CC-BY 4.0 | Alpine Fingerpost by Polyfork (https://polyfork.dev/asset/alpine-fingerpost-d47349), CC BY 4.0 | 2026-12-18 |
+| [Alpine Hay Barn](https://polyfork.dev/asset/alpine-hay-barn-3965e5) | Polyfork | CC-BY 4.0 | Alpine Hay Barn by Polyfork (https://polyfork.dev/asset/alpine-hay-barn-3965e5), CC BY 4.0 | 2026-12-18 |
+| [Alpine ibex](https://polyfork.dev/asset/alpine-ibex-base) | Polyfork | CC-BY 4.0 | Alpine ibex by Polyfork (https://polyfork.dev/asset/alpine-ibex-base), CC BY 4.0 | 2026-12-18 |
+| [Altar Figurine](https://polyfork.dev/asset/altar-figurine-908964) | Polyfork | CC-BY 4.0 | Altar Figurine by Polyfork (https://polyfork.dev/asset/altar-figurine-908964), CC BY 4.0 | 2026-12-18 |
+| [Aluminium Telephone Booth](https://polyfork.dev/asset/aluminium-telephone-booth-13d41c) | Polyfork | CC-BY 4.0 | Aluminium Telephone Booth by Polyfork (https://polyfork.dev/asset/aluminium-telephone-booth-13d41c), CC BY 4.0 | 2026-12-18 |
+| [Amber Lump](https://polyfork.dev/asset/amber-lump-f3a85d) | Polyfork | CC-BY 4.0 | Amber Lump by Polyfork (https://polyfork.dev/asset/amber-lump-f3a85d), CC BY 4.0 | 2026-12-18 |
 | [Breakwater Run](https://polyfork.dev/asset/breakwater-run-cc4a7c) | Polyfork | CC-BY 4.0 | Breakwater Run by Polyfork (https://polyfork.dev/asset/breakwater-run-cc4a7c), CC BY 4.0 | 2026-12-18 |
 | [Brick Harbour Warehouse](https://polyfork.dev/asset/brick-harbour-warehouse-ff7929) | Polyfork | CC-BY 4.0 | Brick Harbour Warehouse by Polyfork (https://polyfork.dev/asset/brick-harbour-warehouse-ff7929), CC BY 4.0 | 2026-12-18 |
 | [Delivery Tricycle](https://polyfork.dev/asset/delivery-tricycle-843727) | Polyfork | CC-BY 4.0 | Delivery Tricycle by Polyfork (https://polyfork.dev/asset/delivery-tricycle-843727), CC BY 4.0 | 2026-12-18 |

@@ -1,5 +1,149 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261218-15 자동 수집 등록 (35팩, 2026-12-18 15:37 KST)
+
+- 팩: Air and Water Post (slug air-and-water-post), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/air-and-water-post-44487a
+- 저장: assets-3d-polyfork air-and-water-post/air-and-water-post.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Air-Con Unit (slug air-con-unit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/air-con-unit-9fadc2
+- 저장: assets-3d-polyfork air-con-unit/air-con-unit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Air Shower Airlock Cabin (slug air-shower-airlock-cabin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/air-shower-airlock-cabin-ed83ae
+- 저장: assets-3d-polyfork air-shower-airlock-cabin/air-shower-airlock-cabin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Air Traffic Radar Mast (slug air-traffic-radar-mast), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/air-traffic-radar-mast-3e5642
+- 저장: assets-3d-polyfork air-traffic-radar-mast/air-traffic-radar-mast.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Aircraft Maintenance Engineer (slug aircraft-maintenance-engineer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aircraft-maintenance-engineer-8bd28d
+- 저장: assets-3d-polyfork aircraft-maintenance-engineer/aircraft-maintenance-engineer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Aircrew Pilot (slug aircrew-pilot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aircrew-pilot-e6b732
+- 저장: assets-3d-polyfork aircrew-pilot/aircrew-pilot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airfield Control Tower (slug airfield-control-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airfield-control-tower-ab8d3e
+- 저장: assets-3d-polyfork airfield-control-tower/airfield-control-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airline Pilot (slug airline-pilot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airline-pilot-63226a
+- 저장: assets-3d-polyfork airline-pilot/airline-pilot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airlock End Cap (slug airlock-end-cap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airlock-end-cap-acee1d
+- 저장: assets-3d-polyfork airlock-end-cap/airlock-end-cap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airport Crash Tender (slug airport-crash-tender), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airport-crash-tender-2422ba
+- 저장: assets-3d-polyfork airport-crash-tender/airport-crash-tender.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airport Fire Station (slug airport-fire-station), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airport-fire-station-92c6b7
+- 저장: assets-3d-polyfork airport-fire-station/airport-fire-station.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airport Hotel (slug airport-hotel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airport-hotel-1a1e0a
+- 저장: assets-3d-polyfork airport-hotel/airport-hotel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airport Security Officer (slug airport-security-officer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airport-security-officer-8fd38a
+- 저장: assets-3d-polyfork airport-security-officer/airport-security-officer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airport Terrain (slug airport-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airport-terrain-0871f3
+- 저장: assets-3d-polyfork airport-terrain/airport-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airside Service Road Tile (slug airside-service-road-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airside-service-road-tile-f644dd
+- 저장: assets-3d-polyfork airside-service-road-tile/airside-service-road-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Airstairs Truck (slug airstairs-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/airstairs-truck-de0f4b
+- 저장: assets-3d-polyfork airstairs-truck/airstairs-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Aisle Dome Safety Mirror (slug aisle-dome-safety-mirror), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00
+- 저장: assets-3d-polyfork aisle-dome-safety-mirror/aisle-dome-safety-mirror.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Akja Rescue Sledge (slug akja-rescue-sledge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/akja-rescue-sledge-a3727f
+- 저장: assets-3d-polyfork akja-rescue-sledge/akja-rescue-sledge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alchemy Flask (slug alchemy-flask), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alchemy-flask-b1b4fb
+- 저장: assets-3d-polyfork alchemy-flask/alchemy-flask.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alchemy Workbench (slug alchemy-workbench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alchemy-workbench-117b73
+- 저장: assets-3d-polyfork alchemy-workbench/alchemy-workbench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alcove Bookcase (slug alcove-bookcase), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alcove-bookcase-83894d
+- 저장: assets-3d-polyfork alcove-bookcase/alcove-bookcase.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alebrije (slug alebrije), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alebrije-ea2ca0
+- 저장: assets-3d-polyfork alebrije/alebrije.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alien hive bug (slug alien-hive-bug), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alien-hive-bug-base
+- 저장: assets-3d-polyfork alien-hive-bug/alien-hive-bug.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alien Raider (slug alien-raider), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alien-raider-98249f
+- 저장: assets-3d-polyfork alien-raider/alien-raider.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alley Bar Hut (slug alley-bar-hut), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alley-bar-hut-3e41f8
+- 저장: assets-3d-polyfork alley-bar-hut/alley-bar-hut.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alley Concrete Tile (slug alley-concrete-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alley-concrete-tile-56117b
+- 저장: assets-3d-polyfork alley-concrete-tile/alley-concrete-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Allotment Hut (slug allotment-hut), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/allotment-hut-831a0c
+- 저장: assets-3d-polyfork allotment-hut/allotment-hut.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alpine Bench (slug alpine-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alpine-bench-32fa62
+- 저장: assets-3d-polyfork alpine-bench/alpine-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alpine Chalet (slug alpine-chalet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alpine-chalet-47d59e
+- 저장: assets-3d-polyfork alpine-chalet/alpine-chalet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alpine Fingerpost (slug alpine-fingerpost), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alpine-fingerpost-d47349
+- 저장: assets-3d-polyfork alpine-fingerpost/alpine-fingerpost.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alpine Hay Barn (slug alpine-hay-barn), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alpine-hay-barn-3965e5
+- 저장: assets-3d-polyfork alpine-hay-barn/alpine-hay-barn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Alpine ibex (slug alpine-ibex), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alpine-ibex-base
+- 저장: assets-3d-polyfork alpine-ibex/alpine-ibex.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Altar Figurine (slug altar-figurine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/altar-figurine-908964
+- 저장: assets-3d-polyfork altar-figurine/altar-figurine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Aluminium Telephone Booth (slug aluminium-telephone-booth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aluminium-telephone-booth-13d41c
+- 저장: assets-3d-polyfork aluminium-telephone-booth/aluminium-telephone-booth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 팩: Amber Lump (slug amber-lump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amber-lump-f3a85d
+- 저장: assets-3d-polyfork amber-lump/amber-lump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5495→5530, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261218-14 자동 수집 등록 (31팩, 2026-12-18 14:55 KST)
 
 - 팩: 1970s Daylight Discharge Lamp (slug 1970s-daylight-discharge-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork

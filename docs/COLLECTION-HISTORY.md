@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261219-03 자동 수집 등록 (38팩, 2026-12-19 03:07 KST)
+
+- 팩: Amber-Eyed Root Colossus (slug amber-eyed-root-colossus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/root-colossus-2b995e
+- 저장: assets-3d-polyfork amber-eyed-root-colossus/amber-eyed-root-colossus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ambulance Bay Hatching Decal (slug ambulance-bay-hatching-decal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ambulance-bay-hatching-decal-106ff2
+- 저장: assets-3d-polyfork ambulance-bay-hatching-decal/ambulance-bay-hatching-decal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ambulance Van (slug ambulance-van), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ambulance-van-29919a
+- 저장: assets-3d-polyfork ambulance-van/ambulance-van.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Amethyst Ore Deposit (slug amethyst-ore-deposit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amethyst-ore-deposit-02d55d
+- 저장: assets-3d-polyfork amethyst-ore-deposit/amethyst-ore-deposit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ammo Crate (slug ammo-crate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ammo-crate-ee3ec0
+- 저장: assets-3d-polyfork ammo-crate/ammo-crate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ammo Magazine (slug ammo-magazine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ammo-magazine-c837df
+- 저장: assets-3d-polyfork ammo-magazine/ammo-magazine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ammunition Crate (slug ammunition-crate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ammunition-crate-a5c550
+- 저장: assets-3d-polyfork ammunition-crate/ammunition-crate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Amphitheatre Bench Row (slug amphitheatre-bench-row), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amphitheatre-bench-row-d72422
+- 저장: assets-3d-polyfork amphitheatre-bench-row/amphitheatre-bench-row.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Amusement Arcade Front (slug amusement-arcade-front), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amusement-arcade-front-e1caee
+- 저장: assets-3d-polyfork amusement-arcade-front/amusement-arcade-front.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Amusement Parlour (slug amusement-parlour), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amusement-parlour-7eb45f
+- 저장: assets-3d-polyfork amusement-parlour/amusement-parlour.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anaesthesia Machine (slug anaesthesia-machine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anaesthesia-machine-da4f50
+- 저장: assets-3d-polyfork anaesthesia-machine/anaesthesia-machine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anakena Beach Tile (slug anakena-beach-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anakena-beach-tile-e07759
+- 저장: assets-3d-polyfork anakena-beach-tile/anakena-beach-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Analytical Balance (slug analytical-balance), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/analytical-balance-105d5c
+- 저장: assets-3d-polyfork analytical-balance/analytical-balance.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ancestral Shrine (slug ancestral-shrine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ancestral-shrine-de7ed2
+- 저장: assets-3d-polyfork ancestral-shrine/ancestral-shrine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anchor (slug anchor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anchor-789816
+- 저장: assets-3d-polyfork anchor/anchor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anchor Chain Run (slug anchor-chain-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anchor-chain-run-d58343
+- 저장: assets-3d-polyfork anchor-chain-run/anchor-chain-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ancient Dragon Skull (slug ancient-dragon-skull), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ancient-dragon-skull-7be378
+- 저장: assets-3d-polyfork ancient-dragon-skull/ancient-dragon-skull.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ancient Round Altar (slug ancient-round-altar), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ancient-round-altar-580847
+- 저장: assets-3d-polyfork ancient-round-altar/ancient-round-altar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Andon Floor Lantern (slug andon-floor-lantern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/andon-floor-lantern-b1b7ea
+- 저장: assets-3d-polyfork andon-floor-lantern/andon-floor-lantern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Angel of Independence, Mexico City (slug angel-of-independence-mexico-city), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/gilded-winged-victory-column-577635
+- 저장: assets-3d-polyfork angel-of-independence-mexico-city/angel-of-independence-mexico-city.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Angelfish (slug angelfish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/angelfish-base
+- 저장: assets-3d-polyfork angelfish/angelfish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Angler one (slug angler-one), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/angler-one-base
+- 저장: assets-3d-polyfork angler-one/angler-one.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ankylosaurus (slug ankylosaurus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ankylosaurus-base
+- 저장: assets-3d-polyfork ankylosaurus/ankylosaurus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ant Nest Chamber (slug ant-nest-chamber), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ant-nest-chamber-6b786b
+- 저장: assets-3d-polyfork ant-nest-chamber/ant-nest-chamber.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ant Nest Entrance Mound (slug ant-nest-entrance-mound), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ant-nest-entrance-mound-f6136c
+- 저장: assets-3d-polyfork ant-nest-entrance-mound/ant-nest-entrance-mound.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ant Pupa Cocoon (slug ant-pupa-cocoon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ant-pupa-cocoon-3e6ebd
+- 저장: assets-3d-polyfork ant-pupa-cocoon/ant-pupa-cocoon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ant queen (slug ant-queen), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ant-queen-base
+- 저장: assets-3d-polyfork ant-queen/ant-queen.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Ant Tunnel Run (slug ant-tunnel-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ant-tunnel-run-e4ce23
+- 저장: assets-3d-polyfork ant-tunnel-run/ant-tunnel-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Antenna Mast (slug antenna-mast), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/antenna-mast-0954b0
+- 저장: assets-3d-polyfork antenna-mast/antenna-mast.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anthropoid Gilded Coffin (slug anthropoid-gilded-coffin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anthropoid-gilded-coffin-ed7504
+- 저장: assets-3d-polyfork anthropoid-gilded-coffin/anthropoid-gilded-coffin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anti-Aircraft Gun (slug anti-aircraft-gun), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anti-aircraft-gun-93cc80
+- 저장: assets-3d-polyfork anti-aircraft-gun/anti-aircraft-gun.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anti-Aircraft Searchlight (slug anti-aircraft-searchlight), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anti-aircraft-searchlight-ba3f07
+- 저장: assets-3d-polyfork anti-aircraft-searchlight/anti-aircraft-searchlight.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anti-Tank Mine (slug anti-tank-mine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anti-tank-mine-4dde16
+- 저장: assets-3d-polyfork anti-tank-mine/anti-tank-mine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anvil (slug anvil), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anvil-0ad53c
+- 저장: assets-3d-polyfork anvil/anvil.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Anvil (1286cb) (slug anvil-1286cb), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anvil-1286cb
+- 저장: assets-3d-polyfork anvil-1286cb/anvil-1286cb.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Flaming Pearl (slug flaming-pearl), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/flaming-pearl-40f1aa
+- 저장: assets-3d-polyfork flaming-pearl/flaming-pearl.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Neutral Mask (slug neutral-mask), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/neutral-mask-3baec9
+- 저장: assets-3d-polyfork neutral-mask/neutral-mask.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 팩: Rock Cascade Waterfall (slug rock-cascade-waterfall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/rock-cascade-waterfall-ce12ca
+- 저장: assets-3d-polyfork rock-cascade-waterfall/rock-cascade-waterfall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5533→5571, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261218-21 자동 수집 등록 (3팩, 2026-12-18 21:17 KST)
 
 - 팩: Container Truck (slug container-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork

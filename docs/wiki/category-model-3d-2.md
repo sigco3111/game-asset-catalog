@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9d01d3edc17d6ba5f701637a1241562fa4bdda0b`
+> generated from `catalog.csv@54fc6da666b2e92783d10298f5e0b47d8f596fca`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3444개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3447개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 9쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md)
 
-현재 쪽: 400행 (전체 3444개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3447개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Neon Photostudio (HDRI)](https://polyhaven.com/a/neon_photostudio) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-neon_photostudio-v1/polyhaven-neon_photostudio.zip) | 2026-12-17 |
+| [Poly Haven Netball Court (HDRI)](https://polyhaven.com/a/netball_court) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-netball_court-v1/polyhaven-netball_court.zip) | 2026-12-17 |
+| [Poly Haven Neuer Zollhof (HDRI)](https://polyhaven.com/a/neuer_zollhof) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-neuer_zollhof-v1/polyhaven-neuer_zollhof.zip) | 2026-12-17 |
 | [Poly Haven Neurathen Rock Castle (HDRI)](https://polyhaven.com/a/neurathen_rock_castle) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-neurathen_rock_castle-v1/polyhaven-neurathen_rock_castle.zip) | 2026-12-17 |
 | [Poly Haven Newman Cafeteria (HDRI)](https://polyhaven.com/a/newman_cafeteria) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-newman_cafeteria-v1/polyhaven-newman_cafeteria.zip) | 2026-12-17 |
 | [Poly Haven Newman Lobby (HDRI)](https://polyhaven.com/a/newman_lobby) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-newman_lobby-v1/polyhaven-newman_lobby.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Low Spec Burger Demon](https://opengameart.org/content/low-spec-burger-demon) | `model-3d` | pistachio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-spec-burger-demon/oga-low-spec-burger-demon.zip) | 2026-12-16 |
 | [Low-poly porcelain terrain dioramas (6 tiles)](https://opengameart.org/content/low-poly-porcelain-terrain-dioramas-6-tiles) | `model-3d` | Mathieu Mari | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-porcelain-terrain-dioramas-6-tiles/oga-low-poly-porcelain-terrain-dioramas-6-tiles.zip) | 2026-12-16 |
 | [low-poly PSX Style Medieval Soldier \[Rigged + Animated\]](https://opengameart.org/content/low-poly-psx-style-medieval-soldier-rigged-animated) | `model-3d` | mujtaba-io | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-psx-style-medieval-soldier-rigged-animated/oga-low-poly-psx-style-medieval-soldier-rigged-animated.zip) | 2026-12-16 |
-| [Lowpoly pixelart vehicle.](https://opengameart.org/content/lowpoly-pixelart-vehicle) | `model-3d` | glebster51 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-pixelart-vehicle/oga-lowpoly-pixelart-vehicle.zip) | 2026-12-16 |
-| [Make up](https://opengameart.org/content/make-up) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-make-up-v1/oga-make-up.zip) | 2026-12-16 |
-| [Mast (Blender 4.2.5)](https://opengameart.org/content/mast-blender-425) | `model-3d` | Djsedj | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-mast-blender-425/oga-mast-blender-425.zip) | 2026-12-16 |

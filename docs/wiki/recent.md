@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9d01d3edc17d6ba5f701637a1241562fa4bdda0b`
+> generated from `catalog.csv@54fc6da666b2e92783d10298f5e0b47d8f596fca`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,7 +13,10 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Breakwater Run](https://polyfork.dev/asset/breakwater-run-cc4a7c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/breakwater-run/breakwater-run.zip) | 2026-12-18 |
+| [Ferris Wheel (88218a)](https://polyfork.dev/asset/ferris-wheel-88218a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ferris-wheel-88218a/ferris-wheel-88218a.zip) | 2026-12-18 |
 | [Harbour Gantry Crane](https://polyfork.dev/asset/harbour-gantry-crane-69be48) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-gantry-crane/harbour-gantry-crane.zip) | 2026-12-18 |
+| [Quay Wall Run](https://polyfork.dev/asset/quay-wall-run-cec8c1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/quay-wall-run/quay-wall-run.zip) | 2026-12-18 |
 | [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shaggy-monster/shaggy-monster.zip) | 2026-12-18 |
 | [Shipping Container](https://polyfork.dev/asset/shipping-container-4447b5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shipping-container/shipping-container.zip) | 2026-12-18 |
 | [20's studio camera](https://opengameart.org/content/20s-studio-camera) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-20s-studio-camera-v1/oga-20s-studio-camera.zip) | 2026-12-17 |
@@ -110,6 +113,3 @@
 | [Poly Haven Dark Autumn Forest (HDRI)](https://polyhaven.com/a/dark_autumn_forest) | `model-3d` | Greg Zaal, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dark_autumn_forest-v1/polyhaven-dark_autumn_forest.zip) | 2026-12-17 |
 | [Poly Haven De Balie (HDRI)](https://polyhaven.com/a/de_balie) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-de_balie-v1/polyhaven-de_balie.zip) | 2026-12-17 |
 | [Poly Haven Debris Basement Corridor (HDRI)](https://polyhaven.com/a/debris_basement_corridor) | `model-3d` | Elvis Posa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-debris_basement_corridor-v1/polyhaven-debris_basement_corridor.zip) | 2026-12-17 |
-| [Poly Haven Decor Shop (HDRI)](https://polyhaven.com/a/decor_shop) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-decor_shop-v1/polyhaven-decor_shop.zip) | 2026-12-17 |
-| [Poly Haven Delta 2 (HDRI)](https://polyhaven.com/a/delta_2) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-delta_2-v1/polyhaven-delta_2.zip) | 2026-12-17 |
-| [Poly Haven Derelict Airfield 01 (HDRI)](https://polyhaven.com/a/derelict_airfield_01) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-derelict_airfield_01-v1/polyhaven-derelict_airfield_01.zip) | 2026-12-17 |

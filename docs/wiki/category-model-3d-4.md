@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9d01d3edc17d6ba5f701637a1241562fa4bdda0b`
+> generated from `catalog.csv@54fc6da666b2e92783d10298f5e0b47d8f596fca`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **3444개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **3447개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 9쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md)
 
-현재 쪽: 400행 (전체 3444개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 3447개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Concrete Wall 001 (Texture)](https://polyhaven.com/a/concrete_wall_001) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-concrete_wall_001-v1/polyhaven-concrete_wall_001.zip) | 2026-12-16 |
+| [Poly Haven Concrete Wall 002 (Texture)](https://polyhaven.com/a/t_concrete_wall_002) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-t_concrete_wall_002-v1/polyhaven-t_concrete_wall_002.zip) | 2026-12-16 |
+| [Poly Haven Concrete Wall 003 (Texture)](https://polyhaven.com/a/concrete_wall_003) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-concrete_wall_003-v1/polyhaven-concrete_wall_003.zip) | 2026-12-16 |
 | [Poly Haven Concrete Wall 004 (Texture)](https://polyhaven.com/a/concrete_wall_004) | `model-3d` | Dario Barresi, Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-concrete_wall_004-v1/polyhaven-concrete_wall_004.zip) | 2026-12-16 |
 | [Poly Haven Concrete Wall 005 (Texture)](https://polyhaven.com/a/concrete_wall_005) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-concrete_wall_005-v1/polyhaven-concrete_wall_005.zip) | 2026-12-16 |
 | [Poly Haven Concrete Wall 006 (Texture)](https://polyhaven.com/a/concrete_wall_006) | `model-3d` | Dario Barresi, Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-concrete_wall_006-v1/polyhaven-concrete_wall_006.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Reed Roof 04 (Texture)](https://polyhaven.com/a/reed_roof_04) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-reed_roof_04-v1/polyhaven-reed_roof_04.zip) | 2026-12-16 |
 | [Poly Haven Ribbed Concrete Wall (Texture)](https://polyhaven.com/a/ribbed_concrete_wall) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-ribbed_concrete_wall-v1/polyhaven-ribbed_concrete_wall.zip) | 2026-12-16 |
 | [Poly Haven Ribbed Corduroy (Texture)](https://polyhaven.com/a/ribbed_corduroy) | `model-3d` | colormass, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-ribbed_corduroy-v1/polyhaven-ribbed_corduroy.zip) | 2026-12-16 |
-| [Poly Haven Riet 01 (Texture)](https://polyhaven.com/a/riet_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-riet_01-v1/polyhaven-riet_01.zip) | 2026-12-16 |
-| [Poly Haven River Small Rocks (Texture)](https://polyhaven.com/a/river_small_rocks) | `model-3d` | Rob Tuytel, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-river_small_rocks-v1/polyhaven-river_small_rocks.zip) | 2026-12-16 |
-| [Poly Haven Road Damaged (Texture)](https://polyhaven.com/a/road_damaged) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-road_damaged-v1/polyhaven-road_damaged.zip) | 2026-12-16 |

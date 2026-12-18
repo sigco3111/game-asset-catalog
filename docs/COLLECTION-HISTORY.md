@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261218-09 자동 수집 등록 (3팩, 2026-12-18 09:35 KST)
+
+- 팩: Breakwater Run (slug breakwater-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/breakwater-run-cc4a7c
+- 저장: assets-3d-polyfork breakwater-run/breakwater-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5202→5205, 기존 행 불변 확인
+- 팩: Ferris Wheel (88218a) (slug ferris-wheel-88218a), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ferris-wheel-88218a
+- 저장: assets-3d-polyfork ferris-wheel-88218a/ferris-wheel-88218a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5202→5205, 기존 행 불변 확인
+- 팩: Quay Wall Run (slug quay-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/quay-wall-run-cec8c1
+- 저장: assets-3d-polyfork quay-wall-run/quay-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5202→5205, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261218-05 자동 수집 등록 (3팩, 2026-12-18 05:47 KST)
 
 - 팩: Harbour Gantry Crane (slug harbour-gantry-crane), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5d6312be3672f8fab14a9e72fb242224a671d914`
+> generated from `catalog.csv@dd9de7b2492a6705a8d0f50c059f56bcfab18f45`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5464개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5495개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 540 | 540 | 예 |
+| cc-by | CC-BY | 571 | 571 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 393 |
+| CC-BY 4.0 | cc-by | O | 424 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,16 +59,47 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 683개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 714개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [1970s Daylight Discharge Lamp](https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd) | Polyfork | CC-BY 4.0 | 1970s Daylight Discharge Lamp by Polyfork (https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd), CC BY 4.0 | 2026-12-18 |
+| [35 mm Reflex Camera on Tripod](https://polyfork.dev/asset/35-mm-reflex-camera-dc12e7) | Polyfork | CC-BY 4.0 | 35 mm Reflex Camera on Tripod by Polyfork (https://polyfork.dev/asset/35-mm-reflex-camera-dc12e7), CC BY 4.0 | 2026-12-18 |
+| [A-Frame Cabin](https://polyfork.dev/asset/a-frame-cabin-6cb550) | Polyfork | CC-BY 4.0 | A-Frame Cabin by Polyfork (https://polyfork.dev/asset/a-frame-cabin-6cb550), CC BY 4.0 | 2026-12-18 |
+| [A-Frame Cut Tree Rack](https://polyfork.dev/asset/a-frame-cut-tree-7bb743) | Polyfork | CC-BY 4.0 | A-Frame Cut Tree Rack by Polyfork (https://polyfork.dev/asset/a-frame-cut-tree-7bb743), CC BY 4.0 | 2026-12-18 |
+| [Abandoned Shopping Trolley](https://polyfork.dev/asset/abandoned-shopping-trolley-3de6cb) | Polyfork | CC-BY 4.0 | Abandoned Shopping Trolley by Polyfork (https://polyfork.dev/asset/abandoned-shopping-trolley-3de6cb), CC BY 4.0 | 2026-12-18 |
+| [Above-Ground Pool](https://polyfork.dev/asset/above-ground-pool-95b23e) | Polyfork | CC-BY 4.0 | Above-Ground Pool by Polyfork (https://polyfork.dev/asset/above-ground-pool-95b23e), CC BY 4.0 | 2026-12-18 |
+| [Acanthus Clump](https://polyfork.dev/asset/acanthus-clump-822b59) | Polyfork | CC-BY 4.0 | Acanthus Clump by Polyfork (https://polyfork.dev/asset/acanthus-clump-822b59), CC BY 4.0 | 2026-12-18 |
+| [Access Control Speedgate](https://polyfork.dev/asset/access-control-speedgate-19705e) | Polyfork | CC-BY 4.0 | Access Control Speedgate by Polyfork (https://polyfork.dev/asset/access-control-speedgate-19705e), CC BY 4.0 | 2026-12-18 |
+| [Access Ladder](https://polyfork.dev/asset/access-ladder-dcc590) | Polyfork | CC-BY 4.0 | Access Ladder by Polyfork (https://polyfork.dev/asset/access-ladder-dcc590), CC BY 4.0 | 2026-12-18 |
+| [Access Stair](https://polyfork.dev/asset/access-stair-fde618) | Polyfork | CC-BY 4.0 | Access Stair by Polyfork (https://polyfork.dev/asset/access-stair-fde618), CC BY 4.0 | 2026-12-18 |
+| [Acorn](https://polyfork.dev/asset/acorn-6b2dd9) | Polyfork | CC-BY 4.0 | Acorn by Polyfork (https://polyfork.dev/asset/acorn-6b2dd9), CC BY 4.0 | 2026-12-18 |
+| [Acorn Cup](https://polyfork.dev/asset/acorn-cup-0ed13c) | Polyfork | CC-BY 4.0 | Acorn Cup by Polyfork (https://polyfork.dev/asset/acorn-cup-0ed13c), CC BY 4.0 | 2026-12-18 |
+| [Acoustic Ceiling Baffle](https://polyfork.dev/asset/acoustic-ceiling-baffle-fa3c11) | Polyfork | CC-BY 4.0 | Acoustic Ceiling Baffle by Polyfork (https://polyfork.dev/asset/acoustic-ceiling-baffle-fa3c11), CC BY 4.0 | 2026-12-18 |
+| [Acoustic Phone Booth](https://polyfork.dev/asset/acoustic-phone-booth-11b8bc) | Polyfork | CC-BY 4.0 | Acoustic Phone Booth by Polyfork (https://polyfork.dev/asset/acoustic-phone-booth-11b8bc), CC BY 4.0 | 2026-12-18 |
+| [Acoustic Planter Divider](https://polyfork.dev/asset/acoustic-planter-divider-3e9130) | Polyfork | CC-BY 4.0 | Acoustic Planter Divider by Polyfork (https://polyfork.dev/asset/acoustic-planter-divider-3e9130), CC BY 4.0 | 2026-12-18 |
+| [Adjustable Bay Stilt](https://polyfork.dev/asset/adjustable-bay-stilt-426c90) | Polyfork | CC-BY 4.0 | Adjustable Bay Stilt by Polyfork (https://polyfork.dev/asset/adjustable-bay-stilt-426c90), CC BY 4.0 | 2026-12-18 |
+| [Adjustable Hearth Cooking Lift](https://polyfork.dev/asset/adjustable-hearth-cooking-lift-bc42d1) | Polyfork | CC-BY 4.0 | Adjustable Hearth Cooking Lift by Polyfork (https://polyfork.dev/asset/adjustable-hearth-cooking-lift-bc42d1), CC BY 4.0 | 2026-12-18 |
+| [Admiralty Anchor](https://polyfork.dev/asset/admiralty-anchor-bd6882) | Polyfork | CC-BY 4.0 | Admiralty Anchor by Polyfork (https://polyfork.dev/asset/admiralty-anchor-bd6882), CC BY 4.0 | 2026-12-18 |
+| [Adobe Colonial Farmhouse](https://polyfork.dev/asset/adobe-colonial-farmhouse-cf13d8) | Polyfork | CC-BY 4.0 | Adobe Colonial Farmhouse by Polyfork (https://polyfork.dev/asset/adobe-colonial-farmhouse-cf13d8), CC BY 4.0 | 2026-12-18 |
+| [Adobe Tapia Wall Run](https://polyfork.dev/asset/adobe-tapia-wall-run-074dd5) | Polyfork | CC-BY 4.0 | Adobe Tapia Wall Run by Polyfork (https://polyfork.dev/asset/adobe-tapia-wall-run-074dd5), CC BY 4.0 | 2026-12-18 |
+| [Adventurer's Backpack](https://polyfork.dev/asset/adventurer-s-backpack-b1365c) | Polyfork | CC-BY 4.0 | Adventurer's Backpack by Polyfork (https://polyfork.dev/asset/adventurer-s-backpack-b1365c), CC BY 4.0 | 2026-12-18 |
+| [Advertising Hoarding Run](https://polyfork.dev/asset/advertising-hoarding-run-efe4bc) | Polyfork | CC-BY 4.0 | Advertising Hoarding Run by Polyfork (https://polyfork.dev/asset/advertising-hoarding-run-efe4bc), CC BY 4.0 | 2026-12-18 |
+| [Agave](https://polyfork.dev/asset/agave-faf53a) | Polyfork | CC-BY 4.0 | Agave by Polyfork (https://polyfork.dev/asset/agave-faf53a), CC BY 4.0 | 2026-12-18 |
+| [Agile Starfighter](https://polyfork.dev/asset/agile-starfighter-89805f) | Polyfork | CC-BY 4.0 | Agile Starfighter by Polyfork (https://polyfork.dev/asset/agile-starfighter-89805f), CC BY 4.0 | 2026-12-18 |
+| [Agility Bag Set](https://polyfork.dev/asset/agility-bag-set-e25fcd) | Polyfork | CC-BY 4.0 | Agility Bag Set by Polyfork (https://polyfork.dev/asset/agility-bag-set-e25fcd), CC BY 4.0 | 2026-12-18 |
+| [Agility Ladder](https://polyfork.dev/asset/agility-ladder-2a8267) | Polyfork | CC-BY 4.0 | Agility Ladder by Polyfork (https://polyfork.dev/asset/agility-ladder-2a8267), CC BY 4.0 | 2026-12-18 |
+| [Ahu Platform Bay](https://polyfork.dev/asset/ahu-platform-bay-ffe2b7) | Polyfork | CC-BY 4.0 | Ahu Platform Bay by Polyfork (https://polyfork.dev/asset/ahu-platform-bay-ffe2b7), CC BY 4.0 | 2026-12-18 |
+| [Air Ambulance Helicopter](https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc) | Polyfork | CC-BY 4.0 | Air Ambulance Helicopter by Polyfork (https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc), CC BY 4.0 | 2026-12-18 |
 | [Breakwater Run](https://polyfork.dev/asset/breakwater-run-cc4a7c) | Polyfork | CC-BY 4.0 | Breakwater Run by Polyfork (https://polyfork.dev/asset/breakwater-run-cc4a7c), CC BY 4.0 | 2026-12-18 |
+| [Brick Harbour Warehouse](https://polyfork.dev/asset/brick-harbour-warehouse-ff7929) | Polyfork | CC-BY 4.0 | Brick Harbour Warehouse by Polyfork (https://polyfork.dev/asset/brick-harbour-warehouse-ff7929), CC BY 4.0 | 2026-12-18 |
+| [Delivery Tricycle](https://polyfork.dev/asset/delivery-tricycle-843727) | Polyfork | CC-BY 4.0 | Delivery Tricycle by Polyfork (https://polyfork.dev/asset/delivery-tricycle-843727), CC BY 4.0 | 2026-12-18 |
 | [Ferris Wheel (88218a)](https://polyfork.dev/asset/ferris-wheel-88218a) | Polyfork | CC-BY 4.0 | Ferris Wheel by Polyfork (https://polyfork.dev/asset/ferris-wheel-88218a), CC BY 4.0 | 2026-12-18 |
 | [Harbour Gantry Crane](https://polyfork.dev/asset/harbour-gantry-crane-69be48) | Polyfork | CC-BY 4.0 | Harbour Gantry Crane by Polyfork (https://polyfork.dev/asset/harbour-gantry-crane-69be48), CC BY 4.0 | 2026-12-18 |
 | [Quay Wall Run](https://polyfork.dev/asset/quay-wall-run-cec8c1) | Polyfork | CC-BY 4.0 | Quay Wall Run by Polyfork (https://polyfork.dev/asset/quay-wall-run-cec8c1), CC BY 4.0 | 2026-12-18 |
 | [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) | Polyfork | CC-BY 4.0 | Shaggy monster by Polyfork (https://polyfork.dev/asset/shaggy-monster-base), CC BY 4.0 | 2026-12-18 |
 | [Shipping Container](https://polyfork.dev/asset/shipping-container-4447b5) | Polyfork | CC-BY 4.0 | Shipping Container by Polyfork (https://polyfork.dev/asset/shipping-container-4447b5), CC BY 4.0 | 2026-12-18 |
+| [Shopping Cart](https://polyfork.dev/asset/shopping-cart-369d44) | Polyfork | CC-BY 4.0 | Shopping Cart by Polyfork (https://polyfork.dev/asset/shopping-cart-369d44), CC BY 4.0 | 2026-12-18 |
 | [Anger Light Cluster](https://polyfork.dev/asset/anger-light-cluster-f13e2d) | Polyfork | CC-BY 4.0 | Anger Light Cluster by Polyfork (https://polyfork.dev/asset/anger-light-cluster-f13e2d), CC BY 4.0 | 2026-12-17 |
 | [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | Polyfork | CC-BY 4.0 | Burrow Cave Mound by Polyfork (https://polyfork.dev/asset/burrow-cave-mound-73112f), CC BY 4.0 | 2026-12-17 |
 | [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | Polyfork | CC-BY 4.0 | Calm Light Cluster by Polyfork (https://polyfork.dev/asset/calm-light-cluster-fc8db2), CC BY 4.0 | 2026-12-17 |

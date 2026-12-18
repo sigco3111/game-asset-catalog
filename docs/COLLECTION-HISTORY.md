@@ -1,5 +1,133 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261218-14 자동 수집 등록 (31팩, 2026-12-18 14:55 KST)
+
+- 팩: 1970s Daylight Discharge Lamp (slug 1970s-daylight-discharge-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/1970s-daylight-discharge-lamp-4113bd
+- 저장: assets-3d-polyfork 1970s-daylight-discharge-lamp/1970s-daylight-discharge-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: 35 mm Reflex Camera on Tripod (slug 35-mm-reflex-camera-on-tripod), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/35-mm-reflex-camera-dc12e7
+- 저장: assets-3d-polyfork 35-mm-reflex-camera-on-tripod/35-mm-reflex-camera-on-tripod.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: A-Frame Cabin (slug a-frame-cabin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/a-frame-cabin-6cb550
+- 저장: assets-3d-polyfork a-frame-cabin/a-frame-cabin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: A-Frame Cut Tree Rack (slug a-frame-cut-tree-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/a-frame-cut-tree-7bb743
+- 저장: assets-3d-polyfork a-frame-cut-tree-rack/a-frame-cut-tree-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Abandoned Shopping Trolley (slug abandoned-shopping-trolley), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/abandoned-shopping-trolley-3de6cb
+- 저장: assets-3d-polyfork abandoned-shopping-trolley/abandoned-shopping-trolley.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Above-Ground Pool (slug above-ground-pool), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/above-ground-pool-95b23e
+- 저장: assets-3d-polyfork above-ground-pool/above-ground-pool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Acanthus Clump (slug acanthus-clump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/acanthus-clump-822b59
+- 저장: assets-3d-polyfork acanthus-clump/acanthus-clump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Access Control Speedgate (slug access-control-speedgate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/access-control-speedgate-19705e
+- 저장: assets-3d-polyfork access-control-speedgate/access-control-speedgate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Access Ladder (slug access-ladder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/access-ladder-dcc590
+- 저장: assets-3d-polyfork access-ladder/access-ladder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Access Stair (slug access-stair), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/access-stair-fde618
+- 저장: assets-3d-polyfork access-stair/access-stair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Acorn (slug acorn), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/acorn-6b2dd9
+- 저장: assets-3d-polyfork acorn/acorn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Acorn Cup (slug acorn-cup), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/acorn-cup-0ed13c
+- 저장: assets-3d-polyfork acorn-cup/acorn-cup.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Acoustic Ceiling Baffle (slug acoustic-ceiling-baffle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/acoustic-ceiling-baffle-fa3c11
+- 저장: assets-3d-polyfork acoustic-ceiling-baffle/acoustic-ceiling-baffle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Acoustic Phone Booth (slug acoustic-phone-booth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/acoustic-phone-booth-11b8bc
+- 저장: assets-3d-polyfork acoustic-phone-booth/acoustic-phone-booth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Acoustic Planter Divider (slug acoustic-planter-divider), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/acoustic-planter-divider-3e9130
+- 저장: assets-3d-polyfork acoustic-planter-divider/acoustic-planter-divider.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Adjustable Bay Stilt (slug adjustable-bay-stilt), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adjustable-bay-stilt-426c90
+- 저장: assets-3d-polyfork adjustable-bay-stilt/adjustable-bay-stilt.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Adjustable Hearth Cooking Lift (slug adjustable-hearth-cooking-lift), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adjustable-hearth-cooking-lift-bc42d1
+- 저장: assets-3d-polyfork adjustable-hearth-cooking-lift/adjustable-hearth-cooking-lift.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Admiralty Anchor (slug admiralty-anchor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/admiralty-anchor-bd6882
+- 저장: assets-3d-polyfork admiralty-anchor/admiralty-anchor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Adobe Colonial Farmhouse (slug adobe-colonial-farmhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adobe-colonial-farmhouse-cf13d8
+- 저장: assets-3d-polyfork adobe-colonial-farmhouse/adobe-colonial-farmhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Adobe Tapia Wall Run (slug adobe-tapia-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adobe-tapia-wall-run-074dd5
+- 저장: assets-3d-polyfork adobe-tapia-wall-run/adobe-tapia-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Adventurer's Backpack (slug adventurer-s-backpack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adventurer-s-backpack-b1365c
+- 저장: assets-3d-polyfork adventurer-s-backpack/adventurer-s-backpack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Advertising Hoarding Run (slug advertising-hoarding-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/advertising-hoarding-run-efe4bc
+- 저장: assets-3d-polyfork advertising-hoarding-run/advertising-hoarding-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Agave (slug agave), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/agave-faf53a
+- 저장: assets-3d-polyfork agave/agave.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Agile Starfighter (slug agile-starfighter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/agile-starfighter-89805f
+- 저장: assets-3d-polyfork agile-starfighter/agile-starfighter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Agility Bag Set (slug agility-bag-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/agility-bag-set-e25fcd
+- 저장: assets-3d-polyfork agility-bag-set/agility-bag-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Agility Ladder (slug agility-ladder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/agility-ladder-2a8267
+- 저장: assets-3d-polyfork agility-ladder/agility-ladder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Ahu Platform Bay (slug ahu-platform-bay), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ahu-platform-bay-ffe2b7
+- 저장: assets-3d-polyfork ahu-platform-bay/ahu-platform-bay.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Air Ambulance Helicopter (slug air-ambulance-helicopter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc
+- 저장: assets-3d-polyfork air-ambulance-helicopter/air-ambulance-helicopter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Brick Harbour Warehouse (slug brick-harbour-warehouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brick-harbour-warehouse-ff7929
+- 저장: assets-3d-polyfork brick-harbour-warehouse/brick-harbour-warehouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Delivery Tricycle (slug delivery-tricycle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/delivery-tricycle-843727
+- 저장: assets-3d-polyfork delivery-tricycle/delivery-tricycle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 팩: Shopping Cart (slug shopping-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shopping-cart-369d44
+- 저장: assets-3d-polyfork shopping-cart/shopping-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5464→5495, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261218-12 자동 수집 등록 (259팩, 2026-12-18 12:27 KST)
 
 - 팩: 2 Doors white placard (slug oga-2-doors-white-placard), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT

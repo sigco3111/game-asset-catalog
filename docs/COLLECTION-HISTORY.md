@@ -1,5 +1,301 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261220-02 자동 수집 등록 (73팩, 2026-12-20 02:55 KST)
+
+- 팩: Avenue Street Light (slug avenue-street-light), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/avenue-street-light-b7000e
+- 저장: assets-3d-polyfork avenue-street-light/avenue-street-light.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Aviation Fuel Tanker Truck (slug aviation-fuel-tanker-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aviation-fuel-tanker-truck-37ed29
+- 저장: assets-3d-polyfork aviation-fuel-tanker-truck/aviation-fuel-tanker-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Avocado (slug avocado), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/avocado-85f504
+- 저장: assets-3d-polyfork avocado/avocado.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Axe (slug axe), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/axe-b545d6
+- 저장: assets-3d-polyfork axe/axe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Axis Triad (slug axis-triad), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/axis-triad-187443
+- 저장: assets-3d-polyfork axis-triad/axis-triad.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Azalea Bush (slug azalea-bush), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/azalea-bush-7bb14d
+- 저장: assets-3d-polyfork azalea-bush/azalea-bush.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Azalea Hedge Planter Run (slug azalea-hedge-planter-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/azalea-hedge-planter-run-cb5c3c
+- 저장: assets-3d-polyfork azalea-hedge-planter-run/azalea-hedge-planter-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Baccarat Table (slug baccarat-table), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baccarat-table-8b4183
+- 저장: assets-3d-polyfork baccarat-table/baccarat-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Back-Bar Shelf and Mirror (slug back-bar-shelf-and-mirror), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/back-bar-shelf-and-f5f279
+- 저장: assets-3d-polyfork back-bar-shelf-and-mirror/back-bar-shelf-and-mirror.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Back Bar Shelf Unit (slug back-bar-shelf-unit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/back-bar-shelf-unit-11ab89
+- 저장: assets-3d-polyfork back-bar-shelf-unit/back-bar-shelf-unit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Back-Bracing Run (slug back-bracing-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/back-bracing-run-91fe8a
+- 저장: assets-3d-polyfork back-bracing-run/back-bracing-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Back-to-Back Promenade Bench (slug back-to-back-promenade-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/back-to-back-promenade-8c153b
+- 저장: assets-3d-polyfork back-to-back-promenade-bench/back-to-back-promenade-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backhoe Loader (slug backhoe-loader), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backhoe-loader-66dccb
+- 저장: assets-3d-polyfork backhoe-loader/backhoe-loader.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backlit Onyx Back-Bar Run (slug backlit-onyx-back-bar-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backlit-onyx-back-bar-0cb6e3
+- 저장: assets-3d-polyfork backlit-onyx-back-bar-run/backlit-onyx-back-bar-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backpacker (slug backpacker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backpacker-f56207
+- 저장: assets-3d-polyfork backpacker/backpacker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backyard Barbecue Grill (slug backyard-barbecue-grill), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backyard-barbecue-grill-84d4ef
+- 저장: assets-3d-polyfork backyard-barbecue-grill/backyard-barbecue-grill.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backyard Deck Module (slug backyard-deck-module), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backyard-deck-module-17ae3a
+- 저장: assets-3d-polyfork backyard-deck-module/backyard-deck-module.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backyard Doghouse (slug backyard-doghouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backyard-doghouse-50a492
+- 저장: assets-3d-polyfork backyard-doghouse/backyard-doghouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backyard Garden Shed (slug backyard-garden-shed), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backyard-garden-shed-38d79f
+- 저장: assets-3d-polyfork backyard-garden-shed/backyard-garden-shed.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backyard Swing Set (slug backyard-swing-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backyard-swing-set-38637e
+- 저장: assets-3d-polyfork backyard-swing-set/backyard-swing-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Backyard Trampoline (slug backyard-trampoline), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/backyard-trampoline-2779ec
+- 저장: assets-3d-polyfork backyard-trampoline/backyard-trampoline.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bacon Strip (slug bacon-strip), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bacon-strip-8c64c7
+- 저장: assets-3d-polyfork bacon-strip/bacon-strip.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bagel (slug bagel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bagel-d8a6bb
+- 저장: assets-3d-polyfork bagel/bagel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Baggage Cart (slug baggage-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baggage-cart-b1bb82
+- 저장: assets-3d-polyfork baggage-cart/baggage-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Baggage Handler (slug baggage-handler), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baggage-handler-0823f5
+- 저장: assets-3d-polyfork baggage-handler/baggage-handler.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Baggage Reclaim Carousel (slug baggage-reclaim-carousel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baggage-reclaim-carousel-7ceef0
+- 저장: assets-3d-polyfork baggage-reclaim-carousel/baggage-reclaim-carousel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Baguette (slug baguette), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baguette-4eb3a2
+- 저장: assets-3d-polyfork baguette/baguette.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bailey Bridge Section (slug bailey-bridge-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bailey-bridge-section-d5c408
+- 저장: assets-3d-polyfork bailey-bridge-section/bailey-bridge-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Ball Bin (slug ball-bin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ball-bin-3198fe
+- 저장: assets-3d-polyfork ball-bin/ball-bin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Ball Cart (slug ball-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ball-cart-8274fd
+- 저장: assets-3d-polyfork ball-cart/ball-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Ballast Heap (slug ballast-heap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ballast-heap-2fb138
+- 저장: assets-3d-polyfork ballast-heap/ballast-heap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Balloon seller (slug balloon-seller), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/balloon-seller-base
+- 저장: assets-3d-polyfork balloon-seller/balloon-seller.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Balustrade Railing Run (slug balustrade-railing-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/balustrade-railing-run-2be0d5
+- 저장: assets-3d-polyfork balustrade-railing-run/balustrade-railing-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bamboo Grove Clump (slug bamboo-grove-clump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bamboo-grove-clump-7c747d
+- 저장: assets-3d-polyfork bamboo-grove-clump/bamboo-grove-clump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bamboo Notice Board (slug bamboo-notice-board), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bamboo-notice-board-f1e26d
+- 저장: assets-3d-polyfork bamboo-notice-board/bamboo-notice-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bamboo Stalk (slug bamboo-stalk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bamboo-stalk-e4d362
+- 저장: assets-3d-polyfork bamboo-stalk/bamboo-stalk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Banana (slug banana), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/banana-09c206
+- 저장: assets-3d-polyfork banana/banana.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Banana Plant (slug banana-plant), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/banana-plant-978d7f
+- 저장: assets-3d-polyfork banana-plant/banana-plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Band Stage (slug band-stage), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/band-stage-bf9117
+- 저장: assets-3d-polyfork band-stage/band-stage.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Banded Cash Bundle (slug banded-cash-bundle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/banded-cash-bundle-7da278
+- 저장: assets-3d-polyfork banded-cash-bundle/banded-cash-bundle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bandra-Worli Sea Link, Mumbai (slug bandra-worli-sea-link-mumbai), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/twin-pylon-cable-stayed-63f844
+- 저장: assets-3d-polyfork bandra-worli-sea-link-mumbai/bandra-worli-sea-link-mumbai.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bangasa Paper Umbrella (slug bangasa-paper-umbrella), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bangasa-paper-umbrella-402f7b
+- 저장: assets-3d-polyfork bangasa-paper-umbrella/bangasa-paper-umbrella.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Banggai Cardinalfish (slug banggai-cardinalfish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/banggai-cardinalfish-21f6fc
+- 저장: assets-3d-polyfork banggai-cardinalfish/banggai-cardinalfish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bank (slug bank), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bank-414f6b
+- 저장: assets-3d-polyfork bank/bank.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Banquet Couch of the Gods (slug banquet-couch-of-the-gods), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/banquet-couch-of-the-45b808
+- 저장: assets-3d-polyfork banquet-couch-of-the-gods/banquet-couch-of-the-gods.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Banquette Bench Run (slug banquette-bench-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/banquette-bench-run-8e972f
+- 저장: assets-3d-polyfork banquette-bench-run/banquette-bench-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bar Counter Run (slug bar-counter-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bar-counter-run-ab3b08
+- 저장: assets-3d-polyfork bar-counter-run/bar-counter-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bar Stool (slug bar-stool), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bar-stool-0de3c8
+- 저장: assets-3d-polyfork bar-stool/bar-stool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bar Stool (878f03) (slug bar-stool-878f03), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bar-stool-878f03
+- 저장: assets-3d-polyfork bar-stool-878f03/bar-stool-878f03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bar-Top Video Poker Unit (slug bar-top-video-poker-unit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bar-top-video-poker-d53867
+- 저장: assets-3d-polyfork bar-top-video-poker-unit/bar-top-video-poker-unit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barbarian Miniature (slug barbarian-miniature), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barbarian-miniature-983b18
+- 저장: assets-3d-polyfork barbarian-miniature/barbarian-miniature.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barbed Wire Fence Section (slug barbed-wire-fence-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barbed-wire-fence-section-a01906
+- 저장: assets-3d-polyfork barbed-wire-fence-section/barbed-wire-fence-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barber and Bath House (slug barber-and-bath-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barber-and-bath-house-e0ff5c
+- 저장: assets-3d-polyfork barber-and-bath-house/barber-and-bath-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bard Miniature (slug bard-miniature), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bard-miniature-274f82
+- 저장: assets-3d-polyfork bard-miniature/bard-miniature.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barded War Horse (slug barded-war-horse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barded-war-horse-6e921e
+- 저장: assets-3d-polyfork barded-war-horse/barded-war-horse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bare Mountain Rowan (slug bare-mountain-rowan), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bare-mountain-rowan-10e72e
+- 저장: assets-3d-polyfork bare-mountain-rowan/bare-mountain-rowan.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Bare Thorn Bush (slug bare-thorn-bush), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bare-thorn-bush-91a238
+- 저장: assets-3d-polyfork bare-thorn-bush/bare-thorn-bush.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barista (slug barista), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barista-505240
+- 저장: assets-3d-polyfork barista/barista.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barnacled Ghost Captain (slug barnacled-ghost-captain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/undead-pirate-608c9b
+- 저장: assets-3d-polyfork barnacled-ghost-captain/barnacled-ghost-captain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Baroque Panelled Wall (slug baroque-panelled-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baroque-panelled-wall-8658ed
+- 저장: assets-3d-polyfork baroque-panelled-wall/baroque-panelled-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barracuda (slug barracuda), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barracuda-base
+- 저장: assets-3d-polyfork barracuda/barracuda.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barrage Balloon (slug barrage-balloon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrage-balloon-2edc43
+- 저장: assets-3d-polyfork barrage-balloon/barrage-balloon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barred Cell Door (slug barred-cell-door), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barred-cell-door-571e9c
+- 저장: assets-3d-polyfork barred-cell-door/barred-cell-door.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barred Portcullis (slug barred-portcullis), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barred-portcullis-2aa444
+- 저장: assets-3d-polyfork barred-portcullis/barred-portcullis.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barrel (slug barrel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrel-8d63c4
+- 저장: assets-3d-polyfork barrel/barrel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barrel (aadc94) (slug barrel-aadc94), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrel-aadc94
+- 저장: assets-3d-polyfork barrel-aadc94/barrel-aadc94.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barrel Cactus (slug barrel-cactus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrel-cactus-2bc75a
+- 저장: assets-3d-polyfork barrel-cactus/barrel-cactus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barrel Organ Cart (slug barrel-organ-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrel-organ-cart-30799d
+- 저장: assets-3d-polyfork barrel-organ-cart/barrel-organ-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Barrel Sponge (slug barrel-sponge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrel-sponge-ab460c
+- 저장: assets-3d-polyfork barrel-sponge/barrel-sponge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Basalt Boulder (slug basalt-boulder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/basalt-boulder-a1929c
+- 저장: assets-3d-polyfork basalt-boulder/basalt-boulder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Custom House, The Bund, Shanghai (slug custom-house-the-bund-shanghai), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713
+- 저장: assets-3d-polyfork custom-house-the-bund-shanghai/custom-house-the-bund-shanghai.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Metropolitan Cathedral, Santiago (slug metropolitan-cathedral-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/neoclassical-grey-ashlar-twin-9dbb79
+- 저장: assets-3d-polyfork metropolitan-cathedral-santiago/metropolitan-cathedral-santiago.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 팩: Palacio de Bellas Artes, Mexico City (slug palacio-de-bellas-artes-mexico-city), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/white-marble-orange-domed-e052c7
+- 저장: assets-3d-polyfork palacio-de-bellas-artes-mexico-city/palacio-de-bellas-artes-mexico-city.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5653→5726, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261219-22 자동 수집 등록 (3팩, 2026-12-19 22:14 KST)
 
 - 팩: Casa Rosada, Buenos Aires (slug casa-rosada-buenos-aires), 라이선스: CC-BY 4.0, 제작자: Polyfork

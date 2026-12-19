@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7540cbb2cf474a1da9d9746783b5257e823b7a04`
+> generated from `catalog.csv@b5c8a1b48ceb2328c526ba3a00ad4127ca270f01`
 
 # 투사체 이펙트 모음
 

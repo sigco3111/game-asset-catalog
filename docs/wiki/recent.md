@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7540cbb2cf474a1da9d9746783b5257e823b7a04`
+> generated from `catalog.csv@b5c8a1b48ceb2328c526ba3a00ad4127ca270f01`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -84,8 +84,11 @@
 | [Avatar Frame](https://polyfork.dev/asset/avatar-frame-793ad0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avatar-frame/avatar-frame.zip) | 2026-12-19 |
 | [Avenue Road Tile](https://polyfork.dev/asset/avenue-road-tile-3cce24) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avenue-road-tile/avenue-road-tile.zip) | 2026-12-19 |
 | [Bichon frise](https://polyfork.dev/asset/bichon-frise-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bichon-frise/bichon-frise.zip) | 2026-12-19 |
+| [Casa Rosada, Buenos Aires](https://polyfork.dev/asset/dusty-pink-presidential-triumphal-75bedb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/casa-rosada-buenos-aires/casa-rosada-buenos-aires.zip) | 2026-12-19 |
+| [Chapultepec Castle, Mexico City](https://polyfork.dev/asset/hilltop-neoclassical-palace-with-e10ca4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chapultepec-castle-mexico-city/chapultepec-castle-mexico-city.zip) | 2026-12-19 |
 | [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fear-light-cluster/fear-light-cluster.zip) | 2026-12-19 |
 | [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fragmented-face-sculpture/fragmented-face-sculpture.zip) | 2026-12-19 |
+| [Metropolitan Cathedral, Mexico City](https://polyfork.dev/asset/baroque-twin-tower-stone-1f2098) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/metropolitan-cathedral-mexico-city/metropolitan-cathedral-mexico-city.zip) | 2026-12-19 |
 | [Ocotillo](https://polyfork.dev/asset/ocotillo-d7fd28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ocotillo/ocotillo.zip) | 2026-12-19 |
 | [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ragdoll-cat/ragdoll-cat.zip) | 2026-12-19 |
 | [Rope Knot](https://polyfork.dev/asset/rope-knot-f7b0d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rope-knot/rope-knot.zip) | 2026-12-19 |
@@ -110,6 +113,3 @@
 | [Acoustic Ceiling Baffle](https://polyfork.dev/asset/acoustic-ceiling-baffle-fa3c11) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acoustic-ceiling-baffle/acoustic-ceiling-baffle.zip) | 2026-12-18 |
 | [Acoustic Phone Booth](https://polyfork.dev/asset/acoustic-phone-booth-11b8bc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acoustic-phone-booth/acoustic-phone-booth.zip) | 2026-12-18 |
 | [Acoustic Planter Divider](https://polyfork.dev/asset/acoustic-planter-divider-3e9130) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acoustic-planter-divider/acoustic-planter-divider.zip) | 2026-12-18 |
-| [Adjustable Bay Stilt](https://polyfork.dev/asset/adjustable-bay-stilt-426c90) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adjustable-bay-stilt/adjustable-bay-stilt.zip) | 2026-12-18 |
-| [Adjustable Hearth Cooking Lift](https://polyfork.dev/asset/adjustable-hearth-cooking-lift-bc42d1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adjustable-hearth-cooking-lift/adjustable-hearth-cooking-lift.zip) | 2026-12-18 |
-| [Admiralty Anchor](https://polyfork.dev/asset/admiralty-anchor-bd6882) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/admiralty-anchor/admiralty-anchor.zip) | 2026-12-18 |

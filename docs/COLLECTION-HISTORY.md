@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261219-22 자동 수집 등록 (3팩, 2026-12-19 22:14 KST)
+
+- 팩: Casa Rosada, Buenos Aires (slug casa-rosada-buenos-aires), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dusty-pink-presidential-triumphal-75bedb
+- 저장: assets-3d-polyfork casa-rosada-buenos-aires/casa-rosada-buenos-aires.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5650→5653, 기존 행 불변 확인
+- 팩: Chapultepec Castle, Mexico City (slug chapultepec-castle-mexico-city), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hilltop-neoclassical-palace-with-e10ca4
+- 저장: assets-3d-polyfork chapultepec-castle-mexico-city/chapultepec-castle-mexico-city.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5650→5653, 기존 행 불변 확인
+- 팩: Metropolitan Cathedral, Mexico City (slug metropolitan-cathedral-mexico-city), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baroque-twin-tower-stone-1f2098
+- 저장: assets-3d-polyfork metropolitan-cathedral-mexico-city/metropolitan-cathedral-mexico-city.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5650→5653, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261219-15 자동 수집 등록 (38팩, 2026-12-19 15:59 KST)
 
 - 팩: Armoured Half-Track (slug armoured-half-track), 라이선스: CC-BY 4.0, 제작자: Polyfork

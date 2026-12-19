@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261219-15 자동 수집 등록 (38팩, 2026-12-19 15:59 KST)
+
+- 팩: Armoured Half-Track (slug armoured-half-track), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/armoured-half-track-3deded
+- 저장: assets-3d-polyfork armoured-half-track/armoured-half-track.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Armoured Knight Hero (slug armoured-knight-hero), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/armoured-knight-hero-07121f
+- 저장: assets-3d-polyfork armoured-knight-hero/armoured-knight-hero.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Arriving Hotel Guest (slug arriving-hotel-guest), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arriving-hotel-guest-b03353
+- 저장: assets-3d-polyfork arriving-hotel-guest/arriving-hotel-guest.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Arrow (slug arrow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arrow-eb66a4
+- 저장: assets-3d-polyfork arrow/arrow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Arrow Board (slug arrow-board), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arrow-board-2eea6b
+- 저장: assets-3d-polyfork arrow-board/arrow-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Arrow Cursor (slug arrow-cursor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arrow-cursor-7d5415
+- 저장: assets-3d-polyfork arrow-cursor/arrow-cursor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Art Deco Administration Building (slug art-deco-administration-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/art-deco-administration-building-7ccfb6
+- 저장: assets-3d-polyfork art-deco-administration-building/art-deco-administration-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Art Deco Setback Tower (slug art-deco-setback-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/art-deco-setback-tower-b3a788
+- 저장: assets-3d-polyfork art-deco-setback-tower/art-deco-setback-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Art Easel (slug art-easel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/art-easel-078422
+- 저장: assets-3d-polyfork art-easel/art-easel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Articulated Claw Finger (slug articulated-claw-finger), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/articulated-claw-finger-16f729
+- 저장: assets-3d-polyfork articulated-claw-finger/articulated-claw-finger.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Articulated Dump Truck (slug articulated-dump-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/articulated-dump-truck-ee50f3
+- 저장: assets-3d-polyfork articulated-dump-truck/articulated-dump-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Articulated Joint Piece (slug articulated-joint-piece), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/articulated-joint-piece-09da6c
+- 저장: assets-3d-polyfork articulated-joint-piece/articulated-joint-piece.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Articulated Transit Bus (slug articulated-transit-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/articulated-transit-bus-6be725
+- 저장: assets-3d-polyfork articulated-transit-bus/articulated-transit-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Artillery Shell (slug artillery-shell), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/artillery-shell-0870bc
+- 저장: assets-3d-polyfork artillery-shell/artillery-shell.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Ashen assassin (slug ashen-assassin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ashen-assassin-base
+- 저장: assets-3d-polyfork ashen-assassin/ashen-assassin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Ashigaru Foot Soldier (slug ashigaru-foot-soldier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ashigaru-foot-soldier-806707
+- 저장: assets-3d-polyfork ashigaru-foot-soldier/ashigaru-foot-soldier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Asphalt Pump Track Section (slug asphalt-pump-track-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/asphalt-pump-track-section-e837b1
+- 저장: assets-3d-polyfork asphalt-pump-track-section/asphalt-pump-track-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Asphalt Road Tile (slug asphalt-road-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/asphalt-road-tile-f6593c
+- 저장: assets-3d-polyfork asphalt-road-tile/asphalt-road-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Astronaut Engineer (slug astronaut-engineer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/astronaut-engineer-20b738
+- 저장: assets-3d-polyfork astronaut-engineer/astronaut-engineer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Astronaut Explorer (slug astronaut-explorer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/astronaut-explorer-323482
+- 저장: assets-3d-polyfork astronaut-explorer/astronaut-explorer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Astronaut Scientist (slug astronaut-scientist), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/astronaut-scientist-47d733
+- 저장: assets-3d-polyfork astronaut-scientist/astronaut-scientist.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Athena (slug athena), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/athena-base
+- 저장: assets-3d-polyfork athena/athena.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Athletics Hurdle (slug athletics-hurdle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/athletics-hurdle-164f6f
+- 저장: assets-3d-polyfork athletics-hurdle/athletics-hurdle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: ATM Terminal (slug atm-terminal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atm-terminal-3b84f5
+- 저장: assets-3d-polyfork atm-terminal/atm-terminal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Audience gentleman (slug audience-gentleman), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/audience-gentleman-base
+- 저장: assets-3d-polyfork audience-gentleman/audience-gentleman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Aurelian, the Flawless Judge (slug aurelian-the-flawless-judge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aurelian-base
+- 저장: assets-3d-polyfork aurelian-the-flawless-judge/aurelian-the-flawless-judge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Auto Repair Garage (slug auto-repair-garage), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/auto-repair-garage-b91464
+- 저장: assets-3d-polyfork auto-repair-garage/auto-repair-garage.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Autoclave (slug autoclave), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/autoclave-d34434
+- 저장: assets-3d-polyfork autoclave/autoclave.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Automatic Card Shuffler (slug automatic-card-shuffler), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/automatic-card-shuffler-441610
+- 저장: assets-3d-polyfork automatic-card-shuffler/automatic-card-shuffler.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Automatic Ticket Gate Run (slug automatic-ticket-gate-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/automatic-ticket-gate-run-972823
+- 저장: assets-3d-polyfork automatic-ticket-gate-run/automatic-ticket-gate-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Autonomous Mobile Robot (slug autonomous-mobile-robot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64
+- 저장: assets-3d-polyfork autonomous-mobile-robot/autonomous-mobile-robot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Avalanche Barrier Run (slug avalanche-barrier-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/avalanche-barrier-run-02a615
+- 저장: assets-3d-polyfork avalanche-barrier-run/avalanche-barrier-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Avalanche Gas Exploder (slug avalanche-gas-exploder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/avalanche-gas-exploder-78b46f
+- 저장: assets-3d-polyfork avalanche-gas-exploder/avalanche-gas-exploder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Avatar Frame (slug avatar-frame), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/avatar-frame-793ad0
+- 저장: assets-3d-polyfork avatar-frame/avatar-frame.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Avenue Road Tile (slug avenue-road-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/avenue-road-tile-3cce24
+- 저장: assets-3d-polyfork avenue-road-tile/avenue-road-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Bichon frise (slug bichon-frise), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bichon-frise-base
+- 저장: assets-3d-polyfork bichon-frise/bichon-frise.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Siamese Cat (slug siamese-cat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/siamese-cat-4e8612
+- 저장: assets-3d-polyfork siamese-cat/siamese-cat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 팩: Vinyl Tunnel Greenhouse (slug vinyl-tunnel-greenhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/vinyl-tunnel-greenhouse-457ea4
+- 저장: assets-3d-polyfork vinyl-tunnel-greenhouse/vinyl-tunnel-greenhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5612→5650, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261219-10 자동 수집 등록 (38팩, 2026-12-19 10:17 KST)
 
 - 팩: Ao Dance Paddle (slug ao-dance-paddle), 라이선스: CC-BY 4.0, 제작자: Polyfork

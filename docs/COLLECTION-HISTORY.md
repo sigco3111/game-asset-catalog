@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261219-10 자동 수집 등록 (38팩, 2026-12-19 10:17 KST)
+
+- 팩: Ao Dance Paddle (slug ao-dance-paddle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ao-dance-paddle-8b36c4
+- 저장: assets-3d-polyfork ao-dance-paddle/ao-dance-paddle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apartment Block (slug apartment-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apartment-block-6445af
+- 저장: assets-3d-polyfork apartment-block/apartment-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apartment Tower (slug apartment-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apartment-tower-ceadb5
+- 저장: assets-3d-polyfork apartment-tower/apartment-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apollo (slug apollo), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apollo-base
+- 저장: assets-3d-polyfork apollo/apollo.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: App Icon Family (slug app-icon-family), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/app-icon-family-d686c7
+- 저장: assets-3d-polyfork app-icon-family/app-icon-family.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apple (slug apple), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apple-b15012
+- 저장: assets-3d-polyfork apple/apple.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apple Bobbing Tub (slug apple-bobbing-tub), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apple-bobbing-tub-d1872e
+- 저장: assets-3d-polyfork apple-bobbing-tub/apple-bobbing-tub.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apple Boxes (slug apple-boxes), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apple-boxes-20fca1
+- 저장: assets-3d-polyfork apple-boxes/apple-boxes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apple Tree (slug apple-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apple-tree-ef0ba0
+- 저장: assets-3d-polyfork apple-tree/apple-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Approach Lighting Bar (slug approach-lighting-bar), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/approach-lighting-bar-6bb554
+- 저장: assets-3d-polyfork approach-lighting-bar/approach-lighting-bar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apron Floodlight Mast (slug apron-floodlight-mast), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apron-floodlight-mast-e0d04a
+- 저장: assets-3d-polyfork apron-floodlight-mast/apron-floodlight-mast.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apron Passenger Bus (slug apron-passenger-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apron-passenger-bus-c46aef
+- 저장: assets-3d-polyfork apron-passenger-bus/apron-passenger-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apron Sweeper Truck (slug apron-sweeper-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apron-sweeper-truck-937ca0
+- 저장: assets-3d-polyfork apron-sweeper-truck/apron-sweeper-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Apron Tile (slug apron-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/apron-tile-8670c1
+- 저장: assets-3d-polyfork apron-tile/apron-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Aquarium Heater (slug aquarium-heater), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aquarium-heater-d58214
+- 저장: assets-3d-polyfork aquarium-heater/aquarium-heater.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Aquarium Plumbing Run (slug aquarium-plumbing-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aquarium-plumbing-run-4be588
+- 저장: assets-3d-polyfork aquarium-plumbing-run/aquarium-plumbing-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Aquarium Service Technician (slug aquarium-service-technician), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aquarium-service-technician-b1fc4f
+- 저장: assets-3d-polyfork aquarium-service-technician/aquarium-service-technician.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Aquascape Rock Arch (slug aquascape-rock-arch), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aquascape-rock-arch-48bf5e
+- 저장: assets-3d-polyfork aquascape-rock-arch/aquascape-rock-arch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Araucaria Monkey Puzzle (slug araucaria-monkey-puzzle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/araucaria-monkey-puzzle-7c109d
+- 저장: assets-3d-polyfork araucaria-monkey-puzzle/araucaria-monkey-puzzle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arc Floor Lamp (slug arc-floor-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arc-floor-lamp-fa0b5f
+- 저장: assets-3d-polyfork arc-floor-lamp/arc-floor-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arc Street Lamp (slug arc-street-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arc-street-lamp-bd9eab
+- 저장: assets-3d-polyfork arc-street-lamp/arc-street-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arcade Console (slug arcade-console), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arcade-console-ec27c2
+- 저장: assets-3d-polyfork arcade-console/arcade-console.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arcane Staff (slug arcane-staff), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arcane-staff-49d687
+- 저장: assets-3d-polyfork arcane-staff/arcane-staff.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arch gatehouse (slug arch-gatehouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arch-gatehouse-f4391b
+- 저장: assets-3d-polyfork arch-gatehouse/arch-gatehouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arched Cemetery Gate (slug arched-cemetery-gate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arched-cemetery-gate-bdca7c
+- 저장: assets-3d-polyfork arched-cemetery-gate/arched-cemetery-gate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arched Foot Bridge (slug arched-foot-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arched-foot-bridge-0da34f
+- 저장: assets-3d-polyfork arched-foot-bridge/arched-foot-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arched Passage (slug arched-passage), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arched-passage-56393e
+- 저장: assets-3d-polyfork arched-passage/arched-passage.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arched Stone Den (slug arched-stone-den), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arched-stone-den-da28b2
+- 저장: assets-3d-polyfork arched-stone-den/arched-stone-den.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Archery Target (slug archery-target), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/archery-target-762034
+- 저장: assets-3d-polyfork archery-target/archery-target.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Area Railing (slug area-railing), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/area-railing-a771da
+- 저장: assets-3d-polyfork area-railing/area-railing.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Area Rug (slug area-rug), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/area-rug-5c56e2
+- 저장: assets-3d-polyfork area-rug/area-rug.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Armchair (slug armchair), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/armchair-980c7c
+- 저장: assets-3d-polyfork armchair/armchair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arming Sword (slug arming-sword), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arming-sword-401972
+- 저장: assets-3d-polyfork arming-sword/arming-sword.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Arming Sword (ab8738) (slug arming-sword-ab8738), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arming-sword-ab8738
+- 저장: assets-3d-polyfork arming-sword-ab8738/arming-sword-ab8738.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Armour Stand (slug armour-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/armour-stand-3d77c4
+- 저장: assets-3d-polyfork armour-stand/armour-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Ocotillo (slug ocotillo), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ocotillo-d7fd28
+- 저장: assets-3d-polyfork ocotillo/ocotillo.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Ragdoll Cat (slug ragdoll-cat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ragdoll-cat-e88828
+- 저장: assets-3d-polyfork ragdoll-cat/ragdoll-cat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 팩: Water Droplet (slug water-droplet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/water-droplet-ed9c9e
+- 저장: assets-3d-polyfork water-droplet/water-droplet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5574→5612, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261219-06 자동 수집 등록 (3팩, 2026-12-19 06:59 KST)
 
 - 팩: Fear Light Cluster (slug fear-light-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork

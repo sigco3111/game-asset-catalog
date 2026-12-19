@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@90700f8c2cf73edfa063631564ccefa8de87aa5c`
+> generated from `catalog.csv@69d9bc39be19256bad85afa6acc7067274d5d7e7`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -48,6 +48,9 @@
 | [Barrel Organ Cart](https://polyfork.dev/asset/barrel-organ-cart-30799d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrel-organ-cart/barrel-organ-cart.zip) | 2026-12-20 |
 | [Barrel Sponge](https://polyfork.dev/asset/barrel-sponge-ab460c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrel-sponge/barrel-sponge.zip) | 2026-12-20 |
 | [Basalt Boulder](https://polyfork.dev/asset/basalt-boulder-a1929c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/basalt-boulder/basalt-boulder.zip) | 2026-12-20 |
+| [Car Ferry](https://polyfork.dev/asset/car-ferry-dbee34) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/car-ferry/car-ferry.zip) | 2026-12-20 |
+| [Grazing Cow](https://polyfork.dev/asset/grazing-cow-41e33e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/grazing-cow/grazing-cow.zip) | 2026-12-20 |
+| [Teatro Colón, Buenos Aires](https://polyfork.dev/asset/belle-epoque-limestone-grand-a56474) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/teatro-col-n-buenos-aires/teatro-col-n-buenos-aires.zip) | 2026-12-20 |
 | [Ao Dance Paddle](https://polyfork.dev/asset/ao-dance-paddle-8b36c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ao-dance-paddle/ao-dance-paddle.zip) | 2026-12-19 |
 | [Apartment Block](https://polyfork.dev/asset/apartment-block-6445af) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/apartment-block/apartment-block.zip) | 2026-12-19 |
 | [Apartment Tower](https://polyfork.dev/asset/apartment-tower-ceadb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/apartment-tower/apartment-tower.zip) | 2026-12-19 |
@@ -110,6 +113,3 @@
 | [Audience gentleman](https://polyfork.dev/asset/audience-gentleman-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/audience-gentleman/audience-gentleman.zip) | 2026-12-19 |
 | [Aurelian, the Flawless Judge](https://polyfork.dev/asset/aurelian-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aurelian-the-flawless-judge/aurelian-the-flawless-judge.zip) | 2026-12-19 |
 | [Auto Repair Garage](https://polyfork.dev/asset/auto-repair-garage-b91464) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/auto-repair-garage/auto-repair-garage.zip) | 2026-12-19 |
-| [Autoclave](https://polyfork.dev/asset/autoclave-d34434) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/autoclave/autoclave.zip) | 2026-12-19 |
-| [Automatic Card Shuffler](https://polyfork.dev/asset/automatic-card-shuffler-441610) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/automatic-card-shuffler/automatic-card-shuffler.zip) | 2026-12-19 |
-| [Automatic Ticket Gate Run](https://polyfork.dev/asset/automatic-ticket-gate-run-972823) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/automatic-ticket-gate-run/automatic-ticket-gate-run.zip) | 2026-12-19 |

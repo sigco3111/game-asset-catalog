@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261220-06 자동 수집 등록 (3팩, 2026-12-20 06:17 KST)
+
+- 팩: Car Ferry (slug car-ferry), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/car-ferry-dbee34
+- 저장: assets-3d-polyfork car-ferry/car-ferry.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5726→5729, 기존 행 불변 확인
+- 팩: Grazing Cow (slug grazing-cow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/grazing-cow-41e33e
+- 저장: assets-3d-polyfork grazing-cow/grazing-cow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5726→5729, 기존 행 불변 확인
+- 팩: Teatro Colón, Buenos Aires (slug teatro-col-n-buenos-aires), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/belle-epoque-limestone-grand-a56474
+- 저장: assets-3d-polyfork teatro-col-n-buenos-aires/teatro-col-n-buenos-aires.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5726→5729, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261220-02 자동 수집 등록 (73팩, 2026-12-20 02:55 KST)
 
 - 팩: Avenue Street Light (slug avenue-street-light), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@bcf8b3c7ea7b34182d3658c69aa8b315376873d5`
+> generated from `catalog.csv@d611f88153bf98e2d5a5e1e4b83480b28340eea4`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,9 +13,12 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Brick Depot Warehouse](https://polyfork.dev/asset/brick-depot-warehouse-3dd642) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brick-depot-warehouse/brick-depot-warehouse.zip) | 2026-12-21 |
+| [Gran Torre Santiago](https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/gran-torre-santiago/gran-torre-santiago.zip) | 2026-12-21 |
 | [Hanging Lantern String](https://polyfork.dev/asset/hanging-lantern-string-00e560) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hanging-lantern-string/hanging-lantern-string.zip) | 2026-12-21 |
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-black-pine/japanese-black-pine.zip) | 2026-12-21 |
 | [Seafood Market Stall](https://polyfork.dev/asset/seafood-market-stall-de1fa1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/seafood-market-stall/seafood-market-stall.zip) | 2026-12-21 |
+| [Torre Entel, Santiago](https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/torre-entel-santiago/torre-entel-santiago.zip) | 2026-12-21 |
 | [Bamboo Stalk](https://polyfork.dev/asset/bamboo-stalk-e4d362) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bamboo-stalk/bamboo-stalk.zip) | 2026-12-20 |
 | [Banana](https://polyfork.dev/asset/banana-09c206) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banana/banana.zip) | 2026-12-20 |
 | [Banana Plant](https://polyfork.dev/asset/banana-plant-978d7f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banana-plant/banana-plant.zip) | 2026-12-20 |
@@ -110,6 +113,3 @@
 | [Beverage Crate](https://polyfork.dev/asset/beverage-crate-c195c9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/beverage-crate/beverage-crate.zip) | 2026-12-20 |
 | [Bicycle Parking Rack](https://polyfork.dev/asset/bicycle-parking-rack-282058) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bicycle-parking-rack/bicycle-parking-rack.zip) | 2026-12-20 |
 | [Big Six Money Wheel](https://polyfork.dev/asset/big-six-money-wheel-0f7174) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/big-six-money-wheel/big-six-money-wheel.zip) | 2026-12-20 |
-| [Big Wrapped Present](https://polyfork.dev/asset/big-wrapped-present-57b639) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/big-wrapped-present/big-wrapped-present.zip) | 2026-12-20 |
-| [Bike Rack](https://polyfork.dev/asset/bike-rack-a1e7c3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bike-rack/bike-rack.zip) | 2026-12-20 |
-| [Bike Repair Post](https://polyfork.dev/asset/bike-repair-post-1517f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bike-repair-post/bike-repair-post.zip) | 2026-12-20 |

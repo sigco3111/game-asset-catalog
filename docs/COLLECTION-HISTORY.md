@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261221-05 자동 수집 등록 (3팩, 2026-12-21 05:07 KST)
+
+- 팩: Brick Depot Warehouse (slug brick-depot-warehouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brick-depot-warehouse-3dd642
+- 저장: assets-3d-polyfork brick-depot-warehouse/brick-depot-warehouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5848→5851, 기존 행 불변 확인
+- 팩: Gran Torre Santiago (slug gran-torre-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a
+- 저장: assets-3d-polyfork gran-torre-santiago/gran-torre-santiago.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5848→5851, 기존 행 불변 확인
+- 팩: Torre Entel, Santiago (slug torre-entel-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784
+- 저장: assets-3d-polyfork torre-entel-santiago/torre-entel-santiago.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5848→5851, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261221-01 자동 수집 등록 (38팩, 2026-12-21 01:09 KST)
 
 - 팩: Black Bear (slug black-bear), 라이선스: CC-BY 4.0, 제작자: Polyfork

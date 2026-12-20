@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6ec0956501038bd1388ae58c735732e0f2e71ce9`
+> generated from `catalog.csv@5a6a0288c07a4c9eef7e1377e9e460a3925b037d`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5851개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5888개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4776 | 0 | 예 |
-| cc-by | CC-BY | 927 | 927 | 예 |
+| cc-by | CC-BY | 964 | 964 | 예 |
 | mit | MIT | 92 | 90 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4764 |
-| CC-BY 4.0 | cc-by | O | 780 |
+| CC-BY 4.0 | cc-by | O | 817 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 90 |
 | 알 수 없음 | other | O | 15 |
@@ -59,16 +59,53 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1070개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1107개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | Polyfork | CC-BY 4.0 | Bolt-Action Rifle by Polyfork (https://polyfork.dev/asset/bolt-action-rifle-2f1793), CC BY 4.0 | 2026-12-21 |
+| [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | Polyfork | CC-BY 4.0 | Bolt-Action Service Rifle by Polyfork (https://polyfork.dev/asset/righthand-item-6c7ff0), CC BY 4.0 | 2026-12-21 |
+| [Bolted ladder](https://polyfork.dev/asset/bolted-ladder-da8166) | Polyfork | CC-BY 4.0 | Bolted ladder by Polyfork (https://polyfork.dev/asset/bolted-ladder-da8166), CC BY 4.0 | 2026-12-21 |
+| [Bone Scatter](https://polyfork.dev/asset/bone-scatter-90313d) | Polyfork | CC-BY 4.0 | Bone Scatter by Polyfork (https://polyfork.dev/asset/bone-scatter-90313d), CC BY 4.0 | 2026-12-21 |
+| [Bone Warning Totem](https://polyfork.dev/asset/bone-warning-totem-56cf4a) | Polyfork | CC-BY 4.0 | Bone Warning Totem by Polyfork (https://polyfork.dev/asset/bone-warning-totem-56cf4a), CC BY 4.0 | 2026-12-21 |
+| [Bone warrior](https://polyfork.dev/asset/bone-warrior-base) | Polyfork | CC-BY 4.0 | Bone warrior by Polyfork (https://polyfork.dev/asset/bone-warrior-base), CC BY 4.0 | 2026-12-21 |
+| [Bone-Studded Mud Colossus](https://polyfork.dev/asset/mud-colossus-base) | Polyfork | CC-BY 4.0 | Bone-Studded Mud Colossus by Polyfork (https://polyfork.dev/asset/mud-colossus-base), CC BY 4.0 | 2026-12-21 |
+| [Book Trolley](https://polyfork.dev/asset/book-trolley-18b1e1) | Polyfork | CC-BY 4.0 | Book Trolley by Polyfork (https://polyfork.dev/asset/book-trolley-18b1e1), CC BY 4.0 | 2026-12-21 |
+| [Bookshelf](https://polyfork.dev/asset/bookshelf-5e881a) | Polyfork | CC-BY 4.0 | Bookshelf by Polyfork (https://polyfork.dev/asset/bookshelf-5e881a), CC BY 4.0 | 2026-12-21 |
+| [Boombox](https://polyfork.dev/asset/boombox-d0048f) | Polyfork | CC-BY 4.0 | Boombox by Polyfork (https://polyfork.dev/asset/boombox-d0048f), CC BY 4.0 | 2026-12-21 |
+| [Boomerang](https://polyfork.dev/asset/boomerang-efcc73) | Polyfork | CC-BY 4.0 | Boomerang by Polyfork (https://polyfork.dev/asset/boomerang-efcc73), CC BY 4.0 | 2026-12-21 |
+| [Booth Divider Screen](https://polyfork.dev/asset/booth-divider-screen-08f696) | Polyfork | CC-BY 4.0 | Booth Divider Screen by Polyfork (https://polyfork.dev/asset/booth-divider-screen-08f696), CC BY 4.0 | 2026-12-21 |
+| [Bottle](https://polyfork.dev/asset/bottle-ca0f79) | Polyfork | CC-BY 4.0 | Bottle by Polyfork (https://polyfork.dev/asset/bottle-ca0f79), CC BY 4.0 | 2026-12-21 |
+| [Bougainvillea](https://polyfork.dev/asset/bougainvillea-cb4728) | Polyfork | CC-BY 4.0 | Bougainvillea by Polyfork (https://polyfork.dev/asset/bougainvillea-cb4728), CC BY 4.0 | 2026-12-21 |
+| [Bougainvillea Wall](https://polyfork.dev/asset/bougainvillea-wall-b67305) | Polyfork | CC-BY 4.0 | Bougainvillea Wall by Polyfork (https://polyfork.dev/asset/bougainvillea-wall-b67305), CC BY 4.0 | 2026-12-21 |
+| [Boulder Field Cluster](https://polyfork.dev/asset/boulder-field-cluster-08e364) | Polyfork | CC-BY 4.0 | Boulder Field Cluster by Polyfork (https://polyfork.dev/asset/boulder-field-cluster-08e364), CC BY 4.0 | 2026-12-21 |
+| [Boundary Fence Run](https://polyfork.dev/asset/boundary-fence-run-ed6782) | Polyfork | CC-BY 4.0 | Boundary Fence Run by Polyfork (https://polyfork.dev/asset/boundary-fence-run-ed6782), CC BY 4.0 | 2026-12-21 |
+| [Bounding Box Cage](https://polyfork.dev/asset/bounding-box-cage-57c3d1) | Polyfork | CC-BY 4.0 | Bounding Box Cage by Polyfork (https://polyfork.dev/asset/bounding-box-cage-57c3d1), CC BY 4.0 | 2026-12-21 |
+| [Bow](https://polyfork.dev/asset/bow-9a225d) | Polyfork | CC-BY 4.0 | Bow by Polyfork (https://polyfork.dev/asset/bow-9a225d), CC BY 4.0 | 2026-12-21 |
+| [Bow-Top Park Railing Run](https://polyfork.dev/asset/bow-top-park-railing-6b4cce) | Polyfork | CC-BY 4.0 | Bow-Top Park Railing Run by Polyfork (https://polyfork.dev/asset/bow-top-park-railing-6b4cce), CC BY 4.0 | 2026-12-21 |
+| [Box Delivery Truck](https://polyfork.dev/asset/box-delivery-truck-4b4d0a) | Polyfork | CC-BY 4.0 | Box Delivery Truck by Polyfork (https://polyfork.dev/asset/box-delivery-truck-4b4d0a), CC BY 4.0 | 2026-12-21 |
+| [Box of Red Wine](https://polyfork.dev/asset/box-of-red-wine-08d2b3) | Polyfork | CC-BY 4.0 | Box of Red Wine by Polyfork (https://polyfork.dev/asset/box-of-red-wine-08d2b3), CC BY 4.0 | 2026-12-21 |
+| [Box Trailer](https://polyfork.dev/asset/box-trailer-2743e6) | Polyfork | CC-BY 4.0 | Box Trailer by Polyfork (https://polyfork.dev/asset/box-trailer-2743e6), CC BY 4.0 | 2026-12-21 |
+| [Boxy Delivery Van](https://polyfork.dev/asset/boxy-delivery-van-a3ceae) | Polyfork | CC-BY 4.0 | Boxy Delivery Van by Polyfork (https://polyfork.dev/asset/boxy-delivery-van-a3ceae), CC BY 4.0 | 2026-12-21 |
+| [Boxy-sedan-70s](https://polyfork.dev/asset/boxy-sedan-70s-7d55f7) | Polyfork | CC-BY 4.0 | Boxy-sedan-70s by Polyfork (https://polyfork.dev/asset/boxy-sedan-70s-7d55f7), CC BY 4.0 | 2026-12-21 |
+| [Brachiosaurus](https://polyfork.dev/asset/brachiosaurus-base) | Polyfork | CC-BY 4.0 | Brachiosaurus by Polyfork (https://polyfork.dev/asset/brachiosaurus-base), CC BY 4.0 | 2026-12-21 |
+| [Bracket Fungus Log](https://polyfork.dev/asset/bracket-fungus-log-2deef4) | Polyfork | CC-BY 4.0 | Bracket Fungus Log by Polyfork (https://polyfork.dev/asset/bracket-fungus-log-2deef4), CC BY 4.0 | 2026-12-21 |
+| [Brain Coral Head](https://polyfork.dev/asset/brain-coral-head-7db21a) | Polyfork | CC-BY 4.0 | Brain Coral Head by Polyfork (https://polyfork.dev/asset/brain-coral-head-7db21a), CC BY 4.0 | 2026-12-21 |
+| [Brake Coach](https://polyfork.dev/asset/brake-coach-f83456) | Polyfork | CC-BY 4.0 | Brake Coach by Polyfork (https://polyfork.dev/asset/brake-coach-f83456), CC BY 4.0 | 2026-12-21 |
+| [Brass and Glass Railing Run](https://polyfork.dev/asset/brass-and-glass-railing-e6a84e) | Polyfork | CC-BY 4.0 | Brass and Glass Railing Run by Polyfork (https://polyfork.dev/asset/brass-and-glass-railing-e6a84e), CC BY 4.0 | 2026-12-21 |
+| [Brass Candelabra](https://polyfork.dev/asset/brass-candelabra-89ab76) | Polyfork | CC-BY 4.0 | Brass Candelabra by Polyfork (https://polyfork.dev/asset/brass-candelabra-89ab76), CC BY 4.0 | 2026-12-21 |
+| [Brass Lift Door Bay](https://polyfork.dev/asset/brass-lift-door-bay-df3182) | Polyfork | CC-BY 4.0 | Brass Lift Door Bay by Polyfork (https://polyfork.dev/asset/brass-lift-door-bay-df3182), CC BY 4.0 | 2026-12-21 |
+| [Brass Luggage Cart](https://polyfork.dev/asset/brass-luggage-cart-e9f20a) | Polyfork | CC-BY 4.0 | Brass Luggage Cart by Polyfork (https://polyfork.dev/asset/brass-luggage-cart-e9f20a), CC BY 4.0 | 2026-12-21 |
+| [Brass post lamp](https://polyfork.dev/asset/brass-post-lamp-984201) | Polyfork | CC-BY 4.0 | Brass post lamp by Polyfork (https://polyfork.dev/asset/brass-post-lamp-984201), CC BY 4.0 | 2026-12-21 |
 | [Brick Depot Warehouse](https://polyfork.dev/asset/brick-depot-warehouse-3dd642) | Polyfork | CC-BY 4.0 | Brick Depot Warehouse by Polyfork (https://polyfork.dev/asset/brick-depot-warehouse-3dd642), CC BY 4.0 | 2026-12-21 |
+| [Government Office Block](https://polyfork.dev/asset/government-office-block-b1f549) | Polyfork | CC-BY 4.0 | Government Office Block by Polyfork (https://polyfork.dev/asset/government-office-block-b1f549), CC BY 4.0 | 2026-12-21 |
 | [Gran Torre Santiago](https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a) | Polyfork | CC-BY 4.0 | Gran Torre Santiago by Polyfork (https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a), CC BY 4.0 | 2026-12-21 |
 | [Hanging Lantern String](https://polyfork.dev/asset/hanging-lantern-string-00e560) | Polyfork | CC-BY 4.0 | Hanging Lantern String by Polyfork (https://polyfork.dev/asset/hanging-lantern-string-00e560), CC BY 4.0 | 2026-12-21 |
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | Polyfork | CC-BY 4.0 | Japanese Black Pine by Polyfork (https://polyfork.dev/asset/japanese-black-pine-153c54), CC BY 4.0 | 2026-12-21 |
+| [Pedestrian Deck Module](https://polyfork.dev/asset/pedestrian-deck-module-6f7d81) | Polyfork | CC-BY 4.0 | Pedestrian Deck Module by Polyfork (https://polyfork.dev/asset/pedestrian-deck-module-6f7d81), CC BY 4.0 | 2026-12-21 |
 | [Seafood Market Stall](https://polyfork.dev/asset/seafood-market-stall-de1fa1) | Polyfork | CC-BY 4.0 | Seafood Market Stall by Polyfork (https://polyfork.dev/asset/seafood-market-stall-de1fa1), CC BY 4.0 | 2026-12-21 |
 | [Torre Entel, Santiago](https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784) | Polyfork | CC-BY 4.0 | Torre Entel, Santiago by Polyfork (https://polyfork.dev/asset/brutalist-fluted-concrete-telecommunications-b21784), CC BY 4.0 | 2026-12-21 |
+| [Wako Clock Tower, Ginza, Tokyo](https://polyfork.dev/asset/curved-corner-limestone-clock-3972ba) | Polyfork | CC-BY 4.0 | Wako Clock Tower, Ginza, Tokyo by Polyfork (https://polyfork.dev/asset/curved-corner-limestone-clock-3972ba), CC BY 4.0 | 2026-12-21 |
 | [Bamboo Stalk](https://polyfork.dev/asset/bamboo-stalk-e4d362) | Polyfork | CC-BY 4.0 | Bamboo Stalk by Polyfork (https://polyfork.dev/asset/bamboo-stalk-e4d362), CC BY 4.0 | 2026-12-20 |
 | [Banana](https://polyfork.dev/asset/banana-09c206) | Polyfork | CC-BY 4.0 | Banana by Polyfork (https://polyfork.dev/asset/banana-09c206), CC BY 4.0 | 2026-12-20 |
 | [Banana Plant](https://polyfork.dev/asset/banana-plant-978d7f) | Polyfork | CC-BY 4.0 | Banana Plant by Polyfork (https://polyfork.dev/asset/banana-plant-978d7f), CC BY 4.0 | 2026-12-20 |

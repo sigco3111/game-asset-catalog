@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6a23c48985c8803b3179ff8630a19a9bc5b768e8`
+> generated from `catalog.csv@898cbd0f29f241e5bf2f9bdc058ac13136343e3a`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4012개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4015개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4012개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4015개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Small Harbour Sunset (HDRI)](https://polyhaven.com/a/small_harbour_sunset) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_harbour_sunset-v1/polyhaven-small_harbour_sunset.zip) | 2026-12-17 |
+| [Poly Haven Small Rural Road (HDRI)](https://polyhaven.com/a/small_rural_road) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_rural_road-v1/polyhaven-small_rural_road.zip) | 2026-12-17 |
+| [Poly Haven Small Rural Road 02 (HDRI)](https://polyhaven.com/a/small_rural_road_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_rural_road_02-v1/polyhaven-small_rural_road_02.zip) | 2026-12-17 |
 | [Poly Haven Small Workshop (HDRI)](https://polyhaven.com/a/small_workshop) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-small_workshop-v1/polyhaven-small_workshop.zip) | 2026-12-17 |
 | [Poly Haven Smelting Tower 01 (HDRI)](https://polyhaven.com/a/smelting_tower_01) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-smelting_tower_01-v1/polyhaven-smelting_tower_01.zip) | 2026-12-17 |
 | [Poly Haven Smelting Tower 02 (HDRI)](https://polyhaven.com/a/smelting_tower_02) | `model-3d` | Savva Zakharov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-smelting_tower_02-v1/polyhaven-smelting_tower_02.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Brown Mud Dry (Texture)](https://polyhaven.com/a/brown_mud_dry) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brown_mud_dry-v1/polyhaven-brown_mud_dry.zip) | 2026-12-16 |
 | [Poly Haven Brown Mud Leaves 01 (Texture)](https://polyhaven.com/a/brown_mud_leaves_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brown_mud_leaves_01-v1/polyhaven-brown_mud_leaves_01.zip) | 2026-12-16 |
 | [Poly Haven Brown Mud Rocks 01 (Texture)](https://polyhaven.com/a/brown_mud_rocks_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brown_mud_rocks_01-v1/polyhaven-brown_mud_rocks_01.zip) | 2026-12-16 |
-| [Poly Haven Brown Photostudio 01 (HDRI)](https://polyhaven.com/a/brown_photostudio_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-brown_photostudio_01-v1/polyhaven-brown_photostudio_01.zip) | 2026-12-16 |
-| [Poly Haven Brown Photostudio 02 (HDRI)](https://polyhaven.com/a/brown_photostudio_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-brown_photostudio_02-v1/polyhaven-brown_photostudio_02.zip) | 2026-12-16 |
-| [Poly Haven Brown Photostudio 03 (HDRI)](https://polyhaven.com/a/brown_photostudio_03) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-brown_photostudio_03-v1/polyhaven-brown_photostudio_03.zip) | 2026-12-16 |

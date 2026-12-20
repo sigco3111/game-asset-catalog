@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@6a23c48985c8803b3179ff8630a19a9bc5b768e8`
+> generated from `catalog.csv@898cbd0f29f241e5bf2f9bdc058ac13136343e3a`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4012개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4015개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4012개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4015개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Medieval Wall 01 (Texture)](https://polyhaven.com/a/medieval_wall_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-medieval_wall_01-v1/polyhaven-medieval_wall_01.zip) | 2026-12-16 |
+| [Poly Haven Medieval Wall 02 (Texture)](https://polyhaven.com/a/medieval_wall_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-medieval_wall_02-v1/polyhaven-medieval_wall_02.zip) | 2026-12-16 |
+| [Poly Haven Medieval Wood (Texture)](https://polyhaven.com/a/medieval_wood) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-medieval_wood-v1/polyhaven-medieval_wood.zip) | 2026-12-16 |
 | [Poly Haven Metal Grate Rusty (Texture)](https://polyhaven.com/a/metal_grate_rusty) | `model-3d` | Rob Tuytel, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-metal_grate_rusty-v1/polyhaven-metal_grate_rusty.zip) | 2026-12-16 |
 | [Poly Haven Metal Plate (Texture)](https://polyhaven.com/a/metal_plate) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-metal_plate-v1/polyhaven-metal_plate.zip) | 2026-12-16 |
 | [Poly Haven Metal Plate 02 (Texture)](https://polyhaven.com/a/metal_plate_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-metal_plate_02-v1/polyhaven-metal_plate_02.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Wood Table 001 (Texture)](https://polyhaven.com/a/wood_table_001) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wood_table_001-v1/polyhaven-wood_table_001.zip) | 2026-12-16 |
 | [Poly Haven Wood Table Large (Texture)](https://polyhaven.com/a/wood_table_large) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wood_table_large-v1/polyhaven-wood_table_large.zip) | 2026-12-16 |
 | [Poly Haven Wood Table Worn (Texture)](https://polyhaven.com/a/wood_table_worn) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wood_table_worn-v1/polyhaven-wood_table_worn.zip) | 2026-12-16 |
-| [Poly Haven Wood Textured Concrete (Texture)](https://polyhaven.com/a/wood_textured_concrete) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wood_textured_concrete-v1/polyhaven-wood_textured_concrete.zip) | 2026-12-16 |
-| [Poly Haven Wood Trunk Wall (Texture)](https://polyhaven.com/a/wood_trunk_wall) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wood_trunk_wall-v1/polyhaven-wood_trunk_wall.zip) | 2026-12-16 |
-| [Poly Haven Wooden Floor 01 (Texture)](https://polyhaven.com/a/wooden_floor_01) | `model-3d` | Charlotte Baglioni, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_floor_01-v1/polyhaven-wooden_floor_01.zip) | 2026-12-16 |

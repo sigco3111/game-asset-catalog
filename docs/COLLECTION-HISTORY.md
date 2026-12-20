@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261220-13 자동 수집 등록 (3팩, 2026-12-20 13:58 KST)
+
+- 팩: Five-Storey Pagoda (slug five-storey-pagoda), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/five-storey-pagoda-18ae30
+- 저장: assets-3d-polyfork five-storey-pagoda/five-storey-pagoda.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5770→5773, 기존 행 불변 확인
+- 팩: Temple Bell Pavilion (slug temple-bell-pavilion), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/temple-bell-pavilion-d71264
+- 저장: assets-3d-polyfork temple-bell-pavilion/temple-bell-pavilion.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5770→5773, 기존 행 불변 확인
+- 팩: Yakatabune Pleasure Boat (slug yakatabune-pleasure-boat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/yakatabune-pleasure-boat-b8e207
+- 저장: assets-3d-polyfork yakatabune-pleasure-boat/yakatabune-pleasure-boat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5770→5773, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261220-09 자동 수집 등록 (41팩, 2026-12-20 09:02 KST)
 
 - 팩: Basalt Column Outcrop (slug basalt-column-outcrop), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261221-01 자동 수집 등록 (38팩, 2026-12-21 01:09 KST)
+
+- 팩: Black Bear (slug black-bear), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/black-bear-adbdc7
+- 저장: assets-3d-polyfork black-bear/black-bear.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Black Cat (slug black-cat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arched-black-cat-407cf6
+- 저장: assets-3d-polyfork black-cat/black-cat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Black Hire Minivan (slug black-hire-minivan), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/black-hire-minivan-7994f2
+- 저장: assets-3d-polyfork black-hire-minivan/black-hire-minivan.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Black Rock Shoreline Tile (slug black-rock-shoreline-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/black-rock-shoreline-tile-6a090c
+- 저장: assets-3d-polyfork black-rock-shoreline-tile/black-rock-shoreline-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Black smith (slug black-smith), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/black-smith-base
+- 저장: assets-3d-polyfork black-smith/black-smith.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blackjack Dealer (slug blackjack-dealer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blackjack-dealer-fc0ab1
+- 저장: assets-3d-polyfork blackjack-dealer/blackjack-dealer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blackjack Table (slug blackjack-table), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blackjack-table-6794fe
+- 저장: assets-3d-polyfork blackjack-table/blackjack-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blackout Lamp Post (slug blackout-lamp-post), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blackout-lamp-post-3af3ca
+- 저장: assets-3d-polyfork blackout-lamp-post/blackout-lamp-post.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blacksmith Forge (slug blacksmith-forge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blacksmith-forge-09fa85
+- 저장: assets-3d-polyfork blacksmith-forge/blacksmith-forge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blacksmith's Shop (slug blacksmith-s-shop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blacksmith-s-shop-9c5f43
+- 저장: assets-3d-polyfork blacksmith-s-shop/blacksmith-s-shop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Bleacher Stand Run (slug bleacher-stand-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bleacher-stand-run-1627c2
+- 저장: assets-3d-polyfork bleacher-stand-run/bleacher-stand-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Bloated Drowned Seaman (slug bloated-drowned-seaman), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/undead-seaman-base
+- 저장: assets-3d-polyfork bloated-drowned-seaman/bloated-drowned-seaman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blocking Sled (slug blocking-sled), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blocking-sled-d83edd
+- 저장: assets-3d-polyfork blocking-sled/blocking-sled.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blond Oak Sump Cabinet (slug blond-oak-sump-cabinet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blond-oak-sump-cabinet-4d3d2f
+- 저장: assets-3d-polyfork blond-oak-sump-cabinet/blond-oak-sump-cabinet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Bloom elemental (slug bloom-elemental), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bloom-elemental-base
+- 저장: assets-3d-polyfork bloom-elemental/bloom-elemental.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blowgun (slug blowgun), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blowgun-9bcd91
+- 저장: assets-3d-polyfork blowgun/blowgun.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blue-Domed Chapel (slug blue-domed-chapel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blue-domed-chapel-297391
+- 저장: assets-3d-polyfork blue-domed-chapel/blue-domed-chapel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blue-Leg Hermit Crab (slug blue-leg-hermit-crab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blue-leg-hermit-crab-ce7b41
+- 저장: assets-3d-polyfork blue-leg-hermit-crab/blue-leg-hermit-crab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blue Linckia Starfish (slug blue-linckia-starfish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blue-linckia-starfish-e07dd3
+- 저장: assets-3d-polyfork blue-linckia-starfish/blue-linckia-starfish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blue Lotus Plant (slug blue-lotus-plant), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blue-lotus-plant-d1c92b
+- 저장: assets-3d-polyfork blue-lotus-plant/blue-lotus-plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Blue tang (slug blue-tang), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blue-tang-base
+- 저장: assets-3d-polyfork blue-tang/blue-tang.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: BMX Rider (slug bmx-rider), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bmx-rider-91f1b0
+- 저장: assets-3d-polyfork bmx-rider/bmx-rider.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Board Privacy Fence Run (slug board-privacy-fence-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/board-privacy-fence-run-319bef
+- 저장: assets-3d-polyfork board-privacy-fence-run/board-privacy-fence-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boardroom Table (slug boardroom-table), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boardroom-table-d5d666
+- 저장: assets-3d-polyfork boardroom-table/boardroom-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boardwalk Deck Run (slug boardwalk-deck-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boardwalk-deck-run-c1f678
+- 저장: assets-3d-polyfork boardwalk-deck-run/boardwalk-deck-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boardwalk Plank Tile (slug boardwalk-plank-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boardwalk-plank-tile-678e52
+- 저장: assets-3d-polyfork boardwalk-plank-tile/boardwalk-plank-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boardwalk Railing Run (slug boardwalk-railing-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boardwalk-railing-run-4851f1
+- 저장: assets-3d-polyfork boardwalk-railing-run/boardwalk-railing-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boardwalk Run (slug boardwalk-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boardwalk-run-461f03
+- 저장: assets-3d-polyfork boardwalk-run/boardwalk-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boardwalk Street Tile (slug boardwalk-street-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boardwalk-street-tile-6782fd
+- 저장: assets-3d-polyfork boardwalk-street-tile/boardwalk-street-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boat Launch Ramp (slug boat-launch-ramp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boat-launch-ramp-dbde11
+- 저장: assets-3d-polyfork boat-launch-ramp/boat-launch-ramp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boat Shed (slug boat-shed), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boat-shed-74c94f
+- 저장: assets-3d-polyfork boat-shed/boat-shed.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boathouse (slug boathouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boathouse-cf20e6
+- 저장: assets-3d-polyfork boathouse/boathouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Bocage Hedgerow Section (slug bocage-hedgerow-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bocage-hedgerow-section-4c3126
+- 저장: assets-3d-polyfork bocage-hedgerow-section/bocage-hedgerow-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Boiling Water Tap (slug boiling-water-tap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boiling-water-tap-e594db
+- 저장: assets-3d-polyfork boiling-water-tap/boiling-water-tap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Bolas (slug bolas), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bolas-0c9b40
+- 저장: assets-3d-polyfork bolas/bolas.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Hanging Lantern String (slug hanging-lantern-string), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hanging-lantern-string-00e560
+- 저장: assets-3d-polyfork hanging-lantern-string/hanging-lantern-string.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Japanese Black Pine (slug japanese-black-pine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/japanese-black-pine-153c54
+- 저장: assets-3d-polyfork japanese-black-pine/japanese-black-pine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 팩: Seafood Market Stall (slug seafood-market-stall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/seafood-market-stall-de1fa1
+- 저장: assets-3d-polyfork seafood-market-stall/seafood-market-stall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5810→5848, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261220-19 자동 수집 등록 (37팩, 2026-12-20 19:49 KST)
 
 - 팩: Bear-Proof Food Locker (slug bear-proof-food-locker), 라이선스: CC-BY 4.0, 제작자: Polyfork

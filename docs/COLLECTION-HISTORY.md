@@ -1,5 +1,25 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261222-07 자동 수집 등록 (4팩, 2026-12-22 07:19 KST)
+
+- 팩: American Bison (slug sketchfab-american-bison), 라이선스: CC-BY 4.0, 제작자: Damco
+- 출처: https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579
+- 저장: assets-3d-lowpoly-2 sketchfab-american-bison/sketchfab-american-bison.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5932→5936, 기존 행 불변 확인
+- 팩: Cryptoclidus Model (slug sketchfab-cryptoclidus), 라이선스: CC-BY 4.0, 제작자: Zelkami
+- 출처: https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254
+- 저장: assets-3d-lowpoly-2 sketchfab-cryptoclidus/sketchfab-cryptoclidus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5932→5936, 기존 행 불변 확인
+- 팩: Cute Human Creature (Animated) (slug sketchfab-cute-human-creature), 라이선스: CC-BY 4.0, 제작자: pravees_3d
+- 출처: https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c
+- 저장: assets-3d-lowpoly-2 sketchfab-cute-human-creature/sketchfab-cute-human-creature.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5932→5936, 기존 행 불변 확인
+- 팩: Sakura (slug sketchfab-sakura), 라이선스: CC-BY 4.0, 제작자: Víctu
+- 출처: https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335
+- 저장: assets-3d-lowpoly-2 sketchfab-sakura/sketchfab-sakura.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5932→5936, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261222-04 자동 수집 등록 (3팩, 2026-12-22 04:49 KST)
 
 - 팩: French bulldog (slug french-bulldog), 라이선스: CC-BY 4.0, 제작자: Polyfork

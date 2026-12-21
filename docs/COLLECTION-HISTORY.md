@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261221-11 자동 수집 등록 (3팩, 2026-12-21 11:41 KST)
+
+- 팩: Cite Passage Housing (slug cite-passage-housing), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cite-passage-housing-6275fb
+- 저장: assets-3d-polyfork cite-passage-housing/cite-passage-housing.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5888→5891, 기존 행 불변 확인
+- 팩: Plaza de Armas Glorieta (slug plaza-de-armas-glorieta), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a
+- 저장: assets-3d-polyfork plaza-de-armas-glorieta/plaza-de-armas-glorieta.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5888→5891, 기존 행 불변 확인
+- 팩: Sanhattan Glass Office Tower (slug sanhattan-glass-office-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sanhattan-glass-office-tower-4e8743
+- 저장: assets-3d-polyfork sanhattan-glass-office-tower/sanhattan-glass-office-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5888→5891, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261221-08 자동 수집 등록 (37팩, 2026-12-21 08:33 KST)
 
 - 팩: Bolt-Action Rifle (slug bolt-action-rifle), 라이선스: CC-BY 4.0, 제작자: Polyfork

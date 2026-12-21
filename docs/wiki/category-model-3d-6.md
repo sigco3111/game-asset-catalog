@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@5a6a0288c07a4c9eef7e1377e9e460a3925b037d`
+> generated from `catalog.csv@d8e99bd384d3143dfdfd879e267a7e27919fe8af`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4130개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4133개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4130개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4133개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Forest Leaves 02 (Texture)](https://polyhaven.com/a/forest_leaves_02) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forest_leaves_02-v1/polyhaven-forest_leaves_02.zip) | 2026-12-16 |
+| [Poly Haven Forest Leaves 03 (Texture)](https://polyhaven.com/a/forest_leaves_03) | `model-3d` | Rob Tuytel, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forest_leaves_03-v1/polyhaven-forest_leaves_03.zip) | 2026-12-16 |
+| [Poly Haven Forest Leaves 04 (Texture)](https://polyhaven.com/a/forest_leaves_04) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forest_leaves_04-v1/polyhaven-forest_leaves_04.zip) | 2026-12-16 |
 | [Poly Haven Forest Sand 01 (Texture)](https://polyhaven.com/a/forrest_sand_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-forrest_sand_01-v1/polyhaven-forrest_sand_01.zip) | 2026-12-16 |
 | [Poly Haven Ganges River Pebbles (Texture)](https://polyhaven.com/a/ganges_river_pebbles) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-ganges_river_pebbles-v1/polyhaven-ganges_river_pebbles.zip) | 2026-12-16 |
 | [Poly Haven Garage Floor (Texture)](https://polyhaven.com/a/garage_floor) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-garage_floor-v1/polyhaven-garage_floor.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Sapele Veneer (Texture)](https://polyhaven.com/a/sapele_veneer) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-sapele_veneer-v1/polyhaven-sapele_veneer.zip) | 2026-12-16 |
 | [Poly Haven Sapele Veneer 02 (Texture)](https://polyhaven.com/a/sapele_veneer_02) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-sapele_veneer_02-v1/polyhaven-sapele_veneer_02.zip) | 2026-12-16 |
 | [Poly Haven Scuba Suede (Texture)](https://polyhaven.com/a/scuba_suede) | `model-3d` | colormass, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-scuba_suede-v1/polyhaven-scuba_suede.zip) | 2026-12-16 |
-| [Poly Haven Scuffed Cement (Texture)](https://polyhaven.com/a/scuffed_cement) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-scuffed_cement-v1/polyhaven-scuffed_cement.zip) | 2026-12-16 |
-| [Poly Haven Seaside Rock (Texture)](https://polyhaven.com/a/seaside_rock) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-seaside_rock-v1/polyhaven-seaside_rock.zip) | 2026-12-16 |
-| [Poly Haven Seaworn Sandstone Brick (Texture)](https://polyhaven.com/a/seaworn_sandstone_brick) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-seaworn_sandstone_brick-v1/polyhaven-seaworn_sandstone_brick.zip) | 2026-12-16 |

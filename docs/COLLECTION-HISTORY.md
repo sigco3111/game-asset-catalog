@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261221-18 자동 수집 등록 (38팩, 2026-12-21 18:46 KST)
+
+- 팩: Adobe Barrio House (slug adobe-barrio-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adobe-barrio-house-73d549
+- 저장: assets-3d-polyfork adobe-barrio-house/adobe-barrio-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brass-fitted water butt (slug brass-fitted-water-butt), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brass-fitted-water-butt-3bca1b
+- 저장: assets-3d-polyfork brass-fitted-water-butt/brass-fitted-water-butt.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brass-Helmed Drowned Diver (slug brass-helmed-drowned-diver), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sunken-diver-base
+- 저장: assets-3d-polyfork brass-helmed-drowned-diver/brass-helmed-drowned-diver.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brass Service Bell (slug brass-service-bell), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brass-service-bell-5677fb
+- 저장: assets-3d-polyfork brass-service-bell/brass-service-bell.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brass water tower (slug brass-water-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brass-water-tower-b0c6d9
+- 저장: assets-3d-polyfork brass-water-tower/brass-water-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bread Loaf (slug bread-loaf), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bread-loaf-0e0ab5
+- 저장: assets-3d-polyfork bread-loaf/bread-loaf.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Breakdown Crane (slug breakdown-crane), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/breakdown-crane-6a67d9
+- 저장: assets-3d-polyfork breakdown-crane/breakdown-crane.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Breakout Sofa Module (slug breakout-sofa-module), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/breakout-sofa-module-1bb15e
+- 저장: assets-3d-polyfork breakout-sofa-module/breakout-sofa-module.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Breath Scorch Mark (slug breath-scorch-mark), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/breath-scorch-mark-73fc72
+- 저장: assets-3d-polyfork breath-scorch-mark/breath-scorch-mark.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brick Arch Viaduct Span (slug brick-arch-viaduct-span), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brick-arch-viaduct-span-de5c3c
+- 저장: assets-3d-polyfork brick-arch-viaduct-span/brick-arch-viaduct-span.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brick Church (slug brick-church), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brick-church-322885
+- 저장: assets-3d-polyfork brick-church/brick-church.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brick-Making Yard (slug brick-making-yard), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brick-making-yard-be1f62
+- 저장: assets-3d-polyfork brick-making-yard/brick-making-yard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brick Tenement (slug brick-tenement), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brick-tenement-7d2014
+- 저장: assets-3d-polyfork brick-tenement/brick-tenement.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Briefcase (slug briefcase), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/briefcase-fbb052
+- 저장: assets-3d-polyfork briefcase/briefcase.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broad Algae Frond (slug broad-algae-frond), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broad-algae-frond-88a644
+- 저장: assets-3d-polyfork broad-algae-frond/broad-algae-frond.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broad Canopy Shade Tree (slug broad-canopy-shade-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broad-canopy-shade-tree-e7c4a2
+- 저장: assets-3d-polyfork broad-canopy-shade-tree/broad-canopy-shade-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broadleaf Oak (slug broadleaf-oak), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broadleaf-oak-997c22
+- 저장: assets-3d-polyfork broadleaf-oak/broadleaf-oak.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broccoli (slug broccoli), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broccoli-69c8b6
+- 저장: assets-3d-polyfork broccoli/broccoli.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broken Cathedral Column (slug broken-cathedral-column), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broken-cathedral-column-edcc8c
+- 저장: assets-3d-polyfork broken-cathedral-column/broken-cathedral-column.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broken Column (slug broken-column), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broken-column-3092e3
+- 저장: assets-3d-polyfork broken-column/broken-column.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broken Dragon Shackle (slug broken-dragon-shackle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broken-dragon-shackle-624412
+- 저장: assets-3d-polyfork broken-dragon-shackle/broken-dragon-shackle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broken Heart (slug broken-heart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broken-heart-eb3bef
+- 저장: assets-3d-polyfork broken-heart/broken-heart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broken-Out Road Tile (slug broken-out-road-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broken-out-road-tile-c9e990
+- 저장: assets-3d-polyfork broken-out-road-tile/broken-out-road-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Broken Stone Column (slug broken-stone-column), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/broken-stone-column-c91287
+- 저장: assets-3d-polyfork broken-stone-column/broken-stone-column.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bronze armoured hoplite (slug bronze-armoured-hoplite), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bronze-armoured-hoplite-base
+- 저장: assets-3d-polyfork bronze-armoured-hoplite/bronze-armoured-hoplite.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bronze-Armoured Hoplite (slug bronze-armoured-hoplite-28a77a), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bronze-armoured-hoplite-28a77a
+- 저장: assets-3d-polyfork bronze-armoured-hoplite-28a77a/bronze-armoured-hoplite-28a77a.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bronze Brazier (slug bronze-brazier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bronze-brazier-45d694
+- 저장: assets-3d-polyfork bronze-brazier/bronze-brazier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bronze Lamp Stand (slug bronze-lamp-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bronze-lamp-stand-59b9d2
+- 저장: assets-3d-polyfork bronze-lamp-stand/bronze-lamp-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brood Nest (slug brood-nest), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brood-nest-1d3e6b
+- 저장: assets-3d-polyfork brood-nest/brood-nest.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brooding Hearthstone (slug brooding-hearthstone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brooding-hearthstone-7546be
+- 저장: assets-3d-polyfork brooding-hearthstone/brooding-hearthstone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Brownstone Row House (slug brownstone-row-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/brownstone-row-house-1b84fd
+- 저장: assets-3d-polyfork brownstone-row-house/brownstone-row-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bubble-Tip Anemone (slug bubble-tip-anemone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bubble-tip-anemone-eab5d3
+- 저장: assets-3d-polyfork bubble-tip-anemone/bubble-tip-anemone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bubbler Jukebox (slug bubbler-jukebox), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bubbler-jukebox-ff71f2
+- 저장: assets-3d-polyfork bubbler-jukebox/bubbler-jukebox.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bubbling Mud Pool (slug bubbling-mud-pool), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bubbling-mud-pool-a1c8ac
+- 저장: assets-3d-polyfork bubbling-mud-pool/bubbling-mud-pool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bubbling Retort (slug bubbling-retort), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bubbling-retort-4f9721
+- 저장: assets-3d-polyfork bubbling-retort/bubbling-retort.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Bubbling Tripod Cauldron (slug bubbling-tripod-cauldron), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bubbling-tripod-cauldron-124e15
+- 저장: assets-3d-polyfork bubbling-tripod-cauldron/bubbling-tripod-cauldron.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Providencia Mid-Rise Office Block (slug providencia-mid-rise-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9
+- 저장: assets-3d-polyfork providencia-mid-rise-office-block/providencia-mid-rise-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 팩: Santiago City Bus (slug santiago-city-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/santiago-city-bus-719ebe
+- 저장: assets-3d-polyfork santiago-city-bus/santiago-city-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5891→5929, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261221-11 자동 수집 등록 (3팩, 2026-12-21 11:41 KST)
 
 - 팩: Cite Passage Housing (slug cite-passage-housing), 라이선스: CC-BY 4.0, 제작자: Polyfork

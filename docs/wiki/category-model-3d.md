@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a4e630e2fa41d8e4274c6cdc942071aed9d5072a`
+> generated from `catalog.csv@9bcc669e046d3b0eb67b2570067e422803a353a6`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4171개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4174개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4171개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4174개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
+| [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
+| [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-service-rifle/bolt-action-service-rifle.zip) | 2026-12-21 |
@@ -414,6 +417,3 @@
 | [Aircrew Pilot](https://polyfork.dev/asset/aircrew-pilot-e6b732) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aircrew-pilot/aircrew-pilot.zip) | 2026-12-18 |
 | [Airfield Control Tower](https://polyfork.dev/asset/airfield-control-tower-ab8d3e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airfield-control-tower/airfield-control-tower.zip) | 2026-12-18 |
 | [Airline Pilot](https://polyfork.dev/asset/airline-pilot-63226a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airline-pilot/airline-pilot.zip) | 2026-12-18 |
-| [Airlock End Cap](https://polyfork.dev/asset/airlock-end-cap-acee1d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airlock-end-cap/airlock-end-cap.zip) | 2026-12-18 |
-| [Airport Crash Tender](https://polyfork.dev/asset/airport-crash-tender-2422ba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airport-crash-tender/airport-crash-tender.zip) | 2026-12-18 |
-| [Airport Fire Station](https://polyfork.dev/asset/airport-fire-station-92c6b7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/airport-fire-station/airport-fire-station.zip) | 2026-12-18 |

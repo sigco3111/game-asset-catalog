@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a4e630e2fa41d8e4274c6cdc942071aed9d5072a`
+> generated from `catalog.csv@9bcc669e046d3b0eb67b2570067e422803a353a6`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
+| [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
+| [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-service-rifle/bolt-action-service-rifle.zip) | 2026-12-21 |
@@ -110,6 +113,3 @@
 | [Banquette Bench Run](https://polyfork.dev/asset/banquette-bench-run-8e972f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banquette-bench-run/banquette-bench-run.zip) | 2026-12-20 |
 | [Bar Counter Run](https://polyfork.dev/asset/bar-counter-run-ab3b08) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bar-counter-run/bar-counter-run.zip) | 2026-12-20 |
 | [Bar Stool](https://polyfork.dev/asset/bar-stool-0de3c8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bar-stool/bar-stool.zip) | 2026-12-20 |
-| [Bar Stool (878f03)](https://polyfork.dev/asset/bar-stool-878f03) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bar-stool-878f03/bar-stool-878f03.zip) | 2026-12-20 |
-| [Bar-Top Video Poker Unit](https://polyfork.dev/asset/bar-top-video-poker-d53867) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bar-top-video-poker-unit/bar-top-video-poker-unit.zip) | 2026-12-20 |
-| [Barbarian Miniature](https://polyfork.dev/asset/barbarian-miniature-983b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barbarian-miniature/barbarian-miniature.zip) | 2026-12-20 |

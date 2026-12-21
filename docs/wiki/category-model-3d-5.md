@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a4e630e2fa41d8e4274c6cdc942071aed9d5072a`
+> generated from `catalog.csv@9bcc669e046d3b0eb67b2570067e422803a353a6`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4171개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4174개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4171개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4174개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Art Studio (HDRI)](https://polyhaven.com/a/art_studio) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-art_studio-v1/polyhaven-art_studio.zip) | 2026-12-16 |
+| [Poly Haven Artist Workshop (HDRI)](https://polyhaven.com/a/artist_workshop) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-artist_workshop-v1/polyhaven-artist_workshop.zip) | 2026-12-16 |
+| [Poly Haven Asbestos Sheet (Texture)](https://polyhaven.com/a/asbestos_sheet) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-asbestos_sheet-v1/polyhaven-asbestos_sheet.zip) | 2026-12-16 |
 | [Poly Haven Asbestos Sheet 02 (Texture)](https://polyhaven.com/a/asbestos_sheet_02) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-asbestos_sheet_02-v1/polyhaven-asbestos_sheet_02.zip) | 2026-12-16 |
 | [Poly Haven Ash Veneer (Texture)](https://polyhaven.com/a/ash_veneer) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-ash_veneer-v1/polyhaven-ash_veneer.zip) | 2026-12-16 |
 | [Poly Haven Asphalt 01 (Texture)](https://polyhaven.com/a/asphalt_01) | `model-3d` | Dario Barresi, Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-asphalt_01-v1/polyhaven-asphalt_01.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Embedded Plank Flooring (Texture)](https://polyhaven.com/a/embedded_plank_flooring) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-embedded_plank_flooring-v1/polyhaven-embedded_plank_flooring.zip) | 2026-12-16 |
 | [Poly Haven Embedded Rock Floor (Texture)](https://polyhaven.com/a/embedded_rock_floor) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-embedded_rock_floor-v1/polyhaven-embedded_rock_floor.zip) | 2026-12-16 |
 | [Poly Haven Eucalyptus Bark (Texture)](https://polyhaven.com/a/eucalyptus_bark) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-eucalyptus_bark-v1/polyhaven-eucalyptus_bark.zip) | 2026-12-16 |
-| [Poly Haven European Walnut Veneer 04 (Texture)](https://polyhaven.com/a/european_walnut_veneer_04) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-european_walnut_veneer_04-v1/polyhaven-european_walnut_veneer_04.zip) | 2026-12-16 |
-| [Poly Haven European Walnut Veneer 05 (Texture)](https://polyhaven.com/a/european_walnut_veneer_05) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-european_walnut_veneer_05-v1/polyhaven-european_walnut_veneer_05.zip) | 2026-12-16 |
-| [Poly Haven Excavated Soil Wall (Texture)](https://polyhaven.com/a/excavated_soil_wall) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-excavated_soil_wall-v1/polyhaven-excavated_soil_wall.zip) | 2026-12-16 |

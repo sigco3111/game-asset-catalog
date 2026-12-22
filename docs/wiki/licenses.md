@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a64ada14dd9c2b6c8e92b561c8fb1897db517f3`
+> generated from `catalog.csv@d10745263cb293482fcb75f84c95cf0c5493123d`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5942개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5980개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
-| cc-by | CC-BY | 1012 | 1012 | 예 |
+| cc-by | CC-BY | 1050 | 1050 | 예 |
 | mit | MIT | 97 | 95 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4765 |
-| CC-BY 4.0 | cc-by | O | 865 |
+| CC-BY 4.0 | cc-by | O | 903 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 94 |
 | 알 수 없음 | other | O | 15 |
@@ -60,20 +60,58 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1160개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1198개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | Damco | CC-BY 4.0 | American Bison by Damco (https://sketchfab.com/jondameron5), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579 | 2026-12-22 |
 | [Aura Clash 한글 UI 이펙트](https://github.com/finktheartist/aura-clash-ui) | Justin Finkelman | MIT / OFL-1.1 | 원작자 및 MIT 고지 보존; 한글 폰트 OFL 1.1 고지 동봉 | 2026-12-22 |
+| [Buckboard Wagon](https://polyfork.dev/asset/buckboard-wagon-59ec16) | Polyfork | CC-BY 4.0 | Buckboard Wagon by Polyfork (https://polyfork.dev/asset/buckboard-wagon-59ec16), CC BY 4.0 | 2026-12-22 |
+| [Bucket-Helmed Broad Knight](https://polyfork.dev/asset/broad-knight-base) | Polyfork | CC-BY 4.0 | Bucket-Helmed Broad Knight by Polyfork (https://polyfork.dev/asset/broad-knight-base), CC BY 4.0 | 2026-12-22 |
+| [Bucket-Horned Scrap Barbarian](https://polyfork.dev/asset/volcano-barbarian-base) | Polyfork | CC-BY 4.0 | Bucket-Horned Scrap Barbarian by Polyfork (https://polyfork.dev/asset/volcano-barbarian-base), CC BY 4.0 | 2026-12-22 |
+| [Buckle Tendon](https://polyfork.dev/asset/buckle-tendon-58b71c) | Polyfork | CC-BY 4.0 | Buckle Tendon by Polyfork (https://polyfork.dev/asset/buckle-tendon-58b71c), CC BY 4.0 | 2026-12-22 |
+| [Buddhist Monk](https://polyfork.dev/asset/buddhist-monk-39f498) | Polyfork | CC-BY 4.0 | Buddhist Monk by Polyfork (https://polyfork.dev/asset/buddhist-monk-39f498), CC BY 4.0 | 2026-12-22 |
+| [Buddhist Temple Hall](https://polyfork.dev/asset/buddhist-temple-hall-f0aa09) | Polyfork | CC-BY 4.0 | Buddhist Temple Hall by Polyfork (https://polyfork.dev/asset/buddhist-temple-hall-f0aa09), CC BY 4.0 | 2026-12-22 |
+| [Buffer Stop](https://polyfork.dev/asset/buffer-stop-4871fc) | Polyfork | CC-BY 4.0 | Buffer Stop by Polyfork (https://polyfork.dev/asset/buffer-stop-4871fc), CC BY 4.0 | 2026-12-22 |
+| [Buffet Serving Line Run](https://polyfork.dev/asset/buffet-serving-line-run-c04e58) | Polyfork | CC-BY 4.0 | Buffet Serving Line Run by Polyfork (https://polyfork.dev/asset/buffet-serving-line-run-c04e58), CC BY 4.0 | 2026-12-22 |
+| [Builder's Dumpy Bag](https://polyfork.dev/asset/builder-s-dumpy-bag-89fd1b) | Polyfork | CC-BY 4.0 | Builder's Dumpy Bag by Polyfork (https://polyfork.dev/asset/builder-s-dumpy-bag-89fd1b), CC BY 4.0 | 2026-12-22 |
+| [Builder's Skip](https://polyfork.dev/asset/builder-s-skip-191d35) | Polyfork | CC-BY 4.0 | Builder's Skip by Polyfork (https://polyfork.dev/asset/builder-s-skip-191d35), CC BY 4.0 | 2026-12-22 |
+| [Built-In Oven Housing](https://polyfork.dev/asset/built-in-oven-housing-d292c6) | Polyfork | CC-BY 4.0 | Built-In Oven Housing by Polyfork (https://polyfork.dev/asset/built-in-oven-housing-d292c6), CC BY 4.0 | 2026-12-22 |
+| [Bumblebee queen](https://polyfork.dev/asset/bumblebee-queen-base) | Polyfork | CC-BY 4.0 | Bumblebee queen by Polyfork (https://polyfork.dev/asset/bumblebee-queen-base), CC BY 4.0 | 2026-12-22 |
+| [Bumper Car](https://polyfork.dev/asset/bumper-car-eda915) | Polyfork | CC-BY 4.0 | Bumper Car by Polyfork (https://polyfork.dev/asset/bumper-car-eda915), CC BY 4.0 | 2026-12-22 |
+| [Bunsen Burner](https://polyfork.dev/asset/bunsen-burner-445465) | Polyfork | CC-BY 4.0 | Bunsen Burner by Polyfork (https://polyfork.dev/asset/bunsen-burner-445465), CC BY 4.0 | 2026-12-22 |
+| [Bunting Run](https://polyfork.dev/asset/bunting-run-2ac207) | Polyfork | CC-BY 4.0 | Bunting Run by Polyfork (https://polyfork.dev/asset/bunting-run-2ac207), CC BY 4.0 | 2026-12-22 |
+| [Burial Chamber](https://polyfork.dev/asset/burial-chamber-e17837) | Polyfork | CC-BY 4.0 | Burial Chamber by Polyfork (https://polyfork.dev/asset/burial-chamber-e17837), CC BY 4.0 | 2026-12-22 |
+| [Burial Niche Wall](https://polyfork.dev/asset/burial-niche-wall-1b937f) | Polyfork | CC-BY 4.0 | Burial Niche Wall by Polyfork (https://polyfork.dev/asset/burial-niche-wall-1b937f), CC BY 4.0 | 2026-12-22 |
+| [Burrito](https://polyfork.dev/asset/burrito-5208d8) | Polyfork | CC-BY 4.0 | Burrito by Polyfork (https://polyfork.dev/asset/burrito-5208d8), CC BY 4.0 | 2026-12-22 |
+| [Burro With Marigold Panniers](https://polyfork.dev/asset/burro-with-marigold-panniers-1f04ab) | Polyfork | CC-BY 4.0 | Burro With Marigold Panniers by Polyfork (https://polyfork.dev/asset/burro-with-marigold-panniers-1f04ab), CC BY 4.0 | 2026-12-22 |
+| [Bus Rotary Canopy Run](https://polyfork.dev/asset/bus-rotary-canopy-run-a044de) | Polyfork | CC-BY 4.0 | Bus Rotary Canopy Run by Polyfork (https://polyfork.dev/asset/bus-rotary-canopy-run-a044de), CC BY 4.0 | 2026-12-22 |
+| [Bus Shelter](https://polyfork.dev/asset/bus-shelter-f786b4) | Polyfork | CC-BY 4.0 | Bus Shelter by Polyfork (https://polyfork.dev/asset/bus-shelter-f786b4), CC BY 4.0 | 2026-12-22 |
+| [Bus Stop Pole](https://polyfork.dev/asset/bus-stop-pole-dd33f2) | Polyfork | CC-BY 4.0 | Bus Stop Pole by Polyfork (https://polyfork.dev/asset/bus-stop-pole-dd33f2), CC BY 4.0 | 2026-12-22 |
+| [Bus Stop Shelter](https://polyfork.dev/asset/bus-stop-shelter-3355c2) | Polyfork | CC-BY 4.0 | Bus Stop Shelter by Polyfork (https://polyfork.dev/asset/bus-stop-shelter-3355c2), CC BY 4.0 | 2026-12-22 |
+| [Bus Stop Shelter (60dc63)](https://polyfork.dev/asset/bus-stop-shelter-60dc63) | Polyfork | CC-BY 4.0 | Bus Stop Shelter by Polyfork (https://polyfork.dev/asset/bus-stop-shelter-60dc63), CC BY 4.0 | 2026-12-22 |
+| [Bus Tub Trolley](https://polyfork.dev/asset/bus-tub-trolley-a37f63) | Polyfork | CC-BY 4.0 | Bus Tub Trolley by Polyfork (https://polyfork.dev/asset/bus-tub-trolley-a37f63), CC BY 4.0 | 2026-12-22 |
+| [Bush](https://polyfork.dev/asset/bush-8bb596) | Polyfork | CC-BY 4.0 | Bush by Polyfork (https://polyfork.dev/asset/bush-8bb596), CC BY 4.0 | 2026-12-22 |
+| [Business Hotel](https://polyfork.dev/asset/business-hotel-64a420) | Polyfork | CC-BY 4.0 | Business Hotel by Polyfork (https://polyfork.dev/asset/business-hotel-64a420), CC BY 4.0 | 2026-12-22 |
+| [Business Jet](https://polyfork.dev/asset/business-jet-684611) | Polyfork | CC-BY 4.0 | Business Jet by Polyfork (https://polyfork.dev/asset/business-jet-684611), CC BY 4.0 | 2026-12-22 |
+| [Butterfly](https://polyfork.dev/asset/butterfly-base) | Polyfork | CC-BY 4.0 | Butterfly by Polyfork (https://polyfork.dev/asset/butterfly-base), CC BY 4.0 | 2026-12-22 |
+| [Cable Reel](https://polyfork.dev/asset/cable-reel-4dd684) | Polyfork | CC-BY 4.0 | Cable Reel by Polyfork (https://polyfork.dev/asset/cable-reel-4dd684), CC BY 4.0 | 2026-12-22 |
+| [Cable Spaghetti Bundle](https://polyfork.dev/asset/cable-spaghetti-bundle-d670a1) | Polyfork | CC-BY 4.0 | Cable Spaghetti Bundle by Polyfork (https://polyfork.dev/asset/cable-spaghetti-bundle-d670a1), CC BY 4.0 | 2026-12-22 |
+| [Cafe Counter](https://polyfork.dev/asset/cafe-counter-d8b226) | Polyfork | CC-BY 4.0 | Cafe Counter by Polyfork (https://polyfork.dev/asset/cafe-counter-d8b226), CC BY 4.0 | 2026-12-22 |
+| [Cafe Customer](https://polyfork.dev/asset/cafe-customer-ca7e8e) | Polyfork | CC-BY 4.0 | Cafe Customer by Polyfork (https://polyfork.dev/asset/cafe-customer-ca7e8e), CC BY 4.0 | 2026-12-22 |
+| [Cafe Encaustic Floor Tile](https://polyfork.dev/asset/cafe-encaustic-floor-tile-7b0bc4) | Polyfork | CC-BY 4.0 | Cafe Encaustic Floor Tile by Polyfork (https://polyfork.dev/asset/cafe-encaustic-floor-tile-7b0bc4), CC BY 4.0 | 2026-12-22 |
+| [Cafe Parasol](https://polyfork.dev/asset/cafe-parasol-61a313) | Polyfork | CC-BY 4.0 | Cafe Parasol by Polyfork (https://polyfork.dev/asset/cafe-parasol-61a313), CC BY 4.0 | 2026-12-22 |
 | [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | Zelkami | CC-BY 4.0 | Cryptoclidus Model by Zelkami (https://sketchfab.com/Zelkami), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254 | 2026-12-22 |
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | pravees\_3d | CC-BY 4.0 | Cute Human Creature game character (animated) by pravees\_3d (https://sketchfab.com/pravees\_3d), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c | 2026-12-22 |
+| [Diver Hand Lamp](https://polyfork.dev/asset/diver-hand-lamp-27bed9) | Polyfork | CC-BY 4.0 | Diver Hand Lamp by Polyfork (https://polyfork.dev/asset/diver-hand-lamp-27bed9), CC BY 4.0 | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | Polyfork | CC-BY 4.0 | French bulldog by Polyfork (https://polyfork.dev/asset/french-bulldog-base), CC BY 4.0 | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | Polyfork | CC-BY 4.0 | Jade Pearl Dragon Hoard by Polyfork (https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3), CC BY 4.0 | 2026-12-22 |
 | [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | Gentleman Programming (Alan Buscaglia) | MIT | Copyright (c) 2026 Alan Buscaglia. 원본 MIT 저작권 및 라이선스 고지 유지. | 2026-12-22 |
 | [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | Baylel Games | MIT | Baylel Games 저작권 및 MIT 고지 보존 | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | Víctu | CC-BY 4.0 | Sakura by Víctu (https://sketchfab.com/Victucomacento), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335 | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | Polyfork | CC-BY 4.0 | Small ninja by Polyfork (https://polyfork.dev/asset/small-ninja-base), CC BY 4.0 | 2026-12-22 |
+| [Spiral Relief Urn](https://polyfork.dev/asset/spiral-relief-urn-8a957d) | Polyfork | CC-BY 4.0 | Spiral Relief Urn by Polyfork (https://polyfork.dev/asset/spiral-relief-urn-8a957d), CC BY 4.0 | 2026-12-22 |
+| [Stone Shell Bench](https://polyfork.dev/asset/stone-shell-bench-25a581) | Polyfork | CC-BY 4.0 | Stone Shell Bench by Polyfork (https://polyfork.dev/asset/stone-shell-bench-25a581), CC BY 4.0 | 2026-12-22 |
 | [Strada 도로 소품·자연물 Blender 키트](https://github.com/Leonxlnx/Strada/tree/main/art) | Leonxlnx and Strada contributors | MIT | 원작자 및 MIT 고지 보존 | 2026-12-22 |
 | [WeedsJS 절차적 식생 생성기](https://github.com/maxliebscher/WeedsJS) | maxliebscher | MIT | 원작자 및 MIT 고지 보존 | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | Polyfork | CC-BY 4.0 | Adobe Barrio House by Polyfork (https://polyfork.dev/asset/adobe-barrio-house-73d549), CC BY 4.0 | 2026-12-21 |

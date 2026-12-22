@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@d10745263cb293482fcb75f84c95cf0c5493123d`
+- 원본: `catalog.csv@9725b1a7d73fb9680ac0f0addd1ace97cb0dcfcb`
 - 데이터 행 수: **5980**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 9,153,647 bytes, `assets-index.min.json` 7,328,392 bytes
+- 파일 크기: `assets-index.json` 9,154,602 bytes, `assets-index.min.json` 7,329,347 bytes
 
 ## 2. 집계
 
@@ -302,7 +302,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 - effect_kind가 하나 이상인 에셋: 328 / 5980
 
-- attribution_required=true: 1198, ai_generated=true: 59, preview 있음: 5397, 분할(split) 행: 154
+- attribution_required=true: 1198, ai_generated=true: 59, preview 있음: 5398, 분할(split) 행: 154
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -492,7 +492,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 5943 | Mate o Muerte 2D 픽셀 아트 | assets-2d-pixel | notes `AI 생성` |
 
 - notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 17건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
-- preview가 없는 행: 583건
+- preview가 없는 행: 582건
 
 ## 4. 샘플 링크 점검 (전수 점검 아님, 표본)
 

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@033783ca0277fc9dcdfc3d120eb0970883359f57`
+> generated from `catalog.csv@330fd31bda9ea3f419943df53e6f5e6f278cfd1c`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5941개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5942개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 4777 | 0 | 예 |
 | cc-by | CC-BY | 1012 | 1012 | 예 |
-| mit | MIT | 96 | 94 | 예 |
+| mit | MIT | 97 | 95 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
 
@@ -31,7 +31,7 @@
 | CC0 | cc0 | X | 4765 |
 | CC-BY 4.0 | cc-by | O | 865 |
 | CC-BY 3.0 | cc-by | O | 128 |
-| MIT | mit | O | 93 |
+| MIT | mit | O | 94 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -60,7 +60,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1159개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1160개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -70,6 +70,7 @@
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | pravees\_3d | CC-BY 4.0 | Cute Human Creature game character (animated) by pravees\_3d (https://sketchfab.com/pravees\_3d), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | Polyfork | CC-BY 4.0 | French bulldog by Polyfork (https://polyfork.dev/asset/french-bulldog-base), CC BY 4.0 | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | Polyfork | CC-BY 4.0 | Jade Pearl Dragon Hoard by Polyfork (https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3), CC BY 4.0 | 2026-12-22 |
+| [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | Gentleman Programming (Alan Buscaglia) | MIT | Copyright (c) 2026 Alan Buscaglia. 원본 MIT 저작권 및 라이선스 고지 유지. | 2026-12-22 |
 | [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | Baylel Games | MIT | Baylel Games 저작권 및 MIT 고지 보존 | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | Víctu | CC-BY 4.0 | Sakura by Víctu (https://sketchfab.com/Victucomacento), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335 | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | Polyfork | CC-BY 4.0 | Small ninja by Polyfork (https://polyfork.dev/asset/small-ninja-base), CC BY 4.0 | 2026-12-22 |

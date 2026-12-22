@@ -4,10 +4,10 @@
   "count": 5983,
   "assets": [
     {
-      "id": "assets-2d-pixel/일일-스프라이트-데모-은빛-기사",
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-은빛-기사",
       "name": "일일 스프라이트 데모 · 은빛 기사",
-      "repo": "assets-2d-pixel",
-      "file": "daily-sprite-demo/daily-sprite-silver-knight-128-64.zip",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-silver-knight-128-64.zip",
       "type": "2D 스프라이트",
       "category": "sprite-2d",
       "tags": [
@@ -34,21 +34,21 @@
       "added": "2026-12-22",
       "added_at": "2026-12-22T12:42:37+09:00",
       "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
-      "preview": "daily-sprite-demo/daily-sprite-silver-knight-preview.png",
-      "download_path": "daily-sprite-demo/daily-sprite-silver-knight-128-64.zip",
-      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-silver-knight-128-64.zip",
+      "preview": "daily-sprite-silver-knight-preview.png",
+      "download_path": "daily-sprite-silver-knight-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-silver-knight-128-64.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-silver-knight-128-64.zip"
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-silver-knight-128-64.zip"
       ],
       "sample": null,
       "multipart": false,
       "split_parts": []
     },
     {
-      "id": "assets-2d-pixel/일일-스프라이트-데모-마법사",
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-마법사",
       "name": "일일 스프라이트 데모 · 마법사",
-      "repo": "assets-2d-pixel",
-      "file": "daily-sprite-demo/daily-sprite-wizard-128-64.zip",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-wizard-128-64.zip",
       "type": "2D 스프라이트",
       "category": "sprite-2d",
       "tags": [
@@ -77,21 +77,21 @@
       "added": "2026-12-22",
       "added_at": "2026-12-22T12:42:37+09:00",
       "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
-      "preview": "daily-sprite-demo/daily-sprite-wizard-preview.png",
-      "download_path": "daily-sprite-demo/daily-sprite-wizard-128-64.zip",
-      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-wizard-128-64.zip",
+      "preview": "daily-sprite-wizard-preview.png",
+      "download_path": "daily-sprite-wizard-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-wizard-128-64.zip"
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip"
       ],
       "sample": null,
       "multipart": false,
       "split_parts": []
     },
     {
-      "id": "assets-2d-pixel/일일-스프라이트-데모-모험가",
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-모험가",
       "name": "일일 스프라이트 데모 · 모험가",
-      "repo": "assets-2d-pixel",
-      "file": "daily-sprite-demo/daily-sprite-adventurer-128-64.zip",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-adventurer-128-64.zip",
       "type": "2D 스프라이트",
       "category": "sprite-2d",
       "tags": [
@@ -118,11 +118,11 @@
       "added": "2026-12-22",
       "added_at": "2026-12-22T12:42:37+09:00",
       "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
-      "preview": "daily-sprite-demo/daily-sprite-adventurer-preview.png",
-      "download_path": "daily-sprite-demo/daily-sprite-adventurer-128-64.zip",
-      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-adventurer-128-64.zip",
+      "preview": "daily-sprite-adventurer-preview.png",
+      "download_path": "daily-sprite-adventurer-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-adventurer-128-64.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-adventurer-128-64.zip"
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-adventurer-128-64.zip"
       ],
       "sample": null,
       "multipart": false,

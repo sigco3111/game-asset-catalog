@@ -5,6 +5,8 @@ var DOWNLOAD_PREFIX='https://github.com/'+OWNER+'/', DOWNLOAD_SIZES=null;
 var REPOS=[['','','전체'],['2d','assets-2d-pixel','2D·텍스처'],['3d','assets-3d-lowpoly','3D'],['ui','assets-ui-icons','UI·아이콘'],['audio','assets-audio','오디오'],['portrait','assets-2d-portraits','초상화'],['code','assets-code','코드']];
 var REPO_BY_KEY={},KEY_BY_REPO={},SHORT={'assets-2d-pixel':'2D','assets-3d-lowpoly':'3D','assets-ui-icons':'UI','assets-audio':'오디오','assets-2d-portraits':'초상화','assets-code':'코드','assets-3d-lowpoly-2':'3D','assets-3d-polyfork':'3D'};
 REPOS.forEach(function(r,i){if(r[0]){REPO_BY_KEY[r[0]]=r[1];KEY_BY_REPO[r[1]]=r[0]}});
+KEY_BY_REPO['assets-2d-daily-sprites']='2d';SHORT['assets-2d-daily-sprites']='2D';
+function groupRepo(repo){return repo==='assets-2d-daily-sprites'?'assets-2d-pixel':repo}
 var REPO_ORDER={};REPOS.forEach(function(r,i){if(r[1])REPO_ORDER[r[1]]=i});
 var CAT_LABEL={effect:'이펙트',sfx:'효과음',music:'음악',voice:'음성',
   'tileset-2d':'2D 타일셋','sprite-2d':'2D 스프라이트','background-2d':'2D 배경','map-2d':'2D 맵',
@@ -103,7 +105,7 @@ function filtered(){
   var terms=state.q.toLowerCase().split(/\s+/).filter(Boolean).map(termAlts),repo=state.repo?REPO_BY_KEY[state.repo]:'';
   var fx=state.fx;
   var out=all.filter(function(r){
-    if(repo&&r.repo!==repo)return false;
+    if(repo&&groupRepo(r.repo)!==repo)return false;
     if(state.cat&&r.category!==state.cat)return false;
     if(state.lic&&r.license_family!==state.lic)return false;
     if(state.author&&r.author!==state.author)return false;
@@ -114,7 +116,7 @@ function filtered(){
     return true});
   var col=new Intl.Collator('ko',{numeric:true,sensitivity:'base'});
   if(state.sort==='name')out.sort(function(a,b){return col.compare(a.name,b.name)});
-  else if(state.sort==='type')out.sort(function(a,b){return (REPO_ORDER[a.repo]||9)-(REPO_ORDER[b.repo]||9)||col.compare(a.type||'',b.type||'')||col.compare(a.name,b.name)});
+  else if(state.sort==='type')out.sort(function(a,b){return (REPO_ORDER[groupRepo(a.repo)]||9)-(REPO_ORDER[groupRepo(b.repo)]||9)||col.compare(a.type||'',b.type||'')||col.compare(a.name,b.name)});
   else out.sort(function(a,b){return (b.added||'').localeCompare(a.added||'')||b._i-a._i});
   return out}
 
@@ -153,7 +155,7 @@ function resolveMedia(r,p){
 function isAudio(p){return /\.(ogg|mp3|wav|flac)(\?|$)/i.test(p||'')}
 function imgOf(r){return r.preview&&!isAudio(r.preview)?safeUrl(resolveMedia(r,r.preview)):''}
 function audioOf(r){var s=r.sample||(isAudio(r.preview)?resolveMedia(r,r.preview):'');return safeUrl(s)}
-function isPx(r){return r.repo==='assets-2d-pixel'||r.repo==='assets-ui-icons'}
+function isPx(r){return groupRepo(r.repo)==='assets-2d-pixel'||r.repo==='assets-ui-icons'}
 function licShort(r){var l=(r.license||'').split(' (')[0].trim();return l.length>26?l.slice(0,25)+'…':l}
 function licTitle(r){return (r.license||'')+(r.license_note?' — '+r.license_note:'')}
 function licCredit(r){
@@ -280,7 +282,7 @@ function more(){
 function init(){
   $('loading').hidden=true;document.body.removeAttribute('aria-busy');
   var cnt={},cat={},lic={},au={},last='';
-  all.forEach(function(r){cnt[r.repo]=(cnt[r.repo]||0)+1;cat[r.category]=(cat[r.category]||0)+1;lic[r.license_family]=(lic[r.license_family]||0)+1;if(r.author)au[r.author]=(au[r.author]||0)+1;if(r.added>last)last=r.added});
+  all.forEach(function(r){var repo=groupRepo(r.repo);cnt[repo]=(cnt[repo]||0)+1;cat[r.category]=(cat[r.category]||0)+1;lic[r.license_family]=(lic[r.license_family]||0)+1;if(r.author)au[r.author]=(au[r.author]||0)+1;if(r.added>last)last=r.added});
   $('sub').textContent='에셋 '+fmt(all.length)+'개'+REPOS.filter(function(r){return r[1]&&cnt[r[1]]}).map(function(r){return ' · '+SHORT[r[1]]+' '+fmt(cnt[r[1]])}).join('')+(last?' · 최근 추가 '+last:'');
   $('tabs').innerHTML=REPOS.map(function(t){var n=t[1]?(cnt[t[1]]||0):all.length;return '<button type="button" data-t="'+t[0]+'" aria-pressed="false">'+esc(t[2])+' '+fmt(n)+'</button>'}).join('');
   $('cat').innerHTML='<option value="">전체</option>'+CAT_ORDER.concat(Object.keys(cat).filter(function(k){return CAT_ORDER.indexOf(k)<0})).filter(function(k){return cat[k]}).map(function(k){return '<option value="'+esc(k)+'">'+esc(CAT_LABEL[k]||k)+' ('+fmt(cat[k])+')</option>'}).join('');

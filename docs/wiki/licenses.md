@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f07744875eae5e2c3e86874b40136dbaeb172974`
+> generated from `catalog.csv@2635a638e32f69b846f947ace975cc367c785b89`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6061개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6099개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4817 | 0 | 예 |
-| cc-by | CC-BY | 1091 | 1091 | 예 |
+| cc-by | CC-BY | 1129 | 1129 | 예 |
 | mit | MIT | 97 | 95 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4805 |
-| CC-BY 4.0 | cc-by | O | 944 |
+| CC-BY 4.0 | cc-by | O | 982 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 94 |
 | 알 수 없음 | other | O | 15 |
@@ -60,12 +60,50 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1239개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1277개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | Polyfork | CC-BY 4.0 | Atlantean Market Stall by Polyfork (https://polyfork.dev/asset/atlantean-market-stall-402081), CC BY 4.0 | 2026-12-23 |
+| [Atlantean Stair Flight](https://polyfork.dev/asset/atlantean-stair-flight-bfbbab) | Polyfork | CC-BY 4.0 | Atlantean Stair Flight by Polyfork (https://polyfork.dev/asset/atlantean-stair-flight-bfbbab), CC BY 4.0 | 2026-12-23 |
+| [Campground Pine Stand](https://polyfork.dev/asset/campground-pine-stand-0bf4f2) | Polyfork | CC-BY 4.0 | Campground Pine Stand by Polyfork (https://polyfork.dev/asset/campground-pine-stand-0bf4f2), CC BY 4.0 | 2026-12-23 |
+| [Campground Rail Fence Run](https://polyfork.dev/asset/campground-rail-fence-run-524013) | Polyfork | CC-BY 4.0 | Campground Rail Fence Run by Polyfork (https://polyfork.dev/asset/campground-rail-fence-run-524013), CC BY 4.0 | 2026-12-23 |
+| [Camping Lantern](https://polyfork.dev/asset/camping-lantern-21d14b) | Polyfork | CC-BY 4.0 | Camping Lantern by Polyfork (https://polyfork.dev/asset/camping-lantern-21d14b), CC BY 4.0 | 2026-12-23 |
+| [Campsite Picnic Table](https://polyfork.dev/asset/campsite-picnic-table-361d51) | Polyfork | CC-BY 4.0 | Campsite Picnic Table by Polyfork (https://polyfork.dev/asset/campsite-picnic-table-361d51), CC BY 4.0 | 2026-12-23 |
+| [Campus Banner Pole](https://polyfork.dev/asset/campus-banner-pole-5fdf90) | Polyfork | CC-BY 4.0 | Campus Banner Pole by Polyfork (https://polyfork.dev/asset/campus-banner-pole-5fdf90), CC BY 4.0 | 2026-12-23 |
+| [Campus Bench](https://polyfork.dev/asset/campus-bench-0d6036) | Polyfork | CC-BY 4.0 | Campus Bench by Polyfork (https://polyfork.dev/asset/campus-bench-0d6036), CC BY 4.0 | 2026-12-23 |
+| [Campus Bike Rack](https://polyfork.dev/asset/campus-bike-rack-386d4d) | Polyfork | CC-BY 4.0 | Campus Bike Rack by Polyfork (https://polyfork.dev/asset/campus-bike-rack-386d4d), CC BY 4.0 | 2026-12-23 |
+| [Campus Coffee Kiosk](https://polyfork.dev/asset/campus-coffee-kiosk-ec2395) | Polyfork | CC-BY 4.0 | Campus Coffee Kiosk by Polyfork (https://polyfork.dev/asset/campus-coffee-kiosk-ec2395), CC BY 4.0 | 2026-12-23 |
+| [Campus Lamp Post](https://polyfork.dev/asset/campus-lamp-post-579291) | Polyfork | CC-BY 4.0 | Campus Lamp Post by Polyfork (https://polyfork.dev/asset/campus-lamp-post-579291), CC BY 4.0 | 2026-12-23 |
+| [Campus Map Board](https://polyfork.dev/asset/campus-map-board-90e067) | Polyfork | CC-BY 4.0 | Campus Map Board by Polyfork (https://polyfork.dev/asset/campus-map-board-90e067), CC BY 4.0 | 2026-12-23 |
+| [Campus Planter Box](https://polyfork.dev/asset/campus-planter-box-10970a) | Polyfork | CC-BY 4.0 | Campus Planter Box by Polyfork (https://polyfork.dev/asset/campus-planter-box-10970a), CC BY 4.0 | 2026-12-23 |
+| [Campus Plaza Fountain](https://polyfork.dev/asset/campus-plaza-fountain-a0cab1) | Polyfork | CC-BY 4.0 | Campus Plaza Fountain by Polyfork (https://polyfork.dev/asset/campus-plaza-fountain-a0cab1), CC BY 4.0 | 2026-12-23 |
+| [Campus Railing Run](https://polyfork.dev/asset/campus-railing-run-2ceb3e) | Polyfork | CC-BY 4.0 | Campus Railing Run by Polyfork (https://polyfork.dev/asset/campus-railing-run-2ceb3e), CC BY 4.0 | 2026-12-23 |
+| [Campus Shuttle Bus](https://polyfork.dev/asset/campus-shuttle-bus-27dcaa) | Polyfork | CC-BY 4.0 | Campus Shuttle Bus by Polyfork (https://polyfork.dev/asset/campus-shuttle-bus-27dcaa), CC BY 4.0 | 2026-12-23 |
+| [Campus Wall Run](https://polyfork.dev/asset/campus-wall-run-6a35e0) | Polyfork | CC-BY 4.0 | Campus Wall Run by Polyfork (https://polyfork.dev/asset/campus-wall-run-6a35e0), CC BY 4.0 | 2026-12-23 |
+| [Candied Peanut Cart](https://polyfork.dev/asset/candied-peanut-cart-234ebe) | Polyfork | CC-BY 4.0 | Candied Peanut Cart by Polyfork (https://polyfork.dev/asset/candied-peanut-cart-234ebe), CC BY 4.0 | 2026-12-23 |
+| [Candle Spike Cluster](https://polyfork.dev/asset/candle-spike-cluster-d7c566) | Polyfork | CC-BY 4.0 | Candle Spike Cluster by Polyfork (https://polyfork.dev/asset/candle-spike-cluster-d7c566), CC BY 4.0 | 2026-12-23 |
+| [Candy Cane](https://polyfork.dev/asset/candy-cane-eb113b) | Polyfork | CC-BY 4.0 | Candy Cane by Polyfork (https://polyfork.dev/asset/candy-cane-eb113b), CC BY 4.0 | 2026-12-23 |
+| [Candy Cane Path Markers](https://polyfork.dev/asset/candy-cane-path-markers-2310e4) | Polyfork | CC-BY 4.0 | Candy Cane Path Markers by Polyfork (https://polyfork.dev/asset/candy-cane-path-markers-2310e4), CC BY 4.0 | 2026-12-23 |
+| [Candy Shop](https://polyfork.dev/asset/candy-shop-39a917) | Polyfork | CC-BY 4.0 | Candy Shop by Polyfork (https://polyfork.dev/asset/candy-shop-39a917), CC BY 4.0 | 2026-12-23 |
+| [Cannonball](https://polyfork.dev/asset/cannonball-f87cdc) | Polyfork | CC-BY 4.0 | Cannonball by Polyfork (https://polyfork.dev/asset/cannonball-f87cdc), CC BY 4.0 | 2026-12-23 |
+| [Canoe Rack](https://polyfork.dev/asset/canoe-rack-c8126e) | Polyfork | CC-BY 4.0 | Canoe Rack by Polyfork (https://polyfork.dev/asset/canoe-rack-c8126e), CC BY 4.0 | 2026-12-23 |
+| [Canopic Chest](https://polyfork.dev/asset/canopic-chest-f2b3fb) | Polyfork | CC-BY 4.0 | Canopic Chest by Polyfork (https://polyfork.dev/asset/canopic-chest-f2b3fb), CC BY 4.0 | 2026-12-23 |
+| [Canopic Jars](https://polyfork.dev/asset/canopic-jars-fed990) | Polyfork | CC-BY 4.0 | Canopic Jars by Polyfork (https://polyfork.dev/asset/canopic-jars-fed990), CC BY 4.0 | 2026-12-23 |
+| [Cantina Table](https://polyfork.dev/asset/cantina-table-ef03e3) | Polyfork | CC-BY 4.0 | Cantina Table by Polyfork (https://polyfork.dev/asset/cantina-table-ef03e3), CC BY 4.0 | 2026-12-23 |
+| [Canvas Ridge Tent](https://polyfork.dev/asset/canvas-ridge-tent-f0df0d) | Polyfork | CC-BY 4.0 | Canvas Ridge Tent by Polyfork (https://polyfork.dev/asset/canvas-ridge-tent-f0df0d), CC BY 4.0 | 2026-12-23 |
+| [Canvas Wall Tent](https://polyfork.dev/asset/canvas-wall-tent-de8a04) | Polyfork | CC-BY 4.0 | Canvas Wall Tent by Polyfork (https://polyfork.dev/asset/canvas-wall-tent-de8a04), CC BY 4.0 | 2026-12-23 |
+| [Capital Cruiser](https://polyfork.dev/asset/capital-cruiser-482162) | Polyfork | CC-BY 4.0 | Capital Cruiser by Polyfork (https://polyfork.dev/asset/capital-cruiser-482162), CC BY 4.0 | 2026-12-23 |
+| [Capstan](https://polyfork.dev/asset/capstan-fa3917) | Polyfork | CC-BY 4.0 | Capstan by Polyfork (https://polyfork.dev/asset/capstan-fa3917), CC BY 4.0 | 2026-12-23 |
+| [Capsule Residential Tower](https://polyfork.dev/asset/capsule-residential-tower-80300b) | Polyfork | CC-BY 4.0 | Capsule Residential Tower by Polyfork (https://polyfork.dev/asset/capsule-residential-tower-80300b), CC BY 4.0 | 2026-12-23 |
+| [Capture Trap](https://polyfork.dev/asset/capture-trap-7b2ca6) | Polyfork | CC-BY 4.0 | Capture Trap by Polyfork (https://polyfork.dev/asset/capture-trap-7b2ca6), CC BY 4.0 | 2026-12-23 |
+| [Car Park Ticket Machine](https://polyfork.dev/asset/car-park-ticket-machine-da280e) | Polyfork | CC-BY 4.0 | Car Park Ticket Machine by Polyfork (https://polyfork.dev/asset/car-park-ticket-machine-da280e), CC BY 4.0 | 2026-12-23 |
+| [Car Park Tile](https://polyfork.dev/asset/car-park-tile-0fddaa) | Polyfork | CC-BY 4.0 | Car Park Tile by Polyfork (https://polyfork.dev/asset/car-park-tile-0fddaa), CC BY 4.0 | 2026-12-23 |
+| [Car Park Tile (c14e8c)](https://polyfork.dev/asset/car-park-tile-c14e8c) | Polyfork | CC-BY 4.0 | Car Park Tile by Polyfork (https://polyfork.dev/asset/car-park-tile-c14e8c), CC BY 4.0 | 2026-12-23 |
+| [Carbon-Arc Spotlight](https://polyfork.dev/asset/carbon-arc-spotlight-3902e8) | Polyfork | CC-BY 4.0 | Carbon-Arc Spotlight by Polyfork (https://polyfork.dev/asset/carbon-arc-spotlight-3902e8), CC BY 4.0 | 2026-12-23 |
+| [Glowing lanternfish](https://polyfork.dev/asset/glowing-lanternfish-base) | Polyfork | CC-BY 4.0 | Glowing lanternfish by Polyfork (https://polyfork.dev/asset/glowing-lanternfish-base), CC BY 4.0 | 2026-12-23 |
 | [Glowing Sea Pen](https://polyfork.dev/asset/glowing-sea-pen-5312c0) | Polyfork | CC-BY 4.0 | Glowing Sea Pen by Polyfork (https://polyfork.dev/asset/glowing-sea-pen-5312c0), CC BY 4.0 | 2026-12-23 |
+| [Shell Fountain](https://polyfork.dev/asset/shell-fountain-675959) | Polyfork | CC-BY 4.0 | Shell Fountain by Polyfork (https://polyfork.dev/asset/shell-fountain-675959), CC BY 4.0 | 2026-12-23 |
 | [Shell Hand Lantern](https://polyfork.dev/asset/shell-hand-lantern-6bceba) | Polyfork | CC-BY 4.0 | Shell Hand Lantern by Polyfork (https://polyfork.dev/asset/shell-hand-lantern-6bceba), CC BY 4.0 | 2026-12-23 |
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | Damco | CC-BY 4.0 | American Bison by Damco (https://sketchfab.com/jondameron5), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579 | 2026-12-22 |
 | [Atlantean Plaza Paving Tile](https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5) | Polyfork | CC-BY 4.0 | Atlantean Plaza Paving Tile by Polyfork (https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5), CC BY 4.0 | 2026-12-22 |

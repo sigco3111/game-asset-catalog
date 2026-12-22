@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-06 자동 수집 등록 (38팩, 2026-12-23 06:57 KST)
+
+- 팩: Atlantean Stair Flight (slug atlantean-stair-flight), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-stair-flight-bfbbab
+- 저장: assets-3d-polyfork atlantean-stair-flight/atlantean-stair-flight.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campground Pine Stand (slug campground-pine-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campground-pine-stand-0bf4f2
+- 저장: assets-3d-polyfork campground-pine-stand/campground-pine-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campground Rail Fence Run (slug campground-rail-fence-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campground-rail-fence-run-524013
+- 저장: assets-3d-polyfork campground-rail-fence-run/campground-rail-fence-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Camping Lantern (slug camping-lantern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camping-lantern-21d14b
+- 저장: assets-3d-polyfork camping-lantern/camping-lantern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campsite Picnic Table (slug campsite-picnic-table), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campsite-picnic-table-361d51
+- 저장: assets-3d-polyfork campsite-picnic-table/campsite-picnic-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Banner Pole (slug campus-banner-pole), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-banner-pole-5fdf90
+- 저장: assets-3d-polyfork campus-banner-pole/campus-banner-pole.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Bench (slug campus-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-bench-0d6036
+- 저장: assets-3d-polyfork campus-bench/campus-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Bike Rack (slug campus-bike-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-bike-rack-386d4d
+- 저장: assets-3d-polyfork campus-bike-rack/campus-bike-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Coffee Kiosk (slug campus-coffee-kiosk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-coffee-kiosk-ec2395
+- 저장: assets-3d-polyfork campus-coffee-kiosk/campus-coffee-kiosk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Lamp Post (slug campus-lamp-post), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-lamp-post-579291
+- 저장: assets-3d-polyfork campus-lamp-post/campus-lamp-post.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Map Board (slug campus-map-board), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-map-board-90e067
+- 저장: assets-3d-polyfork campus-map-board/campus-map-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Planter Box (slug campus-planter-box), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-planter-box-10970a
+- 저장: assets-3d-polyfork campus-planter-box/campus-planter-box.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Plaza Fountain (slug campus-plaza-fountain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-plaza-fountain-a0cab1
+- 저장: assets-3d-polyfork campus-plaza-fountain/campus-plaza-fountain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Railing Run (slug campus-railing-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-railing-run-2ceb3e
+- 저장: assets-3d-polyfork campus-railing-run/campus-railing-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Shuttle Bus (slug campus-shuttle-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-shuttle-bus-27dcaa
+- 저장: assets-3d-polyfork campus-shuttle-bus/campus-shuttle-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Campus Wall Run (slug campus-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campus-wall-run-6a35e0
+- 저장: assets-3d-polyfork campus-wall-run/campus-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Candied Peanut Cart (slug candied-peanut-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/candied-peanut-cart-234ebe
+- 저장: assets-3d-polyfork candied-peanut-cart/candied-peanut-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Candle Spike Cluster (slug candle-spike-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/candle-spike-cluster-d7c566
+- 저장: assets-3d-polyfork candle-spike-cluster/candle-spike-cluster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Candy Cane (slug candy-cane), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/candy-cane-eb113b
+- 저장: assets-3d-polyfork candy-cane/candy-cane.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Candy Cane Path Markers (slug candy-cane-path-markers), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/candy-cane-path-markers-2310e4
+- 저장: assets-3d-polyfork candy-cane-path-markers/candy-cane-path-markers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Candy Shop (slug candy-shop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/candy-shop-39a917
+- 저장: assets-3d-polyfork candy-shop/candy-shop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Cannonball (slug cannonball), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cannonball-f87cdc
+- 저장: assets-3d-polyfork cannonball/cannonball.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Canoe Rack (slug canoe-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canoe-rack-c8126e
+- 저장: assets-3d-polyfork canoe-rack/canoe-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Canopic Chest (slug canopic-chest), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canopic-chest-f2b3fb
+- 저장: assets-3d-polyfork canopic-chest/canopic-chest.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Canopic Jars (slug canopic-jars), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canopic-jars-fed990
+- 저장: assets-3d-polyfork canopic-jars/canopic-jars.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Cantina Table (slug cantina-table), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cantina-table-ef03e3
+- 저장: assets-3d-polyfork cantina-table/cantina-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Canvas Ridge Tent (slug canvas-ridge-tent), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canvas-ridge-tent-f0df0d
+- 저장: assets-3d-polyfork canvas-ridge-tent/canvas-ridge-tent.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Canvas Wall Tent (slug canvas-wall-tent), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canvas-wall-tent-de8a04
+- 저장: assets-3d-polyfork canvas-wall-tent/canvas-wall-tent.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Capital Cruiser (slug capital-cruiser), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/capital-cruiser-482162
+- 저장: assets-3d-polyfork capital-cruiser/capital-cruiser.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Capstan (slug capstan), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/capstan-fa3917
+- 저장: assets-3d-polyfork capstan/capstan.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Capsule Residential Tower (slug capsule-residential-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/capsule-residential-tower-80300b
+- 저장: assets-3d-polyfork capsule-residential-tower/capsule-residential-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Capture Trap (slug capture-trap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/capture-trap-7b2ca6
+- 저장: assets-3d-polyfork capture-trap/capture-trap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Car Park Ticket Machine (slug car-park-ticket-machine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/car-park-ticket-machine-da280e
+- 저장: assets-3d-polyfork car-park-ticket-machine/car-park-ticket-machine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Car Park Tile (slug car-park-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/car-park-tile-0fddaa
+- 저장: assets-3d-polyfork car-park-tile/car-park-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Car Park Tile (c14e8c) (slug car-park-tile-c14e8c), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/car-park-tile-c14e8c
+- 저장: assets-3d-polyfork car-park-tile-c14e8c/car-park-tile-c14e8c.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Carbon-Arc Spotlight (slug carbon-arc-spotlight), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carbon-arc-spotlight-3902e8
+- 저장: assets-3d-polyfork carbon-arc-spotlight/carbon-arc-spotlight.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Glowing lanternfish (slug glowing-lanternfish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/glowing-lanternfish-base
+- 저장: assets-3d-polyfork glowing-lanternfish/glowing-lanternfish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 팩: Shell Fountain (slug shell-fountain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shell-fountain-675959
+- 저장: assets-3d-polyfork shell-fountain/shell-fountain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6061→6099, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-01 자동 수집 등록 (3팩, 2026-12-23 01:45 KST)
 
 - 팩: Atlantean Market Stall (slug atlantean-market-stall), 라이선스: CC-BY 4.0, 제작자: Polyfork

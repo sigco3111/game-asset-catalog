@@ -1,5 +1,129 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261222-22 자동 수집 등록 (30팩, 2026-12-22 22:01 KST)
+
+- 팩: 10 Mocap Animations from Phone Video (FBX, Mixamo names) (slug oga-10-mocap-animations-from-phone-video-fbx-mixamo-names), 라이선스: CC0, 제작자: converterflow
+- 출처: https://opengameart.org/content/10-mocap-animations-from-phone-video-fbx-mixamo-names
+- 저장: assets-3d-lowpoly-5 oga-10-mocap-animations-from-phone-video-fbx-mixamo-names/oga-10-mocap-animations-from-phone-video-fbx-mixamo-names.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Animated Low Poly Hero with Sword and Shield (slug oga-animated-low-poly-hero-with-sword-and-shield), 라이선스: CC0, 제작자: Robin Lamb
+- 출처: https://opengameart.org/content/animated-low-poly-hero-with-sword-and-shield
+- 저장: assets-3d-lowpoly-5 oga-animated-low-poly-hero-with-sword-and-shield/oga-animated-low-poly-hero-with-sword-and-shield.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Assassin Starter Pack 00 (slug oga-assassin-starter-pack-00), 라이선스: CC0, 제작자: CraftScapeStudio
+- 출처: https://opengameart.org/content/assassin-starter-pack-00
+- 저장: assets-3d-lowpoly-5 releases/download/oga-assassin-starter-pack-00-v1/oga-assassin-starter-pack-00.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Ballistic shield (slug oga-ballistic-shield), 라이선스: CC0, 제작자: tbbk
+- 출처: https://opengameart.org/content/ballistic-shield
+- 저장: assets-3d-lowpoly-5 oga-ballistic-shield/oga-ballistic-shield.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Boards with procedural wood shader (slug oga-boards-with-procedural-wood-shader), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/boards-with-procedural-wood-shader
+- 저장: assets-3d-lowpoly-5 oga-boards-with-procedural-wood-shader/oga-boards-with-procedural-wood-shader.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: electric car 2 (slug oga-electric-car-2), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/electric-car-2
+- 저장: assets-3d-lowpoly-5 oga-electric-car-2/oga-electric-car-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Electriccar (slug oga-electriccar), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/electriccar
+- 저장: assets-3d-lowpoly-5 oga-electriccar/oga-electriccar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Ethernet switch (slug oga-ethernet-switch), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/ethernet-switch
+- 저장: assets-3d-lowpoly-5 oga-ethernet-switch/oga-ethernet-switch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: First Floor Board Shader (slug oga-first-floor-board-shader), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/first-floor-board-shader
+- 저장: assets-3d-lowpoly-5 oga-first-floor-board-shader/oga-first-floor-board-shader.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: First Stylized Head (slug oga-first-stylized-head), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/first-stylized-head
+- 저장: assets-3d-lowpoly-5 releases/download/oga-first-stylized-head-v1/oga-first-stylized-head.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Helicopter (slug oga-helicopter-4), 라이선스: CC0, 제작자: z3eus
+- 출처: https://opengameart.org/content/helicopter-4
+- 저장: assets-3d-lowpoly-5 oga-helicopter-4/oga-helicopter-4.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Knight Starter Pack 00 (slug oga-knight-starter-pack-00), 라이선스: CC0, 제작자: CraftScapeStudio
+- 출처: https://opengameart.org/content/knight-starter-pack-00
+- 저장: assets-3d-lowpoly-5 releases/download/oga-knight-starter-pack-00-v1/oga-knight-starter-pack-00.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Lojenö of Lote (Blender 3.4.1, 3.6, 4.1) (slug oga-lojen%c3%b6-of-lote-blender-341-36-41), 라이선스: CC0, 제작자: Djsedj
+- 출처: https://opengameart.org/content/lojen%C3%B6-of-lote-blender-341-36-41
+- 저장: assets-3d-lowpoly-5 releases/download/oga-lojen%c3%b6-of-lote-blender-341-36-41-v1/oga-lojen%c3%b6-of-lote-blender-341-36-41.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: low poly character update 04 (slug oga-low-poly-character-update-04), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-character-update-04
+- 저장: assets-3d-lowpoly-5 oga-low-poly-character-update-04/oga-low-poly-character-update-04.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low Poly Destructible Cartoon Box - 4 variants (slug oga-low-poly-destructible-cartoon-box-4-variants), 라이선스: CC0, 제작자: hernandack
+- 출처: https://opengameart.org/content/low-poly-destructible-cartoon-box-4-variants
+- 저장: assets-3d-lowpoly-5 oga-low-poly-destructible-cartoon-box-4-variants/oga-low-poly-destructible-cartoon-box-4-variants.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low poly Dungeon 3D Tiles (slug oga-low-poly-dungeon-3d-tiles), 라이선스: CC0, 제작자: zisongbr
+- 출처: https://opengameart.org/content/low-poly-dungeon-3d-tiles
+- 저장: assets-3d-lowpoly-5 oga-low-poly-dungeon-3d-tiles/oga-low-poly-dungeon-3d-tiles.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low Poly Ghost (slug oga-low-poly-ghost-0), 라이선스: CC0, 제작자: Robin Lamb
+- 출처: https://opengameart.org/content/low-poly-ghost-0
+- 저장: assets-3d-lowpoly-5 oga-low-poly-ghost-0/oga-low-poly-ghost-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low Poly Ice Dragon (slug oga-low-poly-ice-dragon), 라이선스: CC0, 제작자: xTerryx
+- 출처: https://opengameart.org/content/low-poly-ice-dragon
+- 저장: assets-3d-lowpoly-5 oga-low-poly-ice-dragon/oga-low-poly-ice-dragon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low poly medieval house (slug oga-low-poly-medieval-house), 라이선스: CC0, 제작자: _Creature_
+- 출처: https://opengameart.org/content/low-poly-medieval-house
+- 저장: assets-3d-lowpoly-5 oga-low-poly-medieval-house/oga-low-poly-medieval-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low Poly Medieval Village (slug oga-low-poly-medieval-village), 라이선스: CC0, 제작자: _Creature_
+- 출처: https://opengameart.org/content/low-poly-medieval-village
+- 저장: assets-3d-lowpoly-5 oga-low-poly-medieval-village/oga-low-poly-medieval-village.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low Poly Steel Fence with Concrete - Modular (slug oga-low-poly-steel-fence-with-concrete-modular), 라이선스: CC0, 제작자: hernandack
+- 출처: https://opengameart.org/content/low-poly-steel-fence-with-concrete-modular
+- 저장: assets-3d-lowpoly-5 oga-low-poly-steel-fence-with-concrete-modular/oga-low-poly-steel-fence-with-concrete-modular.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Low Poly Survival Toolkit (weapon) (slug oga-low-poly-survival-toolkit-weapon), 라이선스: CC0, 제작자: hernandack
+- 출처: https://opengameart.org/content/low-poly-survival-toolkit-weapon
+- 저장: assets-3d-lowpoly-5 oga-low-poly-survival-toolkit-weapon/oga-low-poly-survival-toolkit-weapon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Lowpoly Kitchenware (slug oga-lowpoly-kitchenware), 라이선스: CC0, 제작자: 3DChaos
+- 출처: https://opengameart.org/content/lowpoly-kitchenware
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-kitchenware/oga-lowpoly-kitchenware.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Microwave (slug oga-microwave-1), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/microwave-1
+- 저장: assets-3d-lowpoly-5 oga-microwave-1/oga-microwave-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Monk Starter Pack 00 (slug oga-monk-starter-pack-00), 라이선스: CC0, 제작자: CraftScapeStudio
+- 출처: https://opengameart.org/content/monk-starter-pack-00
+- 저장: assets-3d-lowpoly-5 releases/download/oga-monk-starter-pack-00-v1/oga-monk-starter-pack-00.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Mound Generator (slug oga-mound-generator), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/mound-generator
+- 저장: assets-3d-lowpoly-5 oga-mound-generator/oga-mound-generator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Police Tonfa (slug oga-police-tonfa), 라이선스: CC0, 제작자: tbbk
+- 출처: https://opengameart.org/content/police-tonfa
+- 저장: assets-3d-lowpoly-5 oga-police-tonfa/oga-police-tonfa.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Prototype Lumber Generators (slug oga-prototype-lumber-generators), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/prototype-lumber-generators
+- 저장: assets-3d-lowpoly-5 oga-prototype-lumber-generators/oga-prototype-lumber-generators.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Prototype Pet Rock Generator (slug oga-prototype-pet-rock-generator), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/prototype-pet-rock-generator
+- 저장: assets-3d-lowpoly-5 oga-prototype-pet-rock-generator/oga-prototype-pet-rock-generator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 팩: Riot shield (slug oga-riot-shield), 라이선스: CC0, 제작자: tbbk
+- 출처: https://opengameart.org/content/riot-shield
+- 저장: assets-3d-lowpoly-5 oga-riot-shield/oga-riot-shield.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6028→6058, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261222-17 자동 수집 등록 (38팩, 2026-12-22 17:57 KST)
 
 - 팩: Atlantean Plaza Paving Tile (slug atlantean-plaza-paving-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork

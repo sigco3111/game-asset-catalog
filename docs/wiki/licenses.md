@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f97f29ac7bc473ed55dd74cafb4b7f65fefcb909`
+> generated from `catalog.csv@78bad8696e3093954a3481e14a389acd02df9f5e`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5936개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5941개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,9 +16,9 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 4776 | 0 | 예 |
+| cc0 | CC0 | 4777 | 0 | 예 |
 | cc-by | CC-BY | 1012 | 1012 | 예 |
-| mit | MIT | 92 | 90 | 예 |
+| mit | MIT | 96 | 94 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
 
@@ -28,10 +28,10 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 4764 |
+| CC0 | cc0 | X | 4765 |
 | CC-BY 4.0 | cc-by | O | 865 |
 | CC-BY 3.0 | cc-by | O | 128 |
-| MIT | mit | O | 90 |
+| MIT | mit | O | 93 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -54,22 +54,27 @@
 | CC0 (페이지에 CC-BY 3.0/4.0·CC-BY-SA·GPL 2.0/3.0·OGA-BY 3.0 병기, CC0 선택) | cc0 | X | 1 |
 | CC0 1.0 (AI 생성, 원작자 dedication) | cc0 | X | 1 |
 | GPL 3.0 (GPL-3.0-or-later) | gpl | O | 1 |
+| MIT / OFL-1.1 | mit | O | 1 |
 | OFL 1.1 | other | O | 1 |
 | 원작자 허용 (수정·사용 자유; 그대로 다시 올려 파는 것 금지) | other | X | 1 |
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1155개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1159개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | Damco | CC-BY 4.0 | American Bison by Damco (https://sketchfab.com/jondameron5), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579 | 2026-12-22 |
+| [Aura Clash 한글 UI 이펙트](https://github.com/finktheartist/aura-clash-ui) | Justin Finkelman | MIT / OFL-1.1 | 원작자 및 MIT 고지 보존; 한글 폰트 OFL 1.1 고지 동봉 | 2026-12-22 |
 | [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | Zelkami | CC-BY 4.0 | Cryptoclidus Model by Zelkami (https://sketchfab.com/Zelkami), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254 | 2026-12-22 |
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | pravees\_3d | CC-BY 4.0 | Cute Human Creature game character (animated) by pravees\_3d (https://sketchfab.com/pravees\_3d), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | Polyfork | CC-BY 4.0 | French bulldog by Polyfork (https://polyfork.dev/asset/french-bulldog-base), CC BY 4.0 | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | Polyfork | CC-BY 4.0 | Jade Pearl Dragon Hoard by Polyfork (https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3), CC BY 4.0 | 2026-12-22 |
+| [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | Baylel Games | MIT | Baylel Games 저작권 및 MIT 고지 보존 | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | Víctu | CC-BY 4.0 | Sakura by Víctu (https://sketchfab.com/Victucomacento), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335 | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | Polyfork | CC-BY 4.0 | Small ninja by Polyfork (https://polyfork.dev/asset/small-ninja-base), CC BY 4.0 | 2026-12-22 |
+| [Strada 도로 소품·자연물 Blender 키트](https://github.com/Leonxlnx/Strada/tree/main/art) | Leonxlnx and Strada contributors | MIT | 원작자 및 MIT 고지 보존 | 2026-12-22 |
+| [WeedsJS 절차적 식생 생성기](https://github.com/maxliebscher/WeedsJS) | maxliebscher | MIT | 원작자 및 MIT 고지 보존 | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | Polyfork | CC-BY 4.0 | Adobe Barrio House by Polyfork (https://polyfork.dev/asset/adobe-barrio-house-73d549), CC BY 4.0 | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | Polyfork | CC-BY 4.0 | Bolt-Action Rifle by Polyfork (https://polyfork.dev/asset/bolt-action-rifle-2f1793), CC BY 4.0 | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | Polyfork | CC-BY 4.0 | Bolt-Action Service Rifle by Polyfork (https://polyfork.dev/asset/righthand-item-6c7ff0), CC BY 4.0 | 2026-12-21 |
@@ -1221,10 +1226,11 @@
 
 ## 라이선스 비고(license_note)가 있는 에셋
 
-이중 표기 등으로 선택한 라이선스를 기록한 에셋 21개입니다. 비고는 색인 값 그대로입니다.
+이중 표기 등으로 선택한 라이선스를 기록한 에셋 22개입니다. 비고는 색인 값 그대로입니다.
 
 | 이름 | 라이선스 | 비고 |
 |---|---|---|
+| [Aura Clash 한글 UI 이펙트](https://github.com/finktheartist/aura-clash-ui) | MIT / OFL-1.1 | OFL-1.1 |
 | [Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | CC0 1.0 | 1.0 |
 | [Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | CC0 1.0 | 1.0 |
 | [Cold Embers SVG 아이콘 (307개, GPL)](https://github.com/worldv4nquisher-cyber/Cold-Embers) | GPL 3.0 (GPL-3.0-or-later) | GPL-3.0-or-later |

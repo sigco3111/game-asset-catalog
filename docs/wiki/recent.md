@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f97f29ac7bc473ed55dd74cafb4b7f65fefcb909`
+> generated from `catalog.csv@78bad8696e3093954a3481e14a389acd02df9f5e`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,12 +14,17 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | `model-3d` | Damco | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-american-bison/sketchfab-american-bison.zip) | 2026-12-22 |
+| [Aura Clash 한글 UI 이펙트](https://github.com/finktheartist/aura-clash-ui) | `other` | Justin Finkelman | MIT / OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-code/releases/download/pack-weedsjs-aura-clash-20261222/aura-clash-korean-ui-effects.zip) | 2026-12-22 |
 | [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | `model-3d` | Zelkami | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cryptoclidus/sketchfab-cryptoclidus.zip) | 2026-12-22 |
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | `model-3d` | pravees\_3d | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-cute-human-creature/sketchfab-cute-human-creature.zip) | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
+| [JakSim 지면 텍스처 아틀라스](https://github.com/alexandephilia/JakSim/tree/main/public/assets/ground) | `texture` | ambientCG / JakSim contributors | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-jaksim-ground-atlases/jaksim-ambientcg-ground-atlases.zip) | 2026-12-22 |
+| [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | `sfx` | Baylel Games | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/pack-rainstrike-combat-sfx/rainstrike-original-combat-sfx.zip) | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | `model-3d` | Víctu | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-sakura/sketchfab-sakura.zip) | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |
+| [Strada 도로 소품·자연물 Blender 키트](https://github.com/Leonxlnx/Strada/tree/main/art) | `model-3d` | Leonxlnx and Strada contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-strada-roadside-blender/strada-roadside-blender-kit.zip) | 2026-12-22 |
+| [WeedsJS 절차적 식생 생성기](https://github.com/maxliebscher/WeedsJS) | `other` | maxliebscher | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/releases/download/pack-weedsjs-aura-clash-20261222/weedsjs-procedural-vegetation-v1.1.zip) | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-service-rifle/bolt-action-service-rifle.zip) | 2026-12-21 |
@@ -108,8 +113,3 @@
 | [Banana](https://polyfork.dev/asset/banana-09c206) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banana/banana.zip) | 2026-12-20 |
 | [Banana Plant](https://polyfork.dev/asset/banana-plant-978d7f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banana-plant/banana-plant.zip) | 2026-12-20 |
 | [Band Stage](https://polyfork.dev/asset/band-stage-bf9117) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/band-stage/band-stage.zip) | 2026-12-20 |
-| [Banded Cash Bundle](https://polyfork.dev/asset/banded-cash-bundle-7da278) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banded-cash-bundle/banded-cash-bundle.zip) | 2026-12-20 |
-| [Bandra-Worli Sea Link, Mumbai](https://polyfork.dev/asset/twin-pylon-cable-stayed-63f844) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bandra-worli-sea-link-mumbai/bandra-worli-sea-link-mumbai.zip) | 2026-12-20 |
-| [Bangasa Paper Umbrella](https://polyfork.dev/asset/bangasa-paper-umbrella-402f7b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bangasa-paper-umbrella/bangasa-paper-umbrella.zip) | 2026-12-20 |
-| [Banggai Cardinalfish](https://polyfork.dev/asset/banggai-cardinalfish-21f6fc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/banggai-cardinalfish/banggai-cardinalfish.zip) | 2026-12-20 |
-| [Bank](https://polyfork.dev/asset/bank-414f6b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bank/bank.zip) | 2026-12-20 |

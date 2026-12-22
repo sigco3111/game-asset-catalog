@@ -1,20 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f97f29ac7bc473ed55dd74cafb4b7f65fefcb909`
+> generated from `catalog.csv@78bad8696e3093954a3481e14a389acd02df9f5e`
 
 # 텍스처 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `texture`(텍스처)에 해당하는 에셋 **77개**입니다. 라이브러리에서 보기: [?cat=texture](https://sigco3111.github.io/game-asset-catalog/?cat=texture)
+분류 `texture`(텍스처)에 해당하는 에셋 **78개**입니다. 라이브러리에서 보기: [?cat=texture](https://sigco3111.github.io/game-asset-catalog/?cat=texture)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 77행 (전체 77개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 78행 (전체 78개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [JakSim 지면 텍스처 아틀라스](https://github.com/alexandephilia/JakSim/tree/main/public/assets/ground) | `texture` | ambientCG / JakSim contributors | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-jaksim-ground-atlases/jaksim-ambientcg-ground-atlases.zip) | 2026-12-22 |
 | [일식의 성당 (Sun Knight) 석재 PBR 텍스처 3종](https://polyhaven.com/a/cobblestone_floor_03) | `texture` | Rob Tuytel; Charlotte Baglioni; Dario Barresi; Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip) | 2026-12-15 |
 | [OpenMMO 지형·건물 재질 (Poly Haven CC0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/environment.md) | `texture` | Poly Haven (재질별 제작자 동봉) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/openmmo-polyhaven-materials/openmmo-polyhaven-materials.zip) | 2026-12-10 |
 | [Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT)](https://github.com/king001gg/Windborne-Courier) | `texture` | Jacob Miller | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/petalwake-terrain-textures/petalwake-terrain-textures.zip) | 2026-12-04 |

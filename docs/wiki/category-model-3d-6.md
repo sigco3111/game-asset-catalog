@@ -1,22 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f97f29ac7bc473ed55dd74cafb4b7f65fefcb909`
+> generated from `catalog.csv@78bad8696e3093954a3481e14a389acd02df9f5e`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4178개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4179개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4178개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4179개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Dry River Pebbles (Texture)](https://polyhaven.com/a/dry_river_pebbles) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-dry_river_pebbles-v1/polyhaven-dry_river_pebbles.zip) | 2026-12-16 |
 | [Poly Haven Dry Riverbed Rock (Texture)](https://polyhaven.com/a/dry_riverbed_rock) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-dry_riverbed_rock-v1/polyhaven-dry_riverbed_rock.zip) | 2026-12-16 |
 | [Poly Haven Embedded Plank Flooring (Texture)](https://polyhaven.com/a/embedded_plank_flooring) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-embedded_plank_flooring-v1/polyhaven-embedded_plank_flooring.zip) | 2026-12-16 |
 | [Poly Haven Embedded Rock Floor (Texture)](https://polyhaven.com/a/embedded_rock_floor) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-embedded_rock_floor-v1/polyhaven-embedded_rock_floor.zip) | 2026-12-16 |
@@ -416,4 +417,3 @@
 | [Poly Haven Roof Tiles (Texture)](https://polyhaven.com/a/roof_tiles) | `model-3d` | Stephan Seeliger | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_tiles-v1/polyhaven-roof_tiles.zip) | 2026-12-16 |
 | [Poly Haven Roof Tiles 14 (Texture)](https://polyhaven.com/a/roof_tiles_14) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roof_tiles_14-v1/polyhaven-roof_tiles_14.zip) | 2026-12-16 |
 | [Poly Haven Roots (Texture)](https://polyhaven.com/a/roots) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-roots-v1/polyhaven-roots.zip) | 2026-12-16 |
-| [Poly Haven Rosewood Veneer 02 (Texture)](https://polyhaven.com/a/rosewood_veneer_02) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-rosewood_veneer_02-v1/polyhaven-rosewood_veneer_02.zip) | 2026-12-16 |

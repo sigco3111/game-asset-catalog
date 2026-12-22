@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2c70dd0e295f3c37a8338d649998cfbe4f83aa3b`
+> generated from `catalog.csv@f07744875eae5e2c3e86874b40136dbaeb172974`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4290개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4293개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4290개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4293개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Arrow Cursor](https://polyfork.dev/asset/arrow-cursor-7d5415) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arrow-cursor/arrow-cursor.zip) | 2026-12-19 |
+| [Art Deco Administration Building](https://polyfork.dev/asset/art-deco-administration-building-7ccfb6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/art-deco-administration-building/art-deco-administration-building.zip) | 2026-12-19 |
+| [Art Deco Setback Tower](https://polyfork.dev/asset/art-deco-setback-tower-b3a788) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/art-deco-setback-tower/art-deco-setback-tower.zip) | 2026-12-19 |
 | [Art Easel](https://polyfork.dev/asset/art-easel-078422) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/art-easel/art-easel.zip) | 2026-12-19 |
 | [Articulated Claw Finger](https://polyfork.dev/asset/articulated-claw-finger-16f729) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/articulated-claw-finger/articulated-claw-finger.zip) | 2026-12-19 |
 | [Articulated Dump Truck](https://polyfork.dev/asset/articulated-dump-truck-ee50f3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/articulated-dump-truck/articulated-dump-truck.zip) | 2026-12-19 |
@@ -414,6 +417,3 @@
 | [Poly Haven Wooden Studio 15 (HDRI)](https://polyhaven.com/a/wooden_studio_15) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_15-v1/polyhaven-wooden_studio_15.zip) | 2026-12-18 |
 | [Poly Haven Wooden Studio 16 (HDRI)](https://polyhaven.com/a/wooden_studio_16) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_16-v1/polyhaven-wooden_studio_16.zip) | 2026-12-18 |
 | [Poly Haven Wooden Studio 17 (HDRI)](https://polyhaven.com/a/wooden_studio_17) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_17-v1/polyhaven-wooden_studio_17.zip) | 2026-12-18 |
-| [Poly Haven Wooden Studio 18 (HDRI)](https://polyhaven.com/a/wooden_studio_18) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_18-v1/polyhaven-wooden_studio_18.zip) | 2026-12-18 |
-| [Poly Haven Wooden Studio 19 (HDRI)](https://polyhaven.com/a/wooden_studio_19) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_19-v1/polyhaven-wooden_studio_19.zip) | 2026-12-18 |
-| [Poly Haven Woods (HDRI)](https://polyhaven.com/a/woods) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-woods-v1/polyhaven-woods.zip) | 2026-12-18 |

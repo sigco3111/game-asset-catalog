@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2c70dd0e295f3c37a8338d649998cfbe4f83aa3b`
+> generated from `catalog.csv@f07744875eae5e2c3e86874b40136dbaeb172974`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4290개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4293개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4290개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4293개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Plastic Monobloc Chair 01](https://polyhaven.com/a/plastic_monobloc_chair_01) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_monobloc_chair_01/polyhaven-plastic_monobloc_chair_01.zip) | 2026-12-15 |
+| [Poly Haven Plastic Thermos](https://polyhaven.com/a/plastic_thermos) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plastic_thermos/polyhaven-plastic_thermos.zip) | 2026-12-15 |
+| [Poly Haven Pliers](https://polyhaven.com/a/pliers) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-pliers/polyhaven-pliers.zip) | 2026-12-15 |
 | [Poly Haven Plunger](https://polyhaven.com/a/plunger) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-plunger/polyhaven-plunger.zip) | 2026-12-15 |
 | [Poly Haven Pocket Watch](https://polyhaven.com/a/pocket_watch) | `model-3d` | PierreB3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-pocket_watch/polyhaven-pocket_watch.zip) | 2026-12-15 |
 | [Poly Haven Portable Cassette Player](https://polyhaven.com/a/portable_cassette_player) | `model-3d` | Mateusz Sadek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-portable_cassette_player/polyhaven-portable_cassette_player.zip) | 2026-12-15 |
@@ -414,6 +417,3 @@
 | [Poly Haven Bananas](https://polyhaven.com/a/bananas) | `model-3d` | Alexander Shulha | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-bananas/polyhaven-bananas.zip) | 2026-12-11 |
 | [Poly Haven Bar Chair Round 01](https://polyhaven.com/a/bar_chair_round_01) | `model-3d` | Dairon Sanchez | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-bar_chair_round_01/polyhaven-bar_chair_round_01.zip) | 2026-12-11 |
 | [Poly Haven Bark Debris 01](https://polyhaven.com/a/bark_debris_01) | `model-3d` | Greg Zaal, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-bark_debris_01-v1/polyhaven-bark_debris_01.zip) | 2026-12-11 |
-| [Poly Haven Barrel 03](https://polyhaven.com/a/barrel_03) | `model-3d` | Serhii Khromov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-barrel_03/polyhaven-barrel_03.zip) | 2026-12-11 |
-| [Poly Haven Barrel Stove](https://polyhaven.com/a/barrel_stove) | `model-3d` | MP | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-barrel_stove/polyhaven-barrel_stove.zip) | 2026-12-11 |
-| [Poly Haven Baseball 01](https://polyhaven.com/a/baseball_01) | `model-3d` | Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-baseball_01/polyhaven-baseball_01.zip) | 2026-12-11 |

@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-01 자동 수집 등록 (3팩, 2026-12-23 01:45 KST)
+
+- 팩: Atlantean Market Stall (slug atlantean-market-stall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-market-stall-402081
+- 저장: assets-3d-polyfork atlantean-market-stall/atlantean-market-stall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6058→6061, 기존 행 불변 확인
+- 팩: Glowing Sea Pen (slug glowing-sea-pen), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/glowing-sea-pen-5312c0
+- 저장: assets-3d-polyfork glowing-sea-pen/glowing-sea-pen.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6058→6061, 기존 행 불변 확인
+- 팩: Shell Hand Lantern (slug shell-hand-lantern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shell-hand-lantern-6bceba
+- 저장: assets-3d-polyfork shell-hand-lantern/shell-hand-lantern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6058→6061, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261222-22 자동 수집 등록 (30팩, 2026-12-22 22:01 KST)
 
 - 팩: 10 Mocap Animations from Phone Video (FBX, Mixamo names) (slug oga-10-mocap-animations-from-phone-video-fbx-mixamo-names), 라이선스: CC0, 제작자: converterflow

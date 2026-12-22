@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2c70dd0e295f3c37a8338d649998cfbe4f83aa3b`
+> generated from `catalog.csv@f07744875eae5e2c3e86874b40136dbaeb172974`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-market-stall/atlantean-market-stall.zip) | 2026-12-23 |
+| [Glowing Sea Pen](https://polyfork.dev/asset/glowing-sea-pen-5312c0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-sea-pen/glowing-sea-pen.zip) | 2026-12-23 |
+| [Shell Hand Lantern](https://polyfork.dev/asset/shell-hand-lantern-6bceba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-hand-lantern/shell-hand-lantern.zip) | 2026-12-23 |
 | [10 Mocap Animations from Phone Video (FBX, Mixamo names)](https://opengameart.org/content/10-mocap-animations-from-phone-video-fbx-mixamo-names) | `model-3d` | converterflow | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-10-mocap-animations-from-phone-video-fbx-mixamo-names/oga-10-mocap-animations-from-phone-video-fbx-mixamo-names.zip) | 2026-12-22 |
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | `model-3d` | Damco | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-american-bison/sketchfab-american-bison.zip) | 2026-12-22 |
 | [Animated Low Poly Hero with Sword and Shield](https://opengameart.org/content/animated-low-poly-hero-with-sword-and-shield) | `model-3d` | Robin Lamb | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-animated-low-poly-hero-with-sword-and-shield/oga-animated-low-poly-hero-with-sword-and-shield.zip) | 2026-12-22 |
@@ -110,6 +113,3 @@
 | [Low Poly Cedar Tree](https://opengameart.org/content/low-poly-cedar-tree) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-cedar-tree/oga-low-poly-cedar-tree.zip) | 2026-12-22 |
 | [low poly character update 04](https://opengameart.org/content/low-poly-character-update-04) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-character-update-04/oga-low-poly-character-update-04.zip) | 2026-12-22 |
 | [Low Poly Destructible Cartoon Box - 4 variants](https://opengameart.org/content/low-poly-destructible-cartoon-box-4-variants) | `model-3d` | hernandack | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-destructible-cartoon-box-4-variants/oga-low-poly-destructible-cartoon-box-4-variants.zip) | 2026-12-22 |
-| [Low poly Dungeon 3D Tiles](https://opengameart.org/content/low-poly-dungeon-3d-tiles) | `model-3d` | zisongbr | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-dungeon-3d-tiles/oga-low-poly-dungeon-3d-tiles.zip) | 2026-12-22 |
-| [Low Poly Ghost](https://opengameart.org/content/low-poly-ghost-0) | `model-3d` | Robin Lamb | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-ghost-0/oga-low-poly-ghost-0.zip) | 2026-12-22 |
-| [Low Poly Ice Dragon](https://opengameart.org/content/low-poly-ice-dragon) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-ice-dragon/oga-low-poly-ice-dragon.zip) | 2026-12-22 |

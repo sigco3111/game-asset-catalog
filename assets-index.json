@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv",
+  "generated_from": "catalog.csv@52578bfefd2b98e6786448b49cc00014e86f65e2",
   "count": 6028,
   "assets": [
     {
@@ -32,7 +32,7 @@
       "attribution_required": false,
       "ai_generated": false,
       "added": "2026-12-22",
-      "added_at": "2026-12-22T20:08:51+09:00",
+      "added_at": "2026-12-22T20:09:55+09:00",
       "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
       "preview": "daily-sprite-alien-preview.png",
       "download_path": "daily-sprite-alien-128-64.zip",

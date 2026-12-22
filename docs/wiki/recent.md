@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@48ee60f0564baceec9409dbf2bcdcc118a011003`
+> generated from `catalog.csv@52578bfefd2b98e6786448b49cc00014e86f65e2`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -110,6 +110,6 @@
 | [일일 스프라이트 데모 · 로봇](https://quaternius.com/packs/animatedrobot.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-robot-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 모험가](https://www.patreon.com/quaternius/posts/free-animated-25029311) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-adventurer-128-64.zip) | 2026-12-22 |
+| [일일 스프라이트 데모 · 외계인](https://quaternius.com/packs/animatedalien.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-alien-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 은빛 기사](https://quaternius.com/packs/knightcharacter.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-silver-knight-128-64.zip) | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
-| [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |

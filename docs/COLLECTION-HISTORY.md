@@ -1,5 +1,29 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261222-17 자동 수집 등록 (5팩, 2026-12-22 17:06 KST)
+
+- 팩: Low Poly Cart (slug oga-low-poly-cart), 라이선스: CC0, 제작자: xTerryx
+- 출처: https://opengameart.org/content/low-poly-cart
+- 저장: assets-3d-lowpoly-5 oga-low-poly-cart/oga-low-poly-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5983→5988, 기존 행 불변 확인
+- 팩: Low Poly Cedar Tree (slug oga-low-poly-cedar-tree), 라이선스: CC0, 제작자: xTerryx
+- 출처: https://opengameart.org/content/low-poly-cedar-tree
+- 저장: assets-3d-lowpoly-5 oga-low-poly-cedar-tree/oga-low-poly-cedar-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5983→5988, 기존 행 불변 확인
+- 팩: Low Poly Ice Skeleton (slug oga-low-poly-ice-skeleton), 라이선스: CC0, 제작자: xTerryx
+- 출처: https://opengameart.org/content/low-poly-ice-skeleton
+- 저장: assets-3d-lowpoly-5 oga-low-poly-ice-skeleton/oga-low-poly-ice-skeleton.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5983→5988, 기존 행 불변 확인
+- 팩: toy bear lowpoly (slug oga-toy-bear-lowpoly), 라이선스: CC0, 제작자: NephthysGameDev
+- 출처: https://opengameart.org/content/toy-bear-lowpoly
+- 저장: assets-3d-lowpoly-5 oga-toy-bear-lowpoly/oga-toy-bear-lowpoly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5983→5988, 기존 행 불변 확인
+- 팩: Voxel Sword (slug oga-voxel-sword-0), 라이선스: CC0, 제작자: xTerryx
+- 출처: https://opengameart.org/content/voxel-sword-0
+- 저장: assets-3d-lowpoly-5 oga-voxel-sword-0/oga-voxel-sword-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5983→5988, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261222-11 자동 수집 등록 (38팩, 2026-12-22 11:09 KST)
 
 - 팩: Buckboard Wagon (slug buckboard-wagon), 라이선스: CC-BY 4.0, 제작자: Polyfork

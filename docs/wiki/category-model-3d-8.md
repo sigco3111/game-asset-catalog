@@ -1,22 +1,27 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
+> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4217개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4222개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4217개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4222개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Sofa 02](https://polyhaven.com/a/sofa_02) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-sofa_02/polyhaven-sofa_02.zip) | 2026-12-15 |
+| [Poly Haven Sofa 03](https://polyhaven.com/a/sofa_03) | `model-3d` | Fran Calvente | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-sofa_03/polyhaven-sofa_03.zip) | 2026-12-15 |
+| [Poly Haven Spinning Wheel 01](https://polyhaven.com/a/spinning_wheel_01) | `model-3d` | Sofia Pahaoja | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-spinning_wheel_01/polyhaven-spinning_wheel_01.zip) | 2026-12-15 |
+| [Poly Haven Spray Paint Bottles](https://polyhaven.com/a/spray_paint_bottles) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-spray_paint_bottles/polyhaven-spray_paint_bottles.zip) | 2026-12-15 |
+| [Poly Haven Spray Paint Bottles 02](https://polyhaven.com/a/spray_paint_bottles_02) | `model-3d` | Riley Queen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-spray_paint_bottles_02/polyhaven-spray_paint_bottles_02.zip) | 2026-12-15 |
 | [Poly Haven Standing Chalkboard 01](https://polyhaven.com/a/standing_chalkboard_01) | `model-3d` | ParzivalCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-standing_chalkboard_01/polyhaven-standing_chalkboard_01.zip) | 2026-12-15 |
 | [Poly Haven Standing Picture Frame 01](https://polyhaven.com/a/standing_picture_frame_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-standing_picture_frame_01/polyhaven-standing_picture_frame_01.zip) | 2026-12-15 |
 | [Poly Haven Standing Picture Frame 02](https://polyhaven.com/a/standing_picture_frame_02) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-standing_picture_frame_02/polyhaven-standing_picture_frame_02.zip) | 2026-12-15 |
@@ -412,8 +417,3 @@
 | [Road Sign Post](https://polyfork.dev/asset/road-sign-post-e35b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/road-sign-post/road-sign-post.zip) | 2026-12-11 |
 | [Rocks Pack (Shimon Ayalon)](https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/) | `model-3d` | Shimon Ayalon | CC0 | X | X | 7개 분할 | 2026-12-11 |
 | [Ultimate Modular Men Pack (February 2022)](https://quaternius.com/packs/ultimatemodularcharacters.html) | `model-3d` | Quaternius | CC0 | X | X | 4개 분할 | 2026-12-11 |
-| [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
-| [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
-| [Colossal Copper Statue on a Star-Fort Pedestal](https://polyfork.dev/asset/colossal-copper-statue-on-cc6995) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/colossal-copper-statue-on-a-star-fort-pedestal/colossal-copper-statue-on-a-star-fort-pedestal.zip) | 2026-12-10 |
-| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
-| [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/releases/download/pack-king-cobra/king-cobra.zip) | 2026-12-10 |

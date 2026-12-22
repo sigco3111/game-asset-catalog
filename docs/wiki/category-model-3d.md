@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
+> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4217개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4222개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4217개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4222개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -58,11 +58,16 @@
 | [Diver Hand Lamp](https://polyfork.dev/asset/diver-hand-lamp-27bed9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/diver-hand-lamp/diver-hand-lamp.zip) | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
+| [Low Poly Cart](https://opengameart.org/content/low-poly-cart) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-cart/oga-low-poly-cart.zip) | 2026-12-22 |
+| [Low Poly Cedar Tree](https://opengameart.org/content/low-poly-cedar-tree) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-cedar-tree/oga-low-poly-cedar-tree.zip) | 2026-12-22 |
+| [Low Poly Ice Skeleton](https://opengameart.org/content/low-poly-ice-skeleton) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-ice-skeleton/oga-low-poly-ice-skeleton.zip) | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | `model-3d` | Víctu | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-sakura/sketchfab-sakura.zip) | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |
 | [Spiral Relief Urn](https://polyfork.dev/asset/spiral-relief-urn-8a957d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spiral-relief-urn/spiral-relief-urn.zip) | 2026-12-22 |
 | [Stone Shell Bench](https://polyfork.dev/asset/stone-shell-bench-25a581) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-shell-bench/stone-shell-bench.zip) | 2026-12-22 |
 | [Strada 도로 소품·자연물 Blender 키트](https://github.com/Leonxlnx/Strada/tree/main/art) | `model-3d` | Leonxlnx and Strada contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-strada-roadside-blender/strada-roadside-blender-kit.zip) | 2026-12-22 |
+| [toy bear lowpoly](https://opengameart.org/content/toy-bear-lowpoly) | `model-3d` | NephthysGameDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-toy-bear-lowpoly/oga-toy-bear-lowpoly.zip) | 2026-12-22 |
+| [Voxel Sword](https://opengameart.org/content/voxel-sword-0) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-voxel-sword-0/oga-voxel-sword-0.zip) | 2026-12-22 |
 | [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
 | [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |
 | [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-service-rifle/bolt-action-service-rifle.zip) | 2026-12-21 |
@@ -412,8 +417,3 @@
 | [Custom House, The Bund, Shanghai](https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/custom-house-the-bund-shanghai/custom-house-the-bund-shanghai.zip) | 2026-12-19 |
 | [Fear Light Cluster](https://polyfork.dev/asset/fear-light-cluster-192017) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fear-light-cluster/fear-light-cluster.zip) | 2026-12-19 |
 | [Fragmented Face Sculpture](https://polyfork.dev/asset/fragmented-face-sculpture-c6e4cf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/fragmented-face-sculpture/fragmented-face-sculpture.zip) | 2026-12-19 |
-| [Metropolitan Cathedral, Mexico City](https://polyfork.dev/asset/baroque-twin-tower-stone-1f2098) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/metropolitan-cathedral-mexico-city/metropolitan-cathedral-mexico-city.zip) | 2026-12-19 |
-| [Metropolitan Cathedral, Santiago](https://polyfork.dev/asset/neoclassical-grey-ashlar-twin-9dbb79) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/metropolitan-cathedral-santiago/metropolitan-cathedral-santiago.zip) | 2026-12-19 |
-| [Ocotillo](https://polyfork.dev/asset/ocotillo-d7fd28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ocotillo/ocotillo.zip) | 2026-12-19 |
-| [Palacio de Bellas Artes, Mexico City](https://polyfork.dev/asset/white-marble-orange-domed-e052c7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/palacio-de-bellas-artes-mexico-city/palacio-de-bellas-artes-mexico-city.zip) | 2026-12-19 |
-| [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ragdoll-cat/ragdoll-cat.zip) | 2026-12-19 |

@@ -1,22 +1,27 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
+> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4217개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4222개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4217개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4222개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Metropolitan Cathedral, Mexico City](https://polyfork.dev/asset/baroque-twin-tower-stone-1f2098) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/metropolitan-cathedral-mexico-city/metropolitan-cathedral-mexico-city.zip) | 2026-12-19 |
+| [Metropolitan Cathedral, Santiago](https://polyfork.dev/asset/neoclassical-grey-ashlar-twin-9dbb79) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/metropolitan-cathedral-santiago/metropolitan-cathedral-santiago.zip) | 2026-12-19 |
+| [Ocotillo](https://polyfork.dev/asset/ocotillo-d7fd28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ocotillo/ocotillo.zip) | 2026-12-19 |
+| [Palacio de Bellas Artes, Mexico City](https://polyfork.dev/asset/white-marble-orange-domed-e052c7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/palacio-de-bellas-artes-mexico-city/palacio-de-bellas-artes-mexico-city.zip) | 2026-12-19 |
+| [Ragdoll Cat](https://polyfork.dev/asset/ragdoll-cat-e88828) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ragdoll-cat/ragdoll-cat.zip) | 2026-12-19 |
 | [Rope Knot](https://polyfork.dev/asset/rope-knot-f7b0d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rope-knot/rope-knot.zip) | 2026-12-19 |
 | [Siamese Cat](https://polyfork.dev/asset/siamese-cat-4e8612) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/siamese-cat/siamese-cat.zip) | 2026-12-19 |
 | [Vinyl Tunnel Greenhouse](https://polyfork.dev/asset/vinyl-tunnel-greenhouse-457ea4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/vinyl-tunnel-greenhouse/vinyl-tunnel-greenhouse.zip) | 2026-12-19 |
@@ -412,8 +417,3 @@
 | [Buildings pack 3](https://opengameart.org/content/buildings-pack-3) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-3-v1/oga-buildings-pack-3.zip) | 2026-12-17 |
 | [Buildings pack 4](https://opengameart.org/content/buildings-pack-4) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-buildings-pack-4-v1/oga-buildings-pack-4.zip) | 2026-12-17 |
 | [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/burrow-cave-mound/burrow-cave-mound.zip) | 2026-12-17 |
-| [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/calm-light-cluster/calm-light-cluster.zip) | 2026-12-17 |
-| [Canyon Terrain Asset](https://opengameart.org/content/canyon-terrain-asset) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-canyon-terrain-asset-v1/oga-canyon-terrain-asset.zip) | 2026-12-17 |
-| [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cast-iron-domed-neoclassical-central-market-hall/cast-iron-domed-neoclassical-central-market-hall.zip) | 2026-12-17 |
-| [CC0 lower poly barrel](https://opengameart.org/content/cc0-lower-poly-barrel) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-lower-poly-barrel/oga-cc0-lower-poly-barrel.zip) | 2026-12-17 |
-| [clapperboard - claqueta](https://opengameart.org/content/clapperboard-claqueta) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-clapperboard-claqueta/oga-clapperboard-claqueta.zip) | 2026-12-17 |

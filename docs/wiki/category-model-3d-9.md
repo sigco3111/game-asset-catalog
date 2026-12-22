@@ -1,22 +1,27 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
+> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
 
 # 3D 모델 모음 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4217개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4222개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · **9쪽** · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4217개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4222개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allotment-plot-tile/allotment-plot-tile.zip) | 2026-12-10 |
+| [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-truck/box-truck.zip) | 2026-12-10 |
+| [Colossal Copper Statue on a Star-Fort Pedestal](https://polyfork.dev/asset/colossal-copper-statue-on-cc6995) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/colossal-copper-statue-on-a-star-fort-pedestal/colossal-copper-statue-on-a-star-fort-pedestal.zip) | 2026-12-10 |
+| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | `model-3d` | Copper Cat Creations | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/dark-furniture-set-v1/dark-furniture-set.zip) | 2026-12-10 |
+| [King cobra](https://polyfork.dev/asset/king-cobra-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/releases/download/pack-king-cobra/king-cobra.zip) | 2026-12-10 |
 | [Kyle's Rock Pack (바위 612 프리팹)](https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/kyles-rock-pack-v1/kyles-rock-pack.zip) | 2026-12-10 |
 | [Low Poly Food Asset Pack (음식 58종)](https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/) | `model-3d` | Kyle Fuji | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/raw/main/low-poly-food-asset-pack/low-poly-food-asset-pack.zip) | 2026-12-10 |
 | [OpenMMO 3D 소품·탈것 (CC BY 4.0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/props.md) | `model-3d` | MAXDESIGN-3D · Alex Gimson · effiebop · Kyan0s · DJMaesen · Nicholas-3D · Xillute \| Dev | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/openmmo-cc-by-props/openmmo-cc-by-props.zip) | 2026-12-10 |
@@ -412,8 +417,3 @@
 | [Bike](https://opengameart.org/content/bike-0) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bike-0/bike-0.zip) | 2026-11-19 |
 | [blue toy car](https://opengameart.org/content/blue-toy-car) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/blue-toy-car/blue-toy-car.zip) | 2026-11-19 |
 | [Bottle Cap](https://opengameart.org/content/bottle-cap) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bottle-cap/bottle-cap.zip) | 2026-11-19 |
-| [Box with different colors](https://opengameart.org/content/box-with-different-colors) | `model-3d` | iamsujitcu | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/box-with-different-colors/box-with-different-colors.zip) | 2026-11-19 |
-| [Brigand](https://opengameart.org/content/brigand) | `model-3d` | AnthonyMyers | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-brigand/brigand.zip) | 2026-11-19 |
-| [Bunny 3D](https://opengameart.org/content/bunny-3d) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/bunny-3d/bunny-3d.zip) | 2026-11-19 |
-| [Castle Kit](https://opengameart.org/content/castle-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/castle-kit/castle-kit.zip) | 2026-11-19 |
-| [Cave Man Creation](https://opengameart.org/content/cave-man-creation) | `model-3d` | Johannes Nienaber Creations | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/cave-man-creation/cave-man-creation.zip) | 2026-11-19 |

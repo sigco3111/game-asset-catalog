@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
+> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5983개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **5988개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,7 +16,7 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 4780 | 0 | 예 |
+| cc0 | CC0 | 4785 | 0 | 예 |
 | cc-by | CC-BY | 1050 | 1050 | 예 |
 | mit | MIT | 97 | 95 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
@@ -28,7 +28,7 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 4768 |
+| CC0 | cc0 | X | 4773 |
 | CC-BY 4.0 | cc-by | O | 903 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 94 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
+> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -56,6 +56,9 @@
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
 | [JakSim 지면 텍스처 아틀라스](https://github.com/alexandephilia/JakSim/tree/main/public/assets/ground) | `texture` | ambientCG / JakSim contributors | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-jaksim-ground-atlases/jaksim-ambientcg-ground-atlases.zip) | 2026-12-22 |
+| [Low Poly Cart](https://opengameart.org/content/low-poly-cart) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-cart/oga-low-poly-cart.zip) | 2026-12-22 |
+| [Low Poly Cedar Tree](https://opengameart.org/content/low-poly-cedar-tree) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-cedar-tree/oga-low-poly-cedar-tree.zip) | 2026-12-22 |
+| [Low Poly Ice Skeleton](https://opengameart.org/content/low-poly-ice-skeleton) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-ice-skeleton/oga-low-poly-ice-skeleton.zip) | 2026-12-22 |
 | [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
 | [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | `sfx` | Baylel Games | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/pack-rainstrike-combat-sfx/rainstrike-original-combat-sfx.zip) | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | `model-3d` | Víctu | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-sakura/sketchfab-sakura.zip) | 2026-12-22 |
@@ -63,6 +66,8 @@
 | [Spiral Relief Urn](https://polyfork.dev/asset/spiral-relief-urn-8a957d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spiral-relief-urn/spiral-relief-urn.zip) | 2026-12-22 |
 | [Stone Shell Bench](https://polyfork.dev/asset/stone-shell-bench-25a581) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-shell-bench/stone-shell-bench.zip) | 2026-12-22 |
 | [Strada 도로 소품·자연물 Blender 키트](https://github.com/Leonxlnx/Strada/tree/main/art) | `model-3d` | Leonxlnx and Strada contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-strada-roadside-blender/strada-roadside-blender-kit.zip) | 2026-12-22 |
+| [toy bear lowpoly](https://opengameart.org/content/toy-bear-lowpoly) | `model-3d` | NephthysGameDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-toy-bear-lowpoly/oga-toy-bear-lowpoly.zip) | 2026-12-22 |
+| [Voxel Sword](https://opengameart.org/content/voxel-sword-0) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-voxel-sword-0/oga-voxel-sword-0.zip) | 2026-12-22 |
 | [WeedsJS 절차적 식생 생성기](https://github.com/maxliebscher/WeedsJS) | `other` | maxliebscher | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/releases/download/pack-weedsjs-aura-clash-20261222/weedsjs-procedural-vegetation-v1.1.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 모험가](https://www.patreon.com/quaternius/posts/free-animated-25029311) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-adventurer-128-64.zip) | 2026-12-22 |
@@ -108,8 +113,3 @@
 | [Brass-Helmed Drowned Diver](https://polyfork.dev/asset/sunken-diver-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-helmed-drowned-diver/brass-helmed-drowned-diver.zip) | 2026-12-21 |
 | [Bread Loaf](https://polyfork.dev/asset/bread-loaf-0e0ab5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bread-loaf/bread-loaf.zip) | 2026-12-21 |
 | [Breakdown Crane](https://polyfork.dev/asset/breakdown-crane-6a67d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/breakdown-crane/breakdown-crane.zip) | 2026-12-21 |
-| [Breakout Sofa Module](https://polyfork.dev/asset/breakout-sofa-module-1bb15e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/breakout-sofa-module/breakout-sofa-module.zip) | 2026-12-21 |
-| [Breath Scorch Mark](https://polyfork.dev/asset/breath-scorch-mark-73fc72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/breath-scorch-mark/breath-scorch-mark.zip) | 2026-12-21 |
-| [Brick Arch Viaduct Span](https://polyfork.dev/asset/brick-arch-viaduct-span-de5c3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brick-arch-viaduct-span/brick-arch-viaduct-span.zip) | 2026-12-21 |
-| [Brick Church](https://polyfork.dev/asset/brick-church-322885) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brick-church/brick-church.zip) | 2026-12-21 |
-| [Brick Depot Warehouse](https://polyfork.dev/asset/brick-depot-warehouse-3dd642) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brick-depot-warehouse/brick-depot-warehouse.zip) | 2026-12-21 |

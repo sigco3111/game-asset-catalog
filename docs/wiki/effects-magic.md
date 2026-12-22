@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@22a8ab2afc5b088bb7fb9d4bfbe0ea2b8ae95d81`
+> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
 
 # 마법 이펙트 모음
 
@@ -16,7 +16,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
-| [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-wizard-128-64.zip) | 2026-12-22 |
+| [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip) | 2026-12-22 |
 | [Arcane Staff](https://polyfork.dev/asset/arcane-staff-49d687) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arcane-staff/arcane-staff.zip) | 2026-12-19 |
 | [Free Pixel Effects (폭발·히트·매직 30종)](https://store.godotengine.org/asset/cs5475/free-pixel-effects/) | `effect` | cs5475 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/free-pixel-effects/free-pixel-effects.zip) | 2026-12-10 |
 | [Spellspark Free: 12 Pixel Art VFX](https://khurdbeen.itch.io/spellspark-free) | `effect` | khurdbeen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/spellspark-free/spellspark-free.zip) | 2026-12-08 |

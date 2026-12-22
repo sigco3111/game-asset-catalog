@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@22a8ab2afc5b088bb7fb9d4bfbe0ea2b8ae95d81`
+- 원본: `catalog.csv@45779d585d90a900220176889411c34d7034147f`
 - 데이터 행 수: **5983**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 9,159,869 bytes, `assets-index.min.json` 7,333,605 bytes
+- 파일 크기: `assets-index.json` 9,159,695 bytes, `assets-index.min.json` 7,333,431 bytes
 
 ## 2. 집계
 
@@ -19,13 +19,14 @@
 | assets-3d-lowpoly-5 | 1284 |
 | assets-3d-lowpoly-4 | 1067 |
 | assets-3d-polyfork | 767 |
-| assets-2d-pixel | 751 |
+| assets-2d-pixel | 748 |
 | assets-audio | 602 |
 | assets-3d-lowpoly | 516 |
 | assets-3d-lowpoly-3 | 347 |
 | assets-3d-lowpoly-2 | 311 |
 | assets-ui-icons | 269 |
 | assets-code | 65 |
+| assets-2d-daily-sprites | 3 |
 | assets-2d-portraits | 3 |
 | assets-3d-quaternius | 1 |
 

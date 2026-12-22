@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@22a8ab2afc5b088bb7fb9d4bfbe0ea2b8ae95d81`
+> generated from `catalog.csv@45779d585d90a900220176889411c34d7034147f`
 
 # 2D 스프라이트 모음
 
@@ -16,9 +16,9 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
-| [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-wizard-128-64.zip) | 2026-12-22 |
-| [일일 스프라이트 데모 · 모험가](https://www.patreon.com/quaternius/posts/free-animated-25029311) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-adventurer-128-64.zip) | 2026-12-22 |
-| [일일 스프라이트 데모 · 은빛 기사](https://quaternius.com/packs/knightcharacter.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/daily-sprite-demo/daily-sprite-silver-knight-128-64.zip) | 2026-12-22 |
+| [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip) | 2026-12-22 |
+| [일일 스프라이트 데모 · 모험가](https://www.patreon.com/quaternius/posts/free-animated-25029311) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-adventurer-128-64.zip) | 2026-12-22 |
+| [일일 스프라이트 데모 · 은빛 기사](https://quaternius.com/packs/knightcharacter.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-silver-knight-128-64.zip) | 2026-12-22 |
 | [미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels)](https://github.com/boona13/mykonos-island-voxels) | `sprite-2d` | boona13 | MIT | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/mykonos-island-sprites/1-mykonos-island-sprites.zip) | 2026-12-16 |
 | [픽셀 무기 상점 오리지널 무기 스프라이트 3종 (P-9·SMG-12·RPG-X)](https://github.com/sigco3111/assets-2d-pixel/tree/main/pixel-arms-depot-sprites) | `sprite-2d` | sigco3111 (제작: Instinct) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/pixel-arms-depot-sprites/1-pixel-arms-depot-sprites.zip) | 2026-12-15 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | Anokolisa | Apache-2.0 | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/legacy-fantasy-forest-sidescroller/legacy-fantasy-forest-sidescroller.zip) | 2026-12-10 |

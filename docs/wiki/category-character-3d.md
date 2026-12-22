@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@78bad8696e3093954a3481e14a389acd02df9f5e`
+> generated from `catalog.csv@033783ca0277fc9dcdfc3d120eb0970883359f57`
 
 # 3D 캐릭터 모음
 
@@ -36,7 +36,7 @@
 | [Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors) | `character-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/animated-characters-survivors.zip) | 2026-10-29 |
 | [Animated Human](https://opengameart.org/content/animated-human-low-poly) | `character-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.9/animated-human.zip) | 2026-10-29 |
 | [Anime woman](https://opengameart.org/content/anime-woman) | `character-3d` | konserwa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.14/anime-woman.zip) | 2026-10-29 |
-| [Cube Pets](https://kenney.nl/assets/cube-pets) | `character-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/cube-pets.zip) | 2026-10-29 |
+| [Cube Pets](https://kenney.nl/assets/cube-pets) | `character-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/pack-cube-pets-v3.0/kenney_cube-pets_3.0.zip) | 2026-10-29 |
 | [Easy Enemy Pack](https://quaternius.com/packs/easyenemy.html) | `character-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.7/easy-enemy-pack.zip) | 2026-10-29 |
 | [Franck (Cosmos Laundromat) animated game character](https://opengameart.org/content/franck-cosmos-laundromat-animated-game-character) | `character-3d` | rubberduck | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.6/franck-cosmos-laundromat-animated-game-character.zip) | 2026-10-29 |
 | [KayKit Character Animations 1.1](https://kaylousberg.itch.io/kaykit-character-animations) | `character-3d` | Kay Lousberg | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/kaykit-character-animations.zip) | 2026-10-29 |

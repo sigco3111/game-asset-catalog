@@ -1,21 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3ce743b9c7d4a02b10ad38b8d97a3da00c6d9b83`
+> generated from `catalog.csv@48ee60f0564baceec9409dbf2bcdcc118a011003`
 
 # 2D 스프라이트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **184개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
+분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **185개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 184행 (전체 184개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 185행 (전체 185개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
+| [일일 스프라이트 데모 · 로봇](https://quaternius.com/packs/animatedrobot.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-robot-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 모험가](https://www.patreon.com/quaternius/posts/free-animated-25029311) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-adventurer-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 은빛 기사](https://quaternius.com/packs/knightcharacter.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-silver-knight-128-64.zip) | 2026-12-22 |

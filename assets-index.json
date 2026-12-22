@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@78bad8696e3093954a3481e14a389acd02df9f5e",
+  "generated_from": "catalog.csv@033783ca0277fc9dcdfc3d120eb0970883359f57",
   "count": 5941,
   "assets": [
     {
@@ -13777,14 +13777,18 @@
       "id": "assets-3d-lowpoly/cube-pets",
       "name": "Cube Pets",
       "repo": "assets-3d-lowpoly",
-      "file": "releases/download/v8.10/cube-pets.zip",
+      "file": "releases/download/pack-cube-pets-v3.0/kenney_cube-pets_3.0.zip",
       "type": "3D 캐릭터",
       "category": "character-3d",
       "tags": [
         "pet",
         "animal",
         "dog",
-        "cat"
+        "cat",
+        "동물",
+        "반려동물",
+        "애니메이션",
+        "3.0"
       ],
       "effect_kind": [],
       "author": "Kenney",
@@ -13797,12 +13801,12 @@
       "ai_generated": false,
       "added": "2026-10-29",
       "added_at": "2026-10-29T04:37:06+09:00",
-      "notes": "모델 72종(glTF·OBJ·FBX 등) + PNG 28; zip에 원본 License.txt(CC0) 포함; 원본 바이트 그대로",
-      "preview": "previews/cube-pets.png",
-      "download_path": "releases/download/v8.10/cube-pets.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/cube-pets.zip",
+      "notes": "Cube Pets 3.0 (2026-12-21): 동물 모델 45종(GLB·FBX·OBJ), GLB 모델당 애니메이션 23종, 텍스처·미리보기 포함. Kenney 원본 ZIP 및 CC0 License.txt 보존.",
+      "preview": "releases/download/pack-cube-pets-v3.0/cube-pets-3-preview.webp",
+      "download_path": "releases/download/pack-cube-pets-v3.0/kenney_cube-pets_3.0.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly/releases/download/pack-cube-pets-v3.0/kenney_cube-pets_3.0.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/cube-pets.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly/releases/download/pack-cube-pets-v3.0/kenney_cube-pets_3.0.zip"
       ],
       "sample": null,
       "multipart": false,

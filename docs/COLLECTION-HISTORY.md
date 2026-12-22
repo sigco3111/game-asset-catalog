@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261222-17 자동 수집 등록 (38팩, 2026-12-22 17:57 KST)
+
+- 팩: Atlantean Plaza Paving Tile (slug atlantean-plaza-paving-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5
+- 저장: assets-3d-polyfork atlantean-plaza-paving-tile/atlantean-plaza-paving-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Balustrade Run (slug balustrade-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/balustrade-run-96583c
+- 저장: assets-3d-polyfork balustrade-run/balustrade-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Cafe Storefront Unit (slug cafe-storefront-unit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cafe-storefront-unit-443728
+- 저장: assets-3d-polyfork cafe-storefront-unit/cafe-storefront-unit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Cafe Table Set (slug cafe-table-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cafe-table-set-1868d1
+- 저장: assets-3d-polyfork cafe-table-set/cafe-table-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Cafe Wall Sconce (slug cafe-wall-sconce), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cafe-wall-sconce-1ee40b
+- 저장: assets-3d-polyfork cafe-wall-sconce/cafe-wall-sconce.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Cage Cashier (slug cage-cashier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cage-cashier-f76725
+- 저장: assets-3d-polyfork cage-cashier/cage-cashier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Caique Fishing Boat (slug caique-fishing-boat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/caique-fishing-boat-262c24
+- 저장: assets-3d-polyfork caique-fishing-boat/caique-fishing-boat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Cake Stand (slug cake-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cake-stand-ee7396
+- 저장: assets-3d-polyfork cake-stand/cake-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Call Headset (slug call-headset), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/call-headset-a95887
+- 저장: assets-3d-polyfork call-headset/call-headset.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camel (slug camel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camel-base
+- 저장: assets-3d-polyfork camel/camel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camel driver (slug camel-driver), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camel-driver-base
+- 저장: assets-3d-polyfork camel-driver/camel-driver.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camera Crane (slug camera-crane), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camera-crane-ae6a14
+- 저장: assets-3d-polyfork camera-crane/camera-crane.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camera Dolly (slug camera-dolly), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camera-dolly-6ba206
+- 저장: assets-3d-polyfork camera-dolly/camera-dolly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camera Gizmo (slug camera-gizmo), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camera-gizmo-2d038e
+- 저장: assets-3d-polyfork camera-gizmo/camera-gizmo.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camera Insert Car (slug camera-insert-car), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camera-insert-car-66196e
+- 저장: assets-3d-polyfork camera-insert-car/camera-insert-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camera Operator (7fa9e9) (slug camera-operator-7fa9e9), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camera-operator-7fa9e9
+- 저장: assets-3d-polyfork camera-operator-7fa9e9/camera-operator-7fa9e9.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camera operator 7fa9e9 (slug camera-operator-7fa9e9-9-base), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camera-operator-7fa9e9-base
+- 저장: assets-3d-polyfork camera-operator-7fa9e9-9-base/camera-operator-7fa9e9-9-base.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camouflage Net Canopy (slug camouflage-net-canopy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camouflage-net-canopy-ce6249
+- 저장: assets-3d-polyfork camouflage-net-canopy/camouflage-net-canopy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Canoe (slug camp-canoe), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-canoe-c65d2a
+- 저장: assets-3d-polyfork camp-canoe/camp-canoe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Cooler (slug camp-cooler), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-cooler-8ba941
+- 저장: assets-3d-polyfork camp-cooler/camp-cooler.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Dutch Oven (slug camp-dutch-oven), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-dutch-oven-843dda
+- 저장: assets-3d-polyfork camp-dutch-oven/camp-dutch-oven.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Gate (slug camp-gate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-gate-2de13f
+- 저장: assets-3d-polyfork camp-gate/camp-gate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Kitchen Table (slug camp-kitchen-table), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-kitchen-table-dfa2ab
+- 저장: assets-3d-polyfork camp-kitchen-table/camp-kitchen-table.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Notice Board (slug camp-notice-board), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-notice-board-c0be42
+- 저장: assets-3d-polyfork camp-notice-board/camp-notice-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Tent (slug camp-tent), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-tent-3c5c89
+- 저장: assets-3d-polyfork camp-tent/camp-tent.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camp Water Jug (slug camp-water-jug), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camp-water-jug-1aba54
+- 저장: assets-3d-polyfork camp-water-jug/camp-water-jug.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Campaign Journal (slug campaign-journal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campaign-journal-18037d
+- 저장: assets-3d-polyfork campaign-journal/campaign-journal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Campaign Map Scroll (slug campaign-map-scroll), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campaign-map-scroll-d4a382
+- 저장: assets-3d-polyfork campaign-map-scroll/campaign-map-scroll.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camper Trailer (slug camper-trailer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camper-trailer-b2f706
+- 저장: assets-3d-polyfork camper-trailer/camper-trailer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Camper-van (slug camper-van), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/camper-van-8d10e2
+- 저장: assets-3d-polyfork camper-van/camper-van.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Campfire (slug campfire), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campfire-4390aa
+- 저장: assets-3d-polyfork campfire/campfire.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Campfire Cook Tripod (slug campfire-cook-tripod), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campfire-cook-tripod-d95a1e
+- 저장: assets-3d-polyfork campfire-cook-tripod/campfire-cook-tripod.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Campfire Cooking Grate (slug campfire-cooking-grate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campfire-cooking-grate-884d56
+- 저장: assets-3d-polyfork campfire-cooking-grate/campfire-cooking-grate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Campfire Parent (slug campfire-parent), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campfire-parent-b1c0d5
+- 저장: assets-3d-polyfork campfire-parent/campfire-parent.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Campground & Lake Terrain (slug campground-lake-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/campground-lake-terrain-b5f899
+- 저장: assets-3d-polyfork campground-lake-terrain/campground-lake-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Crystal-Capped Obelisk (slug crystal-capped-obelisk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-capped-obelisk-d128c5
+- 저장: assets-3d-polyfork crystal-capped-obelisk/crystal-capped-obelisk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Fallen Frieze Block (slug fallen-frieze-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/fallen-frieze-block-019e43
+- 저장: assets-3d-polyfork fallen-frieze-block/fallen-frieze-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 팩: Orichalcum Trident (slug orichalcum-trident), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/orichalcum-trident-9802f6
+- 저장: assets-3d-polyfork orichalcum-trident/orichalcum-trident.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 5988→6026, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261222-17 자동 수집 등록 (5팩, 2026-12-22 17:06 KST)
 
 - 팩: Low Poly Cart (slug oga-low-poly-cart), 라이선스: CC0, 제작자: xTerryx

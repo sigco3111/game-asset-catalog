@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
+> generated from `catalog.csv@3ce743b9c7d4a02b10ad38b8d97a3da00c6d9b83`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **5988개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6026개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4785 | 0 | 예 |
-| cc-by | CC-BY | 1050 | 1050 | 예 |
+| cc-by | CC-BY | 1088 | 1088 | 예 |
 | mit | MIT | 97 | 95 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4773 |
-| CC-BY 4.0 | cc-by | O | 903 |
+| CC-BY 4.0 | cc-by | O | 941 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 94 |
 | 알 수 없음 | other | O | 15 |
@@ -60,12 +60,14 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1198개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1236개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | Damco | CC-BY 4.0 | American Bison by Damco (https://sketchfab.com/jondameron5), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579 | 2026-12-22 |
+| [Atlantean Plaza Paving Tile](https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5) | Polyfork | CC-BY 4.0 | Atlantean Plaza Paving Tile by Polyfork (https://polyfork.dev/asset/atlantean-plaza-paving-tile-5bb2c5), CC BY 4.0 | 2026-12-22 |
 | [Aura Clash 한글 UI 이펙트](https://github.com/finktheartist/aura-clash-ui) | Justin Finkelman | MIT / OFL-1.1 | 원작자 및 MIT 고지 보존; 한글 폰트 OFL 1.1 고지 동봉 | 2026-12-22 |
+| [Balustrade Run](https://polyfork.dev/asset/balustrade-run-96583c) | Polyfork | CC-BY 4.0 | Balustrade Run by Polyfork (https://polyfork.dev/asset/balustrade-run-96583c), CC BY 4.0 | 2026-12-22 |
 | [Buckboard Wagon](https://polyfork.dev/asset/buckboard-wagon-59ec16) | Polyfork | CC-BY 4.0 | Buckboard Wagon by Polyfork (https://polyfork.dev/asset/buckboard-wagon-59ec16), CC BY 4.0 | 2026-12-22 |
 | [Bucket-Helmed Broad Knight](https://polyfork.dev/asset/broad-knight-base) | Polyfork | CC-BY 4.0 | Bucket-Helmed Broad Knight by Polyfork (https://polyfork.dev/asset/broad-knight-base), CC BY 4.0 | 2026-12-22 |
 | [Bucket-Horned Scrap Barbarian](https://polyfork.dev/asset/volcano-barbarian-base) | Polyfork | CC-BY 4.0 | Bucket-Horned Scrap Barbarian by Polyfork (https://polyfork.dev/asset/volcano-barbarian-base), CC BY 4.0 | 2026-12-22 |
@@ -101,12 +103,48 @@
 | [Cafe Customer](https://polyfork.dev/asset/cafe-customer-ca7e8e) | Polyfork | CC-BY 4.0 | Cafe Customer by Polyfork (https://polyfork.dev/asset/cafe-customer-ca7e8e), CC BY 4.0 | 2026-12-22 |
 | [Cafe Encaustic Floor Tile](https://polyfork.dev/asset/cafe-encaustic-floor-tile-7b0bc4) | Polyfork | CC-BY 4.0 | Cafe Encaustic Floor Tile by Polyfork (https://polyfork.dev/asset/cafe-encaustic-floor-tile-7b0bc4), CC BY 4.0 | 2026-12-22 |
 | [Cafe Parasol](https://polyfork.dev/asset/cafe-parasol-61a313) | Polyfork | CC-BY 4.0 | Cafe Parasol by Polyfork (https://polyfork.dev/asset/cafe-parasol-61a313), CC BY 4.0 | 2026-12-22 |
+| [Cafe Storefront Unit](https://polyfork.dev/asset/cafe-storefront-unit-443728) | Polyfork | CC-BY 4.0 | Cafe Storefront Unit by Polyfork (https://polyfork.dev/asset/cafe-storefront-unit-443728), CC BY 4.0 | 2026-12-22 |
+| [Cafe Table Set](https://polyfork.dev/asset/cafe-table-set-1868d1) | Polyfork | CC-BY 4.0 | Cafe Table Set by Polyfork (https://polyfork.dev/asset/cafe-table-set-1868d1), CC BY 4.0 | 2026-12-22 |
+| [Cafe Wall Sconce](https://polyfork.dev/asset/cafe-wall-sconce-1ee40b) | Polyfork | CC-BY 4.0 | Cafe Wall Sconce by Polyfork (https://polyfork.dev/asset/cafe-wall-sconce-1ee40b), CC BY 4.0 | 2026-12-22 |
+| [Cage Cashier](https://polyfork.dev/asset/cage-cashier-f76725) | Polyfork | CC-BY 4.0 | Cage Cashier by Polyfork (https://polyfork.dev/asset/cage-cashier-f76725), CC BY 4.0 | 2026-12-22 |
+| [Caique Fishing Boat](https://polyfork.dev/asset/caique-fishing-boat-262c24) | Polyfork | CC-BY 4.0 | Caique Fishing Boat by Polyfork (https://polyfork.dev/asset/caique-fishing-boat-262c24), CC BY 4.0 | 2026-12-22 |
+| [Cake Stand](https://polyfork.dev/asset/cake-stand-ee7396) | Polyfork | CC-BY 4.0 | Cake Stand by Polyfork (https://polyfork.dev/asset/cake-stand-ee7396), CC BY 4.0 | 2026-12-22 |
+| [Call Headset](https://polyfork.dev/asset/call-headset-a95887) | Polyfork | CC-BY 4.0 | Call Headset by Polyfork (https://polyfork.dev/asset/call-headset-a95887), CC BY 4.0 | 2026-12-22 |
+| [Camel](https://polyfork.dev/asset/camel-base) | Polyfork | CC-BY 4.0 | Camel by Polyfork (https://polyfork.dev/asset/camel-base), CC BY 4.0 | 2026-12-22 |
+| [Camel driver](https://polyfork.dev/asset/camel-driver-base) | Polyfork | CC-BY 4.0 | Camel driver by Polyfork (https://polyfork.dev/asset/camel-driver-base), CC BY 4.0 | 2026-12-22 |
+| [Camera Crane](https://polyfork.dev/asset/camera-crane-ae6a14) | Polyfork | CC-BY 4.0 | Camera Crane by Polyfork (https://polyfork.dev/asset/camera-crane-ae6a14), CC BY 4.0 | 2026-12-22 |
+| [Camera Dolly](https://polyfork.dev/asset/camera-dolly-6ba206) | Polyfork | CC-BY 4.0 | Camera Dolly by Polyfork (https://polyfork.dev/asset/camera-dolly-6ba206), CC BY 4.0 | 2026-12-22 |
+| [Camera Gizmo](https://polyfork.dev/asset/camera-gizmo-2d038e) | Polyfork | CC-BY 4.0 | Camera Gizmo by Polyfork (https://polyfork.dev/asset/camera-gizmo-2d038e), CC BY 4.0 | 2026-12-22 |
+| [Camera Insert Car](https://polyfork.dev/asset/camera-insert-car-66196e) | Polyfork | CC-BY 4.0 | Camera Insert Car by Polyfork (https://polyfork.dev/asset/camera-insert-car-66196e), CC BY 4.0 | 2026-12-22 |
+| [Camera Operator (7fa9e9)](https://polyfork.dev/asset/camera-operator-7fa9e9) | Polyfork | CC-BY 4.0 | Camera Operator by Polyfork (https://polyfork.dev/asset/camera-operator-7fa9e9), CC BY 4.0 | 2026-12-22 |
+| [Camera operator 7fa9e9](https://polyfork.dev/asset/camera-operator-7fa9e9-base) | Polyfork | CC-BY 4.0 | Camera operator 7fa9e9 by Polyfork (https://polyfork.dev/asset/camera-operator-7fa9e9-base), CC BY 4.0 | 2026-12-22 |
+| [Camouflage Net Canopy](https://polyfork.dev/asset/camouflage-net-canopy-ce6249) | Polyfork | CC-BY 4.0 | Camouflage Net Canopy by Polyfork (https://polyfork.dev/asset/camouflage-net-canopy-ce6249), CC BY 4.0 | 2026-12-22 |
+| [Camp Canoe](https://polyfork.dev/asset/camp-canoe-c65d2a) | Polyfork | CC-BY 4.0 | Camp Canoe by Polyfork (https://polyfork.dev/asset/camp-canoe-c65d2a), CC BY 4.0 | 2026-12-22 |
+| [Camp Cooler](https://polyfork.dev/asset/camp-cooler-8ba941) | Polyfork | CC-BY 4.0 | Camp Cooler by Polyfork (https://polyfork.dev/asset/camp-cooler-8ba941), CC BY 4.0 | 2026-12-22 |
+| [Camp Dutch Oven](https://polyfork.dev/asset/camp-dutch-oven-843dda) | Polyfork | CC-BY 4.0 | Camp Dutch Oven by Polyfork (https://polyfork.dev/asset/camp-dutch-oven-843dda), CC BY 4.0 | 2026-12-22 |
+| [Camp Gate](https://polyfork.dev/asset/camp-gate-2de13f) | Polyfork | CC-BY 4.0 | Camp Gate by Polyfork (https://polyfork.dev/asset/camp-gate-2de13f), CC BY 4.0 | 2026-12-22 |
+| [Camp Kitchen Table](https://polyfork.dev/asset/camp-kitchen-table-dfa2ab) | Polyfork | CC-BY 4.0 | Camp Kitchen Table by Polyfork (https://polyfork.dev/asset/camp-kitchen-table-dfa2ab), CC BY 4.0 | 2026-12-22 |
+| [Camp Notice Board](https://polyfork.dev/asset/camp-notice-board-c0be42) | Polyfork | CC-BY 4.0 | Camp Notice Board by Polyfork (https://polyfork.dev/asset/camp-notice-board-c0be42), CC BY 4.0 | 2026-12-22 |
+| [Camp Tent](https://polyfork.dev/asset/camp-tent-3c5c89) | Polyfork | CC-BY 4.0 | Camp Tent by Polyfork (https://polyfork.dev/asset/camp-tent-3c5c89), CC BY 4.0 | 2026-12-22 |
+| [Camp Water Jug](https://polyfork.dev/asset/camp-water-jug-1aba54) | Polyfork | CC-BY 4.0 | Camp Water Jug by Polyfork (https://polyfork.dev/asset/camp-water-jug-1aba54), CC BY 4.0 | 2026-12-22 |
+| [Campaign Journal](https://polyfork.dev/asset/campaign-journal-18037d) | Polyfork | CC-BY 4.0 | Campaign Journal by Polyfork (https://polyfork.dev/asset/campaign-journal-18037d), CC BY 4.0 | 2026-12-22 |
+| [Campaign Map Scroll](https://polyfork.dev/asset/campaign-map-scroll-d4a382) | Polyfork | CC-BY 4.0 | Campaign Map Scroll by Polyfork (https://polyfork.dev/asset/campaign-map-scroll-d4a382), CC BY 4.0 | 2026-12-22 |
+| [Camper Trailer](https://polyfork.dev/asset/camper-trailer-b2f706) | Polyfork | CC-BY 4.0 | Camper Trailer by Polyfork (https://polyfork.dev/asset/camper-trailer-b2f706), CC BY 4.0 | 2026-12-22 |
+| [Camper-van](https://polyfork.dev/asset/camper-van-8d10e2) | Polyfork | CC-BY 4.0 | Camper-van by Polyfork (https://polyfork.dev/asset/camper-van-8d10e2), CC BY 4.0 | 2026-12-22 |
+| [Campfire](https://polyfork.dev/asset/campfire-4390aa) | Polyfork | CC-BY 4.0 | Campfire by Polyfork (https://polyfork.dev/asset/campfire-4390aa), CC BY 4.0 | 2026-12-22 |
+| [Campfire Cook Tripod](https://polyfork.dev/asset/campfire-cook-tripod-d95a1e) | Polyfork | CC-BY 4.0 | Campfire Cook Tripod by Polyfork (https://polyfork.dev/asset/campfire-cook-tripod-d95a1e), CC BY 4.0 | 2026-12-22 |
+| [Campfire Cooking Grate](https://polyfork.dev/asset/campfire-cooking-grate-884d56) | Polyfork | CC-BY 4.0 | Campfire Cooking Grate by Polyfork (https://polyfork.dev/asset/campfire-cooking-grate-884d56), CC BY 4.0 | 2026-12-22 |
+| [Campfire Parent](https://polyfork.dev/asset/campfire-parent-b1c0d5) | Polyfork | CC-BY 4.0 | Campfire Parent by Polyfork (https://polyfork.dev/asset/campfire-parent-b1c0d5), CC BY 4.0 | 2026-12-22 |
+| [Campground & Lake Terrain](https://polyfork.dev/asset/campground-lake-terrain-b5f899) | Polyfork | CC-BY 4.0 | Campground & Lake Terrain by Polyfork (https://polyfork.dev/asset/campground-lake-terrain-b5f899), CC BY 4.0 | 2026-12-22 |
 | [Cryptoclidus Model](https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254) | Zelkami | CC-BY 4.0 | Cryptoclidus Model by Zelkami (https://sketchfab.com/Zelkami), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/cryptoclidus-model-870cd612bbd54ad0bf89a5e2e51ca254 | 2026-12-22 |
+| [Crystal-Capped Obelisk](https://polyfork.dev/asset/crystal-capped-obelisk-d128c5) | Polyfork | CC-BY 4.0 | Crystal-Capped Obelisk by Polyfork (https://polyfork.dev/asset/crystal-capped-obelisk-d128c5), CC BY 4.0 | 2026-12-22 |
 | [Cute Human Creature (Animated)](https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c) | pravees\_3d | CC-BY 4.0 | Cute Human Creature game character (animated) by pravees\_3d (https://sketchfab.com/pravees\_3d), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/cute-human-creature-game-character-animated-54ddf463f3014e1d89fca79923e8583c | 2026-12-22 |
 | [Diver Hand Lamp](https://polyfork.dev/asset/diver-hand-lamp-27bed9) | Polyfork | CC-BY 4.0 | Diver Hand Lamp by Polyfork (https://polyfork.dev/asset/diver-hand-lamp-27bed9), CC BY 4.0 | 2026-12-22 |
+| [Fallen Frieze Block](https://polyfork.dev/asset/fallen-frieze-block-019e43) | Polyfork | CC-BY 4.0 | Fallen Frieze Block by Polyfork (https://polyfork.dev/asset/fallen-frieze-block-019e43), CC BY 4.0 | 2026-12-22 |
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | Polyfork | CC-BY 4.0 | French bulldog by Polyfork (https://polyfork.dev/asset/french-bulldog-base), CC BY 4.0 | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | Polyfork | CC-BY 4.0 | Jade Pearl Dragon Hoard by Polyfork (https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3), CC BY 4.0 | 2026-12-22 |
 | [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | Gentleman Programming (Alan Buscaglia) | MIT | Copyright (c) 2026 Alan Buscaglia. 원본 MIT 저작권 및 라이선스 고지 유지. | 2026-12-22 |
+| [Orichalcum Trident](https://polyfork.dev/asset/orichalcum-trident-9802f6) | Polyfork | CC-BY 4.0 | Orichalcum Trident by Polyfork (https://polyfork.dev/asset/orichalcum-trident-9802f6), CC BY 4.0 | 2026-12-22 |
 | [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | Baylel Games | MIT | Baylel Games 저작권 및 MIT 고지 보존 | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | Víctu | CC-BY 4.0 | Sakura by Víctu (https://sketchfab.com/Victucomacento), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335 | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | Polyfork | CC-BY 4.0 | Small ninja by Polyfork (https://polyfork.dev/asset/small-ninja-base), CC BY 4.0 | 2026-12-22 |

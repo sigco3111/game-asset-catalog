@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@27a27722efb78fc8b6a40b1c41c30309a535a5ed`
+> generated from `catalog.csv@3ce743b9c7d4a02b10ad38b8d97a3da00c6d9b83`
 
 # 2D 스프라이트 모음
 

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@330fd31bda9ea3f419943df53e6f5e6f278cfd1c`
+> generated from `catalog.csv@9a64ada14dd9c2b6c8e92b561c8fb1897db517f3`
 
 # 라이선스 모음
 
@@ -1307,10 +1307,11 @@ license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 44개입니다. 
 
 ## AI 생성 표시 에셋
 
-`ai_generated`가 참인 에셋 58개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
+`ai_generated`가 참인 에셋 59개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
 
 | 이름 | 분류 | 라이선스 계열 | 추가일 |
 |---|---|---|---|
+| [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | mit | 2026-12-22 |
 | [미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels)](https://github.com/boona13/mykonos-island-voxels) | `sprite-2d` | mit | 2026-12-16 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | other | 2026-12-10 |
 | [Anime Style Walkabouts](https://opengameart.org/content/anime-style-walkabouts) | `sprite-2d` | cc0 | 2026-12-08 |

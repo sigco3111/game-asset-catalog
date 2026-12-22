@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@330fd31bda9ea3f419943df53e6f5e6f278cfd1c`
+> generated from `catalog.csv@9a64ada14dd9c2b6c8e92b561c8fb1897db517f3`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -20,7 +20,7 @@
 | [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
 | [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
 | [JakSim 지면 텍스처 아틀라스](https://github.com/alexandephilia/JakSim/tree/main/public/assets/ground) | `texture` | ambientCG / JakSim contributors | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-jaksim-ground-atlases/jaksim-ambientcg-ground-atlases.zip) | 2026-12-22 |
-| [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
+| [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
 | [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | `sfx` | Baylel Games | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/pack-rainstrike-combat-sfx/rainstrike-original-combat-sfx.zip) | 2026-12-22 |
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | `model-3d` | Víctu | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-sakura/sketchfab-sakura.zip) | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |

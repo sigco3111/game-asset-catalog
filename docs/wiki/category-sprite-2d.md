@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@330fd31bda9ea3f419943df53e6f5e6f278cfd1c`
+> generated from `catalog.csv@9a64ada14dd9c2b6c8e92b561c8fb1897db517f3`
 
 # 2D 스프라이트 모음
 
@@ -15,7 +15,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
-| [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
+| [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
 | [미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels)](https://github.com/boona13/mykonos-island-voxels) | `sprite-2d` | boona13 | MIT | X | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/mykonos-island-sprites/1-mykonos-island-sprites.zip) | 2026-12-16 |
 | [픽셀 무기 상점 오리지널 무기 스프라이트 3종 (P-9·SMG-12·RPG-X)](https://github.com/sigco3111/assets-2d-pixel/tree/main/pixel-arms-depot-sprites) | `sprite-2d` | sigco3111 (제작: Instinct) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/pixel-arms-depot-sprites/1-pixel-arms-depot-sprites.zip) | 2026-12-15 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | Anokolisa | Apache-2.0 | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/legacy-fantasy-forest-sidescroller/legacy-fantasy-forest-sidescroller.zip) | 2026-12-10 |

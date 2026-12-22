@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d10745263cb293482fcb75f84c95cf0c5493123d`
+> generated from `catalog.csv@9725b1a7d73fb9680ac0f0addd1ace97cb0dcfcb`
 
 # 바람 이펙트 모음
 

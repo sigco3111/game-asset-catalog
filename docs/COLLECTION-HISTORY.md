@@ -1,5 +1,133 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-12 자동 수집 등록 (31팩, 2026-12-23 12:11 KST)
+
+- 팩: belt (slug oga-belt), 라이선스: CC0, 제작자: Paul Wortmann
+- 출처: https://opengameart.org/content/belt
+- 저장: assets-3d-lowpoly-5 releases/download/oga-belt-v1/oga-belt.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Containers Pack (slug oga-containers-pack), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/containers-pack
+- 저장: assets-3d-lowpoly-5 releases/download/oga-containers-pack-v1/oga-containers-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Gas Mask (slug oga-gas-mask), 라이선스: CC0, 제작자: Stratofortress
+- 출처: https://opengameart.org/content/gas-mask
+- 저장: assets-3d-lowpoly-5 oga-gas-mask/oga-gas-mask.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Grass Tuft Generator (slug oga-grass-tuft-generator), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/grass-tuft-generator
+- 저장: assets-3d-lowpoly-5 oga-grass-tuft-generator/oga-grass-tuft-generator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Hazmat zombie (slug oga-hazmat-zombie), 라이선스: CC0, 제작자: sandsound
+- 출처: https://opengameart.org/content/hazmat-zombie
+- 저장: assets-3d-lowpoly-5 releases/download/oga-hazmat-zombie-v1/oga-hazmat-zombie.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: low poly character update 03 (slug oga-low-poly-character-update-03), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-character-update-03
+- 저장: assets-3d-lowpoly-5 oga-low-poly-character-update-03/oga-low-poly-character-update-03.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Low-poly Staffs (slug oga-low-poly-staffs), 라이선스: CC0, 제작자: Umplix
+- 출처: https://opengameart.org/content/low-poly-staffs
+- 저장: assets-3d-lowpoly-5 oga-low-poly-staffs/oga-low-poly-staffs.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Low poly update Character (slug oga-low-poly-update-character), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-update-character
+- 저장: assets-3d-lowpoly-5 oga-low-poly-update-character/oga-low-poly-update-character.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: misc modern tanks (slug oga-misc-modern-tanks-0), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/misc-modern-tanks-0
+- 저장: assets-3d-lowpoly-5 oga-misc-modern-tanks-0/oga-misc-modern-tanks-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Musket - anquite rifle (slug oga-musket-anquite-rifle), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/musket-anquite-rifle
+- 저장: assets-3d-lowpoly-5 oga-musket-anquite-rifle/oga-musket-anquite-rifle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Necklace (slug oga-necklace), 라이선스: CC0, 제작자: Paul Wortmann
+- 출처: https://opengameart.org/content/necklace
+- 저장: assets-3d-lowpoly-5 oga-necklace/oga-necklace.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Old CRT Monitor-TV (slug oga-old-crt-monitor-tv), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/old-crt-monitor-tv
+- 저장: assets-3d-lowpoly-5 oga-old-crt-monitor-tv/oga-old-crt-monitor-tv.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Power stabilizer - Estabilizador de tensión (slug oga-power-stabilizer-estabilizador-de-tensi%c3%b3n), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/power-stabilizer-estabilizador-de-tensi%C3%B3n
+- 저장: assets-3d-lowpoly-5 oga-power-stabilizer-estabilizador-de-tensi%c3%b3n/oga-power-stabilizer-estabilizador-de-tensi%c3%b3n.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Procedural Wall Shader (slug oga-procedural-wall-shader), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/procedural-wall-shader
+- 저장: assets-3d-lowpoly-5 releases/download/oga-procedural-wall-shader-v1/oga-procedural-wall-shader.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: PS1 Style RPG Enemies (slug oga-ps1-style-rpg-enemies), 라이선스: CC0, 제작자: CptDrunkBear
+- 출처: https://opengameart.org/content/ps1-style-rpg-enemies
+- 저장: assets-3d-lowpoly-5 oga-ps1-style-rpg-enemies/oga-ps1-style-rpg-enemies.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: PS1 Style RPG Weapons (slug oga-ps1-style-rpg-weapons), 라이선스: CC0, 제작자: CptDrunkBear
+- 출처: https://opengameart.org/content/ps1-style-rpg-weapons
+- 저장: assets-3d-lowpoly-5 oga-ps1-style-rpg-weapons/oga-ps1-style-rpg-weapons.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Red Poker Chip (slug oga-red-poker-chip), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/red-poker-chip
+- 저장: assets-3d-lowpoly-5 oga-red-poker-chip/oga-red-poker-chip.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Ring (slug oga-ring-0), 라이선스: CC0, 제작자: Paul Wortmann
+- 출처: https://opengameart.org/content/ring-0
+- 저장: assets-3d-lowpoly-5 releases/download/oga-ring-0-v1/oga-ring-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Skull Mask (slug oga-skull-mask), 라이선스: CC0, 제작자: Paulo Moisés
+- 출처: https://opengameart.org/content/skull-mask
+- 저장: assets-3d-lowpoly-5 oga-skull-mask/oga-skull-mask.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Spruce Deforestation Models (slug oga-spruce-deforestation-models), 라이선스: CC0, 제작자: necrashter
+- 출처: https://opengameart.org/content/spruce-deforestation-models
+- 저장: assets-3d-lowpoly-5 releases/download/oga-spruce-deforestation-models-v1/oga-spruce-deforestation-models.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Stimpack (slug oga-stimpack), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/stimpack
+- 저장: assets-3d-lowpoly-5 oga-stimpack/oga-stimpack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Surt's CC0 Scraps - 3D stuff (slug oga-surts-cc0-scraps-3d-stuff), 라이선스: CC0, 제작자: Surt
+- 출처: https://opengameart.org/content/surts-cc0-scraps-3d-stuff
+- 저장: assets-3d-lowpoly-5 releases/download/oga-surts-cc0-scraps-3d-stuff-v1/oga-surts-cc0-scraps-3d-stuff.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Swords ancient style (slug oga-swords-ancient-style), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/swords-ancient-style
+- 저장: assets-3d-lowpoly-5 releases/download/oga-swords-ancient-style-v1/oga-swords-ancient-style.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Tileable Rock Scattering (slug oga-tileable-rock-scattering), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/tileable-rock-scattering
+- 저장: assets-3d-lowpoly-5 oga-tileable-rock-scattering/oga-tileable-rock-scattering.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Toon Calculator (slug oga-toon-calculator), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/toon-calculator
+- 저장: assets-3d-lowpoly-5 oga-toon-calculator/oga-toon-calculator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Toon/Low Poly Dread Ponytail (slug oga-toonlow-poly-dread-ponytail), 라이선스: CC0, 제작자: tiko479
+- 출처: https://opengameart.org/content/toonlow-poly-dread-ponytail
+- 저장: assets-3d-lowpoly-5 releases/download/oga-toonlow-poly-dread-ponytail-v1/oga-toonlow-poly-dread-ponytail.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Tree Generator (slug oga-tree-generator), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/tree-generator
+- 저장: assets-3d-lowpoly-5 oga-tree-generator/oga-tree-generator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: Tree Generator 2.0 (slug oga-tree-generator-20), 라이선스: CC0, 제작자: pjhanzlik
+- 출처: https://opengameart.org/content/tree-generator-20
+- 저장: assets-3d-lowpoly-5 oga-tree-generator-20/oga-tree-generator-20.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: WW1 aircraft #1 (slug oga-ww1-aircraft-1), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/ww1-aircraft-1
+- 저장: assets-3d-lowpoly-5 oga-ww1-aircraft-1/oga-ww1-aircraft-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: WW1 class N Zeppelin ZL26 (slug oga-ww1-class-n-zeppelin-zl26), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/ww1-class-n-zeppelin-zl26
+- 저장: assets-3d-lowpoly-5 oga-ww1-class-n-zeppelin-zl26/oga-ww1-class-n-zeppelin-zl26.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 팩: ZOMBIES-STYLE GAME BASIC MOVEMENTS FREE BLENDER OPEN SOURCE EDITABLE (slug oga-zombies-style-game-basic-movements-free-blender-open-source-editable), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/zombies-style-game-basic-movements-free-blender-open-source-editable
+- 저장: assets-3d-lowpoly-5 releases/download/oga-zombies-style-game-basic-movements-free-blender-open-source-editable-v1/oga-zombies-style-game-basic-movements-free-blender-open-source-editable.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6102→6133, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-11 자동 수집 등록 (3팩, 2026-12-23 11:19 KST)
 
 - 팩: Glow-Lichen Basalt Rock (slug glow-lichen-basalt-rock), 라이선스: CC-BY 4.0, 제작자: Polyfork

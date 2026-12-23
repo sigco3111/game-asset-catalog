@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f74c2a4f6dbd871502ee0c0763c972f71714bd0e`
+> generated from `catalog.csv@d7cc0e8b85cae6049c10d1bff7b11096377fd64a`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4507개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4509개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4507개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4509개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -58,6 +58,8 @@
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
 | [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/warehouse-ridge-lantern/warehouse-ridge-lantern.zip) | 2026-12-24 |
 | [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/weeping-willow-tree/weeping-willow-tree.zip) | 2026-12-24 |
+| [도시 보행 NPC 2종 · 걷기 애니메이션](https://github.com/sigco3111/they-gave-me-a-rocket/blob/a10689a879f11be0559b1b6e56658e4e0d01778e/CREDITS.md) | `model-3d` | Renderpeople / Jungle Jim | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/animated-civilian-pedestrians/animated-civilian-pedestrians.zip) | 2026-12-24 |
+| [러스트윈드 해저·잠수 장비 3D 모델 77종](https://github.com/Yusufkuscu/rustwind-last-tide) | `model-3d` | The RUSTWIND author (Yusufkuscu) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/rustwind-seabed-models/rustwind-seabed-models.zip) | 2026-12-24 |
 | [30 Unique Lowpoly Swords CC0 - Swordtember2022](https://opengameart.org/content/30-unique-lowpoly-swords-cc0-swordtember2022) | `model-3d` | CC0 Game Assets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-30-unique-lowpoly-swords-cc0-swordtember2022/oga-30-unique-lowpoly-swords-cc0-swordtember2022.zip) | 2026-12-23 |
 | [6 houses and textures](https://opengameart.org/content/6-houses-and-textures) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-6-houses-and-textures-v1/oga-6-houses-and-textures.zip) | 2026-12-23 |
 | [a house](https://opengameart.org/content/a-house) | `model-3d` | cottonball | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-a-house/oga-a-house.zip) | 2026-12-23 |
@@ -415,5 +417,3 @@
 | [Bronze armoured hoplite](https://polyfork.dev/asset/bronze-armoured-hoplite-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bronze-armoured-hoplite/bronze-armoured-hoplite.zip) | 2026-12-21 |
 | [Bronze Brazier](https://polyfork.dev/asset/bronze-brazier-45d694) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bronze-brazier/bronze-brazier.zip) | 2026-12-21 |
 | [Bronze Lamp Stand](https://polyfork.dev/asset/bronze-lamp-stand-59b9d2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bronze-lamp-stand/bronze-lamp-stand.zip) | 2026-12-21 |
-| [Bronze-Armoured Hoplite](https://polyfork.dev/asset/bronze-armoured-hoplite-28a77a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bronze-armoured-hoplite-28a77a/bronze-armoured-hoplite-28a77a.zip) | 2026-12-21 |
-| [Brood Nest](https://polyfork.dev/asset/brood-nest-1d3e6b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brood-nest/brood-nest.zip) | 2026-12-21 |

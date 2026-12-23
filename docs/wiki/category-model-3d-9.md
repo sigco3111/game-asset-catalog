@@ -1,22 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f74c2a4f6dbd871502ee0c0763c972f71714bd0e`
+> generated from `catalog.csv@d7cc0e8b85cae6049c10d1bff7b11096377fd64a`
 
 # 3D 모델 모음 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4507개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4509개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · **9쪽** · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4507개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4509개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Moon Rock 02](https://polyhaven.com/a/moon_rock_02) | `model-3d` | Rico Cilliers, Greg Zaal, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_02/polyhaven-moon_rock_02.zip) | 2026-12-14 |
+| [Poly Haven Moon Rock 03](https://polyhaven.com/a/moon_rock_03) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_03/polyhaven-moon_rock_03.zip) | 2026-12-14 |
 | [Poly Haven Moon Rock 04](https://polyhaven.com/a/moon_rock_04) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_04/polyhaven-moon_rock_04.zip) | 2026-12-14 |
 | [Poly Haven Moon Rock 05](https://polyhaven.com/a/moon_rock_05) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_05/polyhaven-moon_rock_05.zip) | 2026-12-14 |
 | [Poly Haven Moon Rock 06](https://polyhaven.com/a/moon_rock_06) | `model-3d` | Greg Zaal, Jenelle van Heerden, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_06/polyhaven-moon_rock_06.zip) | 2026-12-14 |
@@ -415,5 +417,3 @@
 | [ambientCG Bricks112A](https://ambientcg.com/a/Bricks112A) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks112a/ambientcg-bricks112a.zip) | 2026-12-02 |
 | [ambientCG Bricks112B](https://ambientcg.com/a/Bricks112B) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-bricks112b/ambientcg-bricks112b.zip) | 2026-12-02 |
 | [ambientCG Clay007](https://ambientcg.com/a/Clay007) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay007/ambientcg-clay007.zip) | 2026-12-02 |
-| [ambientCG Clay008](https://ambientcg.com/a/Clay008) | `model-3d` | ambientCG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/pack-ambientcg-clay008/ambientcg-clay008.zip) | 2026-12-02 |
-| [Animated Tanks Pack](https://quaternius.com/packs/animatedtanks.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/animated-tanks-pack/animated-tanks-pack.zip) | 2026-12-02 |

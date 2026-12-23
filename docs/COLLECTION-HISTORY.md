@@ -1,5 +1,17 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261224-07 자동 수집 등록 (2팩, 2026-12-24 07:14 KST)
+
+- 팩: 도시 보행 NPC 2종 · 걷기 애니메이션 (slug animated-civilian-pedestrians), 라이선스: CC-BY 4.0, 제작자: Renderpeople / Jungle Jim
+- 출처: https://github.com/sigco3111/they-gave-me-a-rocket/blob/a10689a879f11be0559b1b6e56658e4e0d01778e/CREDITS.md
+- 저장: assets-3d-lowpoly-5 animated-civilian-pedestrians/animated-civilian-pedestrians.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6279→6281, 기존 행 불변 확인
+- 팩: 러스트윈드 해저·잠수 장비 3D 모델 77종 (slug rustwind-seabed-models), 라이선스: MIT, 제작자: The RUSTWIND author (Yusufkuscu)
+- 출처: https://github.com/Yusufkuscu/rustwind-last-tide
+- 저장: assets-3d-lowpoly-5 rustwind-seabed-models/rustwind-seabed-models.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6279→6281, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261224-06 자동 수집 등록 (38팩, 2026-12-24 06:36 KST)
 
 - 팩: Casino Die (slug casino-die), 라이선스: CC-BY 4.0, 제작자: Polyfork

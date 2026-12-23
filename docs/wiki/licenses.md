@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f74c2a4f6dbd871502ee0c0763c972f71714bd0e`
+> generated from `catalog.csv@d7cc0e8b85cae6049c10d1bff7b11096377fd64a`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6279개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6281개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,8 +17,8 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 4916 | 0 | 예 |
-| cc-by | CC-BY | 1210 | 1210 | 예 |
-| mit | MIT | 97 | 95 | 예 |
+| cc-by | CC-BY | 1211 | 1211 | 예 |
+| mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
 
@@ -29,9 +29,9 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 4904 |
-| CC-BY 4.0 | cc-by | O | 1063 |
+| CC-BY 4.0 | cc-by | O | 1064 |
 | CC-BY 3.0 | cc-by | O | 128 |
-| MIT | mit | O | 94 |
+| MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -60,7 +60,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1358개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1360개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -105,6 +105,8 @@
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | Polyfork | CC-BY 4.0 | Ring Wall Tower by Polyfork (https://polyfork.dev/asset/ring-wall-tower-3bc4e6), CC BY 4.0 | 2026-12-24 |
 | [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | Polyfork | CC-BY 4.0 | Warehouse ridge lantern by Polyfork (https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f), CC BY 4.0 | 2026-12-24 |
 | [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | Polyfork | CC-BY 4.0 | Weeping Willow Tree by Polyfork (https://polyfork.dev/asset/weeping-willow-tree-86ff7e), CC BY 4.0 | 2026-12-24 |
+| [도시 보행 NPC 2종 · 걷기 애니메이션](https://github.com/sigco3111/they-gave-me-a-rocket/blob/a10689a879f11be0559b1b6e56658e4e0d01778e/CREDITS.md) | Renderpeople / Jungle Jim | CC-BY 4.0 | Renderpeople 및 Jungle Jim의 모델별 원본 링크·CC BY 4.0·변경사항 표기 유지 (ZIP의 CREDITS.md) | 2026-12-24 |
+| [러스트윈드 해저·잠수 장비 3D 모델 77종](https://github.com/Yusufkuscu/rustwind-last-tide) | The RUSTWIND author (Yusufkuscu) | MIT | The RUSTWIND author 저작권 및 MIT 허가문 보존 (ZIP 동봉) | 2026-12-24 |
 | [Angry Mask](https://polyfork.dev/asset/angry-mask-aed276) | Polyfork | CC-BY 4.0 | Angry Mask by Polyfork (https://polyfork.dev/asset/angry-mask-aed276), CC BY 4.0 | 2026-12-23 |
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | Polyfork | CC-BY 4.0 | Atlantean Market Stall by Polyfork (https://polyfork.dev/asset/atlantean-market-stall-402081), CC BY 4.0 | 2026-12-23 |
 | [Atlantean Stair Flight](https://polyfork.dev/asset/atlantean-stair-flight-bfbbab) | Polyfork | CC-BY 4.0 | Atlantean Stair Flight by Polyfork (https://polyfork.dev/asset/atlantean-stair-flight-bfbbab), CC BY 4.0 | 2026-12-23 |

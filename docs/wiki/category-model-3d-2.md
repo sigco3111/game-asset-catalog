@@ -1,22 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f74c2a4f6dbd871502ee0c0763c972f71714bd0e`
+> generated from `catalog.csv@d7cc0e8b85cae6049c10d1bff7b11096377fd64a`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4507개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4509개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4507개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4509개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Bronze-Armoured Hoplite](https://polyfork.dev/asset/bronze-armoured-hoplite-28a77a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bronze-armoured-hoplite-28a77a/bronze-armoured-hoplite-28a77a.zip) | 2026-12-21 |
+| [Brood Nest](https://polyfork.dev/asset/brood-nest-1d3e6b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brood-nest/brood-nest.zip) | 2026-12-21 |
 | [Brooding Hearthstone](https://polyfork.dev/asset/brooding-hearthstone-7546be) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brooding-hearthstone/brooding-hearthstone.zip) | 2026-12-21 |
 | [Brownstone Row House](https://polyfork.dev/asset/brownstone-row-house-1b84fd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brownstone-row-house/brownstone-row-house.zip) | 2026-12-21 |
 | [Bubble-Tip Anemone](https://polyfork.dev/asset/bubble-tip-anemone-eab5d3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bubble-tip-anemone/bubble-tip-anemone.zip) | 2026-12-21 |
@@ -415,5 +417,3 @@
 | [Anvil](https://polyfork.dev/asset/anvil-0ad53c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/anvil/anvil.zip) | 2026-12-18 |
 | [Anvil (1286cb)](https://polyfork.dev/asset/anvil-1286cb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/anvil-1286cb/anvil-1286cb.zip) | 2026-12-18 |
 | [Banco Escuela - School table](https://opengameart.org/content/banco-escuela-school-table) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-banco-escuela-school-table/oga-banco-escuela-school-table.zip) | 2026-12-18 |
-| [Basemesh Woman](https://opengameart.org/content/basemesh-woman) | `model-3d` | TrachinusDraco | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basemesh-woman/oga-basemesh-woman.zip) | 2026-12-18 |
-| [Basketball lowpoly](https://opengameart.org/content/basketball-lowpoly) | `model-3d` | NephthysGameDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basketball-lowpoly/oga-basketball-lowpoly.zip) | 2026-12-18 |

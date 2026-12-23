@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f74c2a4f6dbd871502ee0c0763c972f71714bd0e`
+> generated from `catalog.csv@d7cc0e8b85cae6049c10d1bff7b11096377fd64a`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -54,6 +54,8 @@
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
 | [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/warehouse-ridge-lantern/warehouse-ridge-lantern.zip) | 2026-12-24 |
 | [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/weeping-willow-tree/weeping-willow-tree.zip) | 2026-12-24 |
+| [도시 보행 NPC 2종 · 걷기 애니메이션](https://github.com/sigco3111/they-gave-me-a-rocket/blob/a10689a879f11be0559b1b6e56658e4e0d01778e/CREDITS.md) | `model-3d` | Renderpeople / Jungle Jim | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/animated-civilian-pedestrians/animated-civilian-pedestrians.zip) | 2026-12-24 |
+| [러스트윈드 해저·잠수 장비 3D 모델 77종](https://github.com/Yusufkuscu/rustwind-last-tide) | `model-3d` | The RUSTWIND author (Yusufkuscu) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/rustwind-seabed-models/rustwind-seabed-models.zip) | 2026-12-24 |
 | [일일 스프라이트 데모 · 신사 수호자](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shrine-guardian-128-64.zip) | 2026-12-24 |
 | [30 Unique Lowpoly Swords CC0 - Swordtember2022](https://opengameart.org/content/30-unique-lowpoly-swords-cc0-swordtember2022) | `model-3d` | CC0 Game Assets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-30-unique-lowpoly-swords-cc0-swordtember2022/oga-30-unique-lowpoly-swords-cc0-swordtember2022.zip) | 2026-12-23 |
 | [6 houses and textures](https://opengameart.org/content/6-houses-and-textures) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-6-houses-and-textures-v1/oga-6-houses-and-textures.zip) | 2026-12-23 |
@@ -111,5 +113,3 @@
 | [Cargo Freighter](https://polyfork.dev/asset/cargo-freighter-b4377e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-freighter/cargo-freighter.zip) | 2026-12-23 |
 | [Cargo Freighter (d89fdc)](https://polyfork.dev/asset/cargo-freighter-d89fdc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-freighter-d89fdc/cargo-freighter-d89fdc.zip) | 2026-12-23 |
 | [Cargo Loader](https://polyfork.dev/asset/cargo-loader-a3da44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-loader/cargo-loader.zip) | 2026-12-23 |
-| [Cargo Sack](https://polyfork.dev/asset/cargo-sack-3cd3ab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-sack/cargo-sack.zip) | 2026-12-23 |
-| [Cargo Shed](https://polyfork.dev/asset/cargo-shed-bcb2a8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-shed/cargo-shed.zip) | 2026-12-23 |

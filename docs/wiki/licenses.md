@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cd31bbce0905c4d1fc3c9dbf861d34fd1c77fcb5`
+> generated from `catalog.csv@f74c2a4f6dbd871502ee0c0763c972f71714bd0e`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6240개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6279개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,8 +16,8 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 4915 | 0 | 예 |
-| cc-by | CC-BY | 1172 | 1172 | 예 |
+| cc0 | CC0 | 4916 | 0 | 예 |
+| cc-by | CC-BY | 1210 | 1210 | 예 |
 | mit | MIT | 97 | 95 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -28,8 +28,8 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 4903 |
-| CC-BY 4.0 | cc-by | O | 1025 |
+| CC0 | cc0 | X | 4904 |
+| CC-BY 4.0 | cc-by | O | 1063 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 94 |
 | 알 수 없음 | other | O | 15 |
@@ -60,13 +60,51 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1320개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1358개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Casino Die](https://polyfork.dev/asset/casino-die-b25753) | Polyfork | CC-BY 4.0 | Casino Die by Polyfork (https://polyfork.dev/asset/casino-die-b25753), CC BY 4.0 | 2026-12-24 |
+| [Casino Security Officer](https://polyfork.dev/asset/casino-security-officer-adca27) | Polyfork | CC-BY 4.0 | Casino Security Officer by Polyfork (https://polyfork.dev/asset/casino-security-officer-adca27), CC BY 4.0 | 2026-12-24 |
+| [Casino Wall Module](https://polyfork.dev/asset/casino-wall-module-34025a) | Polyfork | CC-BY 4.0 | Casino Wall Module by Polyfork (https://polyfork.dev/asset/casino-wall-module-34025a), CC BY 4.0 | 2026-12-24 |
+| [Cast Iron Loft](https://polyfork.dev/asset/cast-iron-loft-b04b5a) | Polyfork | CC-BY 4.0 | Cast Iron Loft by Polyfork (https://polyfork.dev/asset/cast-iron-loft-b04b5a), CC BY 4.0 | 2026-12-24 |
+| [Cast-Iron Plaza Bench](https://polyfork.dev/asset/cast-iron-plaza-bench-b4096d) | Polyfork | CC-BY 4.0 | Cast-Iron Plaza Bench by Polyfork (https://polyfork.dev/asset/cast-iron-plaza-bench-b4096d), CC BY 4.0 | 2026-12-24 |
+| [Castanets](https://polyfork.dev/asset/castanets-50fc2f) | Polyfork | CC-BY 4.0 | Castanets by Polyfork (https://polyfork.dev/asset/castanets-50fc2f), CC BY 4.0 | 2026-12-24 |
+| [Castle Drawbridge](https://polyfork.dev/asset/castle-drawbridge-3c119c) | Polyfork | CC-BY 4.0 | Castle Drawbridge by Polyfork (https://polyfork.dev/asset/castle-drawbridge-3c119c), CC BY 4.0 | 2026-12-24 |
+| [Castle Gatehouse](https://polyfork.dev/asset/castle-gatehouse-4ed5c6) | Polyfork | CC-BY 4.0 | Castle Gatehouse by Polyfork (https://polyfork.dev/asset/castle-gatehouse-4ed5c6), CC BY 4.0 | 2026-12-24 |
+| [Casualty Stretcher](https://polyfork.dev/asset/casualty-stretcher-965771) | Polyfork | CC-BY 4.0 | Casualty Stretcher by Polyfork (https://polyfork.dev/asset/casualty-stretcher-965771), CC BY 4.0 | 2026-12-24 |
+| [Cat](https://polyfork.dev/asset/cat-option-b-base) | Polyfork | CC-BY 4.0 | Cat by Polyfork (https://polyfork.dev/asset/cat-option-b-base), CC BY 4.0 | 2026-12-24 |
+| [Cat Cave Bed](https://polyfork.dev/asset/cat-cave-bed-2f6f97) | Polyfork | CC-BY 4.0 | Cat Cave Bed by Polyfork (https://polyfork.dev/asset/cat-cave-bed-2f6f97), CC BY 4.0 | 2026-12-24 |
+| [Cat Food Bowl](https://polyfork.dev/asset/cat-food-bowl-584f56) | Polyfork | CC-BY 4.0 | Cat Food Bowl by Polyfork (https://polyfork.dev/asset/cat-food-bowl-584f56), CC BY 4.0 | 2026-12-24 |
+| [Cat Tree](https://polyfork.dev/asset/cat-tree-3278e2) | Polyfork | CC-BY 4.0 | Cat Tree by Polyfork (https://polyfork.dev/asset/cat-tree-3278e2), CC BY 4.0 | 2026-12-24 |
+| [Catering Truck](https://polyfork.dev/asset/catering-truck-496150) | Polyfork | CC-BY 4.0 | Catering Truck by Polyfork (https://polyfork.dev/asset/catering-truck-496150), CC BY 4.0 | 2026-12-24 |
+| [Cathedral angel](https://polyfork.dev/asset/cathedral-angel-base) | Polyfork | CC-BY 4.0 | Cathedral angel by Polyfork (https://polyfork.dev/asset/cathedral-angel-base), CC BY 4.0 | 2026-12-24 |
+| [Cathedral statue](https://polyfork.dev/asset/cathedral-statue-base) | Polyfork | CC-BY 4.0 | Cathedral statue by Polyfork (https://polyfork.dev/asset/cathedral-statue-base), CC BY 4.0 | 2026-12-24 |
+| [Cattail Reed](https://polyfork.dev/asset/cattail-reed-6abbb3) | Polyfork | CC-BY 4.0 | Cattail Reed by Polyfork (https://polyfork.dev/asset/cattail-reed-6abbb3), CC BY 4.0 | 2026-12-24 |
+| [Cattle Dock](https://polyfork.dev/asset/cattle-dock-6e41e4) | Polyfork | CC-BY 4.0 | Cattle Dock by Polyfork (https://polyfork.dev/asset/cattle-dock-6e41e4), CC BY 4.0 | 2026-12-24 |
+| [Cattle Grid](https://polyfork.dev/asset/cattle-grid-fff844) | Polyfork | CC-BY 4.0 | Cattle Grid by Polyfork (https://polyfork.dev/asset/cattle-grid-fff844), CC BY 4.0 | 2026-12-24 |
+| [Cattle Wagon](https://polyfork.dev/asset/cattle-wagon-0d3070) | Polyfork | CC-BY 4.0 | Cattle Wagon by Polyfork (https://polyfork.dev/asset/cattle-wagon-0d3070), CC BY 4.0 | 2026-12-24 |
+| [Catwalk corner](https://polyfork.dev/asset/catwalk-corner-ae4630) | Polyfork | CC-BY 4.0 | Catwalk corner by Polyfork (https://polyfork.dev/asset/catwalk-corner-ae4630), CC BY 4.0 | 2026-12-24 |
+| [Catwalk gantry run](https://polyfork.dev/asset/catwalk-gantry-run-f23cac) | Polyfork | CC-BY 4.0 | Catwalk gantry run by Polyfork (https://polyfork.dev/asset/catwalk-gantry-run-f23cac), CC BY 4.0 | 2026-12-24 |
+| [Cauldron On Coals](https://polyfork.dev/asset/cauldron-on-coals-ddbab6) | Polyfork | CC-BY 4.0 | Cauldron On Coals by Polyfork (https://polyfork.dev/asset/cauldron-on-coals-ddbab6), CC BY 4.0 | 2026-12-24 |
+| [Cavalry Arrow](https://polyfork.dev/asset/cavalry-arrow-c9600e) | Polyfork | CC-BY 4.0 | Cavalry Arrow by Polyfork (https://polyfork.dev/asset/cavalry-arrow-c9600e), CC BY 4.0 | 2026-12-24 |
+| [Cavalry Captain](https://polyfork.dev/asset/cavalry-captain-4f97a5) | Polyfork | CC-BY 4.0 | Cavalry Captain by Polyfork (https://polyfork.dev/asset/cavalry-captain-4f97a5), CC BY 4.0 | 2026-12-24 |
+| [Cavalry Hand Shield](https://polyfork.dev/asset/cavalry-hand-shield-b057de) | Polyfork | CC-BY 4.0 | Cavalry Hand Shield by Polyfork (https://polyfork.dev/asset/cavalry-hand-shield-b057de), CC BY 4.0 | 2026-12-24 |
+| [Cavalry Unit Standard](https://polyfork.dev/asset/cavalry-unit-standard-35cbd2) | Polyfork | CC-BY 4.0 | Cavalry Unit Standard by Polyfork (https://polyfork.dev/asset/cavalry-unit-standard-35cbd2), CC BY 4.0 | 2026-12-24 |
+| [Cave House Front](https://polyfork.dev/asset/cave-house-front-ed6b36) | Polyfork | CC-BY 4.0 | Cave House Front by Polyfork (https://polyfork.dev/asset/cave-house-front-ed6b36), CC BY 4.0 | 2026-12-24 |
+| [Cave Overhang Arch](https://polyfork.dev/asset/cave-overhang-arch-b3ef4e) | Polyfork | CC-BY 4.0 | Cave Overhang Arch by Polyfork (https://polyfork.dev/asset/cave-overhang-arch-b3ef4e), CC BY 4.0 | 2026-12-24 |
+| [Cave Rock Wall](https://polyfork.dev/asset/ruined-lair-wall-176561) | Polyfork | CC-BY 4.0 | Cave Rock Wall by Polyfork (https://polyfork.dev/asset/ruined-lair-wall-176561), CC BY 4.0 | 2026-12-24 |
+| [Cazuela Pot](https://polyfork.dev/asset/cazuela-pot-79f0ee) | Polyfork | CC-BY 4.0 | Cazuela Pot by Polyfork (https://polyfork.dev/asset/cazuela-pot-79f0ee), CC BY 4.0 | 2026-12-24 |
+| [Ceiling Bay](https://polyfork.dev/asset/ceiling-bay-blank-bf7f96) | Polyfork | CC-BY 4.0 | Ceiling Bay by Polyfork (https://polyfork.dev/asset/ceiling-bay-blank-bf7f96), CC BY 4.0 | 2026-12-24 |
+| [Ceiling Bay Module](https://polyfork.dev/asset/ceiling-bay-module-9c0661) | Polyfork | CC-BY 4.0 | Ceiling Bay Module by Polyfork (https://polyfork.dev/asset/ceiling-bay-module-9c0661), CC BY 4.0 | 2026-12-24 |
+| [Ceiling Cornice Run](https://polyfork.dev/asset/ceiling-cornice-run-d70ecd) | Polyfork | CC-BY 4.0 | Ceiling Cornice Run by Polyfork (https://polyfork.dev/asset/ceiling-cornice-run-d70ecd), CC BY 4.0 | 2026-12-24 |
+| [Ceiling Pendant](https://polyfork.dev/asset/ceiling-pendant-d21307) | Polyfork | CC-BY 4.0 | Ceiling Pendant by Polyfork (https://polyfork.dev/asset/ceiling-pendant-d21307), CC BY 4.0 | 2026-12-24 |
 | [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | Polyfork | CC-BY 4.0 | Harbour Ship Shed Bay by Polyfork (https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029), CC BY 4.0 | 2026-12-24 |
 | [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | Polyfork | CC-BY 4.0 | Orichalcum Gate Door by Polyfork (https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9), CC BY 4.0 | 2026-12-24 |
+| [Park azumaya shelter](https://polyfork.dev/asset/park-azumaya-shelter-38e160) | Polyfork | CC-BY 4.0 | Park azumaya shelter by Polyfork (https://polyfork.dev/asset/park-azumaya-shelter-38e160), CC BY 4.0 | 2026-12-24 |
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | Polyfork | CC-BY 4.0 | Ring Wall Tower by Polyfork (https://polyfork.dev/asset/ring-wall-tower-3bc4e6), CC BY 4.0 | 2026-12-24 |
+| [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | Polyfork | CC-BY 4.0 | Warehouse ridge lantern by Polyfork (https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f), CC BY 4.0 | 2026-12-24 |
+| [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | Polyfork | CC-BY 4.0 | Weeping Willow Tree by Polyfork (https://polyfork.dev/asset/weeping-willow-tree-86ff7e), CC BY 4.0 | 2026-12-24 |
 | [Angry Mask](https://polyfork.dev/asset/angry-mask-aed276) | Polyfork | CC-BY 4.0 | Angry Mask by Polyfork (https://polyfork.dev/asset/angry-mask-aed276), CC BY 4.0 | 2026-12-23 |
 | [Atlantean Market Stall](https://polyfork.dev/asset/atlantean-market-stall-402081) | Polyfork | CC-BY 4.0 | Atlantean Market Stall by Polyfork (https://polyfork.dev/asset/atlantean-market-stall-402081), CC BY 4.0 | 2026-12-23 |
 | [Atlantean Stair Flight](https://polyfork.dev/asset/atlantean-stair-flight-bfbbab) | Polyfork | CC-BY 4.0 | Atlantean Stair Flight by Polyfork (https://polyfork.dev/asset/atlantean-stair-flight-bfbbab), CC BY 4.0 | 2026-12-23 |

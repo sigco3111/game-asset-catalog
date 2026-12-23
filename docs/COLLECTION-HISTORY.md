@@ -1,5 +1,157 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-18 자동 수집 등록 (37팩, 2026-12-23 18:07 KST)
+
+- 팩: Angry Mask (slug angry-mask), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/angry-mask-aed276
+- 저장: assets-3d-polyfork angry-mask/angry-mask.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Beaux-Arts Bronze Forecourt Sculpture (slug beaux-arts-bronze-forecourt-sculpture), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beaux-arts-bronze-forecourt-11b847
+- 저장: assets-3d-polyfork beaux-arts-bronze-forecourt-sculpture/beaux-arts-bronze-forecourt-sculpture.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Card Dealing Shoe (slug card-dealing-shoe), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/card-dealing-shoe-faba37
+- 저장: assets-3d-polyfork card-dealing-shoe/card-dealing-shoe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Card Deck Box (slug card-deck-box), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/card-deck-box-531a03
+- 저장: assets-3d-polyfork card-deck-box/card-deck-box.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cardboard Delivery Box (slug cardboard-delivery-box), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cardboard-delivery-box-59cc68
+- 저장: assets-3d-polyfork cardboard-delivery-box/cardboard-delivery-box.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cardinalfish (slug cardinalfish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cardinalfish-base
+- 저장: assets-3d-polyfork cardinalfish/cardinalfish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Container (slug cargo-container), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-container-fd73bc
+- 저장: assets-3d-polyfork cargo-container/cargo-container.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Crate (slug cargo-crate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-crate-696892
+- 저장: assets-3d-polyfork cargo-crate/cargo-crate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Crate (9afc44) (slug cargo-crate-9afc44), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-crate-9afc44
+- 저장: assets-3d-polyfork cargo-crate-9afc44/cargo-crate-9afc44.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Forklift (slug cargo-forklift), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-forklift-91f591
+- 저장: assets-3d-polyfork cargo-forklift/cargo-forklift.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Freighter (slug cargo-freighter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-freighter-b4377e
+- 저장: assets-3d-polyfork cargo-freighter/cargo-freighter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Freighter (d89fdc) (slug cargo-freighter-d89fdc), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-freighter-d89fdc
+- 저장: assets-3d-polyfork cargo-freighter-d89fdc/cargo-freighter-d89fdc.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Loader (slug cargo-loader), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-loader-a3da44
+- 저장: assets-3d-polyfork cargo-loader/cargo-loader.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Sack (slug cargo-sack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-sack-3cd3ab
+- 저장: assets-3d-polyfork cargo-sack/cargo-sack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Shed (slug cargo-shed), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-shed-bcb2a8
+- 저장: assets-3d-polyfork cargo-shed/cargo-shed.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Shuttle (slug cargo-shuttle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-shuttle-7907d0
+- 저장: assets-3d-polyfork cargo-shuttle/cargo-shuttle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo trailer (slug cargo-trailer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-trailer-213847
+- 저장: assets-3d-polyfork cargo-trailer/cargo-trailer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo Trailer (66ea3c) (slug cargo-trailer-66ea3c), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-trailer-66ea3c
+- 저장: assets-3d-polyfork cargo-trailer-66ea3c/cargo-trailer-66ea3c.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cargo walker (slug cargo-walker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cargo-walker-6b8a31
+- 저장: assets-3d-polyfork cargo-walker/cargo-walker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Caroler (slug caroler), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/caroler-base
+- 저장: assets-3d-polyfork caroler/caroler.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carrera a la Chilena Straight (slug carrera-a-la-chilena-straight), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carrera-a-la-chilena-fd9544
+- 저장: assets-3d-polyfork carrera-a-la-chilena-straight/carrera-a-la-chilena-straight.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carreta (slug carreta), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carreta-caeccd
+- 저장: assets-3d-polyfork carreta/carreta.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carrot (slug carrot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carrot-1f7e61
+- 저장: assets-3d-polyfork carrot/carrot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carrying Chair (slug carrying-chair), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carrying-chair-6f0e62
+- 저장: assets-3d-polyfork carrying-chair/carrying-chair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carton Flow Rack (slug carton-flow-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carton-flow-rack-da4815
+- 저장: assets-3d-polyfork carton-flow-rack/carton-flow-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carved Grave Stele (slug carved-grave-stele), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carved-grave-stele-a1359c
+- 저장: assets-3d-polyfork carved-grave-stele/carved-grave-stele.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carved Headstone (slug carved-headstone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carved-headstone-09d9f8
+- 저장: assets-3d-polyfork carved-headstone/carved-headstone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carved Knight Effigy (slug carved-knight-effigy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carved-knight-effigy-900a64
+- 저장: assets-3d-polyfork carved-knight-effigy/carved-knight-effigy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carved Roost Dais (slug carved-roost-dais), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carved-roost-dais-546bd9
+- 저장: assets-3d-polyfork carved-roost-dais/carved-roost-dais.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carving Chef (slug carving-chef), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carving-chef-102bf5
+- 저장: assets-3d-polyfork carving-chef/carving-chef.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Carving Station Roast (slug carving-station-roast), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carving-station-roast-4c485e
+- 저장: assets-3d-polyfork carving-station-roast/carving-station-roast.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cash Counting Machine (slug cash-counting-machine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cash-counting-machine-1f6eca
+- 저장: assets-3d-polyfork cash-counting-machine/cash-counting-machine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Cashier Cage Module (slug cashier-cage-module), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cashier-cage-module-c211d3
+- 저장: assets-3d-polyfork cashier-cage-module/cashier-cage-module.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Casino Chip (slug casino-chip), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/casino-chip-c0e3b6
+- 저장: assets-3d-polyfork casino-chip/casino-chip.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Nile Field Tile (slug nile-field-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/nile-field-tile-f9bea7
+- 저장: assets-3d-polyfork nile-field-tile/nile-field-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Santiago Metro Red Diamond Totem (slug santiago-metro-red-diamond-totem), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/santiago-metro-red-diamond-ea7814
+- 저장: assets-3d-polyfork santiago-metro-red-diamond-totem/santiago-metro-red-diamond-totem.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 팩: Student with a backpack (slug student-with-a-backpack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/student-with-a-backpack-base
+- 저장: assets-3d-polyfork student-with-a-backpack/student-with-a-backpack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6164→6201, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-17 자동 수집 등록 (31팩, 2026-12-23 17:11 KST)
 
 - 팩: Adversary aircraft (slug oga-adversary-aircraft), 라이선스: CC0, 제작자: Captain_Ahab_62

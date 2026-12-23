@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261224-01 자동 수집 등록 (3팩, 2026-12-24 01:38 KST)
+
+- 팩: Harbour Ship Shed Bay (slug harbour-ship-shed-bay), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029
+- 저장: assets-3d-polyfork harbour-ship-shed-bay/harbour-ship-shed-bay.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6237→6240, 기존 행 불변 확인
+- 팩: Orichalcum Gate Door (slug orichalcum-gate-door), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9
+- 저장: assets-3d-polyfork orichalcum-gate-door/orichalcum-gate-door.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6237→6240, 기존 행 불변 확인
+- 팩: Ring Wall Tower (slug ring-wall-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ring-wall-tower-3bc4e6
+- 저장: assets-3d-polyfork ring-wall-tower/ring-wall-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6237→6240, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-22 자동 수집 등록 (33팩, 2026-12-23 22:16 KST)
 
 - 팩: 30 Unique Lowpoly Swords CC0 - Swordtember2022 (slug oga-30-unique-lowpoly-swords-cc0-swordtember2022), 라이선스: CC0, 제작자: CC0 Game Assets

@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@02efe5fdac3735f7f7e444a24b4d5a73e634796f`
+> generated from `catalog.csv@cd31bbce0905c4d1fc3c9dbf861d34fd1c77fcb5`
 
 # 3D 모델 모음 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4466개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4469개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · **8쪽** · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4466개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4469개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Terracotta Floor Tiles (Texture)](https://polyhaven.com/a/terracotta_floor_tiles) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-terracotta_floor_tiles-v1/polyhaven-terracotta_floor_tiles.zip) | 2026-12-16 |
+| [Poly Haven Terrain Red 01 (Texture)](https://polyhaven.com/a/terrain_red_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-terrain_red_01-v1/polyhaven-terrain_red_01.zip) | 2026-12-16 |
+| [Poly Haven Terrazzo Tiles (Texture)](https://polyhaven.com/a/terrazzo_tiles) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-terrazzo_tiles-v1/polyhaven-terrazzo_tiles.zip) | 2026-12-16 |
 | [Poly Haven Terry Cloth (Texture)](https://polyhaven.com/a/terry_cloth) | `model-3d` | colormass, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-terry_cloth-v1/polyhaven-terry_cloth.zip) | 2026-12-16 |
 | [Poly Haven Thatch Roof Angled (Texture)](https://polyhaven.com/a/thatch_roof_angled) | `model-3d` | Rob Tuytel, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-thatch_roof_angled-v1/polyhaven-thatch_roof_angled.zip) | 2026-12-16 |
 | [Poly Haven Tiger Rock (Texture)](https://polyhaven.com/a/tiger_rock) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-tiger_rock-v1/polyhaven-tiger_rock.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Painted Wooden Cabinet](https://polyhaven.com/a/painted_wooden_cabinet) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-painted_wooden_cabinet/polyhaven-painted_wooden_cabinet.zip) | 2026-12-14 |
 | [Poly Haven Painted Wooden Cabinet 02](https://polyhaven.com/a/painted_wooden_cabinet_02) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-painted_wooden_cabinet_02/polyhaven-painted_wooden_cabinet_02.zip) | 2026-12-14 |
 | [Poly Haven Painted Wooden Chair 01](https://polyhaven.com/a/painted_wooden_chair_01) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-painted_wooden_chair_01/polyhaven-painted_wooden_chair_01.zip) | 2026-12-14 |
-| [Poly Haven Painted Wooden Chair 02](https://polyhaven.com/a/painted_wooden_chair_02) | `model-3d` | Kirill Sannikov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-painted_wooden_chair_02/polyhaven-painted_wooden_chair_02.zip) | 2026-12-14 |
-| [Serpentine S-Curved Brise-Soleil Modernist Slab](https://polyfork.dev/asset/serpentine-s-curved-brise-1b2282) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/serpentine-s-curved-brise-soleil-modernist-slab/serpentine-s-curved-brise-soleil-modernist-slab.zip) | 2026-12-14 |
-| [X-Pylon Twin-Deck Cable-Stayed River Bridge](https://polyfork.dev/asset/x-pylon-twin-deck-504b9d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/x-pylon-twin-deck-cable-stayed-river-bridge/x-pylon-twin-deck-cable-stayed-river-bridge.zip) | 2026-12-14 |

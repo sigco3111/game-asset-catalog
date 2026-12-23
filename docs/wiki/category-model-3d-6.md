@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@02efe5fdac3735f7f7e444a24b4d5a73e634796f`
+> generated from `catalog.csv@cd31bbce0905c4d1fc3c9dbf861d34fd1c77fcb5`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4466개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4469개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4466개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4469개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Blue Grotto (HDRI)](https://polyhaven.com/a/blue_grotto) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blue_grotto-v1/polyhaven-blue_grotto.zip) | 2026-12-16 |
+| [Poly Haven Blue Lagoon (HDRI)](https://polyhaven.com/a/blue_lagoon) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blue_lagoon-v1/polyhaven-blue_lagoon.zip) | 2026-12-16 |
+| [Poly Haven Blue Lagoon Night (HDRI)](https://polyhaven.com/a/blue_lagoon_night) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blue_lagoon_night-v1/polyhaven-blue_lagoon_night.zip) | 2026-12-16 |
 | [Poly Haven Blue Metal Plate (Texture)](https://polyhaven.com/a/blue_metal_plate) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-blue_metal_plate-v1/polyhaven-blue_metal_plate.zip) | 2026-12-16 |
 | [Poly Haven Blue Painted Planks (Texture)](https://polyhaven.com/a/blue_painted_planks) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-blue_painted_planks-v1/polyhaven-blue_painted_planks.zip) | 2026-12-16 |
 | [Poly Haven Blue Photo Studio (HDRI)](https://polyhaven.com/a/blue_photo_studio) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blue_photo_studio-v1/polyhaven-blue_photo_studio.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Hessian 380 (Texture)](https://polyhaven.com/a/hessian_380) | `model-3d` | colormass, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-hessian_380-v1/polyhaven-hessian_380.zip) | 2026-12-16 |
 | [Poly Haven Hexagonal Concrete Paving (Texture)](https://polyhaven.com/a/hexagonal_concrete_paving) | `model-3d` | Stephan Seeliger | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-hexagonal_concrete_paving-v1/polyhaven-hexagonal_concrete_paving.zip) | 2026-12-16 |
 | [Poly Haven Hinoki Planks (Texture)](https://polyhaven.com/a/hinoki_planks) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-hinoki_planks-v1/polyhaven-hinoki_planks.zip) | 2026-12-16 |
-| [Poly Haven Interior Tiles (Texture)](https://polyhaven.com/a/interior_tiles) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-interior_tiles-v1/polyhaven-interior_tiles.zip) | 2026-12-16 |
-| [Poly Haven Interlocking Concrete Pavers (Texture)](https://polyhaven.com/a/interlocking_concrete_pavers) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-interlocking_concrete_pavers-v1/polyhaven-interlocking_concrete_pavers.zip) | 2026-12-16 |
-| [Poly Haven Japanese Camphor Bark (Texture)](https://polyhaven.com/a/japanese_camphor_bark) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-japanese_camphor_bark-v1/polyhaven-japanese_camphor_bark.zip) | 2026-12-16 |

@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@02efe5fdac3735f7f7e444a24b4d5a73e634796f`
+> generated from `catalog.csv@cd31bbce0905c4d1fc3c9dbf861d34fd1c77fcb5`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4466개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4469개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 12쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md)
 
-현재 쪽: 400행 (전체 4466개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4469개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
+| [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/orichalcum-gate-door/orichalcum-gate-door.zip) | 2026-12-24 |
+| [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
 | [30 Unique Lowpoly Swords CC0 - Swordtember2022](https://opengameart.org/content/30-unique-lowpoly-swords-cc0-swordtember2022) | `model-3d` | CC0 Game Assets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-30-unique-lowpoly-swords-cc0-swordtember2022/oga-30-unique-lowpoly-swords-cc0-swordtember2022.zip) | 2026-12-23 |
 | [6 houses and textures](https://opengameart.org/content/6-houses-and-textures) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-6-houses-and-textures-v1/oga-6-houses-and-textures.zip) | 2026-12-23 |
 | [a house](https://opengameart.org/content/a-house) | `model-3d` | cottonball | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-a-house/oga-a-house.zip) | 2026-12-23 |
@@ -414,6 +417,3 @@
 | [Barbarian Miniature](https://polyfork.dev/asset/barbarian-miniature-983b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barbarian-miniature/barbarian-miniature.zip) | 2026-12-20 |
 | [Barbed Wire Fence Section](https://polyfork.dev/asset/barbed-wire-fence-section-a01906) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barbed-wire-fence-section/barbed-wire-fence-section.zip) | 2026-12-20 |
 | [Barber and Bath House](https://polyfork.dev/asset/barber-and-bath-house-e0ff5c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barber-and-bath-house/barber-and-bath-house.zip) | 2026-12-20 |
-| [Bard Miniature](https://polyfork.dev/asset/bard-miniature-274f82) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bard-miniature/bard-miniature.zip) | 2026-12-20 |
-| [Barded War Horse](https://polyfork.dev/asset/barded-war-horse-6e921e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barded-war-horse/barded-war-horse.zip) | 2026-12-20 |
-| [Bare Mountain Rowan](https://polyfork.dev/asset/bare-mountain-rowan-10e72e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bare-mountain-rowan/bare-mountain-rowan.zip) | 2026-12-20 |

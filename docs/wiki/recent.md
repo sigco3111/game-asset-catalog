@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@02efe5fdac3735f7f7e444a24b4d5a73e634796f`
+> generated from `catalog.csv@cd31bbce0905c4d1fc3c9dbf861d34fd1c77fcb5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
+| [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/orichalcum-gate-door/orichalcum-gate-door.zip) | 2026-12-24 |
+| [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
 | [30 Unique Lowpoly Swords CC0 - Swordtember2022](https://opengameart.org/content/30-unique-lowpoly-swords-cc0-swordtember2022) | `model-3d` | CC0 Game Assets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-30-unique-lowpoly-swords-cc0-swordtember2022/oga-30-unique-lowpoly-swords-cc0-swordtember2022.zip) | 2026-12-23 |
 | [6 houses and textures](https://opengameart.org/content/6-houses-and-textures) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-6-houses-and-textures-v1/oga-6-houses-and-textures.zip) | 2026-12-23 |
 | [a house](https://opengameart.org/content/a-house) | `model-3d` | cottonball | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-a-house/oga-a-house.zip) | 2026-12-23 |
@@ -110,6 +113,3 @@
 | [Gas Mask](https://opengameart.org/content/gas-mask) | `model-3d` | Stratofortress | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-gas-mask/oga-gas-mask.zip) | 2026-12-23 |
 | [Girl Basemesh v2 (MagicaCSG)](https://opengameart.org/content/girl-basemesh-v2-magicacsg) | `model-3d` | TrachinusDraco | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-girl-basemesh-v2-magicacsg/oga-girl-basemesh-v2-magicacsg.zip) | 2026-12-23 |
 | [Glow-Lichen Basalt Rock](https://polyfork.dev/asset/glow-lichen-basalt-rock-534a67) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glow-lichen-basalt-rock/glow-lichen-basalt-rock.zip) | 2026-12-23 |
-| [Glowing lanternfish](https://polyfork.dev/asset/glowing-lanternfish-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-lanternfish/glowing-lanternfish.zip) | 2026-12-23 |
-| [Glowing Sea Pen](https://polyfork.dev/asset/glowing-sea-pen-5312c0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-sea-pen/glowing-sea-pen.zip) | 2026-12-23 |
-| [Goat](https://opengameart.org/content/goat) | `model-3d` | Copabrangorandel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-goat/oga-goat.zip) | 2026-12-23 |

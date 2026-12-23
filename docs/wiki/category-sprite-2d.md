@@ -1,20 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cd67bf676e62f1ae47bfad4d1ee986ff6e05dd89`
+> generated from `catalog.csv@02efe5fdac3735f7f7e444a24b4d5a73e634796f`
 
 # 2D 스프라이트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **186개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
+분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **189개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 186행 (전체 186개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 189행 (전체 189개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 납골당 해골](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/tree/15b62b9bad122f72926c10fb14d622c73819fa54) | `sprite-2d` | Kay Lousberg / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-ossuary-skeleton-128-64.zip) | 2026-12-23 |
+| [일일 스프라이트 데모 · 투기장 야만전사](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/tree/672074b73ba276876a19e8816ecdc5241817ab47) | `sprite-2d` | Kay Lousberg / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-arena-barbarian-128-64.zip) | 2026-12-23 |
+| [일일 스프라이트 데모 · 후드 정찰병](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/tree/672074b73ba276876a19e8816ecdc5241817ab47) | `sprite-2d` | Kay Lousberg / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-hooded-scout-128-64.zip) | 2026-12-23 |
 | [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | Gentleman Programming (Alan Buscaglia) | MIT | O | O | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-mate-o-muerte-pixel-art/mate-o-muerte-pixel-art.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 로봇](https://quaternius.com/packs/animatedrobot.html) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-robot-128-64.zip) | 2026-12-22 |
 | [일일 스프라이트 데모 · 마법사](https://opengameart.org/content/lowpoly-rpg-characters) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wizard-128-64.zip) | 2026-12-22 |

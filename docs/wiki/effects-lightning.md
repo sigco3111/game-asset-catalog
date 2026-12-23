@@ -1,21 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cd67bf676e62f1ae47bfad4d1ee986ff6e05dd89`
+> generated from `catalog.csv@02efe5fdac3735f7f7e444a24b4d5a73e634796f`
 
 # 번개 이펙트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-효과 종류 `lightning`(번개)에 해당하는 에셋 **42개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
+효과 종류 `lightning`(번개)에 해당하는 에셋 **43개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
 라이브러리에서 보기: [?fx=lightning](https://sigco3111.github.io/game-asset-catalog/?fx=lightning)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 42행 (전체 42개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 43행 (전체 43개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Electric Keetle](https://opengameart.org/content/electric-keetle) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-electric-keetle/oga-electric-keetle.zip) | 2026-12-23 |
 | [Power stabilizer - Estabilizador de tensión](https://opengameart.org/content/power-stabilizer-estabilizador-de-tensi%C3%B3n) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | - | 2026-12-23 |
 | [electric car 2](https://opengameart.org/content/electric-car-2) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-electric-car-2/oga-electric-car-2.zip) | 2026-12-22 |
 | [Poly Haven Vintage Electric Kettle](https://polyhaven.com/a/vintage_electric_kettle) | `model-3d` | SV Garip | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/polyhaven-vintage_electric_kettle/polyhaven-vintage_electric_kettle.zip) | 2026-12-15 |

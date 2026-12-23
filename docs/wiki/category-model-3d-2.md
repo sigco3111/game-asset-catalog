@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2635a638e32f69b846f947ace975cc367c785b89`
+> generated from `catalog.csv@d8b5ac8215cc35fa47f9813518d6ee441b4bc4dd`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4331개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4334개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4331개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4334개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Yakatabune Pleasure Boat](https://polyfork.dev/asset/yakatabune-pleasure-boat-b8e207) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/yakatabune-pleasure-boat/yakatabune-pleasure-boat.zip) | 2026-12-20 |
+| [Ao Dance Paddle](https://polyfork.dev/asset/ao-dance-paddle-8b36c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ao-dance-paddle/ao-dance-paddle.zip) | 2026-12-19 |
+| [Apartment Block](https://polyfork.dev/asset/apartment-block-6445af) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/apartment-block/apartment-block.zip) | 2026-12-19 |
 | [Apartment Tower](https://polyfork.dev/asset/apartment-tower-ceadb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/apartment-tower/apartment-tower.zip) | 2026-12-19 |
 | [Apollo](https://polyfork.dev/asset/apollo-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/apollo/apollo.zip) | 2026-12-19 |
 | [App Icon Family](https://polyfork.dev/asset/app-icon-family-d686c7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/app-icon-family/app-icon-family.zip) | 2026-12-19 |
@@ -414,6 +417,3 @@
 | [Poly Haven Waterbuck Trail (HDRI)](https://polyhaven.com/a/waterbuck_trail) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-waterbuck_trail-v1/polyhaven-waterbuck_trail.zip) | 2026-12-18 |
 | [Poly Haven Waterkloof Farm (HDRI)](https://polyhaven.com/a/waterkloof_farm) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-waterkloof_farm-v1/polyhaven-waterkloof_farm.zip) | 2026-12-18 |
 | [Poly Haven Whale Skeleton (HDRI)](https://polyhaven.com/a/whale_skeleton) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-whale_skeleton-v1/polyhaven-whale_skeleton.zip) | 2026-12-18 |
-| [Poly Haven Whipple Creek Gazebo (HDRI)](https://polyhaven.com/a/whipple_creek_gazebo) | `model-3d` | Philip Modin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-whipple_creek_gazebo-v1/polyhaven-whipple_creek_gazebo.zip) | 2026-12-18 |
-| [Poly Haven Whipple Creek Regional Park 01 (HDRI)](https://polyhaven.com/a/whipple_creek_regional_park_01) | `model-3d` | Philip Modin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-whipple_creek_regional_park_01-v1/polyhaven-whipple_creek_regional_park_01.zip) | 2026-12-18 |
-| [Poly Haven Whipple Creek Regional Park 04 (HDRI)](https://polyhaven.com/a/whipple_creek_regional_park_04) | `model-3d` | Philip Modin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-whipple_creek_regional_park_04-v1/polyhaven-whipple_creek_regional_park_04.zip) | 2026-12-18 |

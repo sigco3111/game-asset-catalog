@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2635a638e32f69b846f947ace975cc367c785b89`
+> generated from `catalog.csv@d8b5ac8215cc35fa47f9813518d6ee441b4bc4dd`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4331개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4334개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 11쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md)
 
-현재 쪽: 400행 (전체 4331개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4334개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [3d stylized Battery with texture and template texture](https://opengameart.org/content/3d-stylized-battery-with-texture-and-template-texture) | `model-3d` | flush | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-3d-stylized-battery-with-texture-and-template-texture/oga-3d-stylized-battery-with-texture-and-template-texture.zip) | 2026-12-16 |
+| [3TD Fantasy Ruins Pack for Blender](https://opengameart.org/content/3td-fantasy-ruins-pack-for-blender) | `model-3d` | velocirection | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-3td-fantasy-ruins-pack-for-blender-v1/oga-3td-fantasy-ruins-pack-for-blender.zip) | 2026-12-16 |
+| [A room's needs](https://opengameart.org/content/a-rooms-needs) | `model-3d` | cottonball | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-a-rooms-needs-v1/oga-a-rooms-needs.zip) | 2026-12-16 |
 | [AKM](https://opengameart.org/content/akm) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-akm-v1/oga-akm.zip) | 2026-12-16 |
 | [Alien Tank](https://opengameart.org/content/alien-tank) | `model-3d` | neincenets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-alien-tank/oga-alien-tank.zip) | 2026-12-16 |
 | [An-2 Airplane Lowpoly](https://opengameart.org/content/an-2-airplane-lowpoly) | `model-3d` | Mehozavr | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-an-2-airplane-lowpoly-v1/oga-an-2-airplane-lowpoly.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Citrus Orchard (Pure Sky) (HDRI)](https://polyhaven.com/a/citrus_orchard_puresky) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-citrus_orchard_puresky-v1/polyhaven-citrus_orchard_puresky.zip) | 2026-12-16 |
 | [Poly Haven Citrus Orchard Road (HDRI)](https://polyhaven.com/a/citrus_orchard_road) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-citrus_orchard_road-v1/polyhaven-citrus_orchard_road.zip) | 2026-12-16 |
 | [Poly Haven Citrus Orchard Road (Pure Sky) (HDRI)](https://polyhaven.com/a/citrus_orchard_road_puresky) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-citrus_orchard_road_puresky-v1/polyhaven-citrus_orchard_road_puresky.zip) | 2026-12-16 |
-| [Poly Haven Clarens Midday (HDRI)](https://polyhaven.com/a/clarens_midday) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-clarens_midday-v1/polyhaven-clarens_midday.zip) | 2026-12-16 |
-| [Poly Haven Clarens Night 01 (HDRI)](https://polyhaven.com/a/clarens_night_01) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-clarens_night_01-v1/polyhaven-clarens_night_01.zip) | 2026-12-16 |
-| [Poly Haven Clarens Night 02 (HDRI)](https://polyhaven.com/a/clarens_night_02) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-clarens_night_02-v1/polyhaven-clarens_night_02.zip) | 2026-12-16 |

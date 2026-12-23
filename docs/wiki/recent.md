@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2635a638e32f69b846f947ace975cc367c785b89`
+> generated from `catalog.csv@d8b5ac8215cc35fa47f9813518d6ee441b4bc4dd`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -50,10 +50,13 @@
 | [Car Park Tile](https://polyfork.dev/asset/car-park-tile-0fddaa) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/car-park-tile/car-park-tile.zip) | 2026-12-23 |
 | [Car Park Tile (c14e8c)](https://polyfork.dev/asset/car-park-tile-c14e8c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/car-park-tile-c14e8c/car-park-tile-c14e8c.zip) | 2026-12-23 |
 | [Carbon-Arc Spotlight](https://polyfork.dev/asset/carbon-arc-spotlight-3902e8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/carbon-arc-spotlight/carbon-arc-spotlight.zip) | 2026-12-23 |
+| [Glow-Lichen Basalt Rock](https://polyfork.dev/asset/glow-lichen-basalt-rock-534a67) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glow-lichen-basalt-rock/glow-lichen-basalt-rock.zip) | 2026-12-23 |
 | [Glowing lanternfish](https://polyfork.dev/asset/glowing-lanternfish-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-lanternfish/glowing-lanternfish.zip) | 2026-12-23 |
 | [Glowing Sea Pen](https://polyfork.dev/asset/glowing-sea-pen-5312c0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-sea-pen/glowing-sea-pen.zip) | 2026-12-23 |
 | [Shell Fountain](https://polyfork.dev/asset/shell-fountain-675959) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-fountain/shell-fountain.zip) | 2026-12-23 |
 | [Shell Hand Lantern](https://polyfork.dev/asset/shell-hand-lantern-6bceba) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-hand-lantern/shell-hand-lantern.zip) | 2026-12-23 |
+| [Shell Lyre](https://polyfork.dev/asset/shell-lyre-f4c556) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/shell-lyre/shell-lyre.zip) | 2026-12-23 |
+| [Wall Emblem Relief](https://polyfork.dev/asset/wall-emblem-relief-84dee2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/wall-emblem-relief/wall-emblem-relief.zip) | 2026-12-23 |
 | [10 Mocap Animations from Phone Video (FBX, Mixamo names)](https://opengameart.org/content/10-mocap-animations-from-phone-video-fbx-mixamo-names) | `model-3d` | converterflow | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-10-mocap-animations-from-phone-video-fbx-mixamo-names/oga-10-mocap-animations-from-phone-video-fbx-mixamo-names.zip) | 2026-12-22 |
 | [American Bison](https://sketchfab.com/3d-models/american-bison-88fbc7cb875444669bd45ac3597bc579) | `model-3d` | Damco | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/sketchfab-american-bison/sketchfab-american-bison.zip) | 2026-12-22 |
 | [Animated Low Poly Hero with Sword and Shield](https://opengameart.org/content/animated-low-poly-hero-with-sword-and-shield) | `model-3d` | Robin Lamb | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-animated-low-poly-hero-with-sword-and-shield/oga-animated-low-poly-hero-with-sword-and-shield.zip) | 2026-12-22 |
@@ -110,6 +113,3 @@
 | [Camera Crane](https://polyfork.dev/asset/camera-crane-ae6a14) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-crane/camera-crane.zip) | 2026-12-22 |
 | [Camera Dolly](https://polyfork.dev/asset/camera-dolly-6ba206) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-dolly/camera-dolly.zip) | 2026-12-22 |
 | [Camera Gizmo](https://polyfork.dev/asset/camera-gizmo-2d038e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-gizmo/camera-gizmo.zip) | 2026-12-22 |
-| [Camera Insert Car](https://polyfork.dev/asset/camera-insert-car-66196e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-insert-car/camera-insert-car.zip) | 2026-12-22 |
-| [Camera Operator (7fa9e9)](https://polyfork.dev/asset/camera-operator-7fa9e9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator-7fa9e9/camera-operator-7fa9e9.zip) | 2026-12-22 |
-| [Camera operator 7fa9e9](https://polyfork.dev/asset/camera-operator-7fa9e9-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camera-operator-7fa9e9-9-base/camera-operator-7fa9e9-9-base.zip) | 2026-12-22 |

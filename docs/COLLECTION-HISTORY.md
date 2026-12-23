@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-11 자동 수집 등록 (3팩, 2026-12-23 11:19 KST)
+
+- 팩: Glow-Lichen Basalt Rock (slug glow-lichen-basalt-rock), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/glow-lichen-basalt-rock-534a67
+- 저장: assets-3d-polyfork glow-lichen-basalt-rock/glow-lichen-basalt-rock.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6099→6102, 기존 행 불변 확인
+- 팩: Shell Lyre (slug shell-lyre), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/shell-lyre-f4c556
+- 저장: assets-3d-polyfork shell-lyre/shell-lyre.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6099→6102, 기존 행 불변 확인
+- 팩: Wall Emblem Relief (slug wall-emblem-relief), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/wall-emblem-relief-84dee2
+- 저장: assets-3d-polyfork wall-emblem-relief/wall-emblem-relief.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6099→6102, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-06 자동 수집 등록 (38팩, 2026-12-23 06:57 KST)
 
 - 팩: Atlantean Stair Flight (slug atlantean-stair-flight), 라이선스: CC-BY 4.0, 제작자: Polyfork

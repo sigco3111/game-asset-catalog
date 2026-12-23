@@ -1,5 +1,133 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261223-17 자동 수집 등록 (31팩, 2026-12-23 17:11 KST)
+
+- 팩: Adversary aircraft (slug oga-adversary-aircraft), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/adversary-aircraft
+- 저장: assets-3d-lowpoly-5 oga-adversary-aircraft/oga-adversary-aircraft.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: character pack1 (slug oga-character-pack1), 라이선스: CC0, 제작자: kuniklo
+- 출처: https://opengameart.org/content/character-pack1
+- 저장: assets-3d-lowpoly-5 releases/download/oga-character-pack1-v1/oga-character-pack1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: character pack2 (slug oga-character-pack2), 라이선스: CC0, 제작자: kuniklo
+- 출처: https://opengameart.org/content/character-pack2
+- 저장: assets-3d-lowpoly-5 releases/download/oga-character-pack2-v1/oga-character-pack2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Coffee maker (slug oga-coffee-maker), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/coffee-maker
+- 저장: assets-3d-lowpoly-5 oga-coffee-maker/oga-coffee-maker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: early French aircraft carrier Bearn (slug oga-early-french-aircraft-carrier-bearn), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/early-french-aircraft-carrier-bearn
+- 저장: assets-3d-lowpoly-5 oga-early-french-aircraft-carrier-bearn/oga-early-french-aircraft-carrier-bearn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: EMG-01A Low poly sci fi rifle (slug oga-emg-01a-low-poly-sci-fi-rifle), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/emg-01a-low-poly-sci-fi-rifle
+- 저장: assets-3d-lowpoly-5 oga-emg-01a-low-poly-sci-fi-rifle/oga-emg-01a-low-poly-sci-fi-rifle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Female (MagicaCSG) (slug oga-female-magicacsg), 라이선스: CC0, 제작자: TrachinusDraco
+- 출처: https://opengameart.org/content/female-magicacsg
+- 저장: assets-3d-lowpoly-5 oga-female-magicacsg/oga-female-magicacsg.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Fench cruiser Algerie (slug oga-fench-cruiser-algerie), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/fench-cruiser-algerie
+- 저장: assets-3d-lowpoly-5 oga-fench-cruiser-algerie/oga-fench-cruiser-algerie.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: fighter jets (slug oga-fighter-jets), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/fighter-jets
+- 저장: assets-3d-lowpoly-5 oga-fighter-jets/oga-fighter-jets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: fungus pack1 (slug oga-fungus-pack1), 라이선스: CC0, 제작자: kuniklo
+- 출처: https://opengameart.org/content/fungus-pack1
+- 저장: assets-3d-lowpoly-5 oga-fungus-pack1/oga-fungus-pack1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Girl Basemesh v2 (MagicaCSG) (slug oga-girl-basemesh-v2-magicacsg), 라이선스: CC0, 제작자: TrachinusDraco
+- 출처: https://opengameart.org/content/girl-basemesh-v2-magicacsg
+- 저장: assets-3d-lowpoly-5 oga-girl-basemesh-v2-magicacsg/oga-girl-basemesh-v2-magicacsg.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Graf Spee (slug oga-graf-spee), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/graf-spee
+- 저장: assets-3d-lowpoly-5 oga-graf-spee/oga-graf-spee.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: HMAS Darling (slug oga-hmas-darling), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/hmas-darling
+- 저장: assets-3d-lowpoly-5 oga-hmas-darling/oga-hmas-darling.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: HMAS Melbourn (slug oga-hmas-melbourn), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/hmas-melbourn
+- 저장: assets-3d-lowpoly-5 oga-hmas-melbourn/oga-hmas-melbourn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: HMAS Sydney (slug oga-hmas-sydney), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/hmas-sydney
+- 저장: assets-3d-lowpoly-5 oga-hmas-sydney/oga-hmas-sydney.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: inventory items (slug oga-inventory-items), 라이선스: CC0, 제작자: sandsound
+- 출처: https://opengameart.org/content/inventory-items
+- 저장: assets-3d-lowpoly-5 releases/download/oga-inventory-items-v1/oga-inventory-items.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: LOW POLY Anime style female character (slug oga-low-poly-anime-style-female-character), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-anime-style-female-character
+- 저장: assets-3d-lowpoly-5 oga-low-poly-anime-style-female-character/oga-low-poly-anime-style-female-character.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: LOW POLY CAR 3D (slug oga-low-poly-car-3d), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-car-3d
+- 저장: assets-3d-lowpoly-5 oga-low-poly-car-3d/oga-low-poly-car-3d.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: LOW POLY CAR UPDATE Pack (slug oga-low-poly-car-update-pack), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-car-update-pack
+- 저장: assets-3d-lowpoly-5 releases/download/oga-low-poly-car-update-pack-v1/oga-low-poly-car-update-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: LOW POLY HOUSE (slug oga-low-poly-house-3), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-house-3
+- 저장: assets-3d-lowpoly-5 oga-low-poly-house-3/oga-low-poly-house-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Low Poly Portal (slug oga-low-poly-portal), 라이선스: CC0, 제작자: HippoDevelopment
+- 출처: https://opengameart.org/content/low-poly-portal
+- 저장: assets-3d-lowpoly-5 oga-low-poly-portal/oga-low-poly-portal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: LOW POLY STRONG MAN (slug oga-low-poly-strong-man), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-strong-man
+- 저장: assets-3d-lowpoly-5 oga-low-poly-strong-man/oga-low-poly-strong-man.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: LOW POLY WEREWOLF (slug oga-low-poly-werewolf), 라이선스: CC0, 제작자: byzmod3d
+- 출처: https://opengameart.org/content/low-poly-werewolf
+- 저장: assets-3d-lowpoly-5 oga-low-poly-werewolf/oga-low-poly-werewolf.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Modular low-poly pipes (slug oga-modular-low-poly-pipes), 라이선스: CC0, 제작자: Yanbu
+- 출처: https://opengameart.org/content/modular-low-poly-pipes
+- 저장: assets-3d-lowpoly-5 oga-modular-low-poly-pipes/oga-modular-low-poly-pipes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Modular Lowpoly Sci-Fi Walls (slug oga-modular-lowpoly-sci-fi-walls), 라이선스: CC0, 제작자: Umplix
+- 출처: https://opengameart.org/content/modular-lowpoly-sci-fi-walls
+- 저장: assets-3d-lowpoly-5 oga-modular-lowpoly-sci-fi-walls/oga-modular-lowpoly-sci-fi-walls.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Pizza (slug oga-pizza-1), 라이선스: CC0, 제작자: DREAM_SEARCH_REPEAT
+- 출처: https://opengameart.org/content/pizza-1
+- 저장: assets-3d-lowpoly-5 oga-pizza-1/oga-pizza-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Scifi Modular Walls (slug oga-scifi-modular-walls), 라이선스: CC0, 제작자: Copabrangorandel
+- 출처: https://opengameart.org/content/scifi-modular-walls
+- 저장: assets-3d-lowpoly-5 oga-scifi-modular-walls/oga-scifi-modular-walls.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Snackies (slug oga-snackies), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/snackies
+- 저장: assets-3d-lowpoly-5 releases/download/oga-snackies-v1/oga-snackies.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: Soccer Field (slug oga-soccer-field-0), 라이선스: CC0, 제작자: almaPerdida
+- 출처: https://opengameart.org/content/soccer-field-0
+- 저장: assets-3d-lowpoly-5 oga-soccer-field-0/oga-soccer-field-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: USS Kitty Hawk (slug oga-uss-kitty-hawk), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/uss-kitty-hawk
+- 저장: assets-3d-lowpoly-5 oga-uss-kitty-hawk/oga-uss-kitty-hawk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 팩: USS Pine Island (slug oga-uss-pine-island), 라이선스: CC0, 제작자: Captain_Ahab_62
+- 출처: https://opengameart.org/content/uss-pine-island
+- 저장: assets-3d-lowpoly-5 oga-uss-pine-island/oga-uss-pine-island.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6133→6164, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261223-12 자동 수집 등록 (31팩, 2026-12-23 12:11 KST)
 
 - 팩: belt (slug oga-belt), 라이선스: CC0, 제작자: Paul Wortmann

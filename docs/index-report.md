@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@24db3b0c433e81be10ad30c3df22c3d6830bf987`
-- 데이터 행 수: **6133**
+- 원본: `catalog.csv@3c9eafed1e2a4032150a572366d3877314193ef7`
+- 데이터 행 수: **6164**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 9,374,697 bytes, `assets-index.min.json` 7,506,428 bytes
+- 파일 크기: `assets-index.json` 9,416,931 bytes, `assets-index.min.json` 7,539,733 bytes
 
 ## 2. 집계
 
@@ -16,7 +16,7 @@
 
 | repo | 개수 |
 |---|---|
-| assets-3d-lowpoly-5 | 1350 |
+| assets-3d-lowpoly-5 | 1381 |
 | assets-3d-lowpoly-4 | 1067 |
 | assets-3d-polyfork | 849 |
 | assets-2d-pixel | 748 |
@@ -34,7 +34,7 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 4365 |
+| model-3d | 4396 |
 | music | 325 |
 | sfx | 272 |
 | ui | 239 |
@@ -59,7 +59,7 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 4050 |
+| 3D 모델 | model-3d | 4081 |
 | 음악 | music | 302 |
 | 효과음 | sfx | 272 |
 | 3D | model-3d | 237 |
@@ -151,7 +151,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 4848 |
+| cc0 | 4879 |
 | cc-by | 1132 |
 | mit | 97 |
 | other | 44 |
@@ -161,7 +161,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license | 개수 |
 |---|---|
-| CC0 | 4836 |
+| CC0 | 4867 |
 | CC-BY 4.0 | 985 |
 | CC-BY 3.0 | 128 |
 | MIT | 96 |
@@ -245,21 +245,21 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-20 | 154 |
 | 2026-12-21 | 84 |
 | 2026-12-22 | 129 |
-| 2026-12-23 | 75 |
+| 2026-12-23 | 106 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 4108 |
-| cc0 | 2812 |
+| 3d | 4139 |
+| cc0 | 2843 |
 | poly haven | 2344 |
 | outdoor | 1146 |
-| lowpoly | 1043 |
+| lowpoly | 1047 |
 | hdri | 995 |
 | texture | 969 |
 | polyfork | 855 |
-| opengameart | 680 |
+| opengameart | 711 |
 | nature | 649 |
 | urban | 413 |
 | man made | 355 |
@@ -270,10 +270,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | sfx | 267 |
 | tree | 265 |
 | floor | 249 |
-| props | 248 |
+| props | 249 |
 | music | 247 |
 | sun | 230 |
-| wall | 227 |
+| wall | 228 |
 | wood | 220 |
 | old | 205 |
 | grass | 196 |
@@ -302,9 +302,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 30 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 333 / 6133
+- effect_kind가 하나 이상인 에셋: 333 / 6164
 
-- attribution_required=true: 1280, ai_generated=true: 59, preview 있음: 5551, 분할(split) 행: 154
+- attribution_required=true: 1280, ai_generated=true: 59, preview 있음: 5582, 분할(split) 행: 154
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -353,7 +353,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 6067행
+- 허용 목록과 정확히 일치: 6098행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 22행 (12종)
 - 허용 목록에 해당하지 않음: **44행** (10종)
 
@@ -422,10 +422,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 6042 | releases/download/oga-lojen%c3%b6-of-lote-blender-341-36-41-v1/oga-lojen%c3%b6-of-lote-blender-341-36-41.zip | URL 예약문자(?#%) |
 | 6116 | oga-power-stabilizer-estabilizador-de-tensi%c3%b3n/oga-power-stabilizer-estabilizador-de-tensi%c3%b3n.zip | URL 예약문자(?#%) |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 8건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3673행, 저장소 트리 경로 2460행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3678행, 저장소 트리 경로 2486행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 154행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 6027, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 6058, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 

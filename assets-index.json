@@ -1,8 +1,49 @@
 {
   "schema": 1,
   "generated_from": "catalog.csv",
-  "count": 6203,
+  "count": 6204,
   "assets": [
+    {
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-납골당-해골",
+      "name": "일일 스프라이트 데모 · 납골당 해골",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-ossuary-skeleton-128-64.zip",
+      "type": "2D 스프라이트",
+      "category": "sprite-2d",
+      "tags": [
+        "daily sprite demo",
+        "ossuary-skeleton",
+        "2d",
+        "sprite",
+        "8-direction",
+        "128px",
+        "64px",
+        "픽셀",
+        "캐릭터",
+        "8방향"
+      ],
+      "effect_kind": [],
+      "author": "Kay Lousberg / 일일 스프라이트 데모",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/tree/15b62b9bad122f72926c10fb14d622c73819fa54",
+      "license": "CC0",
+      "license_note": null,
+      "license_family": "cc0",
+      "attribution": "optional: Kay Lousberg; 모델과 모션 출처는 팩 CREDITS.txt 참고",
+      "attribution_required": false,
+      "ai_generated": false,
+      "added": "2026-12-23",
+      "added_at": "2026-12-23T22:04:57+09:00",
+      "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
+      "preview": "daily-sprite-ossuary-skeleton-preview.png",
+      "download_path": "daily-sprite-ossuary-skeleton-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-ossuary-skeleton-128-64.zip",
+      "download_urls": [
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-ossuary-skeleton-128-64.zip"
+      ],
+      "sample": null,
+      "multipart": false,
+      "split_parts": []
+    },
     {
       "id": "assets-2d-daily-sprites/일일-스프라이트-데모-투기장-야만전사",
       "name": "일일 스프라이트 데모 · 투기장 야만전사",

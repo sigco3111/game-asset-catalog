@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7cc0e8b85cae6049c10d1bff7b11096377fd64a`
+> generated from `catalog.csv@c7d61620903ac99441c41b0093a6df096f86b119`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -49,9 +49,12 @@
 | [Ceiling Cornice Run](https://polyfork.dev/asset/ceiling-cornice-run-d70ecd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-cornice-run/ceiling-cornice-run.zip) | 2026-12-24 |
 | [Ceiling Pendant](https://polyfork.dev/asset/ceiling-pendant-d21307) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-pendant/ceiling-pendant.zip) | 2026-12-24 |
 | [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
+| [Office Tower Roof Plant Set](https://polyfork.dev/asset/office-tower-roof-plant-186cb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/office-tower-roof-plant-set/office-tower-roof-plant-set.zip) | 2026-12-24 |
 | [Orichalcum Gate Door](https://polyfork.dev/asset/orichalcum-gate-door-ce5bb9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/orichalcum-gate-door/orichalcum-gate-door.zip) | 2026-12-24 |
 | [Park azumaya shelter](https://polyfork.dev/asset/park-azumaya-shelter-38e160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/park-azumaya-shelter/park-azumaya-shelter.zip) | 2026-12-24 |
+| [Port authority office](https://polyfork.dev/asset/port-authority-office-769fdc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/port-authority-office/port-authority-office.zip) | 2026-12-24 |
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
+| [Steel arch street bridge](https://polyfork.dev/asset/steel-arch-street-bridge-f7786a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/steel-arch-street-bridge/steel-arch-street-bridge.zip) | 2026-12-24 |
 | [Warehouse ridge lantern](https://polyfork.dev/asset/warehouse-ridge-lantern-042c4f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/warehouse-ridge-lantern/warehouse-ridge-lantern.zip) | 2026-12-24 |
 | [Weeping Willow Tree](https://polyfork.dev/asset/weeping-willow-tree-86ff7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/weeping-willow-tree/weeping-willow-tree.zip) | 2026-12-24 |
 | [도시 보행 NPC 2종 · 걷기 애니메이션](https://github.com/sigco3111/they-gave-me-a-rocket/blob/a10689a879f11be0559b1b6e56658e4e0d01778e/CREDITS.md) | `model-3d` | Renderpeople / Jungle Jim | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/animated-civilian-pedestrians/animated-civilian-pedestrians.zip) | 2026-12-24 |
@@ -110,6 +113,3 @@
 | [Cargo Crate](https://polyfork.dev/asset/cargo-crate-696892) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-crate/cargo-crate.zip) | 2026-12-23 |
 | [Cargo Crate (9afc44)](https://polyfork.dev/asset/cargo-crate-9afc44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-crate-9afc44/cargo-crate-9afc44.zip) | 2026-12-23 |
 | [Cargo Forklift](https://polyfork.dev/asset/cargo-forklift-91f591) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-forklift/cargo-forklift.zip) | 2026-12-23 |
-| [Cargo Freighter](https://polyfork.dev/asset/cargo-freighter-b4377e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-freighter/cargo-freighter.zip) | 2026-12-23 |
-| [Cargo Freighter (d89fdc)](https://polyfork.dev/asset/cargo-freighter-d89fdc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-freighter-d89fdc/cargo-freighter-d89fdc.zip) | 2026-12-23 |
-| [Cargo Loader](https://polyfork.dev/asset/cargo-loader-a3da44) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cargo-loader/cargo-loader.zip) | 2026-12-23 |

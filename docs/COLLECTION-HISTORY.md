@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-06 자동 수집 등록 (38팩, 2026-12-25 06:34 KST)
+
+- 팩: Biblioteca Nacional, Santiago (slug biblioteca-nacional-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f
+- 저장: assets-3d-polyfork biblioteca-nacional-santiago/biblioteca-nacional-santiago.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chakram (slug chakram), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chakram-fe3ecf
+- 저장: assets-3d-polyfork chakram/chakram.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chalkboard Menu Board (slug chalkboard-menu-board), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chalkboard-menu-board-a24d9d
+- 저장: assets-3d-polyfork chalkboard-menu-board/chalkboard-menu-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Champagne Ice Bucket Stand (slug champagne-ice-bucket-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a
+- 저장: assets-3d-polyfork champagne-ice-bucket-stand/champagne-ice-bucket-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Changing Cubicle Row (slug changing-cubicle-row), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/changing-cubicle-row-5bac7f
+- 저장: assets-3d-polyfork changing-cubicle-row/changing-cubicle-row.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Character Sheet (slug character-sheet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/character-sheet-b91337
+- 저장: assets-3d-polyfork character-sheet/character-sheet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Charcoal Parrilla (slug charcoal-parrilla), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/charcoal-parrilla-8a1731
+- 저장: assets-3d-polyfork charcoal-parrilla/charcoal-parrilla.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Charcoal Production Kiln (slug charcoal-production-kiln), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/charcoal-production-kiln-853efe
+- 저장: assets-3d-polyfork charcoal-production-kiln/charcoal-production-kiln.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Charcoal-Skinned Fire Cultist (slug charcoal-skinned-fire-cultist), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/fire-cultist-05e52e
+- 저장: assets-3d-polyfork charcoal-skinned-fire-cultist/charcoal-skinned-fire-cultist.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Charred Meat Haunch (slug charred-meat-haunch), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/charred-meat-haunch-be1ea2
+- 저장: assets-3d-polyfork charred-meat-haunch/charred-meat-haunch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chaser Bulb Arrow (slug chaser-bulb-arrow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chaser-bulb-arrow-7122c6
+- 저장: assets-3d-polyfork chaser-bulb-arrow/chaser-bulb-arrow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Check-In Desk Run (slug check-in-desk-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/check-in-desk-run-b96c12
+- 저장: assets-3d-polyfork check-in-desk-run/check-in-desk-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Checkbox (slug checkbox), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/checkbox-094277
+- 저장: assets-3d-polyfork checkbox/checkbox.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Checkered-flag (slug checkered-flag), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/checkered-flag-81784a
+- 저장: assets-3d-polyfork checkered-flag/checkered-flag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Checkpoint Barrier Pole (slug checkpoint-barrier-pole), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/checkpoint-barrier-pole-59c197
+- 저장: assets-3d-polyfork checkpoint-barrier-pole/checkpoint-barrier-pole.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Cheerleader (slug cheerleader), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cheerleader-90875e
+- 저장: assets-3d-polyfork cheerleader/cheerleader.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Cheese Wedge (slug cheese-wedge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cheese-wedge-a5c99b
+- 저장: assets-3d-polyfork cheese-wedge/cheese-wedge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chemical Shelving Rack (slug chemical-shelving-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chemical-shelving-rack-3a188c
+- 저장: assets-3d-polyfork chemical-shelving-rack/chemical-shelving-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chemical Spill Kit (slug chemical-spill-kit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chemical-spill-kit-3c71d9
+- 저장: assets-3d-polyfork chemical-spill-kit/chemical-spill-kit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Cherry Blossom Tree (slug cherry-blossom-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cherry-blossom-tree-3f7ab7
+- 저장: assets-3d-polyfork cherry-blossom-tree/cherry-blossom-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Cherry Pair (slug cherry-pair), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cherry-pair-71cfe9
+- 저장: assets-3d-polyfork cherry-pair/cherry-pair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Cherry Picker (slug cherry-picker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cherry-picker-38c4af
+- 저장: assets-3d-polyfork cherry-picker/cherry-picker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Cherry Tree (slug cherry-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cherry-tree-a710a9
+- 저장: assets-3d-polyfork cherry-tree/cherry-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chest Dais (slug chest-dais), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chest-dais-d2bc39
+- 저장: assets-3d-polyfork chest-dais/chest-dais.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chest Key (slug chest-key), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chest-key-458007
+- 저장: assets-3d-polyfork chest-key/chest-key.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chest of Drawers (slug chest-of-drawers), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chest-of-drawers-cbe3e7
+- 저장: assets-3d-polyfork chest-of-drawers/chest-of-drawers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chest Padlock (slug chest-padlock), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chest-padlock-7dc32e
+- 저장: assets-3d-polyfork chest-padlock/chest-padlock.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chhatrapati Shivaji Maharaj Terminus, Mumbai (slug chhatrapati-shivaji-maharaj-terminus-mumbai), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/victorian-gothic-domed-stone-d73e19
+- 저장: assets-3d-polyfork chhatrapati-shivaji-maharaj-terminus-mumbai/chhatrapati-shivaji-maharaj-terminus-mumbai.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chicha Barrel (slug chicha-barrel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicha-barrel-77037f
+- 저장: assets-3d-polyfork chicha-barrel/chicha-barrel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chicha Chuico (slug chicha-chuico), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicha-chuico-c45103
+- 저장: assets-3d-polyfork chicha-chuico/chicha-chuico.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chicken (slug chicken), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicken-base
+- 저장: assets-3d-polyfork chicken/chicken.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chicken Coop (slug chicken-coop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicken-coop-371f97
+- 저장: assets-3d-polyfork chicken-coop/chicken-coop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Child's Grave (slug child-s-grave), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/child-s-grave-d45e1a
+- 저장: assets-3d-polyfork child-s-grave/child-s-grave.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Child With A Painted Face (slug child-with-a-painted-face), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/child-with-a-painted-b8a19f
+- 저장: assets-3d-polyfork child-with-a-painted-face/child-with-a-painted-face.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chile: Fiestas Patrias Terrain (slug chile-fiestas-patrias-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chile-fiestas-patrias-terrain-c8ce87
+- 저장: assets-3d-polyfork chile-fiestas-patrias-terrain/chile-fiestas-patrias-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Chilean Flag on a Flagpole (slug chilean-flag-on-a-flagpole), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chilean-flag-on-a-8b9693
+- 저장: assets-3d-polyfork chilean-flag-on-a-flagpole/chilean-flag-on-a-flagpole.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Corner Shop and Bakery (slug corner-shop-and-bakery), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5
+- 저장: assets-3d-polyfork corner-shop-and-bakery/corner-shop-and-bakery.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 팩: Street vendor (slug street-vendor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/street-vendor-base
+- 저장: assets-3d-polyfork street-vendor/street-vendor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6432→6470, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-01 자동 수집 등록 (3팩, 2026-12-25 01:29 KST)
 
 - 팩: Glowing manta ray (slug glowing-manta-ray), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,21 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@c6c71ce1651758370361ac6c2b524afdae5ec225`
+> generated from `catalog.csv@ac46e90180b2cd702f3a525d09d8dae1a3d5cd4d`
 
 # 얼음 이펙트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-효과 종류 `ice`(얼음)에 해당하는 에셋 **30개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
+효과 종류 `ice`(얼음)에 해당하는 에셋 **31개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
 라이브러리에서 보기: [?fx=ice](https://sigco3111.github.io/game-asset-catalog/?fx=ice)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 30행 (전체 30개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 31행 (전체 31개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/champagne-ice-bucket-stand/champagne-ice-bucket-stand.zip) | 2026-12-25 |
 | [Low Poly Ice Dragon](https://opengameart.org/content/low-poly-ice-dragon) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-ice-dragon/oga-low-poly-ice-dragon.zip) | 2026-12-22 |
 | [Low Poly Ice Skeleton](https://opengameart.org/content/low-poly-ice-skeleton) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-ice-skeleton/oga-low-poly-ice-skeleton.zip) | 2026-12-22 |
 | [Poly Haven Frozen Lake (HDRI)](https://polyhaven.com/a/frozen_lake) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-frozen_lake-v1/polyhaven-frozen_lake.zip) | 2026-12-17 |

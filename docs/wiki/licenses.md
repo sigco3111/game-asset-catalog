@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@c6c71ce1651758370361ac6c2b524afdae5ec225`
+> generated from `catalog.csv@ac46e90180b2cd702f3a525d09d8dae1a3d5cd4d`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6430개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6470개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,8 +16,8 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 5021 | 0 | 예 |
-| cc-by | CC-BY | 1255 | 1255 | 예 |
+| cc0 | CC0 | 5023 | 0 | 예 |
+| cc-by | CC-BY | 1293 | 1293 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -28,8 +28,8 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 5009 |
-| CC-BY 4.0 | cc-by | O | 1108 |
+| CC0 | cc0 | X | 5011 |
+| CC-BY 4.0 | cc-by | O | 1146 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
@@ -60,12 +60,50 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1404개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1442개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | Polyfork | CC-BY 4.0 | Biblioteca Nacional, Santiago by Polyfork (https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f), CC BY 4.0 | 2026-12-25 |
+| [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | Polyfork | CC-BY 4.0 | Chakram by Polyfork (https://polyfork.dev/asset/chakram-fe3ecf), CC BY 4.0 | 2026-12-25 |
+| [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | Polyfork | CC-BY 4.0 | Chalkboard Menu Board by Polyfork (https://polyfork.dev/asset/chalkboard-menu-board-a24d9d), CC BY 4.0 | 2026-12-25 |
+| [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | Polyfork | CC-BY 4.0 | Champagne Ice Bucket Stand by Polyfork (https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a), CC BY 4.0 | 2026-12-25 |
+| [Changing Cubicle Row](https://polyfork.dev/asset/changing-cubicle-row-5bac7f) | Polyfork | CC-BY 4.0 | Changing Cubicle Row by Polyfork (https://polyfork.dev/asset/changing-cubicle-row-5bac7f), CC BY 4.0 | 2026-12-25 |
+| [Character Sheet](https://polyfork.dev/asset/character-sheet-b91337) | Polyfork | CC-BY 4.0 | Character Sheet by Polyfork (https://polyfork.dev/asset/character-sheet-b91337), CC BY 4.0 | 2026-12-25 |
+| [Charcoal Parrilla](https://polyfork.dev/asset/charcoal-parrilla-8a1731) | Polyfork | CC-BY 4.0 | Charcoal Parrilla by Polyfork (https://polyfork.dev/asset/charcoal-parrilla-8a1731), CC BY 4.0 | 2026-12-25 |
+| [Charcoal Production Kiln](https://polyfork.dev/asset/charcoal-production-kiln-853efe) | Polyfork | CC-BY 4.0 | Charcoal Production Kiln by Polyfork (https://polyfork.dev/asset/charcoal-production-kiln-853efe), CC BY 4.0 | 2026-12-25 |
+| [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | Polyfork | CC-BY 4.0 | Charcoal-Skinned Fire Cultist by Polyfork (https://polyfork.dev/asset/fire-cultist-05e52e), CC BY 4.0 | 2026-12-25 |
+| [Charred Meat Haunch](https://polyfork.dev/asset/charred-meat-haunch-be1ea2) | Polyfork | CC-BY 4.0 | Charred Meat Haunch by Polyfork (https://polyfork.dev/asset/charred-meat-haunch-be1ea2), CC BY 4.0 | 2026-12-25 |
+| [Chaser Bulb Arrow](https://polyfork.dev/asset/chaser-bulb-arrow-7122c6) | Polyfork | CC-BY 4.0 | Chaser Bulb Arrow by Polyfork (https://polyfork.dev/asset/chaser-bulb-arrow-7122c6), CC BY 4.0 | 2026-12-25 |
+| [Check-In Desk Run](https://polyfork.dev/asset/check-in-desk-run-b96c12) | Polyfork | CC-BY 4.0 | Check-In Desk Run by Polyfork (https://polyfork.dev/asset/check-in-desk-run-b96c12), CC BY 4.0 | 2026-12-25 |
+| [Checkbox](https://polyfork.dev/asset/checkbox-094277) | Polyfork | CC-BY 4.0 | Checkbox by Polyfork (https://polyfork.dev/asset/checkbox-094277), CC BY 4.0 | 2026-12-25 |
+| [Checkered-flag](https://polyfork.dev/asset/checkered-flag-81784a) | Polyfork | CC-BY 4.0 | Checkered-flag by Polyfork (https://polyfork.dev/asset/checkered-flag-81784a), CC BY 4.0 | 2026-12-25 |
+| [Checkpoint Barrier Pole](https://polyfork.dev/asset/checkpoint-barrier-pole-59c197) | Polyfork | CC-BY 4.0 | Checkpoint Barrier Pole by Polyfork (https://polyfork.dev/asset/checkpoint-barrier-pole-59c197), CC BY 4.0 | 2026-12-25 |
+| [Cheerleader](https://polyfork.dev/asset/cheerleader-90875e) | Polyfork | CC-BY 4.0 | Cheerleader by Polyfork (https://polyfork.dev/asset/cheerleader-90875e), CC BY 4.0 | 2026-12-25 |
+| [Cheese Wedge](https://polyfork.dev/asset/cheese-wedge-a5c99b) | Polyfork | CC-BY 4.0 | Cheese Wedge by Polyfork (https://polyfork.dev/asset/cheese-wedge-a5c99b), CC BY 4.0 | 2026-12-25 |
+| [Chemical Shelving Rack](https://polyfork.dev/asset/chemical-shelving-rack-3a188c) | Polyfork | CC-BY 4.0 | Chemical Shelving Rack by Polyfork (https://polyfork.dev/asset/chemical-shelving-rack-3a188c), CC BY 4.0 | 2026-12-25 |
+| [Chemical Spill Kit](https://polyfork.dev/asset/chemical-spill-kit-3c71d9) | Polyfork | CC-BY 4.0 | Chemical Spill Kit by Polyfork (https://polyfork.dev/asset/chemical-spill-kit-3c71d9), CC BY 4.0 | 2026-12-25 |
+| [Cherry Blossom Tree](https://polyfork.dev/asset/cherry-blossom-tree-3f7ab7) | Polyfork | CC-BY 4.0 | Cherry Blossom Tree by Polyfork (https://polyfork.dev/asset/cherry-blossom-tree-3f7ab7), CC BY 4.0 | 2026-12-25 |
+| [Cherry Pair](https://polyfork.dev/asset/cherry-pair-71cfe9) | Polyfork | CC-BY 4.0 | Cherry Pair by Polyfork (https://polyfork.dev/asset/cherry-pair-71cfe9), CC BY 4.0 | 2026-12-25 |
+| [Cherry Picker](https://polyfork.dev/asset/cherry-picker-38c4af) | Polyfork | CC-BY 4.0 | Cherry Picker by Polyfork (https://polyfork.dev/asset/cherry-picker-38c4af), CC BY 4.0 | 2026-12-25 |
+| [Cherry Tree](https://polyfork.dev/asset/cherry-tree-a710a9) | Polyfork | CC-BY 4.0 | Cherry Tree by Polyfork (https://polyfork.dev/asset/cherry-tree-a710a9), CC BY 4.0 | 2026-12-25 |
+| [Chest Dais](https://polyfork.dev/asset/chest-dais-d2bc39) | Polyfork | CC-BY 4.0 | Chest Dais by Polyfork (https://polyfork.dev/asset/chest-dais-d2bc39), CC BY 4.0 | 2026-12-25 |
+| [Chest Key](https://polyfork.dev/asset/chest-key-458007) | Polyfork | CC-BY 4.0 | Chest Key by Polyfork (https://polyfork.dev/asset/chest-key-458007), CC BY 4.0 | 2026-12-25 |
+| [Chest of Drawers](https://polyfork.dev/asset/chest-of-drawers-cbe3e7) | Polyfork | CC-BY 4.0 | Chest of Drawers by Polyfork (https://polyfork.dev/asset/chest-of-drawers-cbe3e7), CC BY 4.0 | 2026-12-25 |
+| [Chest Padlock](https://polyfork.dev/asset/chest-padlock-7dc32e) | Polyfork | CC-BY 4.0 | Chest Padlock by Polyfork (https://polyfork.dev/asset/chest-padlock-7dc32e), CC BY 4.0 | 2026-12-25 |
+| [Chhatrapati Shivaji Maharaj Terminus, Mumbai](https://polyfork.dev/asset/victorian-gothic-domed-stone-d73e19) | Polyfork | CC-BY 4.0 | Chhatrapati Shivaji Maharaj Terminus, Mumbai by Polyfork (https://polyfork.dev/asset/victorian-gothic-domed-stone-d73e19), CC BY 4.0 | 2026-12-25 |
+| [Chicha Barrel](https://polyfork.dev/asset/chicha-barrel-77037f) | Polyfork | CC-BY 4.0 | Chicha Barrel by Polyfork (https://polyfork.dev/asset/chicha-barrel-77037f), CC BY 4.0 | 2026-12-25 |
+| [Chicha Chuico](https://polyfork.dev/asset/chicha-chuico-c45103) | Polyfork | CC-BY 4.0 | Chicha Chuico by Polyfork (https://polyfork.dev/asset/chicha-chuico-c45103), CC BY 4.0 | 2026-12-25 |
+| [Chicken](https://polyfork.dev/asset/chicken-base) | Polyfork | CC-BY 4.0 | Chicken by Polyfork (https://polyfork.dev/asset/chicken-base), CC BY 4.0 | 2026-12-25 |
+| [Chicken Coop](https://polyfork.dev/asset/chicken-coop-371f97) | Polyfork | CC-BY 4.0 | Chicken Coop by Polyfork (https://polyfork.dev/asset/chicken-coop-371f97), CC BY 4.0 | 2026-12-25 |
+| [Child With A Painted Face](https://polyfork.dev/asset/child-with-a-painted-b8a19f) | Polyfork | CC-BY 4.0 | Child With A Painted Face by Polyfork (https://polyfork.dev/asset/child-with-a-painted-b8a19f), CC BY 4.0 | 2026-12-25 |
+| [Child's Grave](https://polyfork.dev/asset/child-s-grave-d45e1a) | Polyfork | CC-BY 4.0 | Child's Grave by Polyfork (https://polyfork.dev/asset/child-s-grave-d45e1a), CC BY 4.0 | 2026-12-25 |
+| [Chile: Fiestas Patrias Terrain](https://polyfork.dev/asset/chile-fiestas-patrias-terrain-c8ce87) | Polyfork | CC-BY 4.0 | Chile: Fiestas Patrias Terrain by Polyfork (https://polyfork.dev/asset/chile-fiestas-patrias-terrain-c8ce87), CC BY 4.0 | 2026-12-25 |
+| [Chilean Flag on a Flagpole](https://polyfork.dev/asset/chilean-flag-on-a-8b9693) | Polyfork | CC-BY 4.0 | Chilean Flag on a Flagpole by Polyfork (https://polyfork.dev/asset/chilean-flag-on-a-8b9693), CC BY 4.0 | 2026-12-25 |
+| [Corner Shop and Bakery](https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5) | Polyfork | CC-BY 4.0 | Corner Shop and Bakery by Polyfork (https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5), CC BY 4.0 | 2026-12-25 |
 | [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | Polyfork | CC-BY 4.0 | Glowing manta ray by Polyfork (https://polyfork.dev/asset/glowing-manta-ray-base), CC BY 4.0 | 2026-12-25 |
 | [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | Polyfork | CC-BY 4.0 | Japanese samurai by Polyfork (https://polyfork.dev/asset/japanese-samurai-base), CC BY 4.0 | 2026-12-25 |
+| [Street vendor](https://polyfork.dev/asset/street-vendor-base) | Polyfork | CC-BY 4.0 | Street vendor by Polyfork (https://polyfork.dev/asset/street-vendor-base), CC BY 4.0 | 2026-12-25 |
 | [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | Polyfork | CC-BY 4.0 | Trident Rack by Polyfork (https://polyfork.dev/asset/trident-rack-0f14fd), CC BY 4.0 | 2026-12-25 |
 | [Aqueduct Span](https://polyfork.dev/asset/aqueduct-span-6ba972) | Polyfork | CC-BY 4.0 | Aqueduct Span by Polyfork (https://polyfork.dev/asset/aqueduct-span-6ba972), CC BY 4.0 | 2026-12-24 |
 | [Atlantean Column](https://polyfork.dev/asset/atlantean-column-d7a7bb) | Polyfork | CC-BY 4.0 | Atlantean Column by Polyfork (https://polyfork.dev/asset/atlantean-column-d7a7bb), CC BY 4.0 | 2026-12-24 |

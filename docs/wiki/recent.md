@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@59ee914d7c7355ff79e5d731e942bbd8a51f69b2`
+> generated from `catalog.csv@59fc2a32beef21030c5c096b276a270e86852699`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,10 +13,15 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [3D Barrel](https://opengameart.org/content/3d-barrel) | `model-3d` | kingthrillgore | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-barrel/oga-3d-barrel.zip) | 2026-12-24 |
 | [3D Block Face](https://opengameart.org/content/3d-block-face) | `model-3d` | Diztor\_Zizyow | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-block-face/oga-3d-block-face.zip) | 2026-12-24 |
+| [3D CHAIR - Blender](https://opengameart.org/content/3d-chair-blender) | `model-3d` | Intrix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-chair-blender/oga-3d-chair-blender.zip) | 2026-12-24 |
 | [3D Dungeon debris: paper](https://opengameart.org/content/3d-dungeon-debris-paper) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-3d-dungeon-debris-paper-v1/oga-3d-dungeon-debris-paper.zip) | 2026-12-24 |
 | [3D goat animation for game](https://opengameart.org/content/3d-goat-animation-for-game) | `model-3d` | tomek | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-goat-animation-for-game/oga-3d-goat-animation-for-game.zip) | 2026-12-24 |
 | [3D potion](https://opengameart.org/content/3d-potion) | `model-3d` | Dellamarque | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-3d-potion-v1/oga-3d-potion.zip) | 2026-12-24 |
+| [3D Rigged Mesh (Unreal engine)](https://opengameart.org/content/3d-rigged-mesh-unreal-engine) | `model-3d` | Derpysphere | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-rigged-mesh-unreal-engine/oga-3d-rigged-mesh-unreal-engine.zip) | 2026-12-24 |
+| [3D Space Ship Pack](https://opengameart.org/content/3d-space-ship-pack) | `model-3d` | anaxarch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-3d-space-ship-pack-v1/oga-3d-space-ship-pack.zip) | 2026-12-24 |
+| [3D swords lowpol (CC0).](https://opengameart.org/content/3d-swords-lowpol-cc0) | `model-3d` | CC0 Game Assets | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-swords-lowpol-cc0/oga-3d-swords-lowpol-cc0.zip) | 2026-12-24 |
 | [Alien Bug Animated](https://opengameart.org/content/alien-bug-animated) | `model-3d` | CDmir | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-alien-bug-animated/oga-alien-bug-animated.zip) | 2026-12-24 |
 | [Aqueduct Span](https://polyfork.dev/asset/aqueduct-span-6ba972) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aqueduct-span/aqueduct-span.zip) | 2026-12-24 |
 | [Atlantean Column](https://polyfork.dev/asset/atlantean-column-d7a7bb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-column/atlantean-column.zip) | 2026-12-24 |
@@ -32,6 +37,7 @@
 | [bug gibs](https://opengameart.org/content/bug-gibs) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-bug-gibs/oga-bug-gibs.zip) | 2026-12-24 |
 | [Canal Arch Bridge](https://polyfork.dev/asset/canal-arch-bridge-453d9c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/canal-arch-bridge/canal-arch-bridge.zip) | 2026-12-24 |
 | [Cans\_1](https://opengameart.org/content/cans1) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-cans1-v1/oga-cans1.zip) | 2026-12-24 |
+| [cases](https://opengameart.org/content/cases) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-cases-v1/oga-cases.zip) | 2026-12-24 |
 | [Casino Die](https://polyfork.dev/asset/casino-die-b25753) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/casino-die/casino-die.zip) | 2026-12-24 |
 | [Casino Security Officer](https://polyfork.dev/asset/casino-security-officer-adca27) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/casino-security-officer/casino-security-officer.zip) | 2026-12-24 |
 | [Casino Wall Module](https://polyfork.dev/asset/casino-wall-module-34025a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/casino-wall-module/casino-wall-module.zip) | 2026-12-24 |
@@ -63,6 +69,11 @@
 | [Cave Overhang Arch](https://polyfork.dev/asset/cave-overhang-arch-b3ef4e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cave-overhang-arch/cave-overhang-arch.zip) | 2026-12-24 |
 | [Cave Rock Wall](https://polyfork.dev/asset/ruined-lair-wall-176561) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cave-rock-wall/cave-rock-wall.zip) | 2026-12-24 |
 | [Cazuela Pot](https://polyfork.dev/asset/cazuela-pot-79f0ee) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cazuela-pot/cazuela-pot.zip) | 2026-12-24 |
+| [CC0 Flat Ammunition](https://opengameart.org/content/cc0-flat-ammunition) | `model-3d` | Pichuliru | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-flat-ammunition/oga-cc0-flat-ammunition.zip) | 2026-12-24 |
+| [CC0 Flat Grenades](https://opengameart.org/content/cc0-flat-grenades) | `model-3d` | Pichuliru | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-flat-grenades/oga-cc0-flat-grenades.zip) | 2026-12-24 |
+| [CC0 Flat Gun Attachments](https://opengameart.org/content/cc0-flat-gun-attachments) | `model-3d` | Pichuliru | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-flat-gun-attachments/oga-cc0-flat-gun-attachments.zip) | 2026-12-24 |
+| [CC0 Flat Guns East](https://opengameart.org/content/cc0-flat-guns-east) | `model-3d` | Pichuliru | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-flat-guns-east/oga-cc0-flat-guns-east.zip) | 2026-12-24 |
+| [CC0 Flat Guns West](https://opengameart.org/content/cc0-flat-guns-west) | `model-3d` | Pichuliru | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-flat-guns-west/oga-cc0-flat-guns-west.zip) | 2026-12-24 |
 | [Ceiling Bay](https://polyfork.dev/asset/ceiling-bay-blank-bf7f96) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-bay/ceiling-bay.zip) | 2026-12-24 |
 | [Ceiling Bay Module](https://polyfork.dev/asset/ceiling-bay-module-9c0661) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-bay-module/ceiling-bay-module.zip) | 2026-12-24 |
 | [Ceiling Cornice Run](https://polyfork.dev/asset/ceiling-cornice-run-d70ecd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceiling-cornice-run/ceiling-cornice-run.zip) | 2026-12-24 |
@@ -96,20 +107,9 @@
 | [Chained Book Lectern](https://polyfork.dev/asset/chained-book-lectern-381597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chained-book-lectern/chained-book-lectern.zip) | 2026-12-24 |
 | [Chairlift Chair](https://polyfork.dev/asset/chairlift-chair-2beb2b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chairlift-chair/chairlift-chair.zip) | 2026-12-24 |
 | [Checkers Board](https://opengameart.org/content/checkers-board) | `model-3d` | AV Reference | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-checkers-board/oga-checkers-board.zip) | 2026-12-24 |
+| [Clock](https://opengameart.org/content/clock-0) | `model-3d` | JeremyWoods | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-clock-0/oga-clock-0.zip) | 2026-12-24 |
 | [Coconut 3D](https://opengameart.org/content/coconut-3d) | `model-3d` | GGBotNet | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-coconut-3d/oga-coconut-3d.zip) | 2026-12-24 |
 | [Concrete bridge](https://opengameart.org/content/concrete-bridge) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-concrete-bridge/oga-concrete-bridge.zip) | 2026-12-24 |
+| [Container - Contenedor de líquido.](https://opengameart.org/content/container-contenedor-de-l%C3%ADquido) | `model-3d` | KsDuran | CC0 | X | X | - | 2026-12-24 |
+| [Containers - contenedores de líquidos](https://opengameart.org/content/containers-contenedores-de-l%C3%ADquidos) | `model-3d` | KsDuran | CC0 | X | X | - | 2026-12-24 |
 | [Double blade](https://opengameart.org/content/double-blade) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-double-blade/oga-double-blade.zip) | 2026-12-24 |
-| [forest monster gibs](https://opengameart.org/content/forest-monster-gibs) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-forest-monster-gibs-v1/oga-forest-monster-gibs.zip) | 2026-12-24 |
-| [Free 3D Modular Low Poly Assets For Prototyping](https://opengameart.org/content/free-3d-modular-low-poly-assets-for-prototyping) | `model-3d` | rgsdev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-free-3d-modular-low-poly-assets-for-prototyping/oga-free-3d-modular-low-poly-assets-for-prototyping.zip) | 2026-12-24 |
-| [Free Low Poly Vehicles Pack](https://opengameart.org/content/free-low-poly-vehicles-pack) | `model-3d` | rgsdev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-free-low-poly-vehicles-pack/oga-free-low-poly-vehicles-pack.zip) | 2026-12-24 |
-| [Free Yoko Redux Models](https://opengameart.org/content/free-yoko-redux-models) | `model-3d` | innkeeper\_aria | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-free-yoko-redux-models/oga-free-yoko-redux-models.zip) | 2026-12-24 |
-| [Gnome](https://opengameart.org/content/gnome-0) | `model-3d` | Cheb Gonaz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-gnome-0-v1/oga-gnome-0.zip) | 2026-12-24 |
-| [Golem gibs](https://opengameart.org/content/golem-gibs) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-golem-gibs/oga-golem-gibs.zip) | 2026-12-24 |
-| [Greatsword](https://opengameart.org/content/greatsword-1) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-greatsword-1/oga-greatsword-1.zip) | 2026-12-24 |
-| [Halberd](https://opengameart.org/content/halberd-0) | `model-3d` | Umplix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-halberd-0/oga-halberd-0.zip) | 2026-12-24 |
-| [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
-| [Hipped kawara roof cap](https://polyfork.dev/asset/hipped-kawara-roof-cap-ed832b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hipped-kawara-roof-cap/hipped-kawara-roof-cap.zip) | 2026-12-24 |
-| [Infinite runner game assets](https://opengameart.org/content/infinite-runner-game-assets) | `model-3d` | VSG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-infinite-runner-game-assets/oga-infinite-runner-game-assets.zip) | 2026-12-24 |
-| [Jetty](https://opengameart.org/content/jetty) | `model-3d` | Cheb Gonaz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-jetty/oga-jetty.zip) | 2026-12-24 |
-| [Large Hammer](https://opengameart.org/content/large-hammer) | `model-3d` | Umplix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-large-hammer/oga-large-hammer.zip) | 2026-12-24 |
-| [Loot Box](https://opengameart.org/content/loot-box) | `model-3d` | AV Reference | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-loot-box/oga-loot-box.zip) | 2026-12-24 |

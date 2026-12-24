@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@59fc2a32beef21030c5c096b276a270e86852699`
+> generated from `catalog.csv@c6c71ce1651758370361ac6c2b524afdae5ec225`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6426개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6430개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,8 +16,8 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 5020 | 0 | 예 |
-| cc-by | CC-BY | 1252 | 1252 | 예 |
+| cc0 | CC0 | 5021 | 0 | 예 |
+| cc-by | CC-BY | 1255 | 1255 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -28,8 +28,8 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 5008 |
-| CC-BY 4.0 | cc-by | O | 1105 |
+| CC0 | cc0 | X | 5009 |
+| CC-BY 4.0 | cc-by | O | 1108 |
 | CC-BY 3.0 | cc-by | O | 128 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
@@ -60,10 +60,13 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1401개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1404개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | Polyfork | CC-BY 4.0 | Glowing manta ray by Polyfork (https://polyfork.dev/asset/glowing-manta-ray-base), CC BY 4.0 | 2026-12-25 |
+| [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | Polyfork | CC-BY 4.0 | Japanese samurai by Polyfork (https://polyfork.dev/asset/japanese-samurai-base), CC BY 4.0 | 2026-12-25 |
+| [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | Polyfork | CC-BY 4.0 | Trident Rack by Polyfork (https://polyfork.dev/asset/trident-rack-0f14fd), CC BY 4.0 | 2026-12-25 |
 | [Aqueduct Span](https://polyfork.dev/asset/aqueduct-span-6ba972) | Polyfork | CC-BY 4.0 | Aqueduct Span by Polyfork (https://polyfork.dev/asset/aqueduct-span-6ba972), CC BY 4.0 | 2026-12-24 |
 | [Atlantean Column](https://polyfork.dev/asset/atlantean-column-d7a7bb) | Polyfork | CC-BY 4.0 | Atlantean Column by Polyfork (https://polyfork.dev/asset/atlantean-column-d7a7bb), CC BY 4.0 | 2026-12-24 |
 | [Atlantean Stone Anchor](https://polyfork.dev/asset/atlantean-stone-anchor-03aeb6) | Polyfork | CC-BY 4.0 | Atlantean Stone Anchor by Polyfork (https://polyfork.dev/asset/atlantean-stone-anchor-03aeb6), CC BY 4.0 | 2026-12-24 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@59fc2a32beef21030c5c096b276a270e86852699`
+> generated from `catalog.csv@c6c71ce1651758370361ac6c2b524afdae5ec225`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,10 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-manta-ray/glowing-manta-ray.zip) | 2026-12-25 |
+| [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-samurai/japanese-samurai.zip) | 2026-12-25 |
+| [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trident-rack/trident-rack.zip) | 2026-12-25 |
+| [일일 스프라이트 데모 · 호박 주술사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-pumpkin-hexer-128-64.zip) | 2026-12-25 |
 | [3D Barrel](https://opengameart.org/content/3d-barrel) | `model-3d` | kingthrillgore | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-barrel/oga-3d-barrel.zip) | 2026-12-24 |
 | [3D Block Face](https://opengameart.org/content/3d-block-face) | `model-3d` | Diztor\_Zizyow | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-block-face/oga-3d-block-face.zip) | 2026-12-24 |
 | [3D CHAIR - Blender](https://opengameart.org/content/3d-chair-blender) | `model-3d` | Intrix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-chair-blender/oga-3d-chair-blender.zip) | 2026-12-24 |
@@ -109,7 +113,3 @@
 | [Checkers Board](https://opengameart.org/content/checkers-board) | `model-3d` | AV Reference | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-checkers-board/oga-checkers-board.zip) | 2026-12-24 |
 | [Clock](https://opengameart.org/content/clock-0) | `model-3d` | JeremyWoods | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-clock-0/oga-clock-0.zip) | 2026-12-24 |
 | [Coconut 3D](https://opengameart.org/content/coconut-3d) | `model-3d` | GGBotNet | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-coconut-3d/oga-coconut-3d.zip) | 2026-12-24 |
-| [Concrete bridge](https://opengameart.org/content/concrete-bridge) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-concrete-bridge/oga-concrete-bridge.zip) | 2026-12-24 |
-| [Container - Contenedor de líquido.](https://opengameart.org/content/container-contenedor-de-l%C3%ADquido) | `model-3d` | KsDuran | CC0 | X | X | - | 2026-12-24 |
-| [Containers - contenedores de líquidos](https://opengameart.org/content/containers-contenedores-de-l%C3%ADquidos) | `model-3d` | KsDuran | CC0 | X | X | - | 2026-12-24 |
-| [Double blade](https://opengameart.org/content/double-blade) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-double-blade/oga-double-blade.zip) | 2026-12-24 |

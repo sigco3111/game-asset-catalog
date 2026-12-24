@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-01 자동 수집 등록 (3팩, 2026-12-25 01:29 KST)
+
+- 팩: Glowing manta ray (slug glowing-manta-ray), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/glowing-manta-ray-base
+- 저장: assets-3d-polyfork glowing-manta-ray/glowing-manta-ray.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6427→6430, 기존 행 불변 확인
+- 팩: Japanese samurai (slug japanese-samurai), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/japanese-samurai-base
+- 저장: assets-3d-polyfork japanese-samurai/japanese-samurai.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6427→6430, 기존 행 불변 확인
+- 팩: Trident Rack (slug trident-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/trident-rack-0f14fd
+- 저장: assets-3d-polyfork trident-rack/trident-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6427→6430, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261224-21 자동 수집 등록 (35팩, 2026-12-24 21:53 KST)
 
 - 팩: 3D Barrel (slug oga-3d-barrel), 라이선스: CC0, 제작자: kingthrillgore

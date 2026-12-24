@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261224-17 자동 수집 등록 (38팩, 2026-12-24 17:51 KST)
+
+- 팩: Aqueduct Span (slug aqueduct-span), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aqueduct-span-6ba972
+- 저장: assets-3d-polyfork aqueduct-span/aqueduct-span.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Atlantean Column (slug atlantean-column), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-column-d7a7bb
+- 저장: assets-3d-polyfork atlantean-column/atlantean-column.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Atlantean Stone Anchor (slug atlantean-stone-anchor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-stone-anchor-03aeb6
+- 저장: assets-3d-polyfork atlantean-stone-anchor/atlantean-stone-anchor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Barrio Civico Courtyard Ministry Palace (slug barrio-civico-courtyard-ministry-palace), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrio-civico-courtyard-ministry-f1a8f1
+- 저장: assets-3d-polyfork barrio-civico-courtyard-ministry-palace/barrio-civico-courtyard-ministry-palace.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Bellavista Mural House (slug bellavista-mural-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bellavista-mural-house-96dbe6
+- 저장: assets-3d-polyfork bellavista-mural-house/bellavista-mural-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Bicentennial Ceremonial Flag Mast (slug bicentennial-ceremonial-flag-mast), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bicentennial-ceremonial-flag-mast-2482a9
+- 저장: assets-3d-polyfork bicentennial-ceremonial-flag-mast/bicentennial-ceremonial-flag-mast.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Canal Arch Bridge (slug canal-arch-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canal-arch-bridge-453d9c
+- 저장: assets-3d-polyfork canal-arch-bridge/canal-arch-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Ceiling Tile (slug ceiling-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ceiling-tile-blank-dca1d2
+- 저장: assets-3d-polyfork ceiling-tile/ceiling-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Celesta (slug celesta), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/celesta-a2ff99
+- 저장: assets-3d-polyfork celesta/celesta.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Celestial Beacon (slug celestial-beacon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/celestial-beacon-1cea46
+- 저장: assets-3d-polyfork celestial-beacon/celestial-beacon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cella Wall Run (slug cella-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cella-wall-run-f75424
+- 저장: assets-3d-polyfork cella-wall-run/cella-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cello (slug cello), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cello-64a951
+- 저장: assets-3d-polyfork cello/cello.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cement Mixer on a Stand (slug cement-mixer-on-a-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cement-mixer-on-a-8fb979
+- 저장: assets-3d-polyfork cement-mixer-on-a-stand/cement-mixer-on-a-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cemetery Fieldstone Wall Run (slug cemetery-fieldstone-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cemetery-fieldstone-wall-run-ab9077
+- 저장: assets-3d-polyfork cemetery-fieldstone-wall-run/cemetery-fieldstone-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cemetery Gate (slug cemetery-gate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cemetery-gate-6a18fc
+- 저장: assets-3d-polyfork cemetery-gate/cemetery-gate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cemetery Gravel Path Tile (slug cemetery-gravel-path-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cemetery-gravel-path-tile-d41d0d
+- 저장: assets-3d-polyfork cemetery-gravel-path-tile/cemetery-gravel-path-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cemetery Lantern Post (slug cemetery-lantern-post), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cemetery-lantern-post-fed352
+- 저장: assets-3d-polyfork cemetery-lantern-post/cemetery-lantern-post.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cemetery Lawn Tile (slug cemetery-lawn-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cemetery-lawn-tile-5c12ca
+- 저장: assets-3d-polyfork cemetery-lawn-tile/cemetery-lawn-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cemetery Wall Run (slug cemetery-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cemetery-wall-run-9c8a94
+- 저장: assets-3d-polyfork cemetery-wall-run/cemetery-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cempasúchil Arch (slug cempas-chil-arch), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cempas-chil-arch-18b848
+- 저장: assets-3d-polyfork cempas-chil-arch/cempas-chil-arch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cempasúchil Field Plot Tile (slug cempas-chil-field-plot-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cempas-chil-field-plot-4e36ba
+- 저장: assets-3d-polyfork cempas-chil-field-plot-tile/cempas-chil-field-plot-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cempasúchil Pot (slug cempas-chil-pot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cempas-chil-pot-04c481
+- 저장: assets-3d-polyfork cempas-chil-pot/cempas-chil-pot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Centaur (slug centaur), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/centaur-base
+- 저장: assets-3d-polyfork centaur/centaur.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Central Valley Field Tile (slug central-valley-field-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/central-valley-field-tile-f4ec17
+- 저장: assets-3d-polyfork central-valley-field-tile/central-valley-field-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Centrifuge (slug centrifuge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/centrifuge-benchtop-b76ef2
+- 저장: assets-3d-polyfork centrifuge/centrifuge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Ceramic Floor Tile (slug ceramic-floor-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ceramic-floor-tile-ecf05f
+- 저장: assets-3d-polyfork ceramic-floor-tile/ceramic-floor-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Ceramic Pot Stall (slug ceramic-pot-stall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ceramic-pot-stall-7e9181
+- 저장: assets-3d-polyfork ceramic-pot-stall/ceramic-pot-stall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Cerberus (slug cerberus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cerberus-base
+- 저장: assets-3d-polyfork cerberus/cerberus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Chafing Dish (slug chafing-dish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chafing-dish-fe3524
+- 저장: assets-3d-polyfork chafing-dish/chafing-dish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Chain Crew Set (slug chain-crew-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chain-crew-set-f2efdc
+- 저장: assets-3d-polyfork chain-crew-set/chain-crew-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Chain-Link Fence Run (slug chain-link-fence-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chain-link-fence-run-6c3d68
+- 저장: assets-3d-polyfork chain-link-fence-run/chain-link-fence-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Chain Tendon (slug chain-tendon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chain-tendon-c538a3
+- 저장: assets-3d-polyfork chain-tendon/chain-tendon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Chain Trencher (slug chain-trencher), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chain-trencher-215857
+- 저장: assets-3d-polyfork chain-trencher/chain-trencher.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Chained Book Lectern (slug chained-book-lectern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chained-book-lectern-381597
+- 저장: assets-3d-polyfork chained-book-lectern/chained-book-lectern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Chairlift Chair (slug chairlift-chair), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chairlift-chair-2beb2b
+- 저장: assets-3d-polyfork chairlift-chair/chairlift-chair.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Hipped kawara roof cap (slug hipped-kawara-roof-cap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hipped-kawara-roof-cap-ed832b
+- 저장: assets-3d-polyfork hipped-kawara-roof-cap/hipped-kawara-roof-cap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Rooftop solar array (slug rooftop-solar-array), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/rooftop-solar-array-7f0719
+- 저장: assets-3d-polyfork rooftop-solar-array/rooftop-solar-array.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 팩: Stack of plastic fish tubs (slug stack-of-plastic-fish-tubs), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/stack-of-plastic-fish-5ac1e7
+- 저장: assets-3d-polyfork stack-of-plastic-fish-tubs/stack-of-plastic-fish-tubs.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6353→6391, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261224-17 자동 수집 등록 (35팩, 2026-12-24 17:04 KST)
 
 - 팩: 3D goat animation for game (slug oga-3d-goat-animation-for-game), 라이선스: CC0, 제작자: tomek

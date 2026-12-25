@@ -1,8 +1,49 @@
 {
   "schema": 1,
   "generated_from": "catalog.csv",
-  "count": 6632,
+  "count": 6633,
   "assets": [
+    {
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-달빛-소녀",
+      "name": "일일 스프라이트 데모 · 달빛 소녀",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-moon-girl-128-64.zip",
+      "type": "2D 스프라이트",
+      "category": "sprite-2d",
+      "tags": [
+        "daily sprite demo",
+        "moon-girl",
+        "2d",
+        "sprite",
+        "8-direction",
+        "128px",
+        "64px",
+        "픽셀",
+        "캐릭터",
+        "8방향"
+      ],
+      "effect_kind": [],
+      "author": "Polygonal Mind / 일일 스프라이트 데모",
+      "source_url": "https://github.com/PolygonalMind/initiative-opensource-release",
+      "license": "CC0",
+      "license_note": null,
+      "license_family": "cc0",
+      "attribution": "optional: Polygonal Mind; 모델과 모션 출처는 팩 CREDITS.txt 참고",
+      "attribution_required": false,
+      "ai_generated": false,
+      "added": "2026-12-26",
+      "added_at": "2026-12-26T03:07:55+09:00",
+      "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
+      "preview": "daily-sprite-moon-girl-preview.png",
+      "download_path": "daily-sprite-moon-girl-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-moon-girl-128-64.zip",
+      "download_urls": [
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-moon-girl-128-64.zip"
+      ],
+      "sample": null,
+      "multipart": false,
+      "split_parts": []
+    },
     {
       "id": "assets-2d-daily-sprites/일일-스프라이트-데모-매-정찰병",
       "name": "일일 스프라이트 데모 · 매 정찰병",

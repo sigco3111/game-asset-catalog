@@ -1,5 +1,157 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261226-06 자동 수집 등록 (37팩, 2026-12-26 06:37 KST)
+
+- 팩: Agapanthus Clump (slug agapanthus-clump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/agapanthus-clump-97e5d4
+- 저장: assets-3d-polyfork agapanthus-clump/agapanthus-clump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Canary Island Date Palm (slug canary-island-date-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canary-island-date-palm-552d70
+- 저장: assets-3d-polyfork canary-island-date-palm/canary-island-date-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clapperboard Slate (slug clapperboard-slate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clapperboard-slate-ac5898
+- 저장: assets-3d-polyfork clapperboard-slate/clapperboard-slate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clarinet (slug clarinet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clarinet-4e9b0b
+- 저장: assets-3d-polyfork clarinet/clarinet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Class TV Trolley (slug class-tv-trolley), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/class-tv-trolley-2f9fa2
+- 저장: assets-3d-polyfork class-tv-trolley/class-tv-trolley.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Classic Reel Slot Machine (slug classic-reel-slot-machine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/classic-reel-slot-machine-8e790e
+- 저장: assets-3d-polyfork classic-reel-slot-machine/classic-reel-slot-machine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Classical Bank (slug classical-bank), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/classical-bank-04954e
+- 저장: assets-3d-polyfork classical-bank/classical-bank.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Classroom Globe (slug classroom-globe), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/classroom-globe-16a96e
+- 저장: assets-3d-polyfork classroom-globe/classroom-globe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Classroom Sink Unit (slug classroom-sink-unit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/classroom-sink-unit-26fe09
+- 저장: assets-3d-polyfork classroom-sink-unit/classroom-sink-unit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Claw Bracer (slug claw-bracer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/claw-bracer-e3397d
+- 저장: assets-3d-polyfork claw-bracer/claw-bracer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Claw Gouge Mark (slug claw-gouge-mark), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/claw-gouge-mark-e33adc
+- 저장: assets-3d-polyfork claw-gouge-mark/claw-gouge-mark.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Claw-Scored Boulder (slug claw-scored-boulder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/claw-scored-boulder-c756f3
+- 저장: assets-3d-polyfork claw-scored-boulder/claw-scored-boulder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clay Amphora (slug clay-amphora), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clay-amphora-098d94
+- 저장: assets-3d-polyfork clay-amphora/clay-amphora.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clay Bread Oven (slug clay-bread-oven), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clay-bread-oven-860b06
+- 저장: assets-3d-polyfork clay-bread-oven/clay-bread-oven.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clay Storage Pot (slug clay-storage-pot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clay-storage-pot-626452
+- 저장: assets-3d-polyfork clay-storage-pot/clay-storage-pot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clay Wine Jug (slug clay-wine-jug), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clay-wine-jug-b4ebd3
+- 저장: assets-3d-polyfork clay-wine-jug/clay-wine-jug.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clean-Room Technician (slug clean-room-technician), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clean-room-technician-da290a
+- 저장: assets-3d-polyfork clean-room-technician/clean-room-technician.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Cleaner shrimp (slug cleaner-shrimp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cleaner-shrimp-base
+- 저장: assets-3d-polyfork cleaner-shrimp/cleaner-shrimp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Cleaner wrasse (slug cleaner-wrasse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cleaner-wrasse-base
+- 저장: assets-3d-polyfork cleaner-wrasse/cleaner-wrasse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Cleanroom Partition (slug cleanroom-partition), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cleanroom-partition-solid-a2afb1
+- 저장: assets-3d-polyfork cleanroom-partition/cleanroom-partition.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Cleared Fire Pit (slug cleared-fire-pit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cleared-fire-pit-399cda
+- 저장: assets-3d-polyfork cleared-fire-pit/cleared-fire-pit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Cleared Stone Path Tile (slug cleared-stone-path-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cleared-stone-path-tile-7e92bc
+- 저장: assets-3d-polyfork cleared-stone-path-tile/cleared-stone-path-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Cliff Perch Ledge (slug cliff-perch-ledge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cliff-perch-ledge-afb065
+- 저장: assets-3d-polyfork cliff-perch-ledge/cliff-perch-ledge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Climbable Stone Wall (slug climbable-stone-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/climbable-stone-wall-0052e0
+- 저장: assets-3d-polyfork climbable-stone-wall/climbable-stone-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Climbing Frame (slug climbing-frame), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/climbing-frame-e917d5
+- 저장: assets-3d-polyfork climbing-frame/climbing-frame.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Climbing Rope (slug climbing-rope), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/climbing-rope-d383e1
+- 저장: assets-3d-polyfork climbing-rope/climbing-rope.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clinic Annexe (slug clinic-annexe), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clinic-annexe-0f56d1
+- 저장: assets-3d-polyfork clinic-annexe/clinic-annexe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clinical Vinyl Floor Tile (slug clinical-vinyl-floor-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clinical-vinyl-floor-tile-d5e53e
+- 저장: assets-3d-polyfork clinical-vinyl-floor-tile/clinical-vinyl-floor-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clinical Wall Module (slug clinical-wall-module), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clinical-wall-module-935f50
+- 저장: assets-3d-polyfork clinical-wall-module/clinical-wall-module.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clinical Waste Bin (slug clinical-waste-bin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clinical-waste-bin-471ff3
+- 저장: assets-3d-polyfork clinical-waste-bin/clinical-waste-bin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clipped Boundary Hedge Run (slug clipped-boundary-hedge-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clipped-boundary-hedge-run-c9027b
+- 저장: assets-3d-polyfork clipped-boundary-hedge-run/clipped-boundary-hedge-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clipped Hedge Run (slug clipped-hedge-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clipped-hedge-run-6b1e58
+- 저장: assets-3d-polyfork clipped-hedge-run/clipped-hedge-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clipped Hedge Section (slug clipped-hedge-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clipped-hedge-section-11a067
+- 저장: assets-3d-polyfork clipped-hedge-section/clipped-hedge-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clock Tower (slug clock-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clock-tower-752081
+- 저장: assets-3d-polyfork clock-tower/clock-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clockwork Back Plate (slug clockwork-back-plate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clockwork-back-plate-92537f
+- 저장: assets-3d-polyfork clockwork-back-plate/clockwork-back-plate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Clockwork Cuff Bracelet (slug clockwork-cuff-bracelet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f
+- 저장: assets-3d-polyfork clockwork-cuff-bracelet/clockwork-cuff-bracelet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 팩: Mapocho Pedestrian Footbridge (slug mapocho-pedestrian-footbridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954
+- 저장: assets-3d-polyfork mapocho-pedestrian-footbridge/mapocho-pedestrian-footbridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6634→6671, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261226-01 자동 수집 등록 (3팩, 2026-12-26 01:35 KST)
 
 - 팩: Nine-Headed Hydra (slug nine-headed-hydra-def8bf), 라이선스: CC-BY 4.0, 제작자: Polyfork

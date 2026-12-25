@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@31992dd545263d2ef0fb629bdd834a66419feb03`
+> generated from `catalog.csv@e6d3c5f64f4f3b11c6a7528e903fd474765ffa48`
 
 # 3D 모델 모음 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4850개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4853개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · **9쪽** · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4850개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4853개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Washed Grey Oak Veneer (Texture)](https://polyhaven.com/a/washed_grey_oak_veneer) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-washed_grey_oak_veneer-v1/polyhaven-washed_grey_oak_veneer.zip) | 2026-12-16 |
+| [Poly Haven Weathered Brown Planks (Texture)](https://polyhaven.com/a/weathered_brown_planks) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-weathered_brown_planks-v1/polyhaven-weathered_brown_planks.zip) | 2026-12-16 |
+| [Poly Haven Weathered Peeling Timber (Texture)](https://polyhaven.com/a/weathered_peeling_timber) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-weathered_peeling_timber-v1/polyhaven-weathered_peeling_timber.zip) | 2026-12-16 |
 | [Poly Haven Weathered Plank Siding (Texture)](https://polyhaven.com/a/weathered_plank_siding) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-weathered_plank_siding-v1/polyhaven-weathered_plank_siding.zip) | 2026-12-16 |
 | [Poly Haven Weathered Planks (Texture)](https://polyhaven.com/a/weathered_planks) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-weathered_planks-v1/polyhaven-weathered_planks.zip) | 2026-12-16 |
 | [Poly Haven White Bricks (Texture)](https://polyhaven.com/a/white_bricks) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-white_bricks-v1/polyhaven-white_bricks.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Hand Plane No4](https://polyhaven.com/a/hand_plane_no4) | `model-3d` | Satyaki Mandal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hand_plane_no4/polyhaven-hand_plane_no4.zip) | 2026-12-13 |
 | [Poly Haven Hand Truck](https://polyhaven.com/a/hand_truck) | `model-3d` | Mutanzom3D | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hand_truck/polyhaven-hand_truck.zip) | 2026-12-13 |
 | [Poly Haven Handsaw Wood](https://polyhaven.com/a/handsaw_wood) | `model-3d` | Konrad Szałankiewicz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-handsaw_wood/polyhaven-handsaw_wood.zip) | 2026-12-13 |
-| [Poly Haven Hanging Industrial Lamp](https://polyhaven.com/a/hanging_industrial_lamp) | `model-3d` | Kuutti Siitonen | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hanging_industrial_lamp/polyhaven-hanging_industrial_lamp.zip) | 2026-12-13 |
-| [Poly Haven Hanging Picture Frame 01](https://polyhaven.com/a/hanging_picture_frame_01) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hanging_picture_frame_01/polyhaven-hanging_picture_frame_01.zip) | 2026-12-13 |
-| [Poly Haven Hanging Picture Frame 02](https://polyhaven.com/a/hanging_picture_frame_02) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hanging_picture_frame_02/polyhaven-hanging_picture_frame_02.zip) | 2026-12-13 |

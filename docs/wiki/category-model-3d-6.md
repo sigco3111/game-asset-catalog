@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@31992dd545263d2ef0fb629bdd834a66419feb03`
+> generated from `catalog.csv@e6d3c5f64f4f3b11c6a7528e903fd474765ffa48`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4850개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4853개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4850개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4853개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Schadowplatz (HDRI)](https://polyhaven.com/a/schadowplatz) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-schadowplatz-v1/polyhaven-schadowplatz.zip) | 2026-12-17 |
+| [Poly Haven School Hall (HDRI)](https://polyhaven.com/a/school_hall) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-school_hall-v1/polyhaven-school_hall.zip) | 2026-12-17 |
+| [Poly Haven School Quad (HDRI)](https://polyhaven.com/a/school_quad) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-school_quad-v1/polyhaven-school_quad.zip) | 2026-12-17 |
 | [Poly Haven Sculpture Exhibition (HDRI)](https://polyhaven.com/a/sculpture_exhibition) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-sculpture_exhibition-v1/polyhaven-sculpture_exhibition.zip) | 2026-12-17 |
 | [Poly Haven Scythian Tombs (HDRI)](https://polyhaven.com/a/scythian_tombs) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-scythian_tombs-v1/polyhaven-scythian_tombs.zip) | 2026-12-17 |
 | [Poly Haven Scythian Tombs (Pure Sky) (HDRI)](https://polyhaven.com/a/scythian_tombs_puresky) | `model-3d` | Jarod Guest, Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-scythian_tombs_puresky-v1/polyhaven-scythian_tombs_puresky.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Braustuble Alley (HDRI)](https://polyhaven.com/a/braustuble_alley) | `model-3d` | Elvis Posa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-braustuble_alley-v1/polyhaven-braustuble_alley.zip) | 2026-12-16 |
 | [Poly Haven Brick 4 (Texture)](https://polyhaven.com/a/brick_4) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_4-v1/polyhaven-brick_4.zip) | 2026-12-16 |
 | [Poly Haven Brick Crosswalk (Texture)](https://polyhaven.com/a/brick_crosswalk) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_crosswalk-v1/polyhaven-brick_crosswalk.zip) | 2026-12-16 |
-| [Poly Haven Brick Factory 01 (HDRI)](https://polyhaven.com/a/brick_factory_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-brick_factory_01-v1/polyhaven-brick_factory_01.zip) | 2026-12-16 |
-| [Poly Haven Brick Factory 02 (HDRI)](https://polyhaven.com/a/brick_factory_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-brick_factory_02-v1/polyhaven-brick_factory_02.zip) | 2026-12-16 |
-| [Poly Haven Brick Floor (Texture)](https://polyhaven.com/a/brick_floor) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_floor-v1/polyhaven-brick_floor.zip) | 2026-12-16 |

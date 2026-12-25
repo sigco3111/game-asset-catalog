@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@31992dd545263d2ef0fb629bdd834a66419feb03`
+> generated from `catalog.csv@e6d3c5f64f4f3b11c6a7528e903fd474765ffa48`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
+| [Queen](https://polyfork.dev/asset/queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/queen/queen.zip) | 2026-12-26 |
+| [Samoyed](https://polyfork.dev/asset/samoyed-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samoyed/samoyed.zip) | 2026-12-26 |
 | [3D torch](https://opengameart.org/content/3d-torch) | `model-3d` | inog | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-torch/oga-3d-torch.zip) | 2026-12-25 |
 | [Advanced Dagger](https://opengameart.org/content/advanced-dagger) | `model-3d` | GamerCat | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-advanced-dagger/oga-advanced-dagger.zip) | 2026-12-25 |
 | [Alzbaranu Models (Blender 2.93.5)](https://opengameart.org/content/alzbaranu-models-blender-2935) | `model-3d` | Djsedj | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-alzbaranu-models-blender-2935-v1/oga-alzbaranu-models-blender-2935.zip) | 2026-12-25 |
@@ -110,6 +113,3 @@
 | [Control Board](https://opengameart.org/content/control-board) | `model-3d` | Tizzalicious | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-control-board/oga-control-board.zip) | 2026-12-25 |
 | [Cooking Assets](https://opengameart.org/content/cooking-assets) | `model-3d` | MilkAndBanana | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-cooking-assets-v1/oga-cooking-assets.zip) | 2026-12-25 |
 | [Corgi](https://polyfork.dev/asset/corgi-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corgi/corgi.zip) | 2026-12-25 |
-| [Corner Shop and Bakery](https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shop-and-bakery/corner-shop-and-bakery.zip) | 2026-12-25 |
-| [Cosmetic Mirror 3](https://opengameart.org/content/cosmetic-mirror-3) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-cosmetic-mirror-3-v1/oga-cosmetic-mirror-3.zip) | 2026-12-25 |
-| [CRT TV Asset](https://opengameart.org/content/crt-tv-asset) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-crt-tv-asset-v1/oga-crt-tv-asset.zip) | 2026-12-25 |

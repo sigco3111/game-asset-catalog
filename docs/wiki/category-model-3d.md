@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@31992dd545263d2ef0fb629bdd834a66419feb03`
+> generated from `catalog.csv@e6d3c5f64f4f3b11c6a7528e903fd474765ffa48`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4850개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4853개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4850개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4853개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
+| [Queen](https://polyfork.dev/asset/queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/queen/queen.zip) | 2026-12-26 |
+| [Samoyed](https://polyfork.dev/asset/samoyed-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samoyed/samoyed.zip) | 2026-12-26 |
 | [3D torch](https://opengameart.org/content/3d-torch) | `model-3d` | inog | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-torch/oga-3d-torch.zip) | 2026-12-25 |
 | [Advanced Dagger](https://opengameart.org/content/advanced-dagger) | `model-3d` | GamerCat | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-advanced-dagger/oga-advanced-dagger.zip) | 2026-12-25 |
 | [Alzbaranu Models (Blender 2.93.5)](https://opengameart.org/content/alzbaranu-models-blender-2935) | `model-3d` | Djsedj | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-alzbaranu-models-blender-2935-v1/oga-alzbaranu-models-blender-2935.zip) | 2026-12-25 |
@@ -414,6 +417,3 @@
 | [Campground Pine Stand](https://polyfork.dev/asset/campground-pine-stand-0bf4f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-pine-stand/campground-pine-stand.zip) | 2026-12-23 |
 | [Campground Rail Fence Run](https://polyfork.dev/asset/campground-rail-fence-run-524013) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campground-rail-fence-run/campground-rail-fence-run.zip) | 2026-12-23 |
 | [Camping Lantern](https://polyfork.dev/asset/camping-lantern-21d14b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/camping-lantern/camping-lantern.zip) | 2026-12-23 |
-| [Campsite Picnic Table](https://polyfork.dev/asset/campsite-picnic-table-361d51) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campsite-picnic-table/campsite-picnic-table.zip) | 2026-12-23 |
-| [Campus Banner Pole](https://polyfork.dev/asset/campus-banner-pole-5fdf90) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-banner-pole/campus-banner-pole.zip) | 2026-12-23 |
-| [Campus Bench](https://polyfork.dev/asset/campus-bench-0d6036) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/campus-bench/campus-bench.zip) | 2026-12-23 |

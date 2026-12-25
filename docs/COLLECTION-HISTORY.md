@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261226-01 자동 수집 등록 (3팩, 2026-12-26 01:35 KST)
+
+- 팩: Nine-Headed Hydra (slug nine-headed-hydra-def8bf), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/nine-headed-hydra-def8bf
+- 저장: assets-3d-polyfork nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6628→6631, 기존 행 불변 확인
+- 팩: Queen (slug queen), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/queen-base
+- 저장: assets-3d-polyfork queen/queen.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6628→6631, 기존 행 불변 확인
+- 팩: Samoyed (slug samoyed), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/samoyed-base
+- 저장: assets-3d-polyfork samoyed/samoyed.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6628→6631, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-21 자동 수집 등록 (39팩, 2026-12-25 21:57 KST)
 
 - 팩: Advanced Dagger (slug oga-advanced-dagger), 라이선스: CC0, 제작자: GamerCat

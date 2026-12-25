@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-17 자동 수집 등록 (38팩, 2026-12-25 17:59 KST)
+
+- 팩: Cafe customer (r-base) (slug cafe-customer-r-base), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cafe-customer-base
+- 저장: assets-3d-polyfork cafe-customer-r-base/cafe-customer-r-base.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chihuahua (slug chihuahua), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chihuahua-base
+- 저장: assets-3d-polyfork chihuahua/chihuahua.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chilean Palm (slug chilean-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chilean-palm-45fef5
+- 저장: assets-3d-polyfork chilean-palm/chilean-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chili Pepper (slug chili-pepper), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chili-pepper-3d7469
+- 저장: assets-3d-polyfork chili-pepper/chili-pepper.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chimney Roof Passage (slug chimney-roof-passage), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chimney-roof-passage-90dedd
+- 저장: assets-3d-polyfork chimney-roof-passage/chimney-roof-passage.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: China, Cueca Dancer (slug china-cueca-dancer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/china-cueca-dancer-c1707a
+- 저장: assets-3d-polyfork china-cueca-dancer/china-cueca-dancer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chinchinero (slug chinchinero), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chinchinero-2cc296
+- 저장: assets-3d-polyfork chinchinero/chinchinero.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chip Carrier Rack (slug chip-carrier-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chip-carrier-rack-62d3b8
+- 저장: assets-3d-polyfork chip-carrier-rack/chip-carrier-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chocolate Bar (slug chocolate-bar), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chocolate-bar-284f07
+- 저장: assets-3d-polyfork chocolate-bar/chocolate-bar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chocolate Fountain (slug chocolate-fountain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chocolate-fountain-5d6fa7
+- 저장: assets-3d-polyfork chocolate-fountain/chocolate-fountain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chopping Block (slug chopping-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chopping-block-073b5e
+- 저장: assets-3d-polyfork chopping-block/chopping-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Choral star girl (slug choral-star-girl), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/choral-star-girl-base
+- 저장: assets-3d-polyfork choral-star-girl/choral-star-girl.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Christmas Lights Shop (slug christmas-lights-shop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/christmas-lights-shop-62612d
+- 저장: assets-3d-polyfork christmas-lights-shop/christmas-lights-shop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Christmas Village Terrain (slug christmas-village-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/christmas-village-terrain-662c58
+- 저장: assets-3d-polyfork christmas-village-terrain/christmas-village-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Christmas Yard Inflatable (slug christmas-yard-inflatable), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/christmas-yard-inflatable-0a0c4e
+- 저장: assets-3d-polyfork christmas-yard-inflatable/christmas-yard-inflatable.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chrome Arcology Transit Terrain (slug chrome-arcology-transit-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chrome-arcology-transit-terrain-6425be
+- 저장: assets-3d-polyfork chrome-arcology-transit-terrain/chrome-arcology-transit-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chromis (slug chromis), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chromis-base
+- 저장: assets-3d-polyfork chromis/chromis.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chromis Shoal (slug chromis-shoal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chromis-shoal-cde0d8
+- 저장: assets-3d-polyfork chromis-shoal/chromis-shoal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chronos Hearth Terrain (slug chronos-hearth-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chronos-hearth-terrain-764465
+- 저장: assets-3d-polyfork chronos-hearth-terrain/chronos-hearth-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Chrysler Building, New York (slug chrysler-building-new-york), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/art-deco-tower-with-6e77d8
+- 저장: assets-3d-polyfork chrysler-building-new-york/chrysler-building-new-york.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Church Bell (slug church-bell), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/church-bell-ccef99
+- 저장: assets-3d-polyfork church-bell/church-bell.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Church Flagstone Floor Tile (slug church-flagstone-floor-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/church-flagstone-floor-tile-ab3cf2
+- 저장: assets-3d-polyfork church-flagstone-floor-tile/church-flagstone-floor-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Church Nave Wall (slug church-nave-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/church-nave-wall-a6f070
+- 저장: assets-3d-polyfork church-nave-wall/church-nave-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Church Pew (slug church-pew), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/church-pew-dae6d7
+- 저장: assets-3d-polyfork church-pew/church-pew.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Cinema Ticket Booth (slug cinema-ticket-booth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cinema-ticket-booth-b2da4b
+- 저장: assets-3d-polyfork cinema-ticket-booth/cinema-ticket-booth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Cirio Stand (slug cirio-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cirio-stand-828e85
+- 저장: assets-3d-polyfork cirio-stand/cirio-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: City Bicycle (slug city-bicycle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-bicycle-5b67d1
+- 저장: assets-3d-polyfork city-bicycle/city-bicycle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: City Bus (slug city-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-bus-49fd97
+- 저장: assets-3d-polyfork city-bus/city-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: City Commuter (slug city-commuter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-commuter-52a53f
+- 저장: assets-3d-polyfork city-commuter/city-commuter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: City Gate (slug city-gate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-gate-77d012
+- 저장: assets-3d-polyfork city-gate/city-gate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: City Taxi (slug city-taxi), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-taxi-eefa91
+- 저장: assets-3d-polyfork city-taxi/city-taxi.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: City Tram (slug city-tram), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-tram-0d092d
+- 저장: assets-3d-polyfork city-tram/city-tram.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Civic Dome Pavilion (slug civic-dome-pavilion), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/civic-dome-pavilion-97ea07
+- 저장: assets-3d-polyfork civic-dome-pavilion/civic-dome-pavilion.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Civic Security Officer (slug civic-security-officer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/civic-security-officer-30b6fb
+- 저장: assets-3d-polyfork civic-security-officer/civic-security-officer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Clamp Thumb (slug clamp-thumb), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chain-link-bracelet-d3db3e
+- 저장: assets-3d-polyfork clamp-thumb/clamp-thumb.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Clapboard Church (slug clapboard-church), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clapboard-church-03a6f5
+- 저장: assets-3d-polyfork clapboard-church/clapboard-church.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Corgi (slug corgi), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corgi-base
+- 저장: assets-3d-polyfork corgi/corgi.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 팩: Nine headed hydra (slug nine-headed-hydra), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/nine-headed-hydra-base
+- 저장: assets-3d-polyfork nine-headed-hydra/nine-headed-hydra.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6548→6586, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-16 자동 수집 등록 (38팩, 2026-12-25 16:56 KST)
 
 - 팩: Alzbaranu Models (Blender 2.93.5) (slug oga-alzbaranu-models-blender-2935), 라이선스: CC0, 제작자: Djsedj

@@ -1,5 +1,157 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-12 자동 수집 등록 (37팩, 2026-12-25 12:04 KST)
+
+- 팩: 3D torch (slug oga-3d-torch), 라이선스: CC0, 제작자: inog
+- 출처: https://opengameart.org/content/3d-torch
+- 저장: assets-3d-lowpoly-5 oga-3d-torch/oga-3d-torch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: BlimpJet (slug oga-blimpjet), 라이선스: CC0, 제작자: Jerd
+- 출처: https://opengameart.org/content/blimpjet
+- 저장: assets-3d-lowpoly-5 oga-blimpjet/oga-blimpjet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Breakable Boxes (slug oga-breakable-boxes), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/breakable-boxes
+- 저장: assets-3d-lowpoly-5 releases/download/oga-breakable-boxes-v1/oga-breakable-boxes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Breakable Doors and Windows (slug oga-breakable-doors-and-windows), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/breakable-doors-and-windows
+- 저장: assets-3d-lowpoly-5 releases/download/oga-breakable-doors-and-windows-v1/oga-breakable-doors-and-windows.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Breakable Seats (slug oga-breakable-seats), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/breakable-seats
+- 저장: assets-3d-lowpoly-5 releases/download/oga-breakable-seats-v1/oga-breakable-seats.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: CC0 Flat Shaded Melee Weapons (slug oga-cc0-flat-shaded-melee-weapons), 라이선스: CC0, 제작자: Pichuliru
+- 출처: https://opengameart.org/content/cc0-flat-shaded-melee-weapons
+- 저장: assets-3d-lowpoly-5 oga-cc0-flat-shaded-melee-weapons/oga-cc0-flat-shaded-melee-weapons.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Cooking Assets (slug oga-cooking-assets), 라이선스: CC0, 제작자: MilkAndBanana
+- 출처: https://opengameart.org/content/cooking-assets
+- 저장: assets-3d-lowpoly-5 releases/download/oga-cooking-assets-v1/oga-cooking-assets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: CRT TV Asset (slug oga-crt-tv-asset), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/crt-tv-asset
+- 저장: assets-3d-lowpoly-5 releases/download/oga-crt-tv-asset-v1/oga-crt-tv-asset.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Dresser (untextured) (slug oga-dresser-untextured), 라이선스: CC0, 제작자: LML STUDIO
+- 출처: https://opengameart.org/content/dresser-untextured
+- 저장: assets-3d-lowpoly-5 oga-dresser-untextured/oga-dresser-untextured.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Excavator (slug oga-excavator), 라이선스: CC0, 제작자: Iacox
+- 출처: https://opengameart.org/content/excavator
+- 저장: assets-3d-lowpoly-5 oga-excavator/oga-excavator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: FREE EpicMobile 3d Voxel Forest And Atolls - Winter Set (slug oga-free-epicmobile-3d-voxel-forest-and-atolls-winter-set), 라이선스: CC0, 제작자: EmacEArt
+- 출처: https://opengameart.org/content/free-epicmobile-3d-voxel-forest-and-atolls-winter-set
+- 저장: assets-3d-lowpoly-5 releases/download/oga-free-epicmobile-3d-voxel-forest-and-atolls-winter-set-v1/oga-free-epicmobile-3d-voxel-forest-and-atolls-winter-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Fridge (untextured) (slug oga-fridge-untextured), 라이선스: CC0, 제작자: LML STUDIO
+- 출처: https://opengameart.org/content/fridge-untextured
+- 저장: assets-3d-lowpoly-5 oga-fridge-untextured/oga-fridge-untextured.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Lab Assets (slug oga-lab-assets), 라이선스: CC0, 제작자: MilkAndBanana
+- 출처: https://opengameart.org/content/lab-assets
+- 저장: assets-3d-lowpoly-5 releases/download/oga-lab-assets-v1/oga-lab-assets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Low poly axe (slug oga-low-poly-axe-4), 라이선스: CC0, 제작자: inog
+- 출처: https://opengameart.org/content/low-poly-axe-4
+- 저장: assets-3d-lowpoly-5 oga-low-poly-axe-4/oga-low-poly-axe-4.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Low poly coin 3d (slug oga-low-poly-coin-3d), 라이선스: CC0, 제작자: iamsujitcu
+- 출처: https://opengameart.org/content/low-poly-coin-3d
+- 저장: assets-3d-lowpoly-5 oga-low-poly-coin-3d/oga-low-poly-coin-3d.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: LowPoly Bookshelf (slug oga-lowpoly-bookshelf), 라이선스: CC0, 제작자: Aredon
+- 출처: https://opengameart.org/content/lowpoly-bookshelf
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-bookshelf/oga-lowpoly-bookshelf.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: LowPoly Crystals (slug oga-lowpoly-crystals), 라이선스: CC0, 제작자: Aredon
+- 출처: https://opengameart.org/content/lowpoly-crystals
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-crystals/oga-lowpoly-crystals.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: LowPoly Mushroom (slug oga-lowpoly-mushroom-1), 라이선스: CC0, 제작자: Aredon
+- 출처: https://opengameart.org/content/lowpoly-mushroom-1
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-mushroom-1/oga-lowpoly-mushroom-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Lowpoly soviet jeep (slug oga-lowpoly-soviet-jeep), 라이선스: CC0, 제작자: artie31
+- 출처: https://opengameart.org/content/lowpoly-soviet-jeep
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-soviet-jeep/oga-lowpoly-soviet-jeep.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Make-up Assets (slug oga-make-up-assets), 라이선스: CC0, 제작자: MilkAndBanana
+- 출처: https://opengameart.org/content/make-up-assets
+- 저장: assets-3d-lowpoly-5 oga-make-up-assets/oga-make-up-assets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Medship (slug oga-medship), 라이선스: CC0, 제작자: Jerd
+- 출처: https://opengameart.org/content/medship
+- 저장: assets-3d-lowpoly-5 oga-medship/oga-medship.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Modern Home Furniture (slug oga-modern-home-furniture), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/modern-home-furniture
+- 저장: assets-3d-lowpoly-5 oga-modern-home-furniture/oga-modern-home-furniture.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: mort safe (slug oga-mort-safe), 라이선스: CC0, 제작자: Paul Wortmann
+- 출처: https://opengameart.org/content/mort-safe
+- 저장: assets-3d-lowpoly-5 oga-mort-safe/oga-mort-safe.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Pickaxe (slug oga-pickaxe-1), 라이선스: CC0, 제작자: inog
+- 출처: https://opengameart.org/content/pickaxe-1
+- 저장: assets-3d-lowpoly-5 oga-pickaxe-1/oga-pickaxe-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Pills 3D Models (slug oga-pills-3d-models), 라이선스: CC0, 제작자: mxc2
+- 출처: https://opengameart.org/content/pills-3d-models
+- 저장: assets-3d-lowpoly-5 oga-pills-3d-models/oga-pills-3d-models.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Road builder set (slug oga-road-builder-set), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/road-builder-set
+- 저장: assets-3d-lowpoly-5 oga-road-builder-set/oga-road-builder-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Room Filler Object 1 (slug oga-room-filler-object-1), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/room-filler-object-1
+- 저장: assets-3d-lowpoly-5 releases/download/oga-room-filler-object-1-v1/oga-room-filler-object-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Room Filler object 2 (slug oga-room-filler-object-2), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/room-filler-object-2
+- 저장: assets-3d-lowpoly-5 releases/download/oga-room-filler-object-2-v1/oga-room-filler-object-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: RPG Pack 1 (slug oga-rpg-pack-1), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/rpg-pack-1
+- 저장: assets-3d-lowpoly-5 releases/download/oga-rpg-pack-1-v1/oga-rpg-pack-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Silver Bladed Sword (slug oga-silver-bladed-sword), 라이선스: CC0, 제작자: oceancucumber
+- 출처: https://opengameart.org/content/silver-bladed-sword
+- 저장: assets-3d-lowpoly-5 releases/download/oga-silver-bladed-sword-v1/oga-silver-bladed-sword.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Simple Testing Level (slug oga-simple-testing-level), 라이선스: CC0, 제작자: Kresiek The Furry
+- 출처: https://opengameart.org/content/simple-testing-level
+- 저장: assets-3d-lowpoly-5 oga-simple-testing-level/oga-simple-testing-level.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Simples 3D (slug oga-simples-3d), 라이선스: CC0, 제작자: zwonky
+- 출처: https://opengameart.org/content/simples-3d
+- 저장: assets-3d-lowpoly-5 oga-simples-3d/oga-simples-3d.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: spiked head and skull (slug oga-spiked-head-and-skull), 라이선스: CC0, 제작자: Paul Wortmann
+- 출처: https://opengameart.org/content/spiked-head-and-skull
+- 저장: assets-3d-lowpoly-5 oga-spiked-head-and-skull/oga-spiked-head-and-skull.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Supplyship (slug oga-supplyship), 라이선스: CC0, 제작자: Jerd
+- 출처: https://opengameart.org/content/supplyship
+- 저장: assets-3d-lowpoly-5 oga-supplyship/oga-supplyship.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: T-12 soviet light tank lowpoly (slug oga-t-12-soviet-light-tank-lowpoly), 라이선스: CC0, 제작자: artie31
+- 출처: https://opengameart.org/content/t-12-soviet-light-tank-lowpoly
+- 저장: assets-3d-lowpoly-5 oga-t-12-soviet-light-tank-lowpoly/oga-t-12-soviet-light-tank-lowpoly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Traffic Road Assets (slug oga-traffic-road-assets), 라이선스: CC0, 제작자: MilkAndBanana
+- 출처: https://opengameart.org/content/traffic-road-assets
+- 저장: assets-3d-lowpoly-5 releases/download/oga-traffic-road-assets-v1/oga-traffic-road-assets.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 팩: Unity Hit VFX Volume 2 (slug oga-unity-hit-vfx-volume-2), 라이선스: CC0, 제작자: HighPixel
+- 출처: https://opengameart.org/content/unity-hit-vfx-volume-2
+- 저장: assets-3d-lowpoly-5 releases/download/oga-unity-hit-vfx-volume-2-v1/oga-unity-hit-vfx-volume-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6473→6510, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-10 자동 수집 등록 (3팩, 2026-12-25 10:51 KST)
 
 - 팩: Rockefeller Center, New York (slug rockefeller-center-new-york), 라이선스: CC-BY 4.0, 제작자: Polyfork

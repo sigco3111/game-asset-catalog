@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-16 자동 수집 등록 (38팩, 2026-12-25 16:56 KST)
+
+- 팩: Alzbaranu Models (Blender 2.93.5) (slug oga-alzbaranu-models-blender-2935), 라이선스: CC0, 제작자: Djsedj
+- 출처: https://opengameart.org/content/alzbaranu-models-blender-2935
+- 저장: assets-3d-lowpoly-5 releases/download/oga-alzbaranu-models-blender-2935-v1/oga-alzbaranu-models-blender-2935.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Amber cube (slug oga-amber-cube), 라이선스: CC0, 제작자: dorothee_martin
+- 출처: https://opengameart.org/content/amber-cube
+- 저장: assets-3d-lowpoly-5 oga-amber-cube/oga-amber-cube.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Arrow 5 (slug oga-arrow-5), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/arrow-5
+- 저장: assets-3d-lowpoly-5 releases/download/oga-arrow-5-v1/oga-arrow-5.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Bread, Toast, and Grilled Cheese PBR (slug oga-bread-toast-and-grilled-cheese-pbr), 라이선스: CC0, 제작자: Unseeliefae
+- 출처: https://opengameart.org/content/bread-toast-and-grilled-cheese-pbr
+- 저장: assets-3d-lowpoly-5 oga-bread-toast-and-grilled-cheese-pbr/oga-bread-toast-and-grilled-cheese-pbr.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Bucket 3 (slug oga-bucket-3), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/bucket-3
+- 저장: assets-3d-lowpoly-5 releases/download/oga-bucket-3-v1/oga-bucket-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Caneca (slug oga-caneca), 라이선스: CC0, 제작자: MeiaGaspea
+- 출처: https://opengameart.org/content/caneca
+- 저장: assets-3d-lowpoly-5 oga-caneca/oga-caneca.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Chainsaw (slug oga-chainsaw-1), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/chainsaw-1
+- 저장: assets-3d-lowpoly-5 releases/download/oga-chainsaw-1-v1/oga-chainsaw-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: City Buildings (slug oga-city-buildings), 라이선스: CC0, 제작자: joyfulsquirrel
+- 출처: https://opengameart.org/content/city-buildings
+- 저장: assets-3d-lowpoly-5 releases/download/oga-city-buildings-v1/oga-city-buildings.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Coffin (slug oga-coffin-0), 라이선스: CC0, 제작자: Paul Wortmann
+- 출처: https://opengameart.org/content/coffin-0
+- 저장: assets-3d-lowpoly-5 oga-coffin-0/oga-coffin-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Color Spot 2 (slug oga-color-spot-2), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/color-spot-2
+- 저장: assets-3d-lowpoly-5 releases/download/oga-color-spot-2-v1/oga-color-spot-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Cosmetic Mirror 3 (slug oga-cosmetic-mirror-3), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/cosmetic-mirror-3
+- 저장: assets-3d-lowpoly-5 releases/download/oga-cosmetic-mirror-3-v1/oga-cosmetic-mirror-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Currency Symbols 3 (slug oga-currency-symbols-3), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/currency-symbols-3
+- 저장: assets-3d-lowpoly-5 releases/download/oga-currency-symbols-3-v1/oga-currency-symbols-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Double Sword (slug oga-double-sword), 라이선스: CC0, 제작자: inog
+- 출처: https://opengameart.org/content/double-sword
+- 저장: assets-3d-lowpoly-5 oga-double-sword/oga-double-sword.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Drops (slug oga-drops), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/drops
+- 저장: assets-3d-lowpoly-5 releases/download/oga-drops-v1/oga-drops.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Etagere 3 (slug oga-etagere-3), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/etagere-3
+- 저장: assets-3d-lowpoly-5 oga-etagere-3/oga-etagere-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Food Container 4 (slug oga-food-container-4), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/food-container-4
+- 저장: assets-3d-lowpoly-5 releases/download/oga-food-container-4-v1/oga-food-container-4.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Gold Coin Blank (slug oga-gold-coin-blank), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/gold-coin-blank
+- 저장: assets-3d-lowpoly-5 releases/download/oga-gold-coin-blank-v1/oga-gold-coin-blank.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Household Containers (slug oga-household-containers), 라이선스: CC0, 제작자: RayB2
+- 출처: https://opengameart.org/content/household-containers
+- 저장: assets-3d-lowpoly-5 releases/download/oga-household-containers-v1/oga-household-containers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Hunting Crossbow with Bolt (slug oga-hunting-crossbow-with-bolt), 라이선스: CC0, 제작자: StormKMD
+- 출처: https://opengameart.org/content/hunting-crossbow-with-bolt
+- 저장: assets-3d-lowpoly-5 oga-hunting-crossbow-with-bolt/oga-hunting-crossbow-with-bolt.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Jelly (slug oga-jelly), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/jelly
+- 저장: assets-3d-lowpoly-5 releases/download/oga-jelly-v1/oga-jelly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Low Poly Snow Ball (slug oga-low-poly-snow-ball), 라이선스: CC0, 제작자: oceancucumber
+- 출처: https://opengameart.org/content/low-poly-snow-ball
+- 저장: assets-3d-lowpoly-5 oga-low-poly-snow-ball/oga-low-poly-snow-ball.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Low Spec Triceratops (slug oga-low-spec-triceratops), 라이선스: CC0, 제작자: pistachio
+- 출처: https://opengameart.org/content/low-spec-triceratops
+- 저장: assets-3d-lowpoly-5 oga-low-spec-triceratops/oga-low-spec-triceratops.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: LowPoly Box (slug oga-lowpoly-box), 라이선스: CC0, 제작자: Aredon
+- 출처: https://opengameart.org/content/lowpoly-box
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-box/oga-lowpoly-box.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: LowPoly Wooden Log (slug oga-lowpoly-wooden-log), 라이선스: CC0, 제작자: Aredon
+- 출처: https://opengameart.org/content/lowpoly-wooden-log
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-wooden-log/oga-lowpoly-wooden-log.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: LowPoly Wooden Stump (slug oga-lowpoly-wooden-stump), 라이선스: CC0, 제작자: Aredon
+- 출처: https://opengameart.org/content/lowpoly-wooden-stump
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-wooden-stump/oga-lowpoly-wooden-stump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Mall Santa (slug oga-mall-santa), 라이선스: CC0, 제작자: Grunion
+- 출처: https://opengameart.org/content/mall-santa
+- 저장: assets-3d-lowpoly-5 oga-mall-santa/oga-mall-santa.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Meat Hook 5 (slug oga-meat-hook-5), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/meat-hook-5
+- 저장: assets-3d-lowpoly-5 releases/download/oga-meat-hook-5-v1/oga-meat-hook-5.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Missouri 635 RV (slug oga-missouri-635-rv), 라이선스: CC0, 제작자: StormKMD
+- 출처: https://opengameart.org/content/missouri-635-rv
+- 저장: assets-3d-lowpoly-5 oga-missouri-635-rv/oga-missouri-635-rv.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: npc girl Stef (slug oga-npc-girl-stef), 라이선스: CC0, 제작자: supersteve
+- 출처: https://opengameart.org/content/npc-girl-stef
+- 저장: assets-3d-lowpoly-5 oga-npc-girl-stef/oga-npc-girl-stef.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Pan 3 (slug oga-pan-3), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/pan-3
+- 저장: assets-3d-lowpoly-5 releases/download/oga-pan-3-v1/oga-pan-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Pistol (slug oga-pistol-5), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/pistol-5
+- 저장: assets-3d-lowpoly-5 releases/download/oga-pistol-5-v1/oga-pistol-5.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Plaster Cup (slug oga-plaster-cup), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/plaster-cup
+- 저장: assets-3d-lowpoly-5 oga-plaster-cup/oga-plaster-cup.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Plaster Spatula 2 (slug oga-plaster-spatula-2), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/plaster-spatula-2
+- 저장: assets-3d-lowpoly-5 releases/download/oga-plaster-spatula-2-v1/oga-plaster-spatula-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Red Cup (slug oga-red-cup), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/red-cup
+- 저장: assets-3d-lowpoly-5 releases/download/oga-red-cup-v1/oga-red-cup.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Revolver Game Asset (slug oga-revolver-game-asset), 라이선스: CC0, 제작자: loafbrr_1
+- 출처: https://opengameart.org/content/revolver-game-asset
+- 저장: assets-3d-lowpoly-5 releases/download/oga-revolver-game-asset-v1/oga-revolver-game-asset.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Stylized Paint Tree Toon (slug oga-stylized-paint-tree-toon), 라이선스: CC0, 제작자: FabinhoSC
+- 출처: https://opengameart.org/content/stylized-paint-tree-toon
+- 저장: assets-3d-lowpoly-5 oga-stylized-paint-tree-toon/oga-stylized-paint-tree-toon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Wall Clock 3 (slug oga-wall-clock-3), 라이선스: CC0, 제작자: plaggy
+- 출처: https://opengameart.org/content/wall-clock-3
+- 저장: assets-3d-lowpoly-5 releases/download/oga-wall-clock-3-v1/oga-wall-clock-3.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 팩: Womina (Blender 3.2) (slug oga-womina-blender-32), 라이선스: CC0, 제작자: Djsedj
+- 출처: https://opengameart.org/content/womina-blender-32
+- 저장: assets-3d-lowpoly-5 oga-womina-blender-32/oga-womina-blender-32.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6510→6548, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-12 자동 수집 등록 (37팩, 2026-12-25 12:04 KST)
 
 - 팩: 3D torch (slug oga-3d-torch), 라이선스: CC0, 제작자: inog

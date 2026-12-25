@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@aba39627ae38f3d296cbb85ca3621f1eb3dbced8`
+> generated from `catalog.csv@31992dd545263d2ef0fb629bdd834a66419feb03`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,11 +14,16 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [3D torch](https://opengameart.org/content/3d-torch) | `model-3d` | inog | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-torch/oga-3d-torch.zip) | 2026-12-25 |
+| [Advanced Dagger](https://opengameart.org/content/advanced-dagger) | `model-3d` | GamerCat | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-advanced-dagger/oga-advanced-dagger.zip) | 2026-12-25 |
 | [Alzbaranu Models (Blender 2.93.5)](https://opengameart.org/content/alzbaranu-models-blender-2935) | `model-3d` | Djsedj | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-alzbaranu-models-blender-2935-v1/oga-alzbaranu-models-blender-2935.zip) | 2026-12-25 |
 | [Amber cube](https://opengameart.org/content/amber-cube) | `model-3d` | dorothee\_martin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-amber-cube/oga-amber-cube.zip) | 2026-12-25 |
 | [Arrow 5](https://opengameart.org/content/arrow-5) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-arrow-5-v1/oga-arrow-5.zip) | 2026-12-25 |
+| [Basic Shield](https://opengameart.org/content/basic-shield) | `model-3d` | GamerCat | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-basic-shield/oga-basic-shield.zip) | 2026-12-25 |
+| [Bible](https://opengameart.org/content/bible) | `model-3d` | stereoscopic | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-bible-v1/oga-bible.zip) | 2026-12-25 |
 | [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/biblioteca-nacional-santiago/biblioteca-nacional-santiago.zip) | 2026-12-25 |
+| [Blender Airplane Rigged Model OGA](https://opengameart.org/content/blender-airplane-rigged-model-oga) | `model-3d` | mfonasd | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-blender-airplane-rigged-model-oga/oga-blender-airplane-rigged-model-oga.zip) | 2026-12-25 |
 | [BlimpJet](https://opengameart.org/content/blimpjet) | `model-3d` | Jerd | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-blimpjet/oga-blimpjet.zip) | 2026-12-25 |
+| [Blue Mushroom](https://opengameart.org/content/blue-mushroom) | `model-3d` | GamerCat | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-blue-mushroom/oga-blue-mushroom.zip) | 2026-12-25 |
 | [Bread, Toast, and Grilled Cheese PBR](https://opengameart.org/content/bread-toast-and-grilled-cheese-pbr) | `model-3d` | Unseeliefae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-bread-toast-and-grilled-cheese-pbr/oga-bread-toast-and-grilled-cheese-pbr.zip) | 2026-12-25 |
 | [Breakable Boxes](https://opengameart.org/content/breakable-boxes) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-breakable-boxes-v1/oga-breakable-boxes.zip) | 2026-12-25 |
 | [Breakable Doors and Windows](https://opengameart.org/content/breakable-doors-and-windows) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-breakable-doors-and-windows-v1/oga-breakable-doors-and-windows.zip) | 2026-12-25 |
@@ -26,6 +31,7 @@
 | [Bucket 3](https://opengameart.org/content/bucket-3) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-bucket-3-v1/oga-bucket-3.zip) | 2026-12-25 |
 | [Cafe customer (r-base)](https://polyfork.dev/asset/cafe-customer-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cafe-customer-r-base/cafe-customer-r-base.zip) | 2026-12-25 |
 | [Caneca](https://opengameart.org/content/caneca) | `model-3d` | MeiaGaspea | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-caneca/oga-caneca.zip) | 2026-12-25 |
+| [Caution Cone](https://opengameart.org/content/caution-cone) | `model-3d` | altcoin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-caution-cone/oga-caution-cone.zip) | 2026-12-25 |
 | [CC0 Flat Shaded Melee Weapons](https://opengameart.org/content/cc0-flat-shaded-melee-weapons) | `model-3d` | Pichuliru | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cc0-flat-shaded-melee-weapons/oga-cc0-flat-shaded-melee-weapons.zip) | 2026-12-25 |
 | [Chainsaw](https://opengameart.org/content/chainsaw-1) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-chainsaw-1-v1/oga-chainsaw-1.zip) | 2026-12-25 |
 | [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chakram/chakram.zip) | 2026-12-25 |
@@ -101,15 +107,9 @@
 | [Clapboard Church](https://polyfork.dev/asset/clapboard-church-03a6f5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clapboard-church/clapboard-church.zip) | 2026-12-25 |
 | [Coffin](https://opengameart.org/content/coffin-0) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-coffin-0/oga-coffin-0.zip) | 2026-12-25 |
 | [Color Spot 2](https://opengameart.org/content/color-spot-2) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-color-spot-2-v1/oga-color-spot-2.zip) | 2026-12-25 |
+| [Control Board](https://opengameart.org/content/control-board) | `model-3d` | Tizzalicious | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-control-board/oga-control-board.zip) | 2026-12-25 |
 | [Cooking Assets](https://opengameart.org/content/cooking-assets) | `model-3d` | MilkAndBanana | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-cooking-assets-v1/oga-cooking-assets.zip) | 2026-12-25 |
 | [Corgi](https://polyfork.dev/asset/corgi-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corgi/corgi.zip) | 2026-12-25 |
 | [Corner Shop and Bakery](https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shop-and-bakery/corner-shop-and-bakery.zip) | 2026-12-25 |
 | [Cosmetic Mirror 3](https://opengameart.org/content/cosmetic-mirror-3) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-cosmetic-mirror-3-v1/oga-cosmetic-mirror-3.zip) | 2026-12-25 |
 | [CRT TV Asset](https://opengameart.org/content/crt-tv-asset) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-crt-tv-asset-v1/oga-crt-tv-asset.zip) | 2026-12-25 |
-| [Currency Symbols 3](https://opengameart.org/content/currency-symbols-3) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-currency-symbols-3-v1/oga-currency-symbols-3.zip) | 2026-12-25 |
-| [Double Sword](https://opengameart.org/content/double-sword) | `model-3d` | inog | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-double-sword/oga-double-sword.zip) | 2026-12-25 |
-| [Dresser (untextured)](https://opengameart.org/content/dresser-untextured) | `model-3d` | LML STUDIO | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-dresser-untextured/oga-dresser-untextured.zip) | 2026-12-25 |
-| [Drops](https://opengameart.org/content/drops) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-drops-v1/oga-drops.zip) | 2026-12-25 |
-| [Etagere 3](https://opengameart.org/content/etagere-3) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-etagere-3/oga-etagere-3.zip) | 2026-12-25 |
-| [Excavator](https://opengameart.org/content/excavator) | `model-3d` | Iacox | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-excavator/oga-excavator.zip) | 2026-12-25 |
-| [Food Container 4](https://opengameart.org/content/food-container-4) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-food-container-4-v1/oga-food-container-4.zip) | 2026-12-25 |

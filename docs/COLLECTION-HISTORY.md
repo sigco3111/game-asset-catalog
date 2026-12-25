@@ -1,5 +1,165 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-21 자동 수집 등록 (39팩, 2026-12-25 21:57 KST)
+
+- 팩: Advanced Dagger (slug oga-advanced-dagger), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/advanced-dagger
+- 저장: assets-3d-lowpoly-5 oga-advanced-dagger/oga-advanced-dagger.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Basic Shield (slug oga-basic-shield), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/basic-shield
+- 저장: assets-3d-lowpoly-5 oga-basic-shield/oga-basic-shield.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Bible (slug oga-bible), 라이선스: CC0, 제작자: stereoscopic
+- 출처: https://opengameart.org/content/bible
+- 저장: assets-3d-lowpoly-5 releases/download/oga-bible-v1/oga-bible.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Blender Airplane Rigged Model OGA (slug oga-blender-airplane-rigged-model-oga), 라이선스: CC0, 제작자: mfonasd
+- 출처: https://opengameart.org/content/blender-airplane-rigged-model-oga
+- 저장: assets-3d-lowpoly-5 oga-blender-airplane-rigged-model-oga/oga-blender-airplane-rigged-model-oga.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Blue Mushroom (slug oga-blue-mushroom), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/blue-mushroom
+- 저장: assets-3d-lowpoly-5 oga-blue-mushroom/oga-blue-mushroom.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Caution Cone (slug oga-caution-cone), 라이선스: CC0, 제작자: altcoin
+- 출처: https://opengameart.org/content/caution-cone
+- 저장: assets-3d-lowpoly-5 oga-caution-cone/oga-caution-cone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Control Board (slug oga-control-board), 라이선스: CC0, 제작자: Tizzalicious
+- 출처: https://opengameart.org/content/control-board
+- 저장: assets-3d-lowpoly-5 oga-control-board/oga-control-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Double Node (slug oga-double-node), 라이선스: CC0, 제작자: AntumDeluge
+- 출처: https://opengameart.org/content/double-node
+- 저장: assets-3d-lowpoly-5 oga-double-node/oga-double-node.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Flower beds (slug oga-flower-beds), 라이선스: CC0, 제작자: davididev
+- 출처: https://opengameart.org/content/flower-beds
+- 저장: assets-3d-lowpoly-5 oga-flower-beds/oga-flower-beds.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Food Takeout Container / To-Go Box (slug oga-food-takeout-container-to-go-box), 라이선스: CC0, 제작자: radiatoryang
+- 출처: https://opengameart.org/content/food-takeout-container-to-go-box
+- 저장: assets-3d-lowpoly-5 oga-food-takeout-container-to-go-box/oga-food-takeout-container-to-go-box.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Free 1980 - MidPoly Retro Rooms Free low-poly 3D model (slug oga-free-1980-midpoly-retro-rooms-free-low-poly-3d-model), 라이선스: CC0, 제작자: EmacEArt
+- 출처: https://opengameart.org/content/free-1980-midpoly-retro-rooms-free-low-poly-3d-model
+- 저장: assets-3d-lowpoly-5 releases/download/oga-free-1980-midpoly-retro-rooms-free-low-poly-3d-model-v1/oga-free-1980-midpoly-retro-rooms-free-low-poly-3d-model.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Futuristic drone in 3D (slug oga-futuristic-drone-in-3d), 라이선스: CC0, 제작자: NetSysFire
+- 출처: https://opengameart.org/content/futuristic-drone-in-3d
+- 저장: assets-3d-lowpoly-5 oga-futuristic-drone-in-3d/oga-futuristic-drone-in-3d.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Gold Coin (slug oga-gold-coin-5), 라이선스: CC0, 제작자: rehcub
+- 출처: https://opengameart.org/content/gold-coin-5
+- 저장: assets-3d-lowpoly-5 releases/download/oga-gold-coin-5-v1/oga-gold-coin-5.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Gold Ingot (slug oga-gold-ingot), 라이선스: CC0, 제작자: inog
+- 출처: https://opengameart.org/content/gold-ingot
+- 저장: assets-3d-lowpoly-5 oga-gold-ingot/oga-gold-ingot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: KayKit: Medieval Builder Pack 1.0 (slug oga-kaykit-medieval-builder-pack-10), 라이선스: CC0, 제작자: Kay Lousberg
+- 출처: https://opengameart.org/content/kaykit-medieval-builder-pack-10
+- 저장: assets-3d-lowpoly-5 releases/download/oga-kaykit-medieval-builder-pack-10-v1/oga-kaykit-medieval-builder-pack-10.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Low poly twin prop airplane (slug oga-low-poly-twin-prop-airplane), 라이선스: CC0, 제작자: mfonasd
+- 출처: https://opengameart.org/content/low-poly-twin-prop-airplane
+- 저장: assets-3d-lowpoly-5 oga-low-poly-twin-prop-airplane/oga-low-poly-twin-prop-airplane.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Low Spec Pterosaur (slug oga-low-spec-pterosaur), 라이선스: CC0, 제작자: pistachio
+- 출처: https://opengameart.org/content/low-spec-pterosaur
+- 저장: assets-3d-lowpoly-5 oga-low-spec-pterosaur/oga-low-spec-pterosaur.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Magic Cane (slug oga-magic-cane), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/magic-cane
+- 저장: assets-3d-lowpoly-5 oga-magic-cane/oga-magic-cane.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Medieval Buildings Pack (slug oga-medieval-buildings-pack), 라이선스: CC0, 제작자: System G6
+- 출처: https://opengameart.org/content/medieval-buildings-pack
+- 저장: assets-3d-lowpoly-5 releases/download/oga-medieval-buildings-pack-v1/oga-medieval-buildings-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: My first sword done step by step. (slug oga-my-first-sword-done-step-by-step), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/my-first-sword-done-step-by-step
+- 저장: assets-3d-lowpoly-5 oga-my-first-sword-done-step-by-step/oga-my-first-sword-done-step-by-step.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: NaturalMotion's Euphoria lookalike model (slug oga-naturalmotions-euphoria-lookalike-model), 라이선스: CC0, 제작자: TimDev
+- 출처: https://opengameart.org/content/naturalmotions-euphoria-lookalike-model
+- 저장: assets-3d-lowpoly-5 oga-naturalmotions-euphoria-lookalike-model/oga-naturalmotions-euphoria-lookalike-model.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Normal Mushroom (slug oga-normal-mushroom), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/normal-mushroom
+- 저장: assets-3d-lowpoly-5 oga-normal-mushroom/oga-normal-mushroom.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: NPC male Steve (slug oga-npc-male-steve), 라이선스: CC0, 제작자: supersteve
+- 출처: https://opengameart.org/content/npc-male-steve
+- 저장: assets-3d-lowpoly-5 oga-npc-male-steve/oga-npc-male-steve.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Pirate Spaceship (slug oga-pirate-spaceship), 라이선스: CC0, 제작자: 3DPyramid
+- 출처: https://opengameart.org/content/pirate-spaceship
+- 저장: assets-3d-lowpoly-5 oga-pirate-spaceship/oga-pirate-spaceship.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Potion 3D (slug oga-potion-3d), 라이선스: CC0, 제작자: psygnosys
+- 출처: https://opengameart.org/content/potion-3d
+- 저장: assets-3d-lowpoly-5 oga-potion-3d/oga-potion-3d.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Prcessingboard (slug oga-prcessingboard), 라이선스: CC0, 제작자: Tizzalicious
+- 출처: https://opengameart.org/content/prcessingboard
+- 저장: assets-3d-lowpoly-5 oga-prcessingboard/oga-prcessingboard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Radiation Sign (slug oga-radiation-sign), 라이선스: CC0, 제작자: Tizzalicious
+- 출처: https://opengameart.org/content/radiation-sign
+- 저장: assets-3d-lowpoly-5 oga-radiation-sign/oga-radiation-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Rizy's Art Collection (just updated) (slug oga-rizys-art-collection-just-updated), 라이선스: CC0, 제작자: Rizy
+- 출처: https://opengameart.org/content/rizys-art-collection-just-updated
+- 저장: assets-3d-lowpoly-5 releases/download/oga-rizys-art-collection-just-updated-v1/oga-rizys-art-collection-just-updated.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Sci-fi airship (slug oga-sci-fi-airship), 라이선스: CC0, 제작자: Rizy
+- 출처: https://opengameart.org/content/sci-fi-airship
+- 저장: assets-3d-lowpoly-5 oga-sci-fi-airship/oga-sci-fi-airship.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Spork (Spoon + Fork) (slug oga-spork-spoon-fork), 라이선스: CC0, 제작자: radiatoryang
+- 출처: https://opengameart.org/content/spork-spoon-fork
+- 저장: assets-3d-lowpoly-5 oga-spork-spoon-fork/oga-spork-spoon-fork.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Strange Art no deep meaning. (slug oga-strange-art-no-deep-meaning), 라이선스: CC0, 제작자: Rizy
+- 출처: https://opengameart.org/content/strange-art-no-deep-meaning
+- 저장: assets-3d-lowpoly-5 releases/download/oga-strange-art-no-deep-meaning-v1/oga-strange-art-no-deep-meaning.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: stucco old house low poly (slug oga-stucco-old-house-low-poly), 라이선스: CC0, 제작자: carlosjorgereis
+- 출처: https://opengameart.org/content/stucco-old-house-low-poly
+- 저장: assets-3d-lowpoly-5 oga-stucco-old-house-low-poly/oga-stucco-old-house-low-poly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Sword Three (slug oga-sword-three), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/sword-three
+- 저장: assets-3d-lowpoly-5 oga-sword-three/oga-sword-three.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Sword Two (slug oga-sword-two), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/sword-two
+- 저장: assets-3d-lowpoly-5 oga-sword-two/oga-sword-two.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: The simplest blender game flight simulator (slug oga-the-simplest-blender-game-flight-simulator), 라이선스: CC0, 제작자: mfonasd
+- 출처: https://opengameart.org/content/the-simplest-blender-game-flight-simulator
+- 저장: assets-3d-lowpoly-5 oga-the-simplest-blender-game-flight-simulator/oga-the-simplest-blender-game-flight-simulator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Twin turboprop rigged airplane. Low poly. (slug oga-twin-turboprop-rigged-airplane-low-poly), 라이선스: CC0, 제작자: mfonasd
+- 출처: https://opengameart.org/content/twin-turboprop-rigged-airplane-low-poly
+- 저장: assets-3d-lowpoly-5 oga-twin-turboprop-rigged-airplane-low-poly/oga-twin-turboprop-rigged-airplane-low-poly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: wdf 21 flight simulator game (slug oga-wdf-21-flight-simulator-game), 라이선스: CC0, 제작자: mfonasd
+- 출처: https://opengameart.org/content/wdf-21-flight-simulator-game
+- 저장: assets-3d-lowpoly-5 releases/download/oga-wdf-21-flight-simulator-game-v1/oga-wdf-21-flight-simulator-game.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Weapons Super Pack (slug oga-weapons-super-pack), 라이선스: CC0, 제작자: GamerCat
+- 출처: https://opengameart.org/content/weapons-super-pack
+- 저장: assets-3d-lowpoly-5 oga-weapons-super-pack/oga-weapons-super-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 팩: Wood Mug (slug oga-wood-mug), 라이선스: CC0, 제작자: rehcub
+- 출처: https://opengameart.org/content/wood-mug
+- 저장: assets-3d-lowpoly-5 oga-wood-mug/oga-wood-mug.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6587→6626, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-17 자동 수집 등록 (38팩, 2026-12-25 17:59 KST)
 
 - 팩: Cafe customer (r-base) (slug cafe-customer-r-base), 라이선스: CC-BY 4.0, 제작자: Polyfork

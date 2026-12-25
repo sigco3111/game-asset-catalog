@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261225-10 자동 수집 등록 (3팩, 2026-12-25 10:51 KST)
+
+- 팩: Rockefeller Center, New York (slug rockefeller-center-new-york), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/rockefeller-center-new-york-1ccd48
+- 저장: assets-3d-polyfork rockefeller-center-new-york/rockefeller-center-new-york.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6470→6473, 기존 행 불변 확인
+- 팩: Samurai bear (slug samurai-bear), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/samurai-bear-base
+- 저장: assets-3d-polyfork samurai-bear/samurai-bear.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6470→6473, 기존 행 불변 확인
+- 팩: Transatlantic Ocean Liner (slug transatlantic-ocean-liner), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/transatlantic-ocean-liner-bb34cd
+- 저장: assets-3d-polyfork transatlantic-ocean-liner/transatlantic-ocean-liner.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6470→6473, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261225-06 자동 수집 등록 (38팩, 2026-12-25 06:34 KST)
 
 - 팩: Biblioteca Nacional, Santiago (slug biblioteca-nacional-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork

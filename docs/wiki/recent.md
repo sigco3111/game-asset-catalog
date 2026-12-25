@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ac46e90180b2cd702f3a525d09d8dae1a3d5cd4d`
+> generated from `catalog.csv@6dbbd64a4093648fe4b110a1133a15b9eebf2fe7`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -52,7 +52,10 @@
 | [Corner Shop and Bakery](https://polyfork.dev/asset/corner-shop-and-bakery-d71fb5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/corner-shop-and-bakery/corner-shop-and-bakery.zip) | 2026-12-25 |
 | [Glowing manta ray](https://polyfork.dev/asset/glowing-manta-ray-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/glowing-manta-ray/glowing-manta-ray.zip) | 2026-12-25 |
 | [Japanese samurai](https://polyfork.dev/asset/japanese-samurai-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/japanese-samurai/japanese-samurai.zip) | 2026-12-25 |
+| [Rockefeller Center, New York](https://polyfork.dev/asset/rockefeller-center-new-york-1ccd48) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rockefeller-center-new-york/rockefeller-center-new-york.zip) | 2026-12-25 |
+| [Samurai bear](https://polyfork.dev/asset/samurai-bear-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samurai-bear/samurai-bear.zip) | 2026-12-25 |
 | [Street vendor](https://polyfork.dev/asset/street-vendor-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/street-vendor/street-vendor.zip) | 2026-12-25 |
+| [Transatlantic Ocean Liner](https://polyfork.dev/asset/transatlantic-ocean-liner-bb34cd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/transatlantic-ocean-liner/transatlantic-ocean-liner.zip) | 2026-12-25 |
 | [Trident Rack](https://polyfork.dev/asset/trident-rack-0f14fd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trident-rack/trident-rack.zip) | 2026-12-25 |
 | [일일 스프라이트 데모 · 네온 무용수](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-neon-performer-128-64.zip) | 2026-12-25 |
 | [일일 스프라이트 데모 · 들판 허수아비](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-field-scarecrow-128-64.zip) | 2026-12-25 |
@@ -110,6 +113,3 @@
 | [Cavalry Hand Shield](https://polyfork.dev/asset/cavalry-hand-shield-b057de) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cavalry-hand-shield/cavalry-hand-shield.zip) | 2026-12-24 |
 | [Cavalry Unit Standard](https://polyfork.dev/asset/cavalry-unit-standard-35cbd2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cavalry-unit-standard/cavalry-unit-standard.zip) | 2026-12-24 |
 | [Cave House Front](https://polyfork.dev/asset/cave-house-front-ed6b36) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cave-house-front/cave-house-front.zip) | 2026-12-24 |
-| [Cave Overhang Arch](https://polyfork.dev/asset/cave-overhang-arch-b3ef4e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cave-overhang-arch/cave-overhang-arch.zip) | 2026-12-24 |
-| [Cave Rock Wall](https://polyfork.dev/asset/ruined-lair-wall-176561) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cave-rock-wall/cave-rock-wall.zip) | 2026-12-24 |
-| [Cazuela Pot](https://polyfork.dev/asset/cazuela-pot-79f0ee) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cazuela-pot/cazuela-pot.zip) | 2026-12-24 |

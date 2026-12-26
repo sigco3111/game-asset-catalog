@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@28a8416ac6d4ffb076c833326cd57934fd26936b`
+> generated from `catalog.csv@7d1edbdfbdd7ad63709f18807056f4de11d33d9a`
 
 # 3D 탈것 모음
 

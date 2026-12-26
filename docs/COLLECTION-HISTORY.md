@@ -1,5 +1,157 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261227-08 자동 수집 등록 (37팩, 2026-12-27 08:40 KST)
+
+- 팩: Barrio Lastarria Neoclassical Townhouse (slug barrio-lastarria-neoclassical-townhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrio-lastarria-neoclassical-townhouse-cb0e8b
+- 저장: assets-3d-polyfork barrio-lastarria-neoclassical-townhouse/barrio-lastarria-neoclassical-townhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Clubhouse (slug clubhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clubhouse-8570d2
+- 저장: assets-3d-polyfork clubhouse/clubhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: CO2 Incubator (slug co2-incubator), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/co2-incubator-198c16
+- 저장: assets-3d-polyfork co2-incubator/co2-incubator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coal Lump (slug coal-lump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coal-lump-8a35e7
+- 저장: assets-3d-polyfork coal-lump/coal-lump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coal Merchant's Bin (slug coal-merchant-s-bin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coal-merchant-s-bin-c79aea
+- 저장: assets-3d-polyfork coal-merchant-s-bin/coal-merchant-s-bin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coal Seam Deposit (slug coal-seam-deposit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coal-seam-deposit-1577c4
+- 저장: assets-3d-polyfork coal-seam-deposit/coal-seam-deposit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coal Stage (slug coal-stage), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coal-stage-2789f5
+- 저장: assets-3d-polyfork coal-stage/coal-stage.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coal Tender (slug coal-tender), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coal-tender-0e3647
+- 저장: assets-3d-polyfork coal-tender/coal-tender.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coast-To-Coast Overflow Weir (slug coast-to-coast-overflow-weir), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coast-to-coast-overflow-2f9bd9
+- 저장: assets-3d-polyfork coast-to-coast-overflow-weir/coast-to-coast-overflow-weir.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coat Peg Rail (slug coat-peg-rail), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coat-peg-rail-5e07ae
+- 저장: assets-3d-polyfork coat-peg-rail/coat-peg-rail.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coat Rack (slug coat-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coat-rack-57bbbc
+- 저장: assets-3d-polyfork coat-rack/coat-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Cobbled Street Tile (slug cobbled-street-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cobbled-street-tile-054385
+- 저장: assets-3d-polyfork cobbled-street-tile/cobbled-street-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Cobbled Yard Tile (slug cobbled-yard-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cobbled-yard-tile-d00544
+- 저장: assets-3d-polyfork cobbled-yard-tile/cobbled-yard-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Cobblestone Street Tile (slug cobblestone-street-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cobblestone-street-tile-c1dca2
+- 저장: assets-3d-polyfork cobblestone-street-tile/cobblestone-street-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Cobra-Head Street Light (slug cobra-head-street-light), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cobra-head-street-light-3e25b8
+- 저장: assets-3d-polyfork cobra-head-street-light/cobra-head-street-light.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Cobweb Drape (slug cobweb-drape), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cobweb-drape-f65d43
+- 저장: assets-3d-polyfork cobweb-drape/cobweb-drape.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Cocktail Server (slug cocktail-server), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cocktail-server-eb211b
+- 저장: assets-3d-polyfork cocktail-server/cocktail-server.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coelacanth (slug coelacanth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coelacanth-base
+- 저장: assets-3d-polyfork coelacanth/coelacanth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coffee Cup (slug coffee-cup), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coffee-cup-90be67
+- 저장: assets-3d-polyfork coffee-cup/coffee-cup.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coffee Grinder (slug coffee-grinder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coffee-grinder-6f962a
+- 저장: assets-3d-polyfork coffee-grinder/coffee-grinder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coffee Kiosk (slug coffee-kiosk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coffee-kiosk-406d3e
+- 저장: assets-3d-polyfork coffee-kiosk/coffee-kiosk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coffee Lab (slug coffee-lab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coffee-lab-97e9a4
+- 저장: assets-3d-polyfork coffee-lab/coffee-lab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coffered Ceiling Panel (slug coffered-ceiling-panel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coffered-ceiling-panel-b3510f
+- 저장: assets-3d-polyfork coffered-ceiling-panel/coffered-ceiling-panel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coffin Prop (slug coffin-prop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coffin-prop-d62082
+- 저장: assets-3d-polyfork coffin-prop/coffin-prop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coiled Dragon Pillar (slug coiled-dragon-pillar), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coiled-dragon-pillar-7d526a
+- 저장: assets-3d-polyfork coiled-dragon-pillar/coiled-dragon-pillar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coin Hoard Heap (slug coin-hoard-heap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coin-hoard-heap-07b6e4
+- 저장: assets-3d-polyfork coin-hoard-heap/coin-hoard-heap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coin Locker Bank (slug coin-locker-bank), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coin-locker-bank-0d0d51
+- 저장: assets-3d-polyfork coin-locker-bank/coin-locker-bank.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Coin Pouch (slug coin-pouch), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coin-pouch-be4dd8
+- 저장: assets-3d-polyfork coin-pouch/coin-pouch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Collapse Rubble Mound (slug collapse-rubble-mound), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/collapse-rubble-mound-4fbfed
+- 저장: assets-3d-polyfork collapse-rubble-mound/collapse-rubble-mound.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Colonial House (slug colonial-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colonial-house-d6f8fd
+- 저장: assets-3d-polyfork colonial-house/colonial-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Colonial Lamp Post (slug colonial-lamp-post), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colonial-lamp-post-eb85f8
+- 저장: assets-3d-polyfork colonial-lamp-post/colonial-lamp-post.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Colonnade Run (slug colonnade-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colonnade-run-d765e3
+- 저장: assets-3d-polyfork colonnade-run/colonnade-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Colour-Light Signal (slug colour-light-signal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colour-light-signal-713276
+- 저장: assets-3d-polyfork colour-light-signal/colour-light-signal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Colour Swatch Picker (slug colour-swatch-picker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colour-swatch-picker-118762
+- 저장: assets-3d-polyfork colour-swatch-picker/colour-swatch-picker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Column Radiator (slug column-radiator), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/column-radiator-18af7e
+- 저장: assets-3d-polyfork column-radiator/column-radiator.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Mumbai Bazaar Shops with Flats Above (slug mumbai-bazaar-shops-with-flats-above), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94
+- 저장: assets-3d-polyfork mumbai-bazaar-shops-with-flats-above/mumbai-bazaar-shops-with-flats-above.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 팩: Wrought-Iron Park Fence Run (slug wrought-iron-park-fence-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f
+- 저장: assets-3d-polyfork wrought-iron-park-fence-run/wrought-iron-park-fence-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6852→6889, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261227-04 자동 수집 등록 (3팩, 2026-12-27 04:43 KST)
 
 - 팩: Chinese White Poplar Street Tree (slug chinese-white-poplar-street-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0cb578be2c0c21230af541209fcf68df45af41ef`
+> generated from `catalog.csv@f5a7eab7003b17a3f5aa2ffcb664770f18b51206`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6838개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6844개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,8 +16,8 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 5169 | 0 | 예 |
-| cc-by | CC-BY | 1515 | 1515 | 예 |
+| cc0 | CC0 | 5172 | 0 | 예 |
+| cc-by | CC-BY | 1518 | 1518 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -28,8 +28,8 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 5157 |
-| CC-BY 4.0 | cc-by | O | 1268 |
+| CC0 | cc0 | X | 5160 |
+| CC-BY 4.0 | cc-by | O | 1271 |
 | CC-BY 3.0 | cc-by | O | 228 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
@@ -60,7 +60,7 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1664개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1667개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -177,6 +177,7 @@
 | [Godot low poly scene](https://opengameart.org/content/godot-low-poly-scene) | aztecsensei | CC-BY 3.0 | required: aztecsensei (OpenGameArt) https://opengameart.org/content/godot-low-poly-scene | 2026-12-26 |
 | [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | Polyfork | CC-BY 4.0 | Green Pesero Microbus by Polyfork (https://polyfork.dev/asset/green-pesero-microbus-7cf991), CC BY 4.0 | 2026-12-26 |
 | [Hand Painted Low Poly Weapon Pack](https://opengameart.org/content/hand-painted-low-poly-weapon-pack) | OivaK | CC-BY 3.0 | required: OivaK (OpenGameArt) https://opengameart.org/content/hand-painted-low-poly-weapon-pack | 2026-12-26 |
+| [Hardsuit explorer](https://polyfork.dev/asset/hardsuit-explorer-base) | Polyfork | CC-BY 4.0 | Hardsuit explorer by Polyfork (https://polyfork.dev/asset/hardsuit-explorer-base), CC BY 4.0 | 2026-12-26 |
 | [HCK Low Poly House #2](https://opengameart.org/content/hck-low-poly-house-2) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-2 | 2026-12-26 |
 | [HCK Low Poly House #3](https://opengameart.org/content/hck-low-poly-house-3) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-3 | 2026-12-26 |
 | [Horothyme Herb](https://opengameart.org/content/horothyme-herb) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/horothyme-herb | 2026-12-26 |
@@ -185,6 +186,8 @@
 | [House broken lowpoly](https://opengameart.org/content/house-broken-lowpoly) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-broken-lowpoly | 2026-12-26 |
 | [House lowpoly fbx](https://opengameart.org/content/house-lowpoly-fbx) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-lowpoly-fbx | 2026-12-26 |
 | [hunting bow and arrow](https://opengameart.org/content/hunting-bow-and-arrow) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/hunting-bow-and-arrow | 2026-12-26 |
+| [Hutong Sightseeing Pedicab](https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763) | Polyfork | CC-BY 4.0 | Hutong Sightseeing Pedicab by Polyfork (https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763), CC BY 4.0 | 2026-12-26 |
+| [Jungle guide](https://polyfork.dev/asset/jungle-guide-base) | Polyfork | CC-BY 4.0 | Jungle guide by Polyfork (https://polyfork.dev/asset/jungle-guide-base), CC BY 4.0 | 2026-12-26 |
 | [kitchen](https://opengameart.org/content/kitchen) | PaoloBalog | CC-BY 3.0 | required: PaoloBalog (OpenGameArt) https://opengameart.org/content/kitchen | 2026-12-26 |
 | [Lionguard Shield](https://opengameart.org/content/lionguard-shield) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/lionguard-shield | 2026-12-26 |
 | [Little Brown Bird](https://opengameart.org/content/little-brown-bird) | Commander\_Corvus | CC-BY 3.0 | required: Commander\_Corvus (OpenGameArt) https://opengameart.org/content/little-brown-bird | 2026-12-26 |

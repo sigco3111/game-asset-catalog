@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261227-00 자동 수집 등록 (3팩, 2026-12-27 00:18 KST)
+
+- 팩: Hardsuit explorer (slug hardsuit-explorer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hardsuit-explorer-base
+- 저장: assets-3d-polyfork hardsuit-explorer/hardsuit-explorer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6841→6844, 기존 행 불변 확인
+- 팩: Hutong Sightseeing Pedicab (slug hutong-sightseeing-pedicab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763
+- 저장: assets-3d-polyfork hutong-sightseeing-pedicab/hutong-sightseeing-pedicab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6841→6844, 기존 행 불변 확인
+- 팩: Jungle guide (slug jungle-guide), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/jungle-guide-base
+- 저장: assets-3d-polyfork jungle-guide/jungle-guide.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6841→6844, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261226-21 자동 수집 등록 (41팩, 2026-12-26 21:58 KST)
 
 - 팩: 3D Hexagonal tiles (slug oga-3d-hexagonal-tiles), 라이선스: CC-BY 3.0, 제작자: cicciobiliccio

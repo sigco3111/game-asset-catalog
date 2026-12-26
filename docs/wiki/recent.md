@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0cb578be2c0c21230af541209fcf68df45af41ef`
+> generated from `catalog.csv@f5a7eab7003b17a3f5aa2ffcb664770f18b51206`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 전파 중계원](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-signal-reporter-128-64.zip) | 2026-12-27 |
 | [1990s Blue-Glass Office Block](https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-blue-glass-office-block/1990s-blue-glass-office-block.zip) | 2026-12-26 |
 | [3D dungeon debris - gibs](https://opengameart.org/content/3d-dungeon-debris-gibs) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-dungeon-debris-gibs/oga-3d-dungeon-debris-gibs.zip) | 2026-12-26 |
 | [3D Hexagonal tiles](https://opengameart.org/content/3d-hexagonal-tiles) | `model-3d` | cicciobiliccio | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-hexagonal-tiles/oga-3d-hexagonal-tiles.zip) | 2026-12-26 |
@@ -112,4 +113,3 @@
 | [Closed-Fist Sculpture](https://polyfork.dev/asset/closed-fist-sculpture-69e6f3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/closed-fist-sculpture/closed-fist-sculpture.zip) | 2026-12-26 |
 | [Clothes Line](https://polyfork.dev/asset/clothes-line-ee47e4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clothes-line/clothes-line.zip) | 2026-12-26 |
 | [Clownfish](https://polyfork.dev/asset/clownfish-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clownfish/clownfish.zip) | 2026-12-26 |
-| [Club and Mace](https://polyfork.dev/asset/club-and-mace-34b88c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/club-and-mace/club-and-mace.zip) | 2026-12-26 |

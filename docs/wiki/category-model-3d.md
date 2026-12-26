@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0cb578be2c0c21230af541209fcf68df45af41ef`
+> generated from `catalog.csv@f5a7eab7003b17a3f5aa2ffcb664770f18b51206`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5053개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5056개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5053개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5056개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -134,6 +134,7 @@
 | [Godot low poly scene](https://opengameart.org/content/godot-low-poly-scene) | `model-3d` | aztecsensei | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-godot-low-poly-scene-v1/oga-godot-low-poly-scene.zip) | 2026-12-26 |
 | [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/green-pesero-microbus/green-pesero-microbus.zip) | 2026-12-26 |
 | [Hand Painted Low Poly Weapon Pack](https://opengameart.org/content/hand-painted-low-poly-weapon-pack) | `model-3d` | OivaK | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-hand-painted-low-poly-weapon-pack-v1/oga-hand-painted-low-poly-weapon-pack.zip) | 2026-12-26 |
+| [Hardsuit explorer](https://polyfork.dev/asset/hardsuit-explorer-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hardsuit-explorer/hardsuit-explorer.zip) | 2026-12-26 |
 | [HCK Low Poly House #2](https://opengameart.org/content/hck-low-poly-house-2) | `model-3d` | hernandack | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-hck-low-poly-house-2/oga-hck-low-poly-house-2.zip) | 2026-12-26 |
 | [HCK Low Poly House #3](https://opengameart.org/content/hck-low-poly-house-3) | `model-3d` | hernandack | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-hck-low-poly-house-3/oga-hck-low-poly-house-3.zip) | 2026-12-26 |
 | [Horothyme Herb](https://opengameart.org/content/horothyme-herb) | `model-3d` | the\_mazander\_man | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-horothyme-herb/oga-horothyme-herb.zip) | 2026-12-26 |
@@ -142,7 +143,9 @@
 | [House broken lowpoly](https://opengameart.org/content/house-broken-lowpoly) | `model-3d` | knik1985 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-house-broken-lowpoly-v1/oga-house-broken-lowpoly.zip) | 2026-12-26 |
 | [House lowpoly fbx](https://opengameart.org/content/house-lowpoly-fbx) | `model-3d` | knik1985 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-house-lowpoly-fbx/oga-house-lowpoly-fbx.zip) | 2026-12-26 |
 | [hunting bow and arrow](https://opengameart.org/content/hunting-bow-and-arrow) | `model-3d` | mute5548 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-hunting-bow-and-arrow-v1/oga-hunting-bow-and-arrow.zip) | 2026-12-26 |
+| [Hutong Sightseeing Pedicab](https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hutong-sightseeing-pedicab/hutong-sightseeing-pedicab.zip) | 2026-12-26 |
 | [Jet airplane](https://opengameart.org/content/jet-airplane) | `model-3d` | weirdybeardyman | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-jet-airplane/oga-jet-airplane.zip) | 2026-12-26 |
+| [Jungle guide](https://polyfork.dev/asset/jungle-guide-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jungle-guide/jungle-guide.zip) | 2026-12-26 |
 | [kitchen](https://opengameart.org/content/kitchen) | `model-3d` | PaoloBalog | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-kitchen/oga-kitchen.zip) | 2026-12-26 |
 | [Light Aircraft](https://opengameart.org/content/light-aircraft) | `model-3d` | weirdybeardyman | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-light-aircraft/oga-light-aircraft.zip) | 2026-12-26 |
 | [Lionguard Shield](https://opengameart.org/content/lionguard-shield) | `model-3d` | Dmitry.Porotnikov | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lionguard-shield/oga-lionguard-shield.zip) | 2026-12-26 |
@@ -414,6 +417,3 @@
 | [Wall Clock 3](https://opengameart.org/content/wall-clock-3) | `model-3d` | plaggy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-wall-clock-3-v1/oga-wall-clock-3.zip) | 2026-12-25 |
 | [wdf 21 flight simulator game](https://opengameart.org/content/wdf-21-flight-simulator-game) | `model-3d` | mfonasd | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-wdf-21-flight-simulator-game-v1/oga-wdf-21-flight-simulator-game.zip) | 2026-12-25 |
 | [Weapons Super Pack](https://opengameart.org/content/weapons-super-pack) | `model-3d` | GamerCat | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-weapons-super-pack/oga-weapons-super-pack.zip) | 2026-12-25 |
-| [Womina (Blender 3.2)](https://opengameart.org/content/womina-blender-32) | `model-3d` | Djsedj | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-womina-blender-32/oga-womina-blender-32.zip) | 2026-12-25 |
-| [Wood Mug](https://opengameart.org/content/wood-mug) | `model-3d` | rehcub | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-wood-mug/oga-wood-mug.zip) | 2026-12-25 |
-| [3D Barrel](https://opengameart.org/content/3d-barrel) | `model-3d` | kingthrillgore | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-barrel/oga-3d-barrel.zip) | 2026-12-24 |

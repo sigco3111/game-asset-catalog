@@ -1,8 +1,8 @@
 # game-asset-catalog
 
-> generated from `catalog.csv@26c137cfaa1576370b4e0edf281f1d7d26c05f3a` by tools/build_wiki.py (do not edit by hand)
+> generated from `catalog.csv@94a6565f640404191b0fc7b4547a1d24515d4963` by tools/build_wiki.py (do not edit by hand)
 
-Catalog of 6674 free game asset packs (2D sprites and tilesets, 3D models, UI and icons, sound effects, music, VFX) with source, author, licence and attribution data. Only redistributable licences are listed. The packs themselves live in sibling repos (assets-2d-pixel, assets-3d-lowpoly, assets-ui-icons, assets-audio, assets-2d-portraits, assets-code); this repo holds the index, the search site and a wiki.
+Catalog of 6714 free game asset packs (2D sprites and tilesets, 3D models, UI and icons, sound effects, music, VFX) with source, author, licence and attribution data. Only redistributable licences are listed. The packs themselves live in sibling repos (assets-2d-pixel, assets-3d-lowpoly, assets-ui-icons, assets-audio, assets-2d-portraits, assets-code); this repo holds the index, the search site and a wiki.
 
 ## Machine-readable data
 - Library site (search UI): https://sigco3111.github.io/game-asset-catalog/
@@ -34,8 +34,8 @@ Example: https://sigco3111.github.io/game-asset-catalog/?cat=sfx&fx=explosion&li
 ## Regenerate
 `python3 tools/build_index.py` (catalog.csv -> assets-index.json, assets-index.min.json, docs/index-report.md) then `python3 tools/build_wiki.py` (-> docs/wiki/*.md and this file). Python 3 stdlib only; output is deterministic. `python3 tools/build_wiki.py --check` validates links and counts.
 
-## Counts snapshot (catalog.csv@26c137cfaa1576370b4e0edf281f1d7d26c05f3a)
-- Assets: 6674; attribution required: 1526; AI-generated: 59
-- By licence family: cc0 5143, cc-by 1377, mit 98, gpl 12, other 44
-- By category: effect 149, sfx 272, music 325, voice 3, tileset-2d 146, sprite-2d 199, background-2d 32, map-2d 3, ui 239, icon 43, portrait 2, font 8, texture 78, model-3d 4893, character-3d 35, vehicle-3d 10, building-3d 23, board 5, puzzle 2, other 207
+## Counts snapshot (catalog.csv@94a6565f640404191b0fc7b4547a1d24515d4963)
+- Assets: 6714; attribution required: 1544; AI-generated: 59
+- By licence family: cc0 5165, cc-by 1395, mit 98, gpl 12, other 44
+- By category: effect 149, sfx 272, music 325, voice 3, tileset-2d 146, sprite-2d 199, background-2d 32, map-2d 3, ui 239, icon 43, portrait 2, font 8, texture 78, model-3d 4933, character-3d 35, vehicle-3d 10, building-3d 23, board 5, puzzle 2, other 207
 - By effect_kind: hit 52, impact 51, magic 119, explosion 74, fire 80, ice 31, lightning 43, wind 25, heal 17, laser 18, particle 42, smoke 19, aura 10, projectile 31, slash 11

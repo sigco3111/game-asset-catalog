@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f5a7eab7003b17a3f5aa2ffcb664770f18b51206`
+> generated from `catalog.csv@28a8416ac6d4ffb076c833326cd57934fd26936b`
 
 # 3D 모델 모음 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5056개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5059개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · **3쪽** · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5056개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5059개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Bus Stop Shelter (60dc63)](https://polyfork.dev/asset/bus-stop-shelter-60dc63) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bus-stop-shelter-60dc63/bus-stop-shelter-60dc63.zip) | 2026-12-22 |
+| [Bus Tub Trolley](https://polyfork.dev/asset/bus-tub-trolley-a37f63) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bus-tub-trolley/bus-tub-trolley.zip) | 2026-12-22 |
+| [Bush](https://polyfork.dev/asset/bush-8bb596) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bush/bush.zip) | 2026-12-22 |
 | [Business Hotel](https://polyfork.dev/asset/business-hotel-64a420) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/business-hotel/business-hotel.zip) | 2026-12-22 |
 | [Business Jet](https://polyfork.dev/asset/business-jet-684611) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/business-jet/business-jet.zip) | 2026-12-22 |
 | [Butterfly](https://polyfork.dev/asset/butterfly-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/butterfly/butterfly.zip) | 2026-12-22 |
@@ -414,6 +417,3 @@
 | [Aviation Fuel Tanker Truck](https://polyfork.dev/asset/aviation-fuel-tanker-truck-37ed29) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aviation-fuel-tanker-truck/aviation-fuel-tanker-truck.zip) | 2026-12-19 |
 | [Avocado](https://polyfork.dev/asset/avocado-85f504) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avocado/avocado.zip) | 2026-12-19 |
 | [Axe](https://polyfork.dev/asset/axe-b545d6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/axe/axe.zip) | 2026-12-19 |
-| [Axis Triad](https://polyfork.dev/asset/axis-triad-187443) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/axis-triad/axis-triad.zip) | 2026-12-19 |
-| [Azalea Bush](https://polyfork.dev/asset/azalea-bush-7bb14d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/azalea-bush/azalea-bush.zip) | 2026-12-19 |
-| [Azalea Hedge Planter Run](https://polyfork.dev/asset/azalea-hedge-planter-run-cb5c3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/azalea-hedge-planter-run/azalea-hedge-planter-run.zip) | 2026-12-19 |

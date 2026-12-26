@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261227-04 자동 수집 등록 (3팩, 2026-12-27 04:43 KST)
+
+- 팩: Chinese White Poplar Street Tree (slug chinese-white-poplar-street-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chinese-white-poplar-street-e10690
+- 저장: assets-3d-polyfork chinese-white-poplar-street-tree/chinese-white-poplar-street-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6848→6851, 기존 행 불변 확인
+- 팩: Neighbourhood auntie with shopping trolley (slug neighbourhood-auntie-with-shopping-trolley), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base
+- 저장: assets-3d-polyfork neighbourhood-auntie-with-shopping-trolley/neighbourhood-auntie-with-shopping-trolley.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6848→6851, 기존 행 불변 확인
+- 팩: Tlatelolco Housing Slab (slug tlatelolco-housing-slab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7
+- 저장: assets-3d-polyfork tlatelolco-housing-slab/tlatelolco-housing-slab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6848→6851, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261227-00 자동 수집 등록 (3팩, 2026-12-27 00:18 KST)
 
 - 팩: Hardsuit explorer (slug hardsuit-explorer), 라이선스: CC-BY 4.0, 제작자: Polyfork

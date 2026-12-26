@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f5a7eab7003b17a3f5aa2ffcb664770f18b51206`
+> generated from `catalog.csv@28a8416ac6d4ffb076c833326cd57934fd26936b`
 
 # 3D 모델 모음 (6쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5056개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5059개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · **6쪽** · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5056개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5059개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Muddy Autumn Forest (HDRI)](https://polyhaven.com/a/muddy_autumn_forest) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-muddy_autumn_forest-v1/polyhaven-muddy_autumn_forest.zip) | 2026-12-17 |
+| [Poly Haven Museum of Ethnography (HDRI)](https://polyhaven.com/a/museum_of_ethnography) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-museum_of_ethnography-v1/polyhaven-museum_of_ethnography.zip) | 2026-12-17 |
+| [Poly Haven Museum of History (HDRI)](https://polyhaven.com/a/museum_of_history) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-museum_of_history-v1/polyhaven-museum_of_history.zip) | 2026-12-17 |
 | [Poly Haven Museumplein (HDRI)](https://polyhaven.com/a/museumplein) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-museumplein-v1/polyhaven-museumplein.zip) | 2026-12-17 |
 | [Poly Haven Music Hall 01 (HDRI)](https://polyhaven.com/a/music_hall_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-music_hall_01-v1/polyhaven-music_hall_01.zip) | 2026-12-17 |
 | [Poly Haven Music Hall 02 (HDRI)](https://polyhaven.com/a/music_hall_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-music_hall_02-v1/polyhaven-music_hall_02.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Low poly 3D Pigeon model (rigged + animated) \[untextured\]](https://opengameart.org/content/low-poly-3d-pigeon-model-rigged-animated-untextured) | `model-3d` | mujtaba-io | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-3d-pigeon-model-rigged-animated-untextured/oga-low-poly-3d-pigeon-model-rigged-animated-untextured.zip) | 2026-12-16 |
 | [Low Poly Arena Assets](https://opengameart.org/content/low-poly-arena-assets) | `model-3d` | KillGorack | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-low-poly-arena-assets-v1/oga-low-poly-arena-assets.zip) | 2026-12-16 |
 | [Low poly biplane airplane model](https://opengameart.org/content/low-poly-biplane-airplane-model) | `model-3d` | mujtaba-io | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-low-poly-biplane-airplane-model/oga-low-poly-biplane-airplane-model.zip) | 2026-12-16 |
-| [low poly coconut tree](https://opengameart.org/content/low-poly-coconut-tree) | `model-3d` | mujtaba-io | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-coconut-tree/oga-low-poly-coconut-tree.zip) | 2026-12-16 |
-| [low poly fokker triplane](https://opengameart.org/content/low-poly-fokker-triplane) | `model-3d` | mujtaba-io | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-fokker-triplane/oga-low-poly-fokker-triplane.zip) | 2026-12-16 |
-| [Low Poly Papaya](https://opengameart.org/content/low-poly-papaya) | `model-3d` | JellyLion | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-papaya/oga-low-poly-papaya.zip) | 2026-12-16 |

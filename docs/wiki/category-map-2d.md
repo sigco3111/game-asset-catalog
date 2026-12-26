@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f5a7eab7003b17a3f5aa2ffcb664770f18b51206`
+> generated from `catalog.csv@28a8416ac6d4ffb076c833326cd57934fd26936b`
 
 # 2D 맵 모음
 

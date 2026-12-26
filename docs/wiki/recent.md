@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f5a7eab7003b17a3f5aa2ffcb664770f18b51206`
+> generated from `catalog.csv@28a8416ac6d4ffb076c833326cd57934fd26936b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,7 +13,14 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Chinese White Poplar Street Tree](https://polyfork.dev/asset/chinese-white-poplar-street-e10690) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-white-poplar-street-tree/chinese-white-poplar-street-tree.zip) | 2026-12-27 |
+| [Neighbourhood auntie with shopping trolley](https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/neighbourhood-auntie-with-shopping-trolley/neighbourhood-auntie-with-shopping-trolley.zip) | 2026-12-27 |
+| [Tlatelolco Housing Slab](https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/tlatelolco-housing-slab/tlatelolco-housing-slab.zip) | 2026-12-27 |
+| [일일 스프라이트 데모 · 서커스 광대](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-circus-jester-128-64.zip) | 2026-12-27 |
+| [일일 스프라이트 데모 · 잎사귀 채집꾼](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-leaf-gatherer-128-64.zip) | 2026-12-27 |
+| [일일 스프라이트 데모 · 잿불 악동](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-ember-imp-128-64.zip) | 2026-12-27 |
 | [일일 스프라이트 데모 · 전파 중계원](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-signal-reporter-128-64.zip) | 2026-12-27 |
+| [일일 스프라이트 데모 · 해변 관리인](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-beach-steward-128-64.zip) | 2026-12-27 |
 | [1990s Blue-Glass Office Block](https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-blue-glass-office-block/1990s-blue-glass-office-block.zip) | 2026-12-26 |
 | [3D dungeon debris - gibs](https://opengameart.org/content/3d-dungeon-debris-gibs) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-dungeon-debris-gibs/oga-3d-dungeon-debris-gibs.zip) | 2026-12-26 |
 | [3D Hexagonal tiles](https://opengameart.org/content/3d-hexagonal-tiles) | `model-3d` | cicciobiliccio | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-hexagonal-tiles/oga-3d-hexagonal-tiles.zip) | 2026-12-26 |
@@ -106,10 +113,3 @@
 | [Clock Tower](https://polyfork.dev/asset/clock-tower-752081) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clock-tower/clock-tower.zip) | 2026-12-26 |
 | [Clockwork Back Plate](https://polyfork.dev/asset/clockwork-back-plate-92537f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-back-plate/clockwork-back-plate.zip) | 2026-12-26 |
 | [Clockwork Cuff Bracelet](https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-cuff-bracelet/clockwork-cuff-bracelet.zip) | 2026-12-26 |
-| [Clockwork Finger Set](https://polyfork.dev/asset/small-pipe-joint-e037a0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-finger-set/clockwork-finger-set.zip) | 2026-12-26 |
-| [Clockwork Hand Adornments Loadout](https://polyfork.dev/asset/clockwork-hand-adornments-loadout-f66238) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-hand-adornments-loadout/clockwork-hand-adornments-loadout.zip) | 2026-12-26 |
-| [Clockwork Index Finger](https://polyfork.dev/asset/clockwork-index-finger-29f445) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-index-finger/clockwork-index-finger.zip) | 2026-12-26 |
-| [Clockwork Palm](https://polyfork.dev/asset/riveted-grip-pad-1c0abc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clockwork-palm/clockwork-palm.zip) | 2026-12-26 |
-| [Closed-Fist Sculpture](https://polyfork.dev/asset/closed-fist-sculpture-69e6f3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/closed-fist-sculpture/closed-fist-sculpture.zip) | 2026-12-26 |
-| [Clothes Line](https://polyfork.dev/asset/clothes-line-ee47e4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clothes-line/clothes-line.zip) | 2026-12-26 |
-| [Clownfish](https://polyfork.dev/asset/clownfish-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clownfish/clownfish.zip) | 2026-12-26 |

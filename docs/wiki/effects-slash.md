@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@254e7270b6d173211e92c5d0f9ed93a9b3672c37`
+> generated from `catalog.csv@26c137cfaa1576370b4e0edf281f1d7d26c05f3a`
 
 # 베기 이펙트 모음
 

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@254e7270b6d173211e92c5d0f9ed93a9b3672c37`
+> generated from `catalog.csv@26c137cfaa1576370b4e0edf281f1d7d26c05f3a`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -14,6 +14,8 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Agapanthus Clump](https://polyfork.dev/asset/agapanthus-clump-97e5d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agapanthus-clump/agapanthus-clump.zip) | 2026-12-26 |
+| [Avenida de Mayo Iron Lamp](https://polyfork.dev/asset/avenida-de-mayo-iron-b84664) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avenida-de-mayo-iron-lamp/avenida-de-mayo-iron-lamp.zip) | 2026-12-26 |
+| [Barrio Shops with Flats Above](https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrio-shops-with-flats-above/barrio-shops-with-flats-above.zip) | 2026-12-26 |
 | [Canary Island Date Palm](https://polyfork.dev/asset/canary-island-date-palm-552d70) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/canary-island-date-palm/canary-island-date-palm.zip) | 2026-12-26 |
 | [Clapperboard Slate](https://polyfork.dev/asset/clapperboard-slate-ac5898) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clapperboard-slate/clapperboard-slate.zip) | 2026-12-26 |
 | [Clarinet](https://polyfork.dev/asset/clarinet-4e9b0b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clarinet/clarinet.zip) | 2026-12-26 |
@@ -52,6 +54,7 @@
 | [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mapocho-pedestrian-footbridge/mapocho-pedestrian-footbridge.zip) | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
 | [Queen](https://polyfork.dev/asset/queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/queen/queen.zip) | 2026-12-26 |
+| [Rio City Bus](https://polyfork.dev/asset/rio-city-bus-3b7ebf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rio-city-bus/rio-city-bus.zip) | 2026-12-26 |
 | [Samoyed](https://polyfork.dev/asset/samoyed-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samoyed/samoyed.zip) | 2026-12-26 |
 | [일일 스프라이트 데모 · 달빛 소녀](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-moon-girl-128-64.zip) | 2026-12-26 |
 | [일일 스프라이트 데모 · 매 정찰병](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-falcon-scout-128-64.zip) | 2026-12-26 |
@@ -110,6 +113,3 @@
 | [Chicken Coop](https://polyfork.dev/asset/chicken-coop-371f97) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chicken-coop/chicken-coop.zip) | 2026-12-25 |
 | [Chihuahua](https://polyfork.dev/asset/chihuahua-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chihuahua/chihuahua.zip) | 2026-12-25 |
 | [Child With A Painted Face](https://polyfork.dev/asset/child-with-a-painted-b8a19f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/child-with-a-painted-face/child-with-a-painted-face.zip) | 2026-12-25 |
-| [Child's Grave](https://polyfork.dev/asset/child-s-grave-d45e1a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/child-s-grave/child-s-grave.zip) | 2026-12-25 |
-| [Chile: Fiestas Patrias Terrain](https://polyfork.dev/asset/chile-fiestas-patrias-terrain-c8ce87) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chile-fiestas-patrias-terrain/chile-fiestas-patrias-terrain.zip) | 2026-12-25 |
-| [Chilean Flag on a Flagpole](https://polyfork.dev/asset/chilean-flag-on-a-8b9693) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chilean-flag-on-a-flagpole/chilean-flag-on-a-flagpole.zip) | 2026-12-25 |

@@ -1,23 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@254e7270b6d173211e92c5d0f9ed93a9b3672c37`
+> generated from `catalog.csv@26c137cfaa1576370b4e0edf281f1d7d26c05f3a`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4890개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4893개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4890개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4893개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [Agapanthus Clump](https://polyfork.dev/asset/agapanthus-clump-97e5d4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/agapanthus-clump/agapanthus-clump.zip) | 2026-12-26 |
+| [Avenida de Mayo Iron Lamp](https://polyfork.dev/asset/avenida-de-mayo-iron-b84664) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avenida-de-mayo-iron-lamp/avenida-de-mayo-iron-lamp.zip) | 2026-12-26 |
+| [Barrio Shops with Flats Above](https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrio-shops-with-flats-above/barrio-shops-with-flats-above.zip) | 2026-12-26 |
 | [Canary Island Date Palm](https://polyfork.dev/asset/canary-island-date-palm-552d70) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/canary-island-date-palm/canary-island-date-palm.zip) | 2026-12-26 |
 | [Clapperboard Slate](https://polyfork.dev/asset/clapperboard-slate-ac5898) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clapperboard-slate/clapperboard-slate.zip) | 2026-12-26 |
 | [Clarinet](https://polyfork.dev/asset/clarinet-4e9b0b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clarinet/clarinet.zip) | 2026-12-26 |
@@ -56,6 +58,7 @@
 | [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mapocho-pedestrian-footbridge/mapocho-pedestrian-footbridge.zip) | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/nine-headed-hydra-def8bf/nine-headed-hydra-def8bf.zip) | 2026-12-26 |
 | [Queen](https://polyfork.dev/asset/queen-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/queen/queen.zip) | 2026-12-26 |
+| [Rio City Bus](https://polyfork.dev/asset/rio-city-bus-3b7ebf) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rio-city-bus/rio-city-bus.zip) | 2026-12-26 |
 | [Samoyed](https://polyfork.dev/asset/samoyed-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/samoyed/samoyed.zip) | 2026-12-26 |
 | [3D torch](https://opengameart.org/content/3d-torch) | `model-3d` | inog | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-3d-torch/oga-3d-torch.zip) | 2026-12-25 |
 | [Advanced Dagger](https://opengameart.org/content/advanced-dagger) | `model-3d` | GamerCat | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-advanced-dagger/oga-advanced-dagger.zip) | 2026-12-25 |
@@ -414,6 +417,3 @@
 | [Random items created for Twitch Integrated Throwing System](https://opengameart.org/content/random-items-created-for-twitch-integrated-throwing-system) | `model-3d` | innkeeper\_aria | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-random-items-created-for-twitch-integrated-throwing-system/oga-random-items-created-for-twitch-integrated-throwing-system.zip) | 2026-12-24 |
 | [Refridgerator](https://opengameart.org/content/refridgerator) | `model-3d` | Teh\_Bucket | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-refridgerator/oga-refridgerator.zip) | 2026-12-24 |
 | [Ring Wall Tower](https://polyfork.dev/asset/ring-wall-tower-3bc4e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ring-wall-tower/ring-wall-tower.zip) | 2026-12-24 |
-| [Rooftop solar array](https://polyfork.dev/asset/rooftop-solar-array-7f0719) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/rooftop-solar-array/rooftop-solar-array.zip) | 2026-12-24 |
-| [Runes 3D](https://opengameart.org/content/runes-3d) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-runes-3d-v1/oga-runes-3d.zip) | 2026-12-24 |
-| [Simple Character 1](https://opengameart.org/content/simple-character-1-0) | `model-3d` | Rizy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-simple-character-1-0/oga-simple-character-1-0.zip) | 2026-12-24 |

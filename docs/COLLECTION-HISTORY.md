@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261226-17 자동 수집 등록 (38팩, 2026-12-26 17:39 KST)
+
+- 팩: 1990s Blue-Glass Office Block (slug 1990s-blue-glass-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57
+- 저장: assets-3d-polyfork 1990s-blue-glass-office-block/1990s-blue-glass-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Adobe Wine Bodega (slug adobe-wine-bodega), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/adobe-wine-bodega-3cf830
+- 저장: assets-3d-polyfork adobe-wine-bodega/adobe-wine-bodega.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Andesite Hill Boulder (slug andesite-hill-boulder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/andesite-hill-boulder-81148d
+- 저장: assets-3d-polyfork andesite-hill-boulder/andesite-hill-boulder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Art Deco Corner Apartment Building (slug art-deco-corner-apartment-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/art-deco-corner-apartment-2d00cd
+- 저장: assets-3d-polyfork art-deco-corner-apartment-building/art-deco-corner-apartment-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Barra Condominium Tower (slug barra-condominium-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barra-condominium-tower-15a073
+- 저장: assets-3d-polyfork barra-condominium-tower/barra-condominium-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Barrio Civico Ministry Block (slug barrio-civico-ministry-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrio-civico-ministry-block-f037b9
+- 저장: assets-3d-polyfork barrio-civico-ministry-block/barrio-civico-ministry-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Barrio Yungay Townhouse (slug barrio-yungay-townhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrio-yungay-townhouse-619ec6
+- 저장: assets-3d-polyfork barrio-yungay-townhouse/barrio-yungay-townhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Beachfront Coconut Kiosk (slug beachfront-coconut-kiosk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beachfront-coconut-kiosk-527fe7
+- 저장: assets-3d-polyfork beachfront-coconut-kiosk/beachfront-coconut-kiosk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Bellavista Mural Wall Run (slug bellavista-mural-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bellavista-mural-wall-run-c1c6b9
+- 저장: assets-3d-polyfork bellavista-mural-wall-run/bellavista-mural-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Boulevard Cast-Iron Bench (slug boulevard-cast-iron-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boulevard-cast-iron-bench-8125ca
+- 저장: assets-3d-polyfork boulevard-cast-iron-bench/boulevard-cast-iron-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Bund Heritage Cluster Lamp (slug bund-heritage-cluster-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bund-heritage-cluster-lamp-7f2550
+- 저장: assets-3d-polyfork bund-heritage-cluster-lamp/bund-heritage-cluster-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Ahwa Street Cafe Table Set (slug cairo-ahwa-street-cafe-table-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-ahwa-street-cafe-897cf0
+- 저장: assets-3d-polyfork cairo-ahwa-street-cafe-table-set/cairo-ahwa-street-cafe-table-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Corniche Bench (slug cairo-corniche-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-corniche-bench-25cb16
+- 저장: assets-3d-polyfork cairo-corniche-bench/cairo-corniche-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Ful Breakfast Cart (slug cairo-ful-breakfast-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-ful-breakfast-cart-9b1246
+- 저장: assets-3d-polyfork cairo-ful-breakfast-cart/cairo-ful-breakfast-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Mid-Century Office Building with Sunbreakers (slug cairo-mid-century-office-building-with-sunbreakers), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-mid-century-office-fee5b7
+- 저장: assets-3d-polyfork cairo-mid-century-office-building-with-sunbreakers/cairo-mid-century-office-building-with-sunbreakers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Neighbourhood Mosque with Minaret (slug cairo-neighbourhood-mosque-with-minaret), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-neighbourhood-mosque-with-ce6938
+- 저장: assets-3d-polyfork cairo-neighbourhood-mosque-with-minaret/cairo-neighbourhood-mosque-with-minaret.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Red-and-White City Bus (slug cairo-red-and-white-city-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-red-and-white-df264d
+- 저장: assets-3d-polyfork cairo-red-and-white-city-bus/cairo-red-and-white-city-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Red-Brick and Sand-Stucco Urban Apartment Block (slug cairo-red-brick-and-sand-stucco-urban-apartment-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-red-brick-and-929f6e
+- 저장: assets-3d-polyfork cairo-red-brick-and-sand-stucco-urban-apartment-block/cairo-red-brick-and-sand-stucco-urban-apartment-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Cairo Tower, Gezira (slug cairo-tower-gezira), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-tower-gezira-29ea05
+- 저장: assets-3d-polyfork cairo-tower-gezira/cairo-tower-gezira.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Capybara (slug capybara), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/capybara-base
+- 저장: assets-3d-polyfork capybara/capybara.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Centro Arcaded Office Block (slug centro-arcaded-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/centro-arcaded-office-block-cffcfb
+- 저장: assets-3d-polyfork centro-arcaded-office-block/centro-arcaded-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Centro Cultural GAM, Santiago (slug centro-cultural-gam-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/centro-cultural-gam-santiago-7e68a6
+- 저장: assets-3d-polyfork centro-cultural-gam-santiago/centro-cultural-gam-santiago.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Centro Histórico Twin-Lantern Lamp (slug centro-hist-rico-twin-lantern-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/centro-hist-rico-twin-b8a32a
+- 저장: assets-3d-polyfork centro-hist-rico-twin-lantern-lamp/centro-hist-rico-twin-lantern-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Centro Sobrado Shophouse (slug centro-sobrado-shophouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/centro-sobrado-shophouse-132bbb
+- 저장: assets-3d-polyfork centro-sobrado-shophouse/centro-sobrado-shophouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Chilean Suburban House (Las Condes) (slug chilean-suburban-house-las-condes), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chilean-suburban-house-las-368c6d
+- 저장: assets-3d-polyfork chilean-suburban-house-las-condes/chilean-suburban-house-las-condes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: China Art Museum, Shanghai (slug china-art-museum-shanghai), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/china-art-museum-shanghai-4bdc95
+- 저장: assets-3d-polyfork china-art-museum-shanghai/china-art-museum-shanghai.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Clipped Indian Laurel Street Tree (slug clipped-indian-laurel-street-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clipped-indian-laurel-street-7a029b
+- 저장: assets-3d-polyfork clipped-indian-laurel-street-tree/clipped-indian-laurel-street-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Clockwork Finger Set (slug clockwork-finger-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/small-pipe-joint-e037a0
+- 저장: assets-3d-polyfork clockwork-finger-set/clockwork-finger-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Clockwork Hand Adornments Loadout (slug clockwork-hand-adornments-loadout), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clockwork-hand-adornments-loadout-f66238
+- 저장: assets-3d-polyfork clockwork-hand-adornments-loadout/clockwork-hand-adornments-loadout.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Clockwork Index Finger (slug clockwork-index-finger), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clockwork-index-finger-29f445
+- 저장: assets-3d-polyfork clockwork-index-finger/clockwork-index-finger.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Clockwork Palm (slug clockwork-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/riveted-grip-pad-1c0abc
+- 저장: assets-3d-polyfork clockwork-palm/clockwork-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Closed-Fist Sculpture (slug closed-fist-sculpture), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/closed-fist-sculpture-69e6f3
+- 저장: assets-3d-polyfork closed-fist-sculpture/closed-fist-sculpture.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Clothes Line (slug clothes-line), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clothes-line-ee47e4
+- 저장: assets-3d-polyfork clothes-line/clothes-line.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Clownfish (slug clownfish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clownfish-base
+- 저장: assets-3d-polyfork clownfish/clownfish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Club and Mace (slug club-and-mace), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/club-and-mace-34b88c
+- 저장: assets-3d-polyfork club-and-mace/club-and-mace.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Club-Moss Mat (slug club-moss-mat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/club-moss-mat-edcb1b
+- 저장: assets-3d-polyfork club-moss-mat/club-moss-mat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Green Pesero Microbus (slug green-pesero-microbus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/green-pesero-microbus-7cf991
+- 저장: assets-3d-polyfork green-pesero-microbus/green-pesero-microbus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 팩: Party-Wall Apartment Block (slug party-wall-apartment-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/party-wall-apartment-block-cafb97
+- 저장: assets-3d-polyfork party-wall-apartment-block/party-wall-apartment-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6755→6793, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261226-16 자동 수집 등록 (41팩, 2026-12-26 16:57 KST)
 
 - 팩: Acoustic_Ceiling_Lighted (slug oga-acousticceilinglighted), 라이선스: CC-BY 3.0, 제작자: matchaboy

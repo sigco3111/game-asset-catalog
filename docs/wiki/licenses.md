@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@94a6565f640404191b0fc7b4547a1d24515d4963`
+> generated from `catalog.csv@c9cee45f9f3d84d36eebda497557ada782709a23`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6714개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6755개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 5165 | 0 | 예 |
-| cc-by | CC-BY | 1395 | 1395 | 예 |
+| cc-by | CC-BY | 1436 | 1436 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -30,7 +30,7 @@
 |---|---|---|---|
 | CC0 | cc0 | X | 5153 |
 | CC-BY 4.0 | cc-by | O | 1230 |
-| CC-BY 3.0 | cc-by | O | 146 |
+| CC-BY 3.0 | cc-by | O | 187 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
@@ -60,16 +60,28 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1544개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1585개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Acoustic\_Ceiling\_Lighted](https://opengameart.org/content/acousticceilinglighted) | matchaboy | CC-BY 3.0 | required: matchaboy (OpenGameArt) https://opengameart.org/content/acousticceilinglighted | 2026-12-26 |
 | [Agapanthus Clump](https://polyfork.dev/asset/agapanthus-clump-97e5d4) | Polyfork | CC-BY 4.0 | Agapanthus Clump by Polyfork (https://polyfork.dev/asset/agapanthus-clump-97e5d4), CC BY 4.0 | 2026-12-26 |
+| [Ak trio pack](https://opengameart.org/content/ak-trio-pack) | mightydinosaurcol | CC-BY 3.0 | required: mightydinosaurcol (OpenGameArt) https://opengameart.org/content/ak-trio-pack | 2026-12-26 |
+| [Aliens models](https://opengameart.org/content/aliens-models) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/aliens-models | 2026-12-26 |
+| [Anatinopter V1](https://opengameart.org/content/anatinopter-v1) | Meow33 | CC-BY 3.0 | required: Meow33 (OpenGameArt) https://opengameart.org/content/anatinopter-v1 | 2026-12-26 |
+| [Android Robot Mascot](https://opengameart.org/content/android-robot-mascot) | MarshReaper | CC-BY 3.0 | required: MarshReaper (OpenGameArt) https://opengameart.org/content/android-robot-mascot | 2026-12-26 |
 | [Avenida de Mayo Iron Lamp](https://polyfork.dev/asset/avenida-de-mayo-iron-b84664) | Polyfork | CC-BY 4.0 | Avenida de Mayo Iron Lamp by Polyfork (https://polyfork.dev/asset/avenida-de-mayo-iron-b84664), CC BY 4.0 | 2026-12-26 |
+| [Axe Not Rigged](https://opengameart.org/content/axe-not-rigged) | LuisarturoGM | CC-BY 3.0 | required: LuisarturoGM (OpenGameArt) https://opengameart.org/content/axe-not-rigged | 2026-12-26 |
+| [axe swing animation](https://opengameart.org/content/axe-swing-animation) | lovingameria | CC-BY 3.0 | required: lovingameria (OpenGameArt) https://opengameart.org/content/axe-swing-animation | 2026-12-26 |
+| [Ballista Bolt](https://opengameart.org/content/ballista-bolt) | Kutejnikov | CC-BY 3.0 | required: Kutejnikov (OpenGameArt) https://opengameart.org/content/ballista-bolt | 2026-12-26 |
 | [Barrio Shops with Flats Above](https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7) | Polyfork | CC-BY 4.0 | Barrio Shops with Flats Above by Polyfork (https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7), CC BY 4.0 | 2026-12-26 |
+| [Big Gold Fish](https://opengameart.org/content/big-gold-fish) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/big-gold-fish | 2026-12-26 |
+| [Böüing 777](https://opengameart.org/content/b%C3%B6%C3%BCing-777) | sossinay | CC-BY 3.0 | required: sossinay (OpenGameArt) https://opengameart.org/content/b%C3%B6%C3%BCing-777 | 2026-12-26 |
 | [Canary Island Date Palm](https://polyfork.dev/asset/canary-island-date-palm-552d70) | Polyfork | CC-BY 4.0 | Canary Island Date Palm by Polyfork (https://polyfork.dev/asset/canary-island-date-palm-552d70), CC BY 4.0 | 2026-12-26 |
 | [Canine low poly](https://opengameart.org/content/canine-low-poly) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/canine-low-poly | 2026-12-26 |
 | [Cartoon Character(s)](https://opengameart.org/content/cartoon-characters-0) | EmoPreben | CC-BY 3.0 | required: EmoPreben (OpenGameArt) https://opengameart.org/content/cartoon-characters-0 | 2026-12-26 |
+| [Cartoon gun](https://opengameart.org/content/cartoon-gun) | Kutejnikov | CC-BY 3.0 | required: Kutejnikov (OpenGameArt) https://opengameart.org/content/cartoon-gun | 2026-12-26 |
+| [Cheap Sword](https://opengameart.org/content/cheap-sword) | kuhumwerfer | CC-BY 3.0 | required: kuhumwerfer (OpenGameArt) https://opengameart.org/content/cheap-sword | 2026-12-26 |
 | [Clapperboard Slate](https://polyfork.dev/asset/clapperboard-slate-ac5898) | Polyfork | CC-BY 4.0 | Clapperboard Slate by Polyfork (https://polyfork.dev/asset/clapperboard-slate-ac5898), CC BY 4.0 | 2026-12-26 |
 | [Clarinet](https://polyfork.dev/asset/clarinet-4e9b0b) | Polyfork | CC-BY 4.0 | Clarinet by Polyfork (https://polyfork.dev/asset/clarinet-4e9b0b), CC BY 4.0 | 2026-12-26 |
 | [Class TV Trolley](https://polyfork.dev/asset/class-tv-trolley-2f9fa2) | Polyfork | CC-BY 4.0 | Class TV Trolley by Polyfork (https://polyfork.dev/asset/class-tv-trolley-2f9fa2), CC BY 4.0 | 2026-12-26 |
@@ -104,25 +116,54 @@
 | [Clock Tower](https://polyfork.dev/asset/clock-tower-752081) | Polyfork | CC-BY 4.0 | Clock Tower by Polyfork (https://polyfork.dev/asset/clock-tower-752081), CC BY 4.0 | 2026-12-26 |
 | [Clockwork Back Plate](https://polyfork.dev/asset/clockwork-back-plate-92537f) | Polyfork | CC-BY 4.0 | Clockwork Back Plate by Polyfork (https://polyfork.dev/asset/clockwork-back-plate-92537f), CC BY 4.0 | 2026-12-26 |
 | [Clockwork Cuff Bracelet](https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f) | Polyfork | CC-BY 4.0 | Clockwork Cuff Bracelet by Polyfork (https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f), CC BY 4.0 | 2026-12-26 |
+| [Crocodile Bone Statue](https://opengameart.org/content/crocodile-bone-statue) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/crocodile-bone-statue | 2026-12-26 |
 | [Dirt Bike](https://opengameart.org/content/dirt-bike) | KhanInvader | CC-BY 3.0 | required: KhanInvader (OpenGameArt) https://opengameart.org/content/dirt-bike | 2026-12-26 |
+| [Doors](https://opengameart.org/content/doors-1) | Ivan R. | CC-BY 3.0 | required: Ivan R. (OpenGameArt) https://opengameart.org/content/doors-1 | 2026-12-26 |
 | [Edgar Degas Painting 1](https://opengameart.org/content/edgar-degas-painting-1) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/edgar-degas-painting-1 | 2026-12-26 |
+| [Entangled Roots with Animations](https://opengameart.org/content/entangled-roots-with-animations) | mysterymagination | CC-BY 3.0 | required: mysterymagination (OpenGameArt) https://opengameart.org/content/entangled-roots-with-animations | 2026-12-26 |
 | [Firebreather Matchbox](https://opengameart.org/content/firebreather-matchbox) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/firebreather-matchbox | 2026-12-26 |
+| [Floppy Disk](https://opengameart.org/content/floppy-disk-0) | Kutejnikov | CC-BY 3.0 | required: Kutejnikov (OpenGameArt) https://opengameart.org/content/floppy-disk-0 | 2026-12-26 |
 | [Generic low poly human](https://opengameart.org/content/generic-low-poly-human) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/generic-low-poly-human | 2026-12-26 |
+| [Hand Painted Low Poly Weapon Pack](https://opengameart.org/content/hand-painted-low-poly-weapon-pack) | OivaK | CC-BY 3.0 | required: OivaK (OpenGameArt) https://opengameart.org/content/hand-painted-low-poly-weapon-pack | 2026-12-26 |
+| [HCK Low Poly House #2](https://opengameart.org/content/hck-low-poly-house-2) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-2 | 2026-12-26 |
+| [HCK Low Poly House #3](https://opengameart.org/content/hck-low-poly-house-3) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-3 | 2026-12-26 |
+| [Horothyme Herb](https://opengameart.org/content/horothyme-herb) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/horothyme-herb | 2026-12-26 |
+| [Horse of Spring](https://opengameart.org/content/horse-of-spring-0) | lancelot\_gao | CC-BY 3.0 | required: lancelot\_gao (OpenGameArt) https://opengameart.org/content/horse-of-spring-0 | 2026-12-26 |
+| [hunting bow and arrow](https://opengameart.org/content/hunting-bow-and-arrow) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/hunting-bow-and-arrow | 2026-12-26 |
 | [kitchen](https://opengameart.org/content/kitchen) | PaoloBalog | CC-BY 3.0 | required: PaoloBalog (OpenGameArt) https://opengameart.org/content/kitchen | 2026-12-26 |
+| [Lionguard Shield](https://opengameart.org/content/lionguard-shield) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/lionguard-shield | 2026-12-26 |
+| [Little House](https://opengameart.org/content/little-house) | Diskette96 | CC-BY 3.0 | required: Diskette96 (OpenGameArt) https://opengameart.org/content/little-house | 2026-12-26 |
+| [Low Poly Cactus](https://opengameart.org/content/low-poly-cactus) | GoldenThumbs | CC-BY 3.0 | required: GoldenThumbs (OpenGameArt) https://opengameart.org/content/low-poly-cactus | 2026-12-26 |
+| [Low Poly House #1 Empty Inside](https://opengameart.org/content/low-poly-house-1-empty-inside) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/low-poly-house-1-empty-inside | 2026-12-26 |
+| [Low Poly Treasure Chest](https://opengameart.org/content/low-poly-treasure-chest) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/low-poly-treasure-chest | 2026-12-26 |
+| [Low Poly Trim Sheet Asset Collection](https://opengameart.org/content/low-poly-trim-sheet-asset-collection) | OivaK | CC-BY 3.0 | required: OivaK (OpenGameArt) https://opengameart.org/content/low-poly-trim-sheet-asset-collection | 2026-12-26 |
 | [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | Polyfork | CC-BY 4.0 | Mapocho Pedestrian Footbridge by Polyfork (https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954), CC BY 4.0 | 2026-12-26 |
 | [Nailgun](https://opengameart.org/content/nailgun) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/nailgun | 2026-12-26 |
 | [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | Polyfork | CC-BY 4.0 | Nine-Headed Hydra by Polyfork (https://polyfork.dev/asset/nine-headed-hydra-def8bf), CC BY 4.0 | 2026-12-26 |
 | [Old Dungeon Characters](https://opengameart.org/content/old-dungeon-characters) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/old-dungeon-characters | 2026-12-26 |
 | [Old props](https://opengameart.org/content/old-props) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/old-props | 2026-12-26 |
 | [Old Table / Desk](https://opengameart.org/content/old-table-desk) | 3dbabylon | CC-BY 3.0 | required: 3dbabylon (OpenGameArt) https://opengameart.org/content/old-table-desk | 2026-12-26 |
+| [Orcish Helm](https://opengameart.org/content/orcish-helm) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/orcish-helm | 2026-12-26 |
+| [Path to the house (road. way. route. driveway.)](https://opengameart.org/content/path-to-the-house-road-way-route-driveway) | twochch | CC-BY 3.0 | required: twochch (OpenGameArt) https://opengameart.org/content/path-to-the-house-road-way-route-driveway | 2026-12-26 |
+| [Phoenix Sword](https://opengameart.org/content/phoenix-sword) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/phoenix-sword | 2026-12-26 |
 | [Pipe Wrench](https://opengameart.org/content/pipe-wrench) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/pipe-wrench | 2026-12-26 |
 | [Queen](https://polyfork.dev/asset/queen-base) | Polyfork | CC-BY 4.0 | Queen by Polyfork (https://polyfork.dev/asset/queen-base), CC BY 4.0 | 2026-12-26 |
 | [Raphsod Wyvern (Spaceship)](https://opengameart.org/content/raphsod-wyvern-spaceship) | sossinay | CC-BY 3.0 | required: sossinay (OpenGameArt) https://opengameart.org/content/raphsod-wyvern-spaceship | 2026-12-26 |
+| [Red King](https://opengameart.org/content/red-king) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/red-king | 2026-12-26 |
+| [Rifle-mounted electric shock](https://opengameart.org/content/rifle-mounted-electric-shock) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/rifle-mounted-electric-shock | 2026-12-26 |
 | [Rio City Bus](https://polyfork.dev/asset/rio-city-bus-3b7ebf) | Polyfork | CC-BY 4.0 | Rio City Bus by Polyfork (https://polyfork.dev/asset/rio-city-bus-3b7ebf), CC BY 4.0 | 2026-12-26 |
+| [Saguaro Cactus Model](https://opengameart.org/content/saguaro-cactus-model) | BJZilberman | CC-BY 3.0 | required: BJZilberman (OpenGameArt) https://opengameart.org/content/saguaro-cactus-model | 2026-12-26 |
 | [Samoyed](https://polyfork.dev/asset/samoyed-base) | Polyfork | CC-BY 4.0 | Samoyed by Polyfork (https://polyfork.dev/asset/samoyed-base), CC BY 4.0 | 2026-12-26 |
 | [Simple Characters](https://opengameart.org/content/simple-characters-0) | Blocky Modeler | CC-BY 3.0 | required: Blocky Modeler (OpenGameArt) https://opengameart.org/content/simple-characters-0 | 2026-12-26 |
+| [Simple Market Stall](https://opengameart.org/content/simple-market-stall) | clericbob | CC-BY 3.0 | required: clericbob (OpenGameArt) https://opengameart.org/content/simple-market-stall | 2026-12-26 |
+| [Small Box of Painkillers](https://opengameart.org/content/small-box-of-painkillers) | YucchiNyan | CC-BY 3.0 | required: YucchiNyan (OpenGameArt) https://opengameart.org/content/small-box-of-painkillers | 2026-12-26 |
 | [StarField Constellation Spaceship](https://opengameart.org/content/starfield-constellation-spaceship) | sossinay | CC-BY 3.0 | required: sossinay (OpenGameArt) https://opengameart.org/content/starfield-constellation-spaceship | 2026-12-26 |
+| [Stylized house 3d](https://opengameart.org/content/stylized-house-3d) | animatedheaven | CC-BY 3.0 | required: animatedheaven (OpenGameArt) https://opengameart.org/content/stylized-house-3d | 2026-12-26 |
 | [The Casket](https://opengameart.org/content/the-casket) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/the-casket | 2026-12-26 |
+| [The Player's Book](https://opengameart.org/content/the-players-book) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/the-players-book | 2026-12-26 |
+| [Undead Mage](https://opengameart.org/content/undead-mage) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/undead-mage | 2026-12-26 |
+| [Walker (Rigged)](https://opengameart.org/content/walker-rigged) | Soleam | CC-BY 3.0 | required: Soleam (OpenGameArt) https://opengameart.org/content/walker-rigged | 2026-12-26 |
+| [Watermelon Sword](https://opengameart.org/content/watermelon-sword) | Kutejnikov | CC-BY 3.0 | required: Kutejnikov (OpenGameArt) https://opengameart.org/content/watermelon-sword | 2026-12-26 |
 | [Western Weapons](https://opengameart.org/content/western-weapons) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/western-weapons | 2026-12-26 |
 | [Your average Mosin](https://opengameart.org/content/your-average-mosin) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/your-average-mosin | 2026-12-26 |
 | [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | Polyfork | CC-BY 4.0 | Biblioteca Nacional, Santiago by Polyfork (https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f), CC BY 4.0 | 2026-12-25 |

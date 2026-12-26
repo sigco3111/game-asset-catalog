@@ -1,22 +1,63 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@94a6565f640404191b0fc7b4547a1d24515d4963`
+> generated from `catalog.csv@c9cee45f9f3d84d36eebda497557ada782709a23`
 
 # 3D 모델 모음 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **4933개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **4974개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · **2쪽** · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 4933개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 4974개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Centaur](https://polyfork.dev/asset/centaur-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/centaur/centaur.zip) | 2026-12-24 |
+| [Central Valley Field Tile](https://polyfork.dev/asset/central-valley-field-tile-f4ec17) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/central-valley-field-tile/central-valley-field-tile.zip) | 2026-12-24 |
+| [Centrifuge](https://polyfork.dev/asset/centrifuge-benchtop-b76ef2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/centrifuge/centrifuge.zip) | 2026-12-24 |
+| [Ceramic Floor Tile](https://polyfork.dev/asset/ceramic-floor-tile-ecf05f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceramic-floor-tile/ceramic-floor-tile.zip) | 2026-12-24 |
+| [Ceramic Pot Stall](https://polyfork.dev/asset/ceramic-pot-stall-7e9181) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/ceramic-pot-stall/ceramic-pot-stall.zip) | 2026-12-24 |
+| [Cerberus](https://polyfork.dev/asset/cerberus-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cerberus/cerberus.zip) | 2026-12-24 |
+| [Chafing Dish](https://polyfork.dev/asset/chafing-dish-fe3524) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chafing-dish/chafing-dish.zip) | 2026-12-24 |
+| [Chain Crew Set](https://polyfork.dev/asset/chain-crew-set-f2efdc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-crew-set/chain-crew-set.zip) | 2026-12-24 |
+| [Chain Tendon](https://polyfork.dev/asset/chain-tendon-c538a3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-tendon/chain-tendon.zip) | 2026-12-24 |
+| [Chain Trencher](https://polyfork.dev/asset/chain-trencher-215857) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-trencher/chain-trencher.zip) | 2026-12-24 |
+| [Chain-Link Fence Run](https://polyfork.dev/asset/chain-link-fence-run-6c3d68) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chain-link-fence-run/chain-link-fence-run.zip) | 2026-12-24 |
+| [Chained Book Lectern](https://polyfork.dev/asset/chained-book-lectern-381597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chained-book-lectern/chained-book-lectern.zip) | 2026-12-24 |
+| [Chairlift Chair](https://polyfork.dev/asset/chairlift-chair-2beb2b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chairlift-chair/chairlift-chair.zip) | 2026-12-24 |
+| [Checkers Board](https://opengameart.org/content/checkers-board) | `model-3d` | AV Reference | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-checkers-board/oga-checkers-board.zip) | 2026-12-24 |
+| [Clock](https://opengameart.org/content/clock-0) | `model-3d` | JeremyWoods | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-clock-0/oga-clock-0.zip) | 2026-12-24 |
+| [Coconut 3D](https://opengameart.org/content/coconut-3d) | `model-3d` | GGBotNet | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-coconut-3d/oga-coconut-3d.zip) | 2026-12-24 |
+| [Concrete bridge](https://opengameart.org/content/concrete-bridge) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-concrete-bridge/oga-concrete-bridge.zip) | 2026-12-24 |
+| [Container - Contenedor de líquido.](https://opengameart.org/content/container-contenedor-de-l%C3%ADquido) | `model-3d` | KsDuran | CC0 | X | X | - | 2026-12-24 |
+| [Containers - contenedores de líquidos](https://opengameart.org/content/containers-contenedores-de-l%C3%ADquidos) | `model-3d` | KsDuran | CC0 | X | X | - | 2026-12-24 |
+| [Double blade](https://opengameart.org/content/double-blade) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-double-blade/oga-double-blade.zip) | 2026-12-24 |
+| [Fishing Pole](https://opengameart.org/content/fishing-pole) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-fishing-pole/oga-fishing-pole.zip) | 2026-12-24 |
+| [Foliage\_1](https://opengameart.org/content/foliage1) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-foliage1-v1/oga-foliage1.zip) | 2026-12-24 |
+| [forest monster gibs](https://opengameart.org/content/forest-monster-gibs) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-forest-monster-gibs-v1/oga-forest-monster-gibs.zip) | 2026-12-24 |
+| [Free 3D Modular Low Poly Assets For Prototyping](https://opengameart.org/content/free-3d-modular-low-poly-assets-for-prototyping) | `model-3d` | rgsdev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-free-3d-modular-low-poly-assets-for-prototyping/oga-free-3d-modular-low-poly-assets-for-prototyping.zip) | 2026-12-24 |
+| [Free Low Poly Vehicles Pack](https://opengameart.org/content/free-low-poly-vehicles-pack) | `model-3d` | rgsdev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-free-low-poly-vehicles-pack/oga-free-low-poly-vehicles-pack.zip) | 2026-12-24 |
+| [Free Yoko Redux Models](https://opengameart.org/content/free-yoko-redux-models) | `model-3d` | innkeeper\_aria | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-free-yoko-redux-models/oga-free-yoko-redux-models.zip) | 2026-12-24 |
+| [Gas Can](https://opengameart.org/content/gas-can) | `model-3d` | nisu | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-gas-can/oga-gas-can.zip) | 2026-12-24 |
+| [Gnome](https://opengameart.org/content/gnome-0) | `model-3d` | Cheb Gonaz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-gnome-0-v1/oga-gnome-0.zip) | 2026-12-24 |
+| [Golem gibs](https://opengameart.org/content/golem-gibs) | `model-3d` | Paul Wortmann | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-golem-gibs/oga-golem-gibs.zip) | 2026-12-24 |
+| [Greatsword](https://opengameart.org/content/greatsword-1) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-greatsword-1/oga-greatsword-1.zip) | 2026-12-24 |
+| [Halberd](https://opengameart.org/content/halberd-0) | `model-3d` | Umplix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-halberd-0/oga-halberd-0.zip) | 2026-12-24 |
+| [Harbour Ship Shed Bay](https://polyfork.dev/asset/harbour-ship-shed-bay-7f4029) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/harbour-ship-shed-bay/harbour-ship-shed-bay.zip) | 2026-12-24 |
+| [Hipped kawara roof cap](https://polyfork.dev/asset/hipped-kawara-roof-cap-ed832b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hipped-kawara-roof-cap/hipped-kawara-roof-cap.zip) | 2026-12-24 |
+| [Infinite runner game assets](https://opengameart.org/content/infinite-runner-game-assets) | `model-3d` | VSG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-infinite-runner-game-assets/oga-infinite-runner-game-assets.zip) | 2026-12-24 |
+| [Jetty](https://opengameart.org/content/jetty) | `model-3d` | Cheb Gonaz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-jetty/oga-jetty.zip) | 2026-12-24 |
+| [Lamp Post Bench TrashCan](https://opengameart.org/content/lamp-post-bench-trashcan) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-lamp-post-bench-trashcan-v1/oga-lamp-post-bench-trashcan.zip) | 2026-12-24 |
+| [Large Hammer](https://opengameart.org/content/large-hammer) | `model-3d` | Umplix | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-large-hammer/oga-large-hammer.zip) | 2026-12-24 |
+| [Lawo Character 3d Model wth scratch svg](https://opengameart.org/content/lawo-character-3d-model-wth-scratch-svg) | `model-3d` | the\_jay | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lawo-character-3d-model-wth-scratch-svg/oga-lawo-character-3d-model-wth-scratch-svg.zip) | 2026-12-24 |
+| [Leather Collar](https://opengameart.org/content/leather-collar) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-leather-collar/oga-leather-collar.zip) | 2026-12-24 |
+| [log house](https://opengameart.org/content/log-house) | `model-3d` | 13black\_cat69 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-log-house/oga-log-house.zip) | 2026-12-24 |
+| [Loot Box](https://opengameart.org/content/loot-box) | `model-3d` | AV Reference | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-loot-box/oga-loot-box.zip) | 2026-12-24 |
 | [Low Poly Angel Fish](https://opengameart.org/content/low-poly-angel-fish) | `model-3d` | Robin Lamb | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-angel-fish/oga-low-poly-angel-fish.zip) | 2026-12-24 |
 | [Low poly building foundation](https://opengameart.org/content/low-poly-building-foundation) | `model-3d` | TeaHands | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-building-foundation/oga-low-poly-building-foundation.zip) | 2026-12-24 |
 | [low poly composite bow](https://opengameart.org/content/low-poly-composite-bow) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-composite-bow/oga-low-poly-composite-bow.zip) | 2026-12-24 |
@@ -376,44 +417,3 @@
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/small-ninja/small-ninja.zip) | 2026-12-22 |
 | [Spiral Relief Urn](https://polyfork.dev/asset/spiral-relief-urn-8a957d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/spiral-relief-urn/spiral-relief-urn.zip) | 2026-12-22 |
 | [Stone Shell Bench](https://polyfork.dev/asset/stone-shell-bench-25a581) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/stone-shell-bench/stone-shell-bench.zip) | 2026-12-22 |
-| [Strada 도로 소품·자연물 Blender 키트](https://github.com/Leonxlnx/Strada/tree/main/art) | `model-3d` | Leonxlnx and Strada contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-strada-roadside-blender/strada-roadside-blender-kit.zip) | 2026-12-22 |
-| [toy bear lowpoly](https://opengameart.org/content/toy-bear-lowpoly) | `model-3d` | NephthysGameDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-toy-bear-lowpoly/oga-toy-bear-lowpoly.zip) | 2026-12-22 |
-| [Voxel Sword](https://opengameart.org/content/voxel-sword-0) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-voxel-sword-0/oga-voxel-sword-0.zip) | 2026-12-22 |
-| [Adobe Barrio House](https://polyfork.dev/asset/adobe-barrio-house-73d549) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/adobe-barrio-house/adobe-barrio-house.zip) | 2026-12-21 |
-| [Bolt-Action Rifle](https://polyfork.dev/asset/bolt-action-rifle-2f1793) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-rifle/bolt-action-rifle.zip) | 2026-12-21 |
-| [Bolt-Action Service Rifle](https://polyfork.dev/asset/righthand-item-6c7ff0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolt-action-service-rifle/bolt-action-service-rifle.zip) | 2026-12-21 |
-| [Bolted ladder](https://polyfork.dev/asset/bolted-ladder-da8166) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bolted-ladder/bolted-ladder.zip) | 2026-12-21 |
-| [Bone Scatter](https://polyfork.dev/asset/bone-scatter-90313d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bone-scatter/bone-scatter.zip) | 2026-12-21 |
-| [Bone Warning Totem](https://polyfork.dev/asset/bone-warning-totem-56cf4a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bone-warning-totem/bone-warning-totem.zip) | 2026-12-21 |
-| [Bone warrior](https://polyfork.dev/asset/bone-warrior-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bone-warrior/bone-warrior.zip) | 2026-12-21 |
-| [Bone-Studded Mud Colossus](https://polyfork.dev/asset/mud-colossus-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bone-studded-mud-colossus/bone-studded-mud-colossus.zip) | 2026-12-21 |
-| [Book Trolley](https://polyfork.dev/asset/book-trolley-18b1e1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/book-trolley/book-trolley.zip) | 2026-12-21 |
-| [Bookshelf](https://polyfork.dev/asset/bookshelf-5e881a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bookshelf/bookshelf.zip) | 2026-12-21 |
-| [Boombox](https://polyfork.dev/asset/boombox-d0048f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boombox/boombox.zip) | 2026-12-21 |
-| [Boomerang](https://polyfork.dev/asset/boomerang-efcc73) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boomerang/boomerang.zip) | 2026-12-21 |
-| [Booth Divider Screen](https://polyfork.dev/asset/booth-divider-screen-08f696) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/booth-divider-screen/booth-divider-screen.zip) | 2026-12-21 |
-| [Bottle](https://polyfork.dev/asset/bottle-ca0f79) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bottle/bottle.zip) | 2026-12-21 |
-| [Bougainvillea](https://polyfork.dev/asset/bougainvillea-cb4728) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bougainvillea/bougainvillea.zip) | 2026-12-21 |
-| [Bougainvillea Wall](https://polyfork.dev/asset/bougainvillea-wall-b67305) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bougainvillea-wall/bougainvillea-wall.zip) | 2026-12-21 |
-| [Boulder Field Cluster](https://polyfork.dev/asset/boulder-field-cluster-08e364) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boulder-field-cluster/boulder-field-cluster.zip) | 2026-12-21 |
-| [Boundary Fence Run](https://polyfork.dev/asset/boundary-fence-run-ed6782) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boundary-fence-run/boundary-fence-run.zip) | 2026-12-21 |
-| [Bounding Box Cage](https://polyfork.dev/asset/bounding-box-cage-57c3d1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bounding-box-cage/bounding-box-cage.zip) | 2026-12-21 |
-| [Bow](https://polyfork.dev/asset/bow-9a225d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bow/bow.zip) | 2026-12-21 |
-| [Bow-Top Park Railing Run](https://polyfork.dev/asset/bow-top-park-railing-6b4cce) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bow-top-park-railing-run/bow-top-park-railing-run.zip) | 2026-12-21 |
-| [Box Delivery Truck](https://polyfork.dev/asset/box-delivery-truck-4b4d0a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-delivery-truck/box-delivery-truck.zip) | 2026-12-21 |
-| [Box of Red Wine](https://polyfork.dev/asset/box-of-red-wine-08d2b3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-of-red-wine/box-of-red-wine.zip) | 2026-12-21 |
-| [Box Trailer](https://polyfork.dev/asset/box-trailer-2743e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/box-trailer/box-trailer.zip) | 2026-12-21 |
-| [Boxy Delivery Van](https://polyfork.dev/asset/boxy-delivery-van-a3ceae) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boxy-delivery-van/boxy-delivery-van.zip) | 2026-12-21 |
-| [Boxy-sedan-70s](https://polyfork.dev/asset/boxy-sedan-70s-7d55f7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/boxy-sedan-70s/boxy-sedan-70s.zip) | 2026-12-21 |
-| [Brachiosaurus](https://polyfork.dev/asset/brachiosaurus-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brachiosaurus/brachiosaurus.zip) | 2026-12-21 |
-| [Bracket Fungus Log](https://polyfork.dev/asset/bracket-fungus-log-2deef4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/bracket-fungus-log/bracket-fungus-log.zip) | 2026-12-21 |
-| [Brain Coral Head](https://polyfork.dev/asset/brain-coral-head-7db21a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brain-coral-head/brain-coral-head.zip) | 2026-12-21 |
-| [Brake Coach](https://polyfork.dev/asset/brake-coach-f83456) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brake-coach/brake-coach.zip) | 2026-12-21 |
-| [Brass and Glass Railing Run](https://polyfork.dev/asset/brass-and-glass-railing-e6a84e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-and-glass-railing-run/brass-and-glass-railing-run.zip) | 2026-12-21 |
-| [Brass Candelabra](https://polyfork.dev/asset/brass-candelabra-89ab76) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-candelabra/brass-candelabra.zip) | 2026-12-21 |
-| [Brass Lift Door Bay](https://polyfork.dev/asset/brass-lift-door-bay-df3182) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-lift-door-bay/brass-lift-door-bay.zip) | 2026-12-21 |
-| [Brass Luggage Cart](https://polyfork.dev/asset/brass-luggage-cart-e9f20a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-luggage-cart/brass-luggage-cart.zip) | 2026-12-21 |
-| [Brass post lamp](https://polyfork.dev/asset/brass-post-lamp-984201) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-post-lamp/brass-post-lamp.zip) | 2026-12-21 |
-| [Brass Service Bell](https://polyfork.dev/asset/brass-service-bell-5677fb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-service-bell/brass-service-bell.zip) | 2026-12-21 |
-| [Brass water tower](https://polyfork.dev/asset/brass-water-tower-b0c6d9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-water-tower/brass-water-tower.zip) | 2026-12-21 |
-| [Brass-fitted water butt](https://polyfork.dev/asset/brass-fitted-water-butt-3bca1b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/brass-fitted-water-butt/brass-fitted-water-butt.zip) | 2026-12-21 |

@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 표기가 필요한 에셋 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1832개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1835개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · **5쪽**
 
-현재 쪽: 232행 (전체 1832개).
+현재 쪽: 235행 (전체 1835개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Silly Song 1](https://opengameart.org/content/silly-song-1) | mla | CC-BY 4.0 | 필수: mla (opengameart.org), CC-BY 4.0 | 2026-11-20 |
+| [Sometimes I Feel Like I'm Stuck in Limbo](https://opengameart.org/content/sometimes-i-feel-like-im-stuck-in-limbo) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-20 |
+| [Stake Palisade Run](https://polyfork.dev/asset/stake-palisade-run-548617) | Polyfork | CC-BY 4.0 | Stake Palisade Run by Polyfork (https://polyfork.dev/asset/stake-palisade-run-548617), CC BY 4.0 | 2026-11-20 |
 | [Starember Field Procedural Character Toolkit](https://github.com/weit0529/gamedemo_by_Fable5.2) | weit0529 | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 weit0529) | 2026-11-20 |
 | [Starember Field Render Modules](https://github.com/weit0529/gamedemo_by_Fable5.2) | weit0529 | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 weit0529) | 2026-11-20 |
 | [Starember Field Synthesized SFX](https://github.com/weit0529/gamedemo_by_Fable5.2) | weit0529 | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 weit0529) | 2026-11-20 |

@@ -1,19 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 3D 모델 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5221개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5225개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 14쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md)
 
-현재 쪽: 400행 (전체 5221개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5225개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
@@ -56,8 +56,12 @@
 | [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/los-angeles-man-in-a-blue-ball-cap/los-angeles-man-in-a-blue-ball-cap.zip) | 2026-12-28 |
 | [Manila Condominium Tower](https://polyfork.dev/asset/manila-condominium-tower-ec7806) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/manila-condominium-tower/manila-condominium-tower.zip) | 2026-12-28 |
 | [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip) | 2026-12-28 |
+| [Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종)](https://github.com/ammosu/open-characters) | `model-3d` | ammosu | CC0 1.0 (모델·텍스처) / Walk 모션 CC BY 4.0 / Wave 모션 MIT | X | O | 17개 분할 | 2026-12-28 |
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | PlayCanvas 예제 원작자들 (모델별 .txt) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-models-ccby/playcanvas-example-models-ccby.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | Stephane Agullo, scbenoit | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-splats/playcanvas-example-splats.zip) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
+| [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | `model-3d` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d/threejs-ko-original-3d.zip) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-leading-man/1970s-leading-man.zip) | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | `model-3d` | Blindman67 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-512-by-512-terrain-elevation-map-with-layers/oga-512-by-512-terrain-elevation-map-with-layers.zip) | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip) | 2026-12-27 |
@@ -413,7 +417,3 @@
 | [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chalkboard-menu-board/chalkboard-menu-board.zip) | 2026-12-25 |
 | [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/champagne-ice-bucket-stand/champagne-ice-bucket-stand.zip) | 2026-12-25 |
 | [Changing Cubicle Row](https://polyfork.dev/asset/changing-cubicle-row-5bac7f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/changing-cubicle-row/changing-cubicle-row.zip) | 2026-12-25 |
-| [Character Sheet](https://polyfork.dev/asset/character-sheet-b91337) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/character-sheet/character-sheet.zip) | 2026-12-25 |
-| [Charcoal Parrilla](https://polyfork.dev/asset/charcoal-parrilla-8a1731) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/charcoal-parrilla/charcoal-parrilla.zip) | 2026-12-25 |
-| [Charcoal Production Kiln](https://polyfork.dev/asset/charcoal-production-kiln-853efe) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/charcoal-production-kiln/charcoal-production-kiln.zip) | 2026-12-25 |
-| [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/charcoal-skinned-fire-cultist/charcoal-skinned-fire-cultist.zip) | 2026-12-25 |

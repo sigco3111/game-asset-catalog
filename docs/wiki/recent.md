@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -52,8 +52,15 @@
 | [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/los-angeles-man-in-a-blue-ball-cap/los-angeles-man-in-a-blue-ball-cap.zip) | 2026-12-28 |
 | [Manila Condominium Tower](https://polyfork.dev/asset/manila-condominium-tower-ec7806) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/manila-condominium-tower/manila-condominium-tower.zip) | 2026-12-28 |
 | [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip) | 2026-12-28 |
+| [Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종)](https://github.com/ammosu/open-characters) | `model-3d` | ammosu | CC0 1.0 (모델·텍스처) / Walk 모션 CC BY 4.0 / Wave 모션 MIT | X | O | 17개 분할 | 2026-12-28 |
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | PlayCanvas 예제 원작자들 (모델별 .txt) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-models-ccby/playcanvas-example-models-ccby.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | Poly Haven | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/playcanvas-example-hdri/playcanvas-example-hdri.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | Stephane Agullo, scbenoit | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-splats/playcanvas-example-splats.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | ambientCG·Poly Haven·Davis3D·PlayCanvas | CC0 1.0 / MIT | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures/playcanvas-example-textures.zip) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
+| [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | `texture` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures/threejs-ko-original-textures.zip) | 2026-12-28 |
+| [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | `model-3d` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d/threejs-ko-original-3d.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 광장 안내원](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-plaza-usher-128-64.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 기운 곰인형](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-patchwork-teddy-128-64.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 기하학 기록관](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-geometry-archivist-128-64.zip) | 2026-12-28 |
@@ -106,10 +113,3 @@
 | [Coat Peg Rail](https://polyfork.dev/asset/coat-peg-rail-5e07ae) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/coat-peg-rail/coat-peg-rail.zip) | 2026-12-27 |
 | [Coat Rack](https://polyfork.dev/asset/coat-rack-57bbbc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/coat-rack/coat-rack.zip) | 2026-12-27 |
 | [Cobbled Street Tile](https://polyfork.dev/asset/cobbled-street-tile-054385) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cobbled-street-tile/cobbled-street-tile.zip) | 2026-12-27 |
-| [Cobbled Yard Tile](https://polyfork.dev/asset/cobbled-yard-tile-d00544) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cobbled-yard-tile/cobbled-yard-tile.zip) | 2026-12-27 |
-| [Cobblestone Street Tile](https://polyfork.dev/asset/cobblestone-street-tile-c1dca2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cobblestone-street-tile/cobblestone-street-tile.zip) | 2026-12-27 |
-| [Cobra-Head Street Light](https://polyfork.dev/asset/cobra-head-street-light-3e25b8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cobra-head-street-light/cobra-head-street-light.zip) | 2026-12-27 |
-| [Cobweb Drape](https://polyfork.dev/asset/cobweb-drape-f65d43) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cobweb-drape/cobweb-drape.zip) | 2026-12-27 |
-| [Cocktail Server](https://polyfork.dev/asset/cocktail-server-eb211b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cocktail-server/cocktail-server.zip) | 2026-12-27 |
-| [Coelacanth](https://polyfork.dev/asset/coelacanth-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/coelacanth/coelacanth.zip) | 2026-12-27 |
-| [Coffee Cup](https://polyfork.dev/asset/coffee-cup-90be67) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/coffee-cup/coffee-cup.zip) | 2026-12-27 |

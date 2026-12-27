@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 표기가 필요한 에셋 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1832개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1835개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · **3쪽** · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1832개).
+현재 쪽: 400행 (전체 1835개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Barrel](https://polyfork.dev/asset/barrel-8d63c4) | Polyfork | CC-BY 4.0 | Barrel by Polyfork (https://polyfork.dev/asset/barrel-8d63c4), CC BY 4.0 | 2026-12-20 |
+| [Barrel (aadc94)](https://polyfork.dev/asset/barrel-aadc94) | Polyfork | CC-BY 4.0 | Barrel by Polyfork (https://polyfork.dev/asset/barrel-aadc94), CC BY 4.0 | 2026-12-20 |
+| [Barrel Cactus](https://polyfork.dev/asset/barrel-cactus-2bc75a) | Polyfork | CC-BY 4.0 | Barrel Cactus by Polyfork (https://polyfork.dev/asset/barrel-cactus-2bc75a), CC BY 4.0 | 2026-12-20 |
 | [Barrel Organ Cart](https://polyfork.dev/asset/barrel-organ-cart-30799d) | Polyfork | CC-BY 4.0 | Barrel Organ Cart by Polyfork (https://polyfork.dev/asset/barrel-organ-cart-30799d), CC BY 4.0 | 2026-12-20 |
 | [Barrel Sponge](https://polyfork.dev/asset/barrel-sponge-ab460c) | Polyfork | CC-BY 4.0 | Barrel Sponge by Polyfork (https://polyfork.dev/asset/barrel-sponge-ab460c), CC BY 4.0 | 2026-12-20 |
 | [Basalt Boulder](https://polyfork.dev/asset/basalt-boulder-a1929c) | Polyfork | CC-BY 4.0 | Basalt Boulder by Polyfork (https://polyfork.dev/asset/basalt-boulder-a1929c), CC BY 4.0 | 2026-12-20 |
@@ -411,6 +414,3 @@
 | [Pet Playpen Run](https://polyfork.dev/asset/pet-playpen-run-638f80) | Polyfork | CC-BY 4.0 | Pet Playpen Run by Polyfork (https://polyfork.dev/asset/pet-playpen-run-638f80), CC BY 4.0 | 2026-12-13 |
 | [Pet Steps](https://polyfork.dev/asset/pet-steps-bcaf7a) | Polyfork | CC-BY 4.0 | Pet Steps by Polyfork (https://polyfork.dev/asset/pet-steps-bcaf7a), CC BY 4.0 | 2026-12-13 |
 | [Standing Rune Stone](https://polyfork.dev/asset/standing-rune-stone-fe9c7e) | Polyfork | CC-BY 4.0 | Standing Rune Stone by Polyfork (https://polyfork.dev/asset/standing-rune-stone-fe9c7e), CC BY 4.0 | 2026-12-13 |
-| [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) | Polyfork | CC-BY 4.0 | Farm worker with spade by Polyfork (https://polyfork.dev/asset/farm-worker-with-spade-base), CC BY 4.0 | 2026-12-12 |
-| [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | Polyfork | CC-BY 4.0 | Field Tile by Polyfork (https://polyfork.dev/asset/field-tile-b50daa), CC BY 4.0 | 2026-12-12 |
-| [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | Polyfork | CC-BY 4.0 | Lattice-Tower Steel Suspension Bridge with Trussed Side Spans by Polyfork (https://polyfork.dev/asset/lattice-tower-steel-suspension-973645), CC BY 4.0 | 2026-12-12 |

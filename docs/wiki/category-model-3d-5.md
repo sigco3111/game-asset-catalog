@@ -1,22 +1,26 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 3D 모델 모음 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5221개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5225개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 14쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · **5쪽** · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md)
 
-현재 쪽: 400행 (전체 5221개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5225개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Sunset in the Chalk Quarry (HDRI)](https://polyhaven.com/a/sunset_in_the_chalk_quarry) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-sunset_in_the_chalk_quarry-v1/polyhaven-sunset_in_the_chalk_quarry.zip) | 2026-12-18 |
+| [Poly Haven Sunset Meadow Path (HDRI)](https://polyhaven.com/a/sunset_meadow_path) | `model-3d` | Elvis Posa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-sunset_meadow_path-v1/polyhaven-sunset_meadow_path.zip) | 2026-12-18 |
+| [Poly Haven Surgery (HDRI)](https://polyhaven.com/a/surgery) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-surgery-v1/polyhaven-surgery.zip) | 2026-12-18 |
+| [Poly Haven Syferfontein 0d Clear (HDRI)](https://polyhaven.com/a/syferfontein_0d_clear) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-syferfontein_0d_clear-v1/polyhaven-syferfontein_0d_clear.zip) | 2026-12-18 |
 | [Poly Haven Syferfontein 0d Clear (Pure Sky) (HDRI)](https://polyhaven.com/a/syferfontein_0d_clear_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-syferfontein_0d_clear_puresky-v1/polyhaven-syferfontein_0d_clear_puresky.zip) | 2026-12-18 |
 | [Poly Haven Syferfontein 18d Clear (HDRI)](https://polyhaven.com/a/syferfontein_18d_clear) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-syferfontein_18d_clear-v1/polyhaven-syferfontein_18d_clear.zip) | 2026-12-18 |
 | [Poly Haven Syferfontein 18d Clear (Pure Sky) (HDRI)](https://polyhaven.com/a/syferfontein_18d_clear_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-syferfontein_18d_clear_puresky-v1/polyhaven-syferfontein_18d_clear_puresky.zip) | 2026-12-18 |
@@ -413,7 +417,3 @@
 | [Poly Haven Hamburg Canal (HDRI)](https://polyhaven.com/a/hamburg_canal) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hamburg_canal-v1/polyhaven-hamburg_canal.zip) | 2026-12-17 |
 | [Poly Haven Hamburg Hbf (HDRI)](https://polyhaven.com/a/hamburg_hbf) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hamburg_hbf-v1/polyhaven-hamburg_hbf.zip) | 2026-12-17 |
 | [Poly Haven Hangar Interior (HDRI)](https://polyhaven.com/a/hangar_interior) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hangar_interior-v1/polyhaven-hangar_interior.zip) | 2026-12-17 |
-| [Poly Haven Hanger Exterior Cloudy (HDRI)](https://polyhaven.com/a/hanger_exterior_cloudy) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hanger_exterior_cloudy-v1/polyhaven-hanger_exterior_cloudy.zip) | 2026-12-17 |
-| [Poly Haven Hansaplatz (HDRI)](https://polyhaven.com/a/hansaplatz) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hansaplatz-v1/polyhaven-hansaplatz.zip) | 2026-12-17 |
-| [Poly Haven Harties (HDRI)](https://polyhaven.com/a/harties) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-harties-v1/polyhaven-harties.zip) | 2026-12-17 |
-| [Poly Haven Harties Cliff View (HDRI)](https://polyhaven.com/a/harties_cliff_view) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-harties_cliff_view-v1/polyhaven-harties_cliff_view.zip) | 2026-12-17 |

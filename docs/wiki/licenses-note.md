@@ -1,17 +1,19 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 라이선스 비고(license_note)가 있는 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-이중 표기 등으로 선택한 라이선스를 기록한 에셋 **22개**입니다. 비고는 색인 값 그대로입니다.
+이중 표기 등으로 선택한 라이선스를 기록한 에셋 **24개**입니다. 비고는 색인 값 그대로입니다.
 
-현재 쪽: 22행 (전체 22개).
+현재 쪽: 24행 (전체 24개).
 
 | 이름 | 라이선스 | 비고 |
 |---|---|---|
+| [Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종)](https://github.com/ammosu/open-characters) | CC0 1.0 (모델·텍스처) / Walk 모션 CC BY 4.0 / Wave 모션 MIT | 1.0 (모델·텍스처) / Walk 모션 CC BY 4.0 / Wave 모션 MIT |
+| [PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)](https://github.com/sigco3111/playcanvas-engine-ko) | CC0 1.0 / MIT | 1.0 / MIT |
 | [Aura Clash 한글 UI 이펙트](https://github.com/finktheartist/aura-clash-ui) | MIT / OFL-1.1 | OFL-1.1 |
 | [Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | CC0 1.0 | 1.0 |
 | [Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)](https://github.com/0xInsiderhq/wild-fields-1648) | CC0 1.0 | 1.0 |

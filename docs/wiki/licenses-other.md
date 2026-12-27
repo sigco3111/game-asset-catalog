@@ -1,17 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 허용 목록 밖 에셋 (확인 없이 쓰지 마세요)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 **44개**입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
+license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 **49개**입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
 
-현재 쪽: 44행 (전체 44개).
+현재 쪽: 49행 (전체 49개).
 
 | 이름 | license_family | 라이선스 | 표기 필요 | AI 생성 | 추가일 |
 |---|---|---|---|---|---|
+| [PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | other | CC BY 4.0 | O | X | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | other | CC BY 4.0 | O | X | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | other | CC BY 4.0 | O | X | 2026-12-28 |
+| [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | other | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | 2026-12-28 |
+| [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | other | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | 2026-12-28 |
 | [구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces)](https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/licenses/ATTRIBUTION.md) | other | OFL 1.1 | O | X | 2026-12-17 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | other | Apache-2.0 | O | O | 2026-12-10 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | other | OFL-1.1 | O | X | 2026-11-30 |

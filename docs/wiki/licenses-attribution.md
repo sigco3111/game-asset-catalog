@@ -1,16 +1,16 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1832개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1835개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1832개).
+현재 쪽: 400행 (전체 1835개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -54,6 +54,9 @@
 | [Manila Condominium Tower](https://polyfork.dev/asset/manila-condominium-tower-ec7806) | Polyfork | CC-BY 4.0 | Manila Condominium Tower by Polyfork (https://polyfork.dev/asset/manila-condominium-tower-ec7806), CC BY 4.0 | 2026-12-28 |
 | [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | Polyfork | CC-BY 4.0 | Mumbai Vada Pav Cart by Polyfork (https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef), CC BY 4.0 | 2026-12-28 |
 | [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | Polyfork | CC-BY 4.0 | Osaka Giant Sculpted Shop Sign by Polyfork (https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163), CC BY 4.0 | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | PlayCanvas 예제 원작자들 (모델별 .txt) | CC BY 4.0 | 필수: 모델별 저작자·원본·변경 내역(zip 안 &lt;모델&gt;.txt) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | Poly Haven | CC BY 4.0 | 필수: Poly Haven 원본 링크·저작자(zip 안 .txt) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | Stephane Agullo, scbenoit | CC BY 4.0 | 필수: 저작자 + superspl.at 원본 링크(zip 안 .txt) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | Polyfork | CC-BY 4.0 | São Paulo Shops with Flats Above by Polyfork (https://polyfork.dev/asset/s-o-paulo-shops-e9f597), CC BY 4.0 | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | Blindman67 | CC-BY 3.0 | required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers | 2026-12-27 |
@@ -411,6 +414,3 @@
 | [Chocolate Fountain](https://polyfork.dev/asset/chocolate-fountain-5d6fa7) | Polyfork | CC-BY 4.0 | Chocolate Fountain by Polyfork (https://polyfork.dev/asset/chocolate-fountain-5d6fa7), CC BY 4.0 | 2026-12-25 |
 | [Chopping Block](https://polyfork.dev/asset/chopping-block-073b5e) | Polyfork | CC-BY 4.0 | Chopping Block by Polyfork (https://polyfork.dev/asset/chopping-block-073b5e), CC BY 4.0 | 2026-12-25 |
 | [Choral star girl](https://polyfork.dev/asset/choral-star-girl-base) | Polyfork | CC-BY 4.0 | Choral star girl by Polyfork (https://polyfork.dev/asset/choral-star-girl-base), CC BY 4.0 | 2026-12-25 |
-| [Christmas Lights Shop](https://polyfork.dev/asset/christmas-lights-shop-62612d) | Polyfork | CC-BY 4.0 | Christmas Lights Shop by Polyfork (https://polyfork.dev/asset/christmas-lights-shop-62612d), CC BY 4.0 | 2026-12-25 |
-| [Christmas Village Terrain](https://polyfork.dev/asset/christmas-village-terrain-662c58) | Polyfork | CC-BY 4.0 | Christmas Village Terrain by Polyfork (https://polyfork.dev/asset/christmas-village-terrain-662c58), CC BY 4.0 | 2026-12-25 |
-| [Christmas Yard Inflatable](https://polyfork.dev/asset/christmas-yard-inflatable-0a0c4e) | Polyfork | CC-BY 4.0 | Christmas Yard Inflatable by Polyfork (https://polyfork.dev/asset/christmas-yard-inflatable-0a0c4e), CC BY 4.0 | 2026-12-25 |

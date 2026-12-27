@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@23ea3fbfdb10056bb17935bb480e912e9ddce121`
+> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
 
 # 표기가 필요한 에셋 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1832개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1835개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · **2쪽** · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1832개).
+현재 쪽: 400행 (전체 1835개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Christmas Lights Shop](https://polyfork.dev/asset/christmas-lights-shop-62612d) | Polyfork | CC-BY 4.0 | Christmas Lights Shop by Polyfork (https://polyfork.dev/asset/christmas-lights-shop-62612d), CC BY 4.0 | 2026-12-25 |
+| [Christmas Village Terrain](https://polyfork.dev/asset/christmas-village-terrain-662c58) | Polyfork | CC-BY 4.0 | Christmas Village Terrain by Polyfork (https://polyfork.dev/asset/christmas-village-terrain-662c58), CC BY 4.0 | 2026-12-25 |
+| [Christmas Yard Inflatable](https://polyfork.dev/asset/christmas-yard-inflatable-0a0c4e) | Polyfork | CC-BY 4.0 | Christmas Yard Inflatable by Polyfork (https://polyfork.dev/asset/christmas-yard-inflatable-0a0c4e), CC BY 4.0 | 2026-12-25 |
 | [Chrome Arcology Transit Terrain](https://polyfork.dev/asset/chrome-arcology-transit-terrain-6425be) | Polyfork | CC-BY 4.0 | Chrome Arcology Transit Terrain by Polyfork (https://polyfork.dev/asset/chrome-arcology-transit-terrain-6425be), CC BY 4.0 | 2026-12-25 |
 | [Chromis](https://polyfork.dev/asset/chromis-base) | Polyfork | CC-BY 4.0 | Chromis by Polyfork (https://polyfork.dev/asset/chromis-base), CC BY 4.0 | 2026-12-25 |
 | [Chromis Shoal](https://polyfork.dev/asset/chromis-shoal-cde0d8) | Polyfork | CC-BY 4.0 | Chromis Shoal by Polyfork (https://polyfork.dev/asset/chromis-shoal-cde0d8), CC BY 4.0 | 2026-12-25 |
@@ -411,6 +414,3 @@
 | [Barrage Balloon](https://polyfork.dev/asset/barrage-balloon-2edc43) | Polyfork | CC-BY 4.0 | Barrage Balloon by Polyfork (https://polyfork.dev/asset/barrage-balloon-2edc43), CC BY 4.0 | 2026-12-20 |
 | [Barred Cell Door](https://polyfork.dev/asset/barred-cell-door-571e9c) | Polyfork | CC-BY 4.0 | Barred Cell Door by Polyfork (https://polyfork.dev/asset/barred-cell-door-571e9c), CC BY 4.0 | 2026-12-20 |
 | [Barred Portcullis](https://polyfork.dev/asset/barred-portcullis-2aa444) | Polyfork | CC-BY 4.0 | Barred Portcullis by Polyfork (https://polyfork.dev/asset/barred-portcullis-2aa444), CC BY 4.0 | 2026-12-20 |
-| [Barrel](https://polyfork.dev/asset/barrel-8d63c4) | Polyfork | CC-BY 4.0 | Barrel by Polyfork (https://polyfork.dev/asset/barrel-8d63c4), CC BY 4.0 | 2026-12-20 |
-| [Barrel (aadc94)](https://polyfork.dev/asset/barrel-aadc94) | Polyfork | CC-BY 4.0 | Barrel by Polyfork (https://polyfork.dev/asset/barrel-aadc94), CC BY 4.0 | 2026-12-20 |
-| [Barrel Cactus](https://polyfork.dev/asset/barrel-cactus-2bc75a) | Polyfork | CC-BY 4.0 | Barrel Cactus by Polyfork (https://polyfork.dev/asset/barrel-cactus-2bc75a), CC BY 4.0 | 2026-12-20 |

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@71eec9f4996824384aa5c7c395d953cd33e9c4c2`
+> generated from `catalog.csv@8e393b695b6edb3e13ae8c9577625bac5097949f`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6975개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6984개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,8 +16,8 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 5179 | 0 | 예 |
-| cc-by | CC-BY | 1642 | 1642 | 예 |
+| cc0 | CC0 | 5185 | 0 | 예 |
+| cc-by | CC-BY | 1645 | 1645 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -28,8 +28,8 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 5167 |
-| CC-BY 4.0 | cc-by | O | 1352 |
+| CC0 | cc0 | X | 5173 |
+| CC-BY 4.0 | cc-by | O | 1355 |
 | CC-BY 3.0 | cc-by | O | 271 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
@@ -60,10 +60,13 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1791개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1794개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | Polyfork | CC-BY 4.0 | Los angeles man in a blue ball cap by Polyfork (https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base), CC BY 4.0 | 2026-12-28 |
+| [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | Polyfork | CC-BY 4.0 | Mumbai Vada Pav Cart by Polyfork (https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef), CC BY 4.0 | 2026-12-28 |
+| [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | Polyfork | CC-BY 4.0 | Osaka Giant Sculpted Shop Sign by Polyfork (https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163), CC BY 4.0 | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | Blindman67 | CC-BY 3.0 | required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | Polyfork | CC-BY 4.0 | Aeroexpress Commuter Railcar by Polyfork (https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da), CC BY 4.0 | 2026-12-27 |

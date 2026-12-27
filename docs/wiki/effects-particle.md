@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@71eec9f4996824384aa5c7c395d953cd33e9c4c2`
+> generated from `catalog.csv@8e393b695b6edb3e13ae8c9577625bac5097949f`
 
 # 입자 이펙트 모음
 

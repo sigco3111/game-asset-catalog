@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@71eec9f4996824384aa5c7c395d953cd33e9c4c2`
+> generated from `catalog.csv@8e393b695b6edb3e13ae8c9577625bac5097949f`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,11 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/los-angeles-man-in-a-blue-ball-cap/los-angeles-man-in-a-blue-ball-cap.zip) | 2026-12-28 |
+| [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip) | 2026-12-28 |
+| [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip) | 2026-12-28 |
+| [일일 스프라이트 데모 · 기운 곰인형](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-patchwork-teddy-128-64.zip) | 2026-12-28 |
+| [일일 스프라이트 데모 · 기하학 기록관](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-geometry-archivist-128-64.zip) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-leading-man/1970s-leading-man.zip) | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | `model-3d` | Blindman67 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-512-by-512-terrain-elevation-map-with-layers/oga-512-by-512-terrain-elevation-map-with-layers.zip) | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip) | 2026-12-27 |
@@ -108,8 +113,3 @@
 | [low poly modern weapons](https://opengameart.org/content/low-poly-modern-weapons) | `model-3d` | Casti\_131 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-modern-weapons/oga-low-poly-modern-weapons.zip) | 2026-12-27 |
 | [Low Poly Sword](https://opengameart.org/content/low-poly-sword-1) | `model-3d` | gfx0 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-sword-1/oga-low-poly-sword-1.zip) | 2026-12-27 |
 | [Low-Poly animatable Plant](https://opengameart.org/content/low-poly-animatable-plant) | `model-3d` | NoLogoGames | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-animatable-plant/oga-low-poly-animatable-plant.zip) | 2026-12-27 |
-| [Low-Poly Palm Tree](https://opengameart.org/content/low-poly-palm-tree) | `model-3d` | NoLogoGames | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-palm-tree/oga-low-poly-palm-tree.zip) | 2026-12-27 |
-| [Low-Poly Tribal Hut](https://opengameart.org/content/low-poly-tribal-hut) | `model-3d` | NoLogoGames | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-tribal-hut/oga-low-poly-tribal-hut.zip) | 2026-12-27 |
-| [lowpoly car](https://opengameart.org/content/lowpoly-car) | `model-3d` | gnuwebdesigner | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-car/oga-lowpoly-car.zip) | 2026-12-27 |
-| [Manila Two-Storey Apartment Row](https://polyfork.dev/asset/manila-two-storey-apartment-06af5d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/manila-two-storey-apartment-row/manila-two-storey-apartment-row.zip) | 2026-12-27 |
-| [Metal Workbench](https://opengameart.org/content/metal-workbench) | `model-3d` | RDT | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-metal-workbench/oga-metal-workbench.zip) | 2026-12-27 |

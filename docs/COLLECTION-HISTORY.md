@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261228-02 자동 수집 등록 (3팩, 2026-12-28 02:07 KST)
+
+- 팩: Los angeles man in a blue ball cap (slug los-angeles-man-in-a-blue-ball-cap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base
+- 저장: assets-3d-polyfork los-angeles-man-in-a-blue-ball-cap/los-angeles-man-in-a-blue-ball-cap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6981→6984, 기존 행 불변 확인
+- 팩: Mumbai Vada Pav Cart (slug mumbai-vada-pav-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef
+- 저장: assets-3d-polyfork mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6981→6984, 기존 행 불변 확인
+- 팩: Osaka Giant Sculpted Shop Sign (slug osaka-giant-sculpted-shop-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163
+- 저장: assets-3d-polyfork osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6981→6984, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261227-19 자동 수집 등록 (38팩, 2026-12-27 19:15 KST)
 
 - 팩: 1970s leading man (slug 1970s-leading-man), 라이선스: CC-BY 4.0, 제작자: Polyfork

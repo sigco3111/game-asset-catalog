@@ -1,3 +1,11 @@
+### 2026-12-28 엔진 한국어판·Open Characters 수동 수집 (7팩)
+
+- 요청: 사용자 iMessage 08:32 "three.js 한국어판, 플레이캔버스 엔진 한국어판 에서 활용할 수 있는 에셋이 있다면 에셋 저장소에 추가해줘", 08:35 open-characters 추가 요청
+- 팩: Open Characters 경량 캐릭터 17벌(assets-3d-lowpoly-2, CC0 + Walk CC BY 4.0·Wave MIT, 릴리스 open-characters-light 17조각), PlayCanvas 예제 3D 모델 27종(assets-3d-lowpoly-2, CC BY 4.0, 릴리스 playcanvas-example-models-ccby), PlayCanvas 예제 스플랫 3종(assets-3d-lowpoly-2, CC BY 4.0, 릴리스 playcanvas-example-splats), PlayCanvas 예제 HDRI 3종(assets-2d-pixel, CC BY 4.0, 릴리스 playcanvas-example-hdri), PlayCanvas 예제 텍스처·이펙트(assets-2d-pixel, CC0·MIT, 저장소 수록), three.js 한국어판 자체 제작 3D 자산(assets-3d-lowpoly-2, 자체 제작), three.js 한국어판 자체 제작 2D 텍스처(assets-2d-pixel, 자체 제작)
+- 포털 등록: catalog.csv 7026→7033, README 총계·저장소 표·합계 갱신
+- 제외: apartment(CC BY-NC), saint-germain-villas 스플랫(CC BY-NC), stanford-dragon(연구용), fps-map(de_dust2 IP), Spine(비상업), PlayCanvas 스프라이트 시트(라이선스 미표기), three.js 원본 렌즈플레어(CC BY-NC-SA), 라이선스 표기 없는 모델·스플랫
+- 보류: Poly Haven HDRI·RobotExpressive 등은 이미 등록분이라 중복 제외, Open Characters 고정밀판(30~48MB GLB)과 PlayCanvas OFL 폰트는 이번 범위 밖
+
 # 수집 이력 (라운드별 상세)
 
 ### AUTO-20261228-06 자동 수집 등록 (41팩, 2026-12-28 06:27 KST)

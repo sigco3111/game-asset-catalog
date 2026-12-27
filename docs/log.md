@@ -1,3 +1,4 @@
+- 2026-12-28 엔진 한국어판·Open Characters 수동 수집 (7팩, 사용자 요청): Open Characters 경량 캐릭터 17벌(CC0+일부 모션 CC BY/MIT), PlayCanvas 예제 3D 모델 27종·스플랫 3종·HDRI 3종(CC BY 4.0), PlayCanvas 예제 텍스처·이펙트(CC0·MIT), three.js 한국어판 자체 제작 3D·2D 자산(조건 없음). catalog.csv 7026→7033; 큰 zip 4개는 릴리스 첨부(open-characters-light 17조각, playcanvas-example-models-ccby, playcanvas-example-splats, playcanvas-example-hdri). NC·연구용·IP 팬모델·라이선스 미표기분 제외.
 # 수집 로그
 
 - 2026-11-07 A1: Weapon Pack, Medieval Town Base, Playing Card Assets (52-cards deck + Chips), Bridge-Sized Playing Card Deck, Hex Board Game Tiles, Medieval fair [Loop] (모두 CC0, 6팩)

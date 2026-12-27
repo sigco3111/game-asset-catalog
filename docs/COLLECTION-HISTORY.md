@@ -1,5 +1,181 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261227-11 자동 수집 등록 (43팩, 2026-12-27 11:58 KST)
+
+- 팩: 512 by 512 terrain elevation map with layers. (slug oga-512-by-512-terrain-elevation-map-with-layers), 라이선스: CC-BY 3.0, 제작자: Blindman67
+- 출처: https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers
+- 저장: assets-3d-lowpoly-5 oga-512-by-512-terrain-elevation-map-with-layers/oga-512-by-512-terrain-elevation-map-with-layers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Animated 3D models (slug oga-animated-3d-models-0), 라이선스: CC-BY 3.0, 제작자: OlyaK
+- 출처: https://opengameart.org/content/animated-3d-models-0
+- 저장: assets-3d-lowpoly-5 releases/download/oga-animated-3d-models-0-v1/oga-animated-3d-models-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Baby Rattle (slug oga-baby-rattle-0), 라이선스: CC-BY 3.0, 제작자: Cheese and Crackers
+- 출처: https://opengameart.org/content/baby-rattle-0
+- 저장: assets-3d-lowpoly-5 oga-baby-rattle-0/oga-baby-rattle-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Beating heart (slug oga-beating-heart), 라이선스: CC-BY 3.0, 제작자: JeremyWoods
+- 출처: https://opengameart.org/content/beating-heart
+- 저장: assets-3d-lowpoly-5 oga-beating-heart/oga-beating-heart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Car Lift (slug oga-car-lift), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/car-lift
+- 저장: assets-3d-lowpoly-5 oga-car-lift/oga-car-lift.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Catapult (slug oga-catapult-2), 라이선스: CC-BY 3.0, 제작자: Crossmeadow
+- 출처: https://opengameart.org/content/catapult-2
+- 저장: assets-3d-lowpoly-5 oga-catapult-2/oga-catapult-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: demon (slug oga-demon-2), 라이선스: CC-BY 3.0, 제작자: L-A-Creations
+- 출처: https://opengameart.org/content/demon-2
+- 저장: assets-3d-lowpoly-5 releases/download/oga-demon-2-v1/oga-demon-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Demon Head (slug oga-demon-head), 라이선스: CC-BY 3.0, 제작자: UnkleMikey
+- 출처: https://opengameart.org/content/demon-head
+- 저장: assets-3d-lowpoly-5 oga-demon-head/oga-demon-head.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Drink (slug oga-drink-0), 라이선스: CC-BY 3.0, 제작자: JeremyWoods
+- 출처: https://opengameart.org/content/drink-0
+- 저장: assets-3d-lowpoly-5 oga-drink-0/oga-drink-0.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Facing Castle level (slug oga-facing-castle-level), 라이선스: CC-BY 3.0, 제작자: RiotDX
+- 출처: https://opengameart.org/content/facing-castle-level
+- 저장: assets-3d-lowpoly-5 releases/download/oga-facing-castle-level-v1/oga-facing-castle-level.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Free Low Poly Game Asset - 3D Blocks (slug oga-free-low-poly-game-asset-3d-blocks), 라이선스: CC-BY 3.0, 제작자: devilsworkshop
+- 출처: https://opengameart.org/content/free-low-poly-game-asset-3d-blocks
+- 저장: assets-3d-lowpoly-5 oga-free-low-poly-game-asset-3d-blocks/oga-free-low-poly-game-asset-3d-blocks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Free Low Poly Game Asset - 3D Hex Blocks (slug oga-free-low-poly-game-asset-3d-hex-blocks), 라이선스: CC-BY 3.0, 제작자: devilsworkshop
+- 출처: https://opengameart.org/content/free-low-poly-game-asset-3d-hex-blocks
+- 저장: assets-3d-lowpoly-5 oga-free-low-poly-game-asset-3d-hex-blocks/oga-free-low-poly-game-asset-3d-hex-blocks.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: GameTemplate_fps (slug oga-gametemplatefps), 라이선스: CC-BY 3.0, 제작자: KainEden
+- 출처: https://opengameart.org/content/gametemplatefps
+- 저장: assets-3d-lowpoly-5 releases/download/oga-gametemplatefps-v1/oga-gametemplatefps.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Ice Golem (slug oga-ice-golem), 라이선스: CC-BY 3.0, 제작자: UnkleMikey
+- 출처: https://opengameart.org/content/ice-golem
+- 저장: assets-3d-lowpoly-5 oga-ice-golem/oga-ice-golem.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Iron Double Door (slug oga-iron-double-door), 라이선스: CC-BY 3.0, 제작자: lucaslm
+- 출처: https://opengameart.org/content/iron-double-door
+- 저장: assets-3d-lowpoly-5 oga-iron-double-door/oga-iron-double-door.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Karambit Knife (slug oga-karambit-knife), 라이선스: CC-BY 3.0, 제작자: JoshAS
+- 출처: https://opengameart.org/content/karambit-knife
+- 저장: assets-3d-lowpoly-5 oga-karambit-knife/oga-karambit-knife.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Key Changer Wheel Cross (slug oga-key-changer-wheel-cross), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/key-changer-wheel-cross
+- 저장: assets-3d-lowpoly-5 oga-key-changer-wheel-cross/oga-key-changer-wheel-cross.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Low-Poly animatable Plant (slug oga-low-poly-animatable-plant), 라이선스: CC-BY 3.0, 제작자: NoLogoGames
+- 출처: https://opengameart.org/content/low-poly-animatable-plant
+- 저장: assets-3d-lowpoly-5 oga-low-poly-animatable-plant/oga-low-poly-animatable-plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: low poly modern weapons (slug oga-low-poly-modern-weapons), 라이선스: CC-BY 3.0, 제작자: Casti_131
+- 출처: https://opengameart.org/content/low-poly-modern-weapons
+- 저장: assets-3d-lowpoly-5 oga-low-poly-modern-weapons/oga-low-poly-modern-weapons.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Low-Poly Palm Tree (slug oga-low-poly-palm-tree), 라이선스: CC-BY 3.0, 제작자: NoLogoGames
+- 출처: https://opengameart.org/content/low-poly-palm-tree
+- 저장: assets-3d-lowpoly-5 oga-low-poly-palm-tree/oga-low-poly-palm-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Low Poly Sword (slug oga-low-poly-sword-1), 라이선스: CC-BY 3.0, 제작자: gfx0
+- 출처: https://opengameart.org/content/low-poly-sword-1
+- 저장: assets-3d-lowpoly-5 oga-low-poly-sword-1/oga-low-poly-sword-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Low-Poly Tribal Hut (slug oga-low-poly-tribal-hut), 라이선스: CC-BY 3.0, 제작자: NoLogoGames
+- 출처: https://opengameart.org/content/low-poly-tribal-hut
+- 저장: assets-3d-lowpoly-5 oga-low-poly-tribal-hut/oga-low-poly-tribal-hut.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: lowpoly car (slug oga-lowpoly-car), 라이선스: CC-BY 3.0, 제작자: gnuwebdesigner
+- 출처: https://opengameart.org/content/lowpoly-car
+- 저장: assets-3d-lowpoly-5 oga-lowpoly-car/oga-lowpoly-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Metal Workbench (slug oga-metal-workbench), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/metal-workbench
+- 저장: assets-3d-lowpoly-5 oga-metal-workbench/oga-metal-workbench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Motor Oil Container (slug oga-motor-oil-container), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/motor-oil-container
+- 저장: assets-3d-lowpoly-5 oga-motor-oil-container/oga-motor-oil-container.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Old Street Lamp (slug oga-old-street-lamp), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/old-street-lamp
+- 저장: assets-3d-lowpoly-5 oga-old-street-lamp/oga-old-street-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Plastic Container (slug oga-plastic-container), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/plastic-container
+- 저장: assets-3d-lowpoly-5 oga-plastic-container/oga-plastic-container.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Realistic Tree 12 (slug oga-realistic-tree-12), 라이선스: CC-BY 3.0, 제작자: Rakshi Games
+- 출처: https://opengameart.org/content/realistic-tree-12
+- 저장: assets-3d-lowpoly-5 releases/download/oga-realistic-tree-12-v1/oga-realistic-tree-12.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Realistic Tree 16 [Dracaena] (slug oga-realistic-tree-16-dracaena), 라이선스: CC-BY 3.0, 제작자: Rakshi Games
+- 출처: https://opengameart.org/content/realistic-tree-16-dracaena
+- 저장: assets-3d-lowpoly-5 releases/download/oga-realistic-tree-16-dracaena-v1/oga-realistic-tree-16-dracaena.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Roller Tank (slug oga-roller-tank), 라이선스: CC-BY 3.0, 제작자: Danimal
+- 출처: https://opengameart.org/content/roller-tank
+- 저장: assets-3d-lowpoly-5 oga-roller-tank/oga-roller-tank.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Salt & Pepper Mill (slug oga-salt-pepper-mill), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/salt-pepper-mill
+- 저장: assets-3d-lowpoly-5 oga-salt-pepper-mill/oga-salt-pepper-mill.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Sara 3d model (slug oga-sara-3d-model-1), 라이선스: CC-BY 3.0, 제작자: NewDLC
+- 출처: https://opengameart.org/content/sara-3d-model-1
+- 저장: assets-3d-lowpoly-5 oga-sara-3d-model-1/oga-sara-3d-model-1.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Speakers (Low & High Poly) (slug oga-speakers-low-high-poly), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/speakers-low-high-poly
+- 저장: assets-3d-lowpoly-5 oga-speakers-low-high-poly/oga-speakers-low-high-poly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Star (slug oga-star-4), 라이선스: CC-BY 3.0, 제작자: JeremyWoods
+- 출처: https://opengameart.org/content/star-4
+- 저장: assets-3d-lowpoly-5 oga-star-4/oga-star-4.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Steamengine (slug oga-steamengine), 라이선스: CC-BY 3.0, 제작자: Crossmeadow
+- 출처: https://opengameart.org/content/steamengine
+- 저장: assets-3d-lowpoly-5 oga-steamengine/oga-steamengine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Table and Bench (slug oga-table-and-bench), 라이선스: CC-BY 3.0, 제작자: PagDev
+- 출처: https://opengameart.org/content/table-and-bench
+- 저장: assets-3d-lowpoly-5 oga-table-and-bench/oga-table-and-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Traffic Cone (slug oga-traffic-cone-2), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/traffic-cone-2
+- 저장: assets-3d-lowpoly-5 oga-traffic-cone-2/oga-traffic-cone-2.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Utility Pole (slug oga-utility-pole), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/utility-pole
+- 저장: assets-3d-lowpoly-5 oga-utility-pole/oga-utility-pole.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Voxel Character Starter Pack (slug oga-voxel-character-starter-pack), 라이선스: CC-BY 3.0, 제작자: JohnM25
+- 출처: https://opengameart.org/content/voxel-character-starter-pack
+- 저장: assets-3d-lowpoly-5 oga-voxel-character-starter-pack/oga-voxel-character-starter-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Voxel Vehicle Starter Pack (slug oga-voxel-vehicle-starter-pack), 라이선스: CC-BY 3.0, 제작자: JohnM25
+- 출처: https://opengameart.org/content/voxel-vehicle-starter-pack
+- 저장: assets-3d-lowpoly-5 oga-voxel-vehicle-starter-pack/oga-voxel-vehicle-starter-pack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Water Kettle (slug oga-water-kettle), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/water-kettle
+- 저장: assets-3d-lowpoly-5 oga-water-kettle/oga-water-kettle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Wheels Cabinet (slug oga-wheels-cabinet), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/wheels-cabinet
+- 저장: assets-3d-lowpoly-5 oga-wheels-cabinet/oga-wheels-cabinet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 팩: Wrench (slug oga-wrench), 라이선스: CC-BY 3.0, 제작자: RDT
+- 출처: https://opengameart.org/content/wrench
+- 저장: assets-3d-lowpoly-5 oga-wrench/oga-wrench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6892→6935, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261227-11 자동 수집 등록 (3팩, 2026-12-27 11:54 KST)
 
 - 팩: Art Deco Apartment House (slug art-deco-apartment-house), 라이선스: CC-BY 4.0, 제작자: Polyfork

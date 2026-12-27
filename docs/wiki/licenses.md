@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0fbda87692ca19ccd1d8d2debc0132cc490357ba`
+> generated from `catalog.csv@fc4ddec2db198b902ba9d5d97cb7854dd05c8cae`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6892개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6935개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,7 +17,7 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 5177 | 0 | 예 |
-| cc-by | CC-BY | 1561 | 1561 | 예 |
+| cc-by | CC-BY | 1604 | 1604 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -30,7 +30,7 @@
 |---|---|---|---|
 | CC0 | cc0 | X | 5165 |
 | CC-BY 4.0 | cc-by | O | 1314 |
-| CC-BY 3.0 | cc-by | O | 228 |
+| CC-BY 3.0 | cc-by | O | 271 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
@@ -60,12 +60,18 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1710개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1753개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | Blindman67 | CC-BY 3.0 | required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers | 2026-12-27 |
+| [Animated 3D models](https://opengameart.org/content/animated-3d-models-0) | OlyaK | CC-BY 3.0 | required: OlyaK (OpenGameArt) https://opengameart.org/content/animated-3d-models-0 | 2026-12-27 |
 | [Art Deco Apartment House](https://polyfork.dev/asset/art-deco-apartment-house-a7856b) | Polyfork | CC-BY 4.0 | Art Deco Apartment House by Polyfork (https://polyfork.dev/asset/art-deco-apartment-house-a7856b), CC BY 4.0 | 2026-12-27 |
+| [Baby Rattle](https://opengameart.org/content/baby-rattle-0) | Cheese and Crackers | CC-BY 3.0 | required: Cheese and Crackers (OpenGameArt) https://opengameart.org/content/baby-rattle-0 | 2026-12-27 |
 | [Barrio Lastarria Neoclassical Townhouse](https://polyfork.dev/asset/barrio-lastarria-neoclassical-townhouse-cb0e8b) | Polyfork | CC-BY 4.0 | Barrio Lastarria Neoclassical Townhouse by Polyfork (https://polyfork.dev/asset/barrio-lastarria-neoclassical-townhouse-cb0e8b), CC BY 4.0 | 2026-12-27 |
+| [Beating heart](https://opengameart.org/content/beating-heart) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/beating-heart | 2026-12-27 |
+| [Car Lift](https://opengameart.org/content/car-lift) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/car-lift | 2026-12-27 |
+| [Catapult](https://opengameart.org/content/catapult-2) | Crossmeadow | CC-BY 3.0 | required: Crossmeadow (OpenGameArt) https://opengameart.org/content/catapult-2 | 2026-12-27 |
 | [Chinese White Poplar Street Tree](https://polyfork.dev/asset/chinese-white-poplar-street-e10690) | Polyfork | CC-BY 4.0 | Chinese White Poplar Street Tree by Polyfork (https://polyfork.dev/asset/chinese-white-poplar-street-e10690), CC BY 4.0 | 2026-12-27 |
 | [Clubhouse](https://polyfork.dev/asset/clubhouse-8570d2) | Polyfork | CC-BY 4.0 | Clubhouse by Polyfork (https://polyfork.dev/asset/clubhouse-8570d2), CC BY 4.0 | 2026-12-27 |
 | [CO2 Incubator](https://polyfork.dev/asset/co2-incubator-198c16) | Polyfork | CC-BY 4.0 | CO2 Incubator by Polyfork (https://polyfork.dev/asset/co2-incubator-198c16), CC BY 4.0 | 2026-12-27 |
@@ -101,11 +107,48 @@
 | [Colour Swatch Picker](https://polyfork.dev/asset/colour-swatch-picker-118762) | Polyfork | CC-BY 4.0 | Colour Swatch Picker by Polyfork (https://polyfork.dev/asset/colour-swatch-picker-118762), CC BY 4.0 | 2026-12-27 |
 | [Colour-Light Signal](https://polyfork.dev/asset/colour-light-signal-713276) | Polyfork | CC-BY 4.0 | Colour-Light Signal by Polyfork (https://polyfork.dev/asset/colour-light-signal-713276), CC BY 4.0 | 2026-12-27 |
 | [Column Radiator](https://polyfork.dev/asset/column-radiator-18af7e) | Polyfork | CC-BY 4.0 | Column Radiator by Polyfork (https://polyfork.dev/asset/column-radiator-18af7e), CC BY 4.0 | 2026-12-27 |
+| [demon](https://opengameart.org/content/demon-2) | L-A-Creations | CC-BY 3.0 | required: L-A-Creations (OpenGameArt) https://opengameart.org/content/demon-2 | 2026-12-27 |
+| [Demon Head](https://opengameart.org/content/demon-head) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/demon-head | 2026-12-27 |
+| [Drink](https://opengameart.org/content/drink-0) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/drink-0 | 2026-12-27 |
+| [Facing Castle level](https://opengameart.org/content/facing-castle-level) | RiotDX | CC-BY 3.0 | required: RiotDX (OpenGameArt) https://opengameart.org/content/facing-castle-level | 2026-12-27 |
+| [Free Low Poly Game Asset - 3D Blocks](https://opengameart.org/content/free-low-poly-game-asset-3d-blocks) | devilsworkshop | CC-BY 3.0 | required: devilsworkshop (OpenGameArt) https://opengameart.org/content/free-low-poly-game-asset-3d-blocks | 2026-12-27 |
+| [Free Low Poly Game Asset - 3D Hex Blocks](https://opengameart.org/content/free-low-poly-game-asset-3d-hex-blocks) | devilsworkshop | CC-BY 3.0 | required: devilsworkshop (OpenGameArt) https://opengameart.org/content/free-low-poly-game-asset-3d-hex-blocks | 2026-12-27 |
+| [GameTemplate\_fps](https://opengameart.org/content/gametemplatefps) | KainEden | CC-BY 3.0 | required: KainEden (OpenGameArt) https://opengameart.org/content/gametemplatefps | 2026-12-27 |
 | [Hotel Ukraina, Moscow](https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160) | Polyfork | CC-BY 4.0 | Hotel Ukraina, Moscow by Polyfork (https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160), CC BY 4.0 | 2026-12-27 |
+| [Ice Golem](https://opengameart.org/content/ice-golem) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/ice-golem | 2026-12-27 |
+| [Iron Double Door](https://opengameart.org/content/iron-double-door) | lucaslm | CC-BY 3.0 | required: lucaslm (OpenGameArt) https://opengameart.org/content/iron-double-door | 2026-12-27 |
+| [Karambit Knife](https://opengameart.org/content/karambit-knife) | JoshAS | CC-BY 3.0 | required: JoshAS (OpenGameArt) https://opengameart.org/content/karambit-knife | 2026-12-27 |
+| [Key Changer Wheel Cross](https://opengameart.org/content/key-changer-wheel-cross) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/key-changer-wheel-cross | 2026-12-27 |
+| [low poly modern weapons](https://opengameart.org/content/low-poly-modern-weapons) | Casti\_131 | CC-BY 3.0 | required: Casti\_131 (OpenGameArt) https://opengameart.org/content/low-poly-modern-weapons | 2026-12-27 |
+| [Low Poly Sword](https://opengameart.org/content/low-poly-sword-1) | gfx0 | CC-BY 3.0 | required: gfx0 (OpenGameArt) https://opengameart.org/content/low-poly-sword-1 | 2026-12-27 |
+| [Low-Poly animatable Plant](https://opengameart.org/content/low-poly-animatable-plant) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-animatable-plant | 2026-12-27 |
+| [Low-Poly Palm Tree](https://opengameart.org/content/low-poly-palm-tree) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-palm-tree | 2026-12-27 |
+| [Low-Poly Tribal Hut](https://opengameart.org/content/low-poly-tribal-hut) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-tribal-hut | 2026-12-27 |
+| [lowpoly car](https://opengameart.org/content/lowpoly-car) | gnuwebdesigner | CC-BY 3.0 | required: gnuwebdesigner (OpenGameArt) https://opengameart.org/content/lowpoly-car | 2026-12-27 |
+| [Metal Workbench](https://opengameart.org/content/metal-workbench) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/metal-workbench | 2026-12-27 |
+| [Motor Oil Container](https://opengameart.org/content/motor-oil-container) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/motor-oil-container | 2026-12-27 |
 | [Mumbai Bazaar Shops with Flats Above](https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94) | Polyfork | CC-BY 4.0 | Mumbai Bazaar Shops with Flats Above by Polyfork (https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94), CC BY 4.0 | 2026-12-27 |
 | [Mumbai Irani Café Corner Building](https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67) | Polyfork | CC-BY 4.0 | Mumbai Irani Café Corner Building by Polyfork (https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67), CC BY 4.0 | 2026-12-27 |
 | [Neighbourhood auntie with shopping trolley](https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base) | Polyfork | CC-BY 4.0 | Neighbourhood auntie with shopping trolley by Polyfork (https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base), CC BY 4.0 | 2026-12-27 |
+| [Old Street Lamp](https://opengameart.org/content/old-street-lamp) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/old-street-lamp | 2026-12-27 |
+| [Plastic Container](https://opengameart.org/content/plastic-container) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/plastic-container | 2026-12-27 |
+| [Realistic Tree 12](https://opengameart.org/content/realistic-tree-12) | Rakshi Games | CC-BY 3.0 | required: Rakshi Games (OpenGameArt) https://opengameart.org/content/realistic-tree-12 | 2026-12-27 |
+| [Realistic Tree 16 \[Dracaena\]](https://opengameart.org/content/realistic-tree-16-dracaena) | Rakshi Games | CC-BY 3.0 | required: Rakshi Games (OpenGameArt) https://opengameart.org/content/realistic-tree-16-dracaena | 2026-12-27 |
+| [Roller Tank](https://opengameart.org/content/roller-tank) | Danimal | CC-BY 3.0 | required: Danimal (OpenGameArt) https://opengameart.org/content/roller-tank | 2026-12-27 |
+| [Salt & Pepper Mill](https://opengameart.org/content/salt-pepper-mill) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/salt-pepper-mill | 2026-12-27 |
+| [Sara 3d model](https://opengameart.org/content/sara-3d-model-1) | NewDLC | CC-BY 3.0 | required: NewDLC (OpenGameArt) https://opengameart.org/content/sara-3d-model-1 | 2026-12-27 |
+| [Speakers (Low & High Poly)](https://opengameart.org/content/speakers-low-high-poly) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/speakers-low-high-poly | 2026-12-27 |
+| [Star](https://opengameart.org/content/star-4) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/star-4 | 2026-12-27 |
+| [Steamengine](https://opengameart.org/content/steamengine) | Crossmeadow | CC-BY 3.0 | required: Crossmeadow (OpenGameArt) https://opengameart.org/content/steamengine | 2026-12-27 |
+| [Table and Bench](https://opengameart.org/content/table-and-bench) | PagDev | CC-BY 3.0 | required: PagDev (OpenGameArt) https://opengameart.org/content/table-and-bench | 2026-12-27 |
 | [Tlatelolco Housing Slab](https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7) | Polyfork | CC-BY 4.0 | Tlatelolco Housing Slab by Polyfork (https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7), CC BY 4.0 | 2026-12-27 |
+| [Traffic Cone](https://opengameart.org/content/traffic-cone-2) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/traffic-cone-2 | 2026-12-27 |
+| [Utility Pole](https://opengameart.org/content/utility-pole) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/utility-pole | 2026-12-27 |
+| [Voxel Character Starter Pack](https://opengameart.org/content/voxel-character-starter-pack) | JohnM25 | CC-BY 3.0 | required: JohnM25 (OpenGameArt) https://opengameart.org/content/voxel-character-starter-pack | 2026-12-27 |
+| [Voxel Vehicle Starter Pack](https://opengameart.org/content/voxel-vehicle-starter-pack) | JohnM25 | CC-BY 3.0 | required: JohnM25 (OpenGameArt) https://opengameart.org/content/voxel-vehicle-starter-pack | 2026-12-27 |
+| [Water Kettle](https://opengameart.org/content/water-kettle) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/water-kettle | 2026-12-27 |
+| [Wheels Cabinet](https://opengameart.org/content/wheels-cabinet) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/wheels-cabinet | 2026-12-27 |
+| [Wrench](https://opengameart.org/content/wrench) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/wrench | 2026-12-27 |
 | [Wrought-Iron Park Fence Run](https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f) | Polyfork | CC-BY 4.0 | Wrought-Iron Park Fence Run by Polyfork (https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f), CC BY 4.0 | 2026-12-27 |
 | [1990s Blue-Glass Office Block](https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57) | Polyfork | CC-BY 4.0 | 1990s Blue-Glass Office Block by Polyfork (https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57), CC BY 4.0 | 2026-12-26 |
 | [3D Hexagonal tiles](https://opengameart.org/content/3d-hexagonal-tiles) | cicciobiliccio | CC-BY 3.0 | required: cicciobiliccio (OpenGameArt) https://opengameart.org/content/3d-hexagonal-tiles | 2026-12-26 |

@@ -151,14 +151,74 @@ def build(doc):
         "추가일이 가장 최근인 에셋 %d개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: %s." % (len(recent), recent[-1]["added"]), ""] + COLS
         + table(HEAD, [row(a) for a in recent]))
 
-    out["licenses.md"] = licenses_page(assets, commit)
+    out.update(licenses_page(assets, commit))
     out["README.md"] = home_page(assets, commit, page_of, by_cat, by_fx)
     return commit, out
 
 
+def chunk_pages(slug, title, intro, header, rows, commit, per_page=MAX_ROWS):
+    """임의의 표를 per_page행씩 나눠 slug.md, slug-2.md ... 로 만든다. (페이지들, 파일명 목록)을 돌려준다."""
+    chunks = [rows[i:i + per_page] for i in range(0, len(rows), per_page)] or [[]]
+    names = [slug + ".md"] + ["%s-%d.md" % (slug, i) for i in range(2, len(chunks) + 1)]
+    out = OrderedDict()
+    for i, (name, chunk) in enumerate(zip(names, chunks)):
+        body = list(intro)
+        if len(chunks) > 1:
+            body += ["이 목록은 %d쪽으로 나뉩니다(쪽당 최대 %d행): " % (len(chunks), per_page)
+                     + " · ".join(("**%d쪽**" % (j + 1)) if j == i else "[%d쪽](%s)" % (j + 1, n) for j, n in enumerate(names)), ""]
+        body += ["현재 쪽: %d행 (전체 %d개)." % (len(chunk), len(rows)), ""]
+        body += table(header, chunk) if chunk else ["(해당 에셋 없음)"]
+        out[name] = page(title if i == 0 else "%s (%d쪽)" % (title, i + 1), commit, body)
+    return out, names
+
+
 def licenses_page(assets, commit):
+    """라이선스 문서를 요약(licenses.md)과 상세 목록(licenses-*.md)으로 나눠 만든다.
+
+    상세 목록은 에셋 수에 비례해 커지므로 쪽으로 나눈다(문서 하나가 300 KB를 넘지 않게).
+    """
     N = len(assets)
     fam = Counter(a["license_family"] for a in assets)
+    attr = [a for a in assets if a["attribution_required"]]
+    notes = [a for a in assets if a["license_note"]]
+    outside = [a for a in assets if a["license_family"] not in ALLOWED]
+    ai = [a for a in assets if a["ai_generated"]]
+
+    pages = OrderedDict()
+    attr_pages, attr_names = chunk_pages(
+        "licenses-attribution", "표기가 필요한 에셋",
+        nav() + ["`attribution_required`가 참인 에셋 **%d개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순." % len(attr), ""],
+        ["이름", "제작자", "라이선스", "표기 문구", "추가일"],
+        [[link(a["name"], a["source_url"]), esc(a["author"]), esc(a["license"]), esc(a["attribution"]) or "-", a["added"]]
+         for a in sort_assets(attr)], commit)
+    pages.update(attr_pages)
+
+    note_pages, note_names = chunk_pages(
+        "licenses-note", "라이선스 비고(license_note)가 있는 에셋",
+        nav() + ["이중 표기 등으로 선택한 라이선스를 기록한 에셋 **%d개**입니다. 비고는 색인 값 그대로입니다." % len(notes), ""],
+        ["이름", "라이선스", "비고"],
+        [[link(a["name"], a["source_url"]), esc(a["license"]), esc(a["license_note"])] for a in sort_assets(notes)], commit)
+    pages.update(note_pages)
+
+    other_pages, other_names = chunk_pages(
+        "licenses-other", "허용 목록 밖 에셋 (확인 없이 쓰지 마세요)",
+        nav() + ["license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 **%d개**입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요." % len(outside), ""],
+        ["이름", "license_family", "라이선스", "표기 필요", "AI 생성", "추가일"],
+        [[link(a["name"], a["source_url"]), a["license_family"], esc(a["license"]), oxs(a["attribution_required"]), oxs(a["ai_generated"]), a["added"]]
+         for a in sort_assets(outside)], commit)
+    pages.update(other_pages)
+
+    ai_pages, ai_names = chunk_pages(
+        "licenses-ai", "AI 생성 표시 에셋",
+        nav() + ["`ai_generated`가 참인 에셋 **%d개**입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다." % len(ai), ""],
+        ["이름", "분류", "라이선스 계열", "추가일"],
+        [[link(a["name"], a["source_url"]), "`%s`" % a["category"], a["license_family"], a["added"]] for a in sort_assets(ai)], commit)
+    pages.update(ai_pages)
+
+    def detail(names, total, what):
+        more = " (총 %d쪽)" % len(names) if len(names) > 1 else ""
+        return "- [%s](%s)%s — %d개" % (what, names[0], more, total)
+
     B = nav() + [
         "에셋 **%d개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요." % N, "",
         "## 허용 라이선스", "",
@@ -174,24 +234,14 @@ def licenses_page(assets, commit):
     lc = Counter((a["license"], a["license_family"], a["attribution_required"]) for a in assets)
     B += table(["license", "license_family", "표기 필요", "개수"],
                [[esc(l), f, oxs(r), str(n)] for (l, f, r), n in sorted(lc.items(), key=lambda kv: (-kv[1], kv[0][0], kv[0][1]))])
-    B += ["", "## 표기가 필요한 에셋", "",
-          "`attribution_required`가 참인 에셋 %d개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다." % sum(a["attribution_required"] for a in assets), ""]
-    B += table(["이름", "제작자", "라이선스", "표기 문구", "추가일"],
-               [[link(a["name"], a["source_url"]), esc(a["author"]), esc(a["license"]), esc(a["attribution"]) or "-", a["added"]]
-                for a in sort_assets([a for a in assets if a["attribution_required"]])])
-    notes = [a for a in assets if a["license_note"]]
-    B += ["", "## 라이선스 비고(license_note)가 있는 에셋", "",
-          "이중 표기 등으로 선택한 라이선스를 기록한 에셋 %d개입니다. 비고는 색인 값 그대로입니다." % len(notes), ""]
-    B += table(["이름", "라이선스", "비고"], [[link(a["name"], a["source_url"]), esc(a["license"]), esc(a["license_note"])] for a in sort_assets(notes)])
-    out = [a for a in assets if a["license_family"] not in ALLOWED]
-    B += ["", "## 허용 목록 밖 에셋 (확인 없이 쓰지 마세요)", "",
-          "license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 %d개입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요." % len(out), ""]
-    B += table(["이름", "license_family", "라이선스", "표기 필요", "AI 생성", "추가일"],
-               [[link(a["name"], a["source_url"]), a["license_family"], esc(a["license"]), oxs(a["attribution_required"]), oxs(a["ai_generated"]), a["added"]] for a in sort_assets(out)])
-    ai = [a for a in assets if a["ai_generated"]]
-    B += ["", "## AI 생성 표시 에셋", "", "`ai_generated`가 참인 에셋 %d개입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다." % len(ai), ""]
-    B += table(["이름", "분류", "라이선스 계열", "추가일"], [[link(a["name"], a["source_url"]), "`%s`" % a["category"], a["license_family"], a["added"]] for a in sort_assets(ai)])
-    return page("라이선스 모음", commit, B)
+    B += ["", "## 상세 목록", "",
+          "이 문서는 요약입니다. 에셋 단위 목록은 아래 쪽으로 나눠 두었습니다(쪽당 최대 %d행)." % MAX_ROWS, "",
+          detail(attr_names, len(attr), "표기가 필요한 에셋"),
+          detail(note_names, len(notes), "라이선스 비고(license_note)가 있는 에셋"),
+          detail(other_names, len(outside), "허용 목록 밖 에셋 (확인 없이 쓰지 마세요)"),
+          detail(ai_names, len(ai), "AI 생성 표시 에셋"), ""]
+    pages["licenses.md"] = page("라이선스 모음", commit, B)
+    return pages
 
 
 def home_page(assets, commit, page_of, by_cat, by_fx):
@@ -250,7 +300,7 @@ Catalog of %(n)d free game asset packs (2D sprites and tilesets, 3D models, UI a
 - Index, minified (same content, ~2 MB): %(raw)sassets-index.min.json
 - Source table: %(raw)scatalog.csv (`catalog.csv` is the source of truth; the index is generated from it)
 - Index report: %(raw)sdocs/index-report.md
-- Wiki home: %(raw)sdocs/wiki/README.md (topic pages: effects-<kind>.md, category-<category>.md, licenses.md, recent.md)
+- Wiki home: %(raw)sdocs/wiki/README.md (topic pages: effects-<kind>.md, category-<category>.md, licenses.md with details in licenses-attribution-N.md / licenses-note.md / licenses-other.md / licenses-ai.md, recent.md)
 - Usage ledger (which project uses which asset): %(raw)sdocs/wiki/usage-ledger.md
 
 ## How to search
@@ -328,6 +378,11 @@ def check(doc, expected_names):
     rc = rows_in(["recent.md"])
     if rc != min(RECENT_N, len(assets)):
         errs.append("recent rows %d" % rc)
+    na = sum(1 for a in assets if a["attribution_required"])
+    ga = rows_in([f for f in files if re.fullmatch(r"licenses-attribution(-\d+)?\.md", f)])
+    report.append("licenses attribution: rows=%d index=%d %s" % (ga, na, "OK" if ga == na else "MISMATCH"))
+    if ga != na:
+        errs.append("licenses attribution rows %d index %d" % (ga, na))
     return errs, report
 
 
@@ -343,7 +398,7 @@ def main():
     if not args.check:
         os.makedirs(WIKI, exist_ok=True)
         for name in os.listdir(WIKI):                               # 오래된 생성 쪽만 정리 (손글씨 문서는 건드리지 않음)
-            if name not in pages and name not in MANUAL and re.fullmatch(r"(effects|category)-.*\.md|recent\.md|licenses\.md|README\.md", name):
+            if name not in pages and name not in MANUAL and re.fullmatch(r"(effects|category)-.*\.md|licenses(-[a-z]+(-\d+)?)?\.md|recent\.md|README\.md", name):
                 os.remove(os.path.join(WIKI, name))
         for name, text in pages.items():
             with open(os.path.join(WIKI, name), "w", encoding="utf-8", newline="\n") as f:

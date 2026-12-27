@@ -1,5 +1,173 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261228-06 자동 수집 등록 (41팩, 2026-12-28 06:27 KST)
+
+- 팩: Commuter Hover Pod (slug commuter-hover-pod), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/commuter-hover-pod-5b6307
+- 저장: assets-3d-polyfork commuter-hover-pod/commuter-hover-pod.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Commuter in a light jacket (slug commuter-in-a-light-jacket), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/commuter-in-a-light-jacket-base
+- 저장: assets-3d-polyfork commuter-in-a-light-jacket/commuter-in-a-light-jacket.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Commuter Train Car (slug commuter-train-car), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/commuter-train-car-58ad69
+- 저장: assets-3d-polyfork commuter-train-car/commuter-train-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compact Hatchback (slug compact-hatchback), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compact-hatchback-386417
+- 저장: assets-3d-polyfork compact-hatchback/compact-hatchback.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compact Tractor (slug compact-tractor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compact-tractor-35b84b
+- 저장: assets-3d-polyfork compact-tractor/compact-tractor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compacted Hardcore Tile (slug compacted-hardcore-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compacted-hardcore-tile-a7a8ee
+- 저장: assets-3d-polyfork compacted-hardcore-tile/compacted-hardcore-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compactor Plate (slug compactor-plate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compactor-plate-e76b28
+- 저장: assets-3d-polyfork compactor-plate/compactor-plate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Companion bot (slug companion-bot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/companion-bot-170074
+- 저장: assets-3d-polyfork companion-bot/companion-bot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Companion Drone (slug companion-drone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/companion-drone-1d073f
+- 저장: assets-3d-polyfork companion-drone/companion-drone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compass (slug compass), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compass-343981
+- 저장: assets-3d-polyfork compass/compass.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compass (d16dde) (slug compass-d16dde), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compass-d16dde
+- 저장: assets-3d-polyfork compass-d16dde/compass-d16dde.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Composite Plaza Tile (slug composite-plaza-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/composite-plaza-tile-618067
+- 저장: assets-3d-polyfork composite-plaza-tile/composite-plaza-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Composite Ramp-Floor Tile (slug composite-ramp-floor-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/composite-ramp-floor-tile-4a9e73
+- 저장: assets-3d-polyfork composite-ramp-floor-tile/composite-ramp-floor-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Composite Recurve Bow (slug composite-recurve-bow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/composite-recurve-bow-dbe90d
+- 저장: assets-3d-polyfork composite-recurve-bow/composite-recurve-bow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Composite Supply Crate (slug composite-supply-crate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/composite-supply-crate-1547cb
+- 저장: assets-3d-polyfork composite-supply-crate/composite-supply-crate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compost Heap (slug compost-heap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compost-heap-dfec38
+- 저장: assets-3d-polyfork compost-heap/compost-heap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Compsognathus (slug compsognathus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compsognathus-base
+- 저장: assets-3d-polyfork compsognathus/compsognathus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Computer Bench Run (Lit Monitors) (slug computer-bench-run-lit-monitors), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/computer-bench-run-lit-87d9cf
+- 저장: assets-3d-polyfork computer-bench-run-lit-monitors/computer-bench-run-lit-monitors.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concert Bass Drum (slug concert-bass-drum), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concert-bass-drum-88ee8e
+- 저장: assets-3d-polyfork concert-bass-drum/concert-bass-drum.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concert Grand Piano (slug concert-grand-piano), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concert-grand-piano-85c5b1
+- 저장: assets-3d-polyfork concert-grand-piano/concert-grand-piano.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concert Hall Floor Tile (slug concert-hall-floor-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concert-hall-floor-tile-c35ae9
+- 저장: assets-3d-polyfork concert-hall-floor-tile/concert-hall-floor-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concert Pedal Harp (slug concert-pedal-harp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concert-pedal-harp-eb1a21
+- 저장: assets-3d-polyfork concert-pedal-harp/concert-pedal-harp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concert pianist (slug concert-pianist), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concert-pianist-base
+- 저장: assets-3d-polyfork concert-pianist/concert-pianist.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concert Seat Row (slug concert-seat-row), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concert-seat-row-b11dd8
+- 저장: assets-3d-polyfork concert-seat-row/concert-seat-row.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concert Tambourine (slug concert-tambourine), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concert-tambourine-492931
+- 저장: assets-3d-polyfork concert-tambourine/concert-tambourine.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Conch Horn (slug conch-horn), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/conch-horn-c63663
+- 저장: assets-3d-polyfork conch-horn/conch-horn.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concierge Guard Booth (slug concierge-guard-booth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concierge-guard-booth-8f0cc7
+- 저장: assets-3d-polyfork concierge-guard-booth/concierge-guard-booth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concourse Paving Tile (slug concourse-paving-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concourse-paving-tile-93ce9c
+- 저장: assets-3d-polyfork concourse-paving-tile/concourse-paving-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concrete Apartment Block (slug concrete-apartment-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-apartment-block-141d28
+- 저장: assets-3d-polyfork concrete-apartment-block/concrete-apartment-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concrete Block Wall (slug concrete-block-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-block-wall-02c715
+- 저장: assets-3d-polyfork concrete-block-wall/concrete-block-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concrete Core Section (slug concrete-core-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-core-section-39af7c
+- 저장: assets-3d-polyfork concrete-core-section/concrete-core-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concrete Full Pipe Section (slug concrete-full-pipe-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-full-pipe-section-00e1b6
+- 저장: assets-3d-polyfork concrete-full-pipe-section/concrete-full-pipe-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concrete Mixer Truck (slug concrete-mixer-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-mixer-truck-4a8d94
+- 저장: assets-3d-polyfork concrete-mixer-truck/concrete-mixer-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concrete Pillbox (slug concrete-pillbox), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-pillbox-ea855a
+- 저장: assets-3d-polyfork concrete-pillbox/concrete-pillbox.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Concrete Pump (slug concrete-pump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-pump-c073ef
+- 저장: assets-3d-polyfork concrete-pump/concrete-pump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Kyoto Corner Flats over Shops (slug kyoto-corner-flats-over-shops), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/kyoto-corner-flats-over-47e3f4
+- 저장: assets-3d-polyfork kyoto-corner-flats-over-shops/kyoto-corner-flats-over-shops.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Los angeles man in a blue ball cap (slug los-angeles-man-in-a-blue-ball-cap), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base
+- 저장: assets-3d-polyfork los-angeles-man-in-a-blue-ball-cap/los-angeles-man-in-a-blue-ball-cap.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Manila Condominium Tower (slug manila-condominium-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/manila-condominium-tower-ec7806
+- 저장: assets-3d-polyfork manila-condominium-tower/manila-condominium-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Mumbai Vada Pav Cart (slug mumbai-vada-pav-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef
+- 저장: assets-3d-polyfork mumbai-vada-pav-cart/mumbai-vada-pav-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: Osaka Giant Sculpted Shop Sign (slug osaka-giant-sculpted-shop-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163
+- 저장: assets-3d-polyfork osaka-giant-sculpted-shop-sign/osaka-giant-sculpted-shop-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 팩: São Paulo Shops with Flats Above (slug s-o-paulo-shops-with-flats-above), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/s-o-paulo-shops-e9f597
+- 저장: assets-3d-polyfork s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6985→7026, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261228-02 자동 수집 등록 (3팩, 2026-12-28 02:07 KST)
 
 - 팩: Los angeles man in a blue ball cap (slug los-angeles-man-in-a-blue-ball-cap), 라이선스: CC-BY 4.0, 제작자: Polyfork

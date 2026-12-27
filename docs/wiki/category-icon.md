@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@8e393b695b6edb3e13ae8c9577625bac5097949f`
+> generated from `catalog.csv@4449b29fff2141642b27a68cd361c7deee6afd3c`
 
 # 아이콘 모음
 

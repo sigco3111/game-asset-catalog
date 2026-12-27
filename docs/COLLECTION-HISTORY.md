@@ -1,5 +1,21 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261227-11 자동 수집 등록 (3팩, 2026-12-27 11:54 KST)
+
+- 팩: Art Deco Apartment House (slug art-deco-apartment-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/art-deco-apartment-house-a7856b
+- 저장: assets-3d-polyfork art-deco-apartment-house/art-deco-apartment-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6889→6892, 기존 행 불변 확인
+- 팩: Hotel Ukraina, Moscow (slug hotel-ukraina-moscow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160
+- 저장: assets-3d-polyfork hotel-ukraina-moscow/hotel-ukraina-moscow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6889→6892, 기존 행 불변 확인
+- 팩: Mumbai Irani Café Corner Building (slug mumbai-irani-caf-corner-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67
+- 저장: assets-3d-polyfork mumbai-irani-caf-corner-building/mumbai-irani-caf-corner-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6889→6892, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261227-08 자동 수집 등록 (37팩, 2026-12-27 08:40 KST)
 
 - 팩: Barrio Lastarria Neoclassical Townhouse (slug barrio-lastarria-neoclassical-townhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork

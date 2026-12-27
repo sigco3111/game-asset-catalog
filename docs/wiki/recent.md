@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7d1edbdfbdd7ad63709f18807056f4de11d33d9a`
+> generated from `catalog.csv@0fbda87692ca19ccd1d8d2debc0132cc490357ba`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Art Deco Apartment House](https://polyfork.dev/asset/art-deco-apartment-house-a7856b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/art-deco-apartment-house/art-deco-apartment-house.zip) | 2026-12-27 |
 | [Barrio Lastarria Neoclassical Townhouse](https://polyfork.dev/asset/barrio-lastarria-neoclassical-townhouse-cb0e8b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barrio-lastarria-neoclassical-townhouse/barrio-lastarria-neoclassical-townhouse.zip) | 2026-12-27 |
 | [Chinese White Poplar Street Tree](https://polyfork.dev/asset/chinese-white-poplar-street-e10690) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chinese-white-poplar-street-tree/chinese-white-poplar-street-tree.zip) | 2026-12-27 |
 | [Clubhouse](https://polyfork.dev/asset/clubhouse-8570d2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/clubhouse/clubhouse.zip) | 2026-12-27 |
@@ -49,7 +50,9 @@
 | [Colour Swatch Picker](https://polyfork.dev/asset/colour-swatch-picker-118762) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/colour-swatch-picker/colour-swatch-picker.zip) | 2026-12-27 |
 | [Colour-Light Signal](https://polyfork.dev/asset/colour-light-signal-713276) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/colour-light-signal/colour-light-signal.zip) | 2026-12-27 |
 | [Column Radiator](https://polyfork.dev/asset/column-radiator-18af7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/column-radiator/column-radiator.zip) | 2026-12-27 |
+| [Hotel Ukraina, Moscow](https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hotel-ukraina-moscow/hotel-ukraina-moscow.zip) | 2026-12-27 |
 | [Mumbai Bazaar Shops with Flats Above](https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-bazaar-shops-with-flats-above/mumbai-bazaar-shops-with-flats-above.zip) | 2026-12-27 |
+| [Mumbai Irani Café Corner Building](https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/mumbai-irani-caf-corner-building/mumbai-irani-caf-corner-building.zip) | 2026-12-27 |
 | [Neighbourhood auntie with shopping trolley](https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/neighbourhood-auntie-with-shopping-trolley/neighbourhood-auntie-with-shopping-trolley.zip) | 2026-12-27 |
 | [Tlatelolco Housing Slab](https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/tlatelolco-housing-slab/tlatelolco-housing-slab.zip) | 2026-12-27 |
 | [Wrought-Iron Park Fence Run](https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/wrought-iron-park-fence-run/wrought-iron-park-fence-run.zip) | 2026-12-27 |
@@ -110,6 +113,3 @@
 | [Character: Bird](https://opengameart.org/content/character-bird) | `model-3d` | knik1985 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-character-bird/oga-character-bird.zip) | 2026-12-26 |
 | [Character: Dog](https://opengameart.org/content/character-dog) | `model-3d` | knik1985 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-character-dog/oga-character-dog.zip) | 2026-12-26 |
 | [Character: German soldier](https://opengameart.org/content/character-german-soldier) | `model-3d` | knik1985 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-character-german-soldier/oga-character-german-soldier.zip) | 2026-12-26 |
-| [Character: US soldier](https://opengameart.org/content/character-us-soldier) | `model-3d` | knik1985 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-character-us-soldier/oga-character-us-soldier.zip) | 2026-12-26 |
-| [Characters: Rat](https://opengameart.org/content/characters-rat) | `model-3d` | knik1985 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-characters-rat/oga-characters-rat.zip) | 2026-12-26 |
-| [Cheap Sword](https://opengameart.org/content/cheap-sword) | `model-3d` | kuhumwerfer | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-cheap-sword/oga-cheap-sword.zip) | 2026-12-26 |

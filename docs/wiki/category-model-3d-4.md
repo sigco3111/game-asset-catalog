@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@7d1edbdfbdd7ad63709f18807056f4de11d33d9a`
+> generated from `catalog.csv@0fbda87692ca19ccd1d8d2debc0132cc490357ba`
 
 # 3D 모델 모음 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5096개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5099개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 13쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · **4쪽** · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md)
 
-현재 쪽: 400행 (전체 5096개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5099개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Armour Stand](https://polyfork.dev/asset/armour-stand-3d77c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/armour-stand/armour-stand.zip) | 2026-12-19 |
+| [Armoured Half-Track](https://polyfork.dev/asset/armoured-half-track-3deded) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/armoured-half-track/armoured-half-track.zip) | 2026-12-19 |
+| [Armoured Knight Hero](https://polyfork.dev/asset/armoured-knight-hero-07121f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/armoured-knight-hero/armoured-knight-hero.zip) | 2026-12-19 |
 | [Arriving Hotel Guest](https://polyfork.dev/asset/arriving-hotel-guest-b03353) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arriving-hotel-guest/arriving-hotel-guest.zip) | 2026-12-19 |
 | [Arrow](https://polyfork.dev/asset/arrow-eb66a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arrow/arrow.zip) | 2026-12-19 |
 | [Arrow Board](https://polyfork.dev/asset/arrow-board-2eea6b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arrow-board/arrow-board.zip) | 2026-12-19 |
@@ -414,6 +417,3 @@
 | [Poly Haven Wooden Studio 09 (HDRI)](https://polyhaven.com/a/wooden_studio_09) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_09-v1/polyhaven-wooden_studio_09.zip) | 2026-12-18 |
 | [Poly Haven Wooden Studio 10 (HDRI)](https://polyhaven.com/a/wooden_studio_10) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_10-v1/polyhaven-wooden_studio_10.zip) | 2026-12-18 |
 | [Poly Haven Wooden Studio 11 (HDRI)](https://polyhaven.com/a/wooden_studio_11) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_11-v1/polyhaven-wooden_studio_11.zip) | 2026-12-18 |
-| [Poly Haven Wooden Studio 12 (HDRI)](https://polyhaven.com/a/wooden_studio_12) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_12-v1/polyhaven-wooden_studio_12.zip) | 2026-12-18 |
-| [Poly Haven Wooden Studio 13 (HDRI)](https://polyhaven.com/a/wooden_studio_13) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_13-v1/polyhaven-wooden_studio_13.zip) | 2026-12-18 |
-| [Poly Haven Wooden Studio 14 (HDRI)](https://polyhaven.com/a/wooden_studio_14) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-wooden_studio_14-v1/polyhaven-wooden_studio_14.zip) | 2026-12-18 |

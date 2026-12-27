@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fc4ddec2db198b902ba9d5d97cb7854dd05c8cae`
+> generated from `catalog.csv@71eec9f4996824384aa5c7c395d953cd33e9c4c2`
 
 # 타격·충격 이펙트 모음 — hit
 

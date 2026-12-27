@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fc4ddec2db198b902ba9d5d97cb7854dd05c8cae`
+> generated from `catalog.csv@71eec9f4996824384aa5c7c395d953cd33e9c4c2`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **6935개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **6975개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -16,8 +16,8 @@
 
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
-| cc0 | CC0 | 5177 | 0 | 예 |
-| cc-by | CC-BY | 1604 | 1604 | 예 |
+| cc0 | CC0 | 5179 | 0 | 예 |
+| cc-by | CC-BY | 1642 | 1642 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 44 | 41 | 아니오 |
@@ -28,8 +28,8 @@
 
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
-| CC0 | cc0 | X | 5165 |
-| CC-BY 4.0 | cc-by | O | 1314 |
+| CC0 | cc0 | X | 5167 |
+| CC-BY 4.0 | cc-by | O | 1352 |
 | CC-BY 3.0 | cc-by | O | 271 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
@@ -60,18 +60,44 @@
 
 ## 표기가 필요한 에셋
 
-`attribution_required`가 참인 에셋 1753개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
+`attribution_required`가 참인 에셋 1791개입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다.
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | Blindman67 | CC-BY 3.0 | required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers | 2026-12-27 |
+| [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | Polyfork | CC-BY 4.0 | Aeroexpress Commuter Railcar by Polyfork (https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da), CC BY 4.0 | 2026-12-27 |
+| [Al-Azhar Mosque, Cairo](https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8) | Polyfork | CC-BY 4.0 | Al-Azhar Mosque, Cairo by Polyfork (https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8), CC BY 4.0 | 2026-12-27 |
+| [Alameda Boulevard Tile](https://polyfork.dev/asset/alameda-boulevard-tile-1d7c46) | Polyfork | CC-BY 4.0 | Alameda Boulevard Tile by Polyfork (https://polyfork.dev/asset/alameda-boulevard-tile-1d7c46), CC BY 4.0 | 2026-12-27 |
 | [Animated 3D models](https://opengameart.org/content/animated-3d-models-0) | OlyaK | CC-BY 3.0 | required: OlyaK (OpenGameArt) https://opengameart.org/content/animated-3d-models-0 | 2026-12-27 |
 | [Art Deco Apartment House](https://polyfork.dev/asset/art-deco-apartment-house-a7856b) | Polyfork | CC-BY 4.0 | Art Deco Apartment House by Polyfork (https://polyfork.dev/asset/art-deco-apartment-house-a7856b), CC BY 4.0 | 2026-12-27 |
 | [Baby Rattle](https://opengameart.org/content/baby-rattle-0) | Cheese and Crackers | CC-BY 3.0 | required: Cheese and Crackers (OpenGameArt) https://opengameart.org/content/baby-rattle-0 | 2026-12-27 |
+| [Barrio Lastarria Heritage Corner Casona](https://polyfork.dev/asset/barrio-lastarria-heritage-corner-ca3a2c) | Polyfork | CC-BY 4.0 | Barrio Lastarria Heritage Corner Casona by Polyfork (https://polyfork.dev/asset/barrio-lastarria-heritage-corner-ca3a2c), CC BY 4.0 | 2026-12-27 |
 | [Barrio Lastarria Neoclassical Townhouse](https://polyfork.dev/asset/barrio-lastarria-neoclassical-townhouse-cb0e8b) | Polyfork | CC-BY 4.0 | Barrio Lastarria Neoclassical Townhouse by Polyfork (https://polyfork.dev/asset/barrio-lastarria-neoclassical-townhouse-cb0e8b), CC BY 4.0 | 2026-12-27 |
 | [Beating heart](https://opengameart.org/content/beating-heart) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/beating-heart | 2026-12-27 |
+| [Beijing Big-Roof Office Block](https://polyfork.dev/asset/beijing-big-roof-office-cec39f) | Polyfork | CC-BY 4.0 | Beijing Big-Roof Office Block by Polyfork (https://polyfork.dev/asset/beijing-big-roof-office-cec39f), CC BY 4.0 | 2026-12-27 |
+| [Beijing Bus Stop Shelter](https://polyfork.dev/asset/beijing-bus-stop-shelter-5de225) | Polyfork | CC-BY 4.0 | Beijing Bus Stop Shelter by Polyfork (https://polyfork.dev/asset/beijing-bus-stop-shelter-5de225), CC BY 4.0 | 2026-12-27 |
+| [Beijing Flats over Street Shops](https://polyfork.dev/asset/beijing-flats-over-street-58d991) | Polyfork | CC-BY 4.0 | Beijing Flats over Street Shops by Polyfork (https://polyfork.dev/asset/beijing-flats-over-street-58d991), CC BY 4.0 | 2026-12-27 |
+| [Beijing Newsstand Kiosk](https://polyfork.dev/asset/beijing-newsstand-kiosk-1460af) | Polyfork | CC-BY 4.0 | Beijing Newsstand Kiosk by Polyfork (https://polyfork.dev/asset/beijing-newsstand-kiosk-1460af), CC BY 4.0 | 2026-12-27 |
+| [Beijing Six-Storey Walk-Up Flats](https://polyfork.dev/asset/beijing-six-storey-walk-9216ac) | Polyfork | CC-BY 4.0 | Beijing Six-Storey Walk-Up Flats by Polyfork (https://polyfork.dev/asset/beijing-six-storey-walk-9216ac), CC BY 4.0 | 2026-12-27 |
+| [Beijing Subway Entrance](https://polyfork.dev/asset/beijing-subway-entrance-71fb1f) | Polyfork | CC-BY 4.0 | Beijing Subway Entrance by Polyfork (https://polyfork.dev/asset/beijing-subway-entrance-71fb1f), CC BY 4.0 | 2026-12-27 |
+| [Belle Epoque Corner Cupola Block](https://polyfork.dev/asset/belle-epoque-corner-cupola-36e55c) | Polyfork | CC-BY 4.0 | Belle Epoque Corner Cupola Block by Polyfork (https://polyfork.dev/asset/belle-epoque-corner-cupola-36e55c), CC BY 4.0 | 2026-12-27 |
+| [Bingtanghulu Street Cart](https://polyfork.dev/asset/bingtanghulu-street-cart-38aff6) | Polyfork | CC-BY 4.0 | Bingtanghulu Street Cart by Polyfork (https://polyfork.dev/asset/bingtanghulu-street-cart-38aff6), CC BY 4.0 | 2026-12-27 |
+| [Bixiga Italian Cantina House](https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd) | Polyfork | CC-BY 4.0 | Bixiga Italian Cantina House by Polyfork (https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd), CC BY 4.0 | 2026-12-27 |
+| [Bund Granite Commercial Block](https://polyfork.dev/asset/bund-granite-commercial-block-42348b) | Polyfork | CC-BY 4.0 | Bund Granite Commercial Block by Polyfork (https://polyfork.dev/asset/bund-granite-commercial-block-42348b), CC BY 4.0 | 2026-12-27 |
+| [Cairo Clipped Ficus Street Tree](https://polyfork.dev/asset/cairo-clipped-ficus-street-c9715f) | Polyfork | CC-BY 4.0 | Cairo Clipped Ficus Street Tree by Polyfork (https://polyfork.dev/asset/cairo-clipped-ficus-street-c9715f), CC BY 4.0 | 2026-12-27 |
+| [Cairo man in a galabeya](https://polyfork.dev/asset/cairo-man-in-a-galabeya-base) | Polyfork | CC-BY 4.0 | Cairo man in a galabeya by Polyfork (https://polyfork.dev/asset/cairo-man-in-a-galabeya-base), CC BY 4.0 | 2026-12-27 |
+| [Cairo Metro Line 1 Train Car](https://polyfork.dev/asset/cairo-metro-line-1-e362bf) | Polyfork | CC-BY 4.0 | Cairo Metro Line 1 Train Car by Polyfork (https://polyfork.dev/asset/cairo-metro-line-1-e362bf), CC BY 4.0 | 2026-12-27 |
+| [Cairo Red-Brick Apartment Block](https://polyfork.dev/asset/cairo-red-brick-apartment-4602b9) | Polyfork | CC-BY 4.0 | Cairo Red-Brick Apartment Block by Polyfork (https://polyfork.dev/asset/cairo-red-brick-apartment-4602b9), CC BY 4.0 | 2026-12-27 |
+| [Cairo Sabil-Kuttab Corner Fountain House](https://polyfork.dev/asset/cairo-sabil-kuttab-corner-14c35d) | Polyfork | CC-BY 4.0 | Cairo Sabil-Kuttab Corner Fountain House by Polyfork (https://polyfork.dev/asset/cairo-sabil-kuttab-corner-14c35d), CC BY 4.0 | 2026-12-27 |
+| [Cairo Street Name Sign](https://polyfork.dev/asset/cairo-street-name-sign-4d5bd2) | Polyfork | CC-BY 4.0 | Cairo Street Name Sign by Polyfork (https://polyfork.dev/asset/cairo-street-name-sign-4d5bd2), CC BY 4.0 | 2026-12-27 |
+| [Cairo Tuk-Tuk](https://polyfork.dev/asset/cairo-tuk-tuk-67f85b) | Polyfork | CC-BY 4.0 | Cairo Tuk-Tuk by Polyfork (https://polyfork.dev/asset/cairo-tuk-tuk-67f85b), CC BY 4.0 | 2026-12-27 |
 | [Car Lift](https://opengameart.org/content/car-lift) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/car-lift | 2026-12-27 |
+| [Carioca woman in summer clothes](https://polyfork.dev/asset/carioca-woman-in-summer-clothes-base) | Polyfork | CC-BY 4.0 | Carioca woman in summer clothes by Polyfork (https://polyfork.dev/asset/carioca-woman-in-summer-clothes-base), CC BY 4.0 | 2026-12-27 |
+| [Castillo Hidalgo, Cerro Santa Lucia](https://polyfork.dev/asset/castillo-hidalgo-cerro-santa-b3a989) | Polyfork | CC-BY 4.0 | Castillo Hidalgo, Cerro Santa Lucia by Polyfork (https://polyfork.dev/asset/castillo-hidalgo-cerro-santa-b3a989), CC BY 4.0 | 2026-12-27 |
 | [Catapult](https://opengameart.org/content/catapult-2) | Crossmeadow | CC-BY 3.0 | required: Crossmeadow (OpenGameArt) https://opengameart.org/content/catapult-2 | 2026-12-27 |
+| [Centro Histórico Tezontle Corner Building](https://polyfork.dev/asset/centro-hist-rico-tezontle-919a8d) | Polyfork | CC-BY 4.0 | Centro Histórico Tezontle Corner Building by Polyfork (https://polyfork.dev/asset/centro-hist-rico-tezontle-919a8d), CC BY 4.0 | 2026-12-27 |
+| [Cerro San Cristobal Summit Chapel](https://polyfork.dev/asset/cerro-san-cristobal-summit-f9d4c5) | Polyfork | CC-BY 4.0 | Cerro San Cristobal Summit Chapel by Polyfork (https://polyfork.dev/asset/cerro-san-cristobal-summit-f9d4c5), CC BY 4.0 | 2026-12-27 |
 | [Chinese White Poplar Street Tree](https://polyfork.dev/asset/chinese-white-poplar-street-e10690) | Polyfork | CC-BY 4.0 | Chinese White Poplar Street Tree by Polyfork (https://polyfork.dev/asset/chinese-white-poplar-street-e10690), CC BY 4.0 | 2026-12-27 |
 | [Clubhouse](https://polyfork.dev/asset/clubhouse-8570d2) | Polyfork | CC-BY 4.0 | Clubhouse by Polyfork (https://polyfork.dev/asset/clubhouse-8570d2), CC BY 4.0 | 2026-12-27 |
 | [CO2 Incubator](https://polyfork.dev/asset/co2-incubator-198c16) | Polyfork | CC-BY 4.0 | CO2 Incubator by Polyfork (https://polyfork.dev/asset/co2-incubator-198c16), CC BY 4.0 | 2026-12-27 |
@@ -100,6 +126,7 @@
 | [Coin Hoard Heap](https://polyfork.dev/asset/coin-hoard-heap-07b6e4) | Polyfork | CC-BY 4.0 | Coin Hoard Heap by Polyfork (https://polyfork.dev/asset/coin-hoard-heap-07b6e4), CC BY 4.0 | 2026-12-27 |
 | [Coin Locker Bank](https://polyfork.dev/asset/coin-locker-bank-0d0d51) | Polyfork | CC-BY 4.0 | Coin Locker Bank by Polyfork (https://polyfork.dev/asset/coin-locker-bank-0d0d51), CC BY 4.0 | 2026-12-27 |
 | [Coin Pouch](https://polyfork.dev/asset/coin-pouch-be4dd8) | Polyfork | CC-BY 4.0 | Coin Pouch by Polyfork (https://polyfork.dev/asset/coin-pouch-be4dd8), CC BY 4.0 | 2026-12-27 |
+| [Colectivo Stop Shelter](https://polyfork.dev/asset/colectivo-stop-shelter-513d7f) | Polyfork | CC-BY 4.0 | Colectivo Stop Shelter by Polyfork (https://polyfork.dev/asset/colectivo-stop-shelter-513d7f), CC BY 4.0 | 2026-12-27 |
 | [Collapse Rubble Mound](https://polyfork.dev/asset/collapse-rubble-mound-4fbfed) | Polyfork | CC-BY 4.0 | Collapse Rubble Mound by Polyfork (https://polyfork.dev/asset/collapse-rubble-mound-4fbfed), CC BY 4.0 | 2026-12-27 |
 | [Colonial House](https://polyfork.dev/asset/colonial-house-d6f8fd) | Polyfork | CC-BY 4.0 | Colonial House by Polyfork (https://polyfork.dev/asset/colonial-house-d6f8fd), CC BY 4.0 | 2026-12-27 |
 | [Colonial Lamp Post](https://polyfork.dev/asset/colonial-lamp-post-eb85f8) | Polyfork | CC-BY 4.0 | Colonial Lamp Post by Polyfork (https://polyfork.dev/asset/colonial-lamp-post-eb85f8), CC BY 4.0 | 2026-12-27 |
@@ -107,6 +134,16 @@
 | [Colour Swatch Picker](https://polyfork.dev/asset/colour-swatch-picker-118762) | Polyfork | CC-BY 4.0 | Colour Swatch Picker by Polyfork (https://polyfork.dev/asset/colour-swatch-picker-118762), CC BY 4.0 | 2026-12-27 |
 | [Colour-Light Signal](https://polyfork.dev/asset/colour-light-signal-713276) | Polyfork | CC-BY 4.0 | Colour-Light Signal by Polyfork (https://polyfork.dev/asset/colour-light-signal-713276), CC BY 4.0 | 2026-12-27 |
 | [Column Radiator](https://polyfork.dev/asset/column-radiator-18af7e) | Polyfork | CC-BY 4.0 | Column Radiator by Polyfork (https://polyfork.dev/asset/column-radiator-18af7e), CC BY 4.0 | 2026-12-27 |
+| [Columnar Evergreen Shrub](https://polyfork.dev/asset/columnar-evergreen-shrub-35a00b) | Polyfork | CC-BY 4.0 | Columnar Evergreen Shrub by Polyfork (https://polyfork.dev/asset/columnar-evergreen-shrub-35a00b), CC BY 4.0 | 2026-12-27 |
+| [Combat Robot](https://polyfork.dev/asset/combat-robot-17a943) | Polyfork | CC-BY 4.0 | Combat Robot by Polyfork (https://polyfork.dev/asset/combat-robot-17a943), CC BY 4.0 | 2026-12-27 |
+| [Comm Satellite](https://polyfork.dev/asset/comm-satellite-fdc2cd) | Polyfork | CC-BY 4.0 | Comm Satellite by Polyfork (https://polyfork.dev/asset/comm-satellite-fdc2cd), CC BY 4.0 | 2026-12-27 |
+| [Command Center](https://polyfork.dev/asset/command-center-e65850) | Polyfork | CC-BY 4.0 | Command Center by Polyfork (https://polyfork.dev/asset/command-center-e65850), CC BY 4.0 | 2026-12-27 |
+| [Commander's Camp Stool](https://polyfork.dev/asset/commander-s-camp-stool-d7fa4c) | Polyfork | CC-BY 4.0 | Commander's Camp Stool by Polyfork (https://polyfork.dev/asset/commander-s-camp-stool-d7fa4c), CC BY 4.0 | 2026-12-27 |
+| [Commercial Range](https://polyfork.dev/asset/commercial-range-a3b2d8) | Polyfork | CC-BY 4.0 | Commercial Range by Polyfork (https://polyfork.dev/asset/commercial-range-a3b2d8), CC BY 4.0 | 2026-12-27 |
+| [Common Daisy](https://polyfork.dev/asset/common-daisy-6b2004) | Polyfork | CC-BY 4.0 | Common Daisy by Polyfork (https://polyfork.dev/asset/common-daisy-6b2004), CC BY 4.0 | 2026-12-27 |
+| [Common wasp](https://polyfork.dev/asset/common-wasp-base) | Polyfork | CC-BY 4.0 | Common wasp by Polyfork (https://polyfork.dev/asset/common-wasp-base), CC BY 4.0 | 2026-12-27 |
+| [Comms Dish](https://polyfork.dev/asset/comms-dish-7b129a) | Polyfork | CC-BY 4.0 | Comms Dish by Polyfork (https://polyfork.dev/asset/comms-dish-7b129a), CC BY 4.0 | 2026-12-27 |
+| [Commuter](https://polyfork.dev/asset/commuter-381e7f) | Polyfork | CC-BY 4.0 | Commuter by Polyfork (https://polyfork.dev/asset/commuter-381e7f), CC BY 4.0 | 2026-12-27 |
 | [demon](https://opengameart.org/content/demon-2) | L-A-Creations | CC-BY 3.0 | required: L-A-Creations (OpenGameArt) https://opengameart.org/content/demon-2 | 2026-12-27 |
 | [Demon Head](https://opengameart.org/content/demon-head) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/demon-head | 2026-12-27 |
 | [Drink](https://opengameart.org/content/drink-0) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/drink-0 | 2026-12-27 |
@@ -125,6 +162,7 @@
 | [Low-Poly Palm Tree](https://opengameart.org/content/low-poly-palm-tree) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-palm-tree | 2026-12-27 |
 | [Low-Poly Tribal Hut](https://opengameart.org/content/low-poly-tribal-hut) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-tribal-hut | 2026-12-27 |
 | [lowpoly car](https://opengameart.org/content/lowpoly-car) | gnuwebdesigner | CC-BY 3.0 | required: gnuwebdesigner (OpenGameArt) https://opengameart.org/content/lowpoly-car | 2026-12-27 |
+| [Manila Two-Storey Apartment Row](https://polyfork.dev/asset/manila-two-storey-apartment-06af5d) | Polyfork | CC-BY 4.0 | Manila Two-Storey Apartment Row by Polyfork (https://polyfork.dev/asset/manila-two-storey-apartment-06af5d), CC BY 4.0 | 2026-12-27 |
 | [Metal Workbench](https://opengameart.org/content/metal-workbench) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/metal-workbench | 2026-12-27 |
 | [Motor Oil Container](https://opengameart.org/content/motor-oil-container) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/motor-oil-container | 2026-12-27 |
 | [Mumbai Bazaar Shops with Flats Above](https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94) | Polyfork | CC-BY 4.0 | Mumbai Bazaar Shops with Flats Above by Polyfork (https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94), CC BY 4.0 | 2026-12-27 |

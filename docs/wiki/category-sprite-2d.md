@@ -1,21 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@fc4ddec2db198b902ba9d5d97cb7854dd05c8cae`
+> generated from `catalog.csv@71eec9f4996824384aa5c7c395d953cd33e9c4c2`
 
 # 2D 스프라이트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **211개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
+분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **213개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 211행 (전체 211개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 213행 (전체 213개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [일일 스프라이트 데모 · 딸기 섭정](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-berry-regent-128-64.zip) | 2026-12-27 |
+| [일일 스프라이트 데모 · 만두 무사](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-dumpling-guard-128-64.zip) | 2026-12-27 |
+| [일일 스프라이트 데모 · 불눈 등대지기](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-beacon-tender-128-64.zip) | 2026-12-27 |
 | [일일 스프라이트 데모 · 서커스 광대](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-circus-jester-128-64.zip) | 2026-12-27 |
 | [일일 스프라이트 데모 · 잎사귀 채집꾼](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-leaf-gatherer-128-64.zip) | 2026-12-27 |
 | [일일 스프라이트 데모 · 잿불 악동](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-ember-imp-128-64.zip) | 2026-12-27 |

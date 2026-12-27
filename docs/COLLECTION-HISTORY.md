@@ -1,5 +1,161 @@
 # 수집 이력 (라운드별 상세)
 
+### AUTO-20261227-19 자동 수집 등록 (38팩, 2026-12-27 19:15 KST)
+
+- 팩: 1970s leading man (slug 1970s-leading-man), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/1970s-leading-man-base
+- 저장: assets-3d-polyfork 1970s-leading-man/1970s-leading-man.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Aeroexpress Commuter Railcar (slug aeroexpress-commuter-railcar), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da
+- 저장: assets-3d-polyfork aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Al-Azhar Mosque, Cairo (slug al-azhar-mosque-cairo), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8
+- 저장: assets-3d-polyfork al-azhar-mosque-cairo/al-azhar-mosque-cairo.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Alameda Boulevard Tile (slug alameda-boulevard-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alameda-boulevard-tile-1d7c46
+- 저장: assets-3d-polyfork alameda-boulevard-tile/alameda-boulevard-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Barrio Lastarria Heritage Corner Casona (slug barrio-lastarria-heritage-corner-casona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barrio-lastarria-heritage-corner-ca3a2c
+- 저장: assets-3d-polyfork barrio-lastarria-heritage-corner-casona/barrio-lastarria-heritage-corner-casona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Beijing Big-Roof Office Block (slug beijing-big-roof-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beijing-big-roof-office-cec39f
+- 저장: assets-3d-polyfork beijing-big-roof-office-block/beijing-big-roof-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Beijing Bus Stop Shelter (slug beijing-bus-stop-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beijing-bus-stop-shelter-5de225
+- 저장: assets-3d-polyfork beijing-bus-stop-shelter/beijing-bus-stop-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Beijing Flats over Street Shops (slug beijing-flats-over-street-shops), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beijing-flats-over-street-58d991
+- 저장: assets-3d-polyfork beijing-flats-over-street-shops/beijing-flats-over-street-shops.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Beijing Newsstand Kiosk (slug beijing-newsstand-kiosk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beijing-newsstand-kiosk-1460af
+- 저장: assets-3d-polyfork beijing-newsstand-kiosk/beijing-newsstand-kiosk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Beijing Six-Storey Walk-Up Flats (slug beijing-six-storey-walk-up-flats), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beijing-six-storey-walk-9216ac
+- 저장: assets-3d-polyfork beijing-six-storey-walk-up-flats/beijing-six-storey-walk-up-flats.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Beijing Subway Entrance (slug beijing-subway-entrance), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beijing-subway-entrance-71fb1f
+- 저장: assets-3d-polyfork beijing-subway-entrance/beijing-subway-entrance.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Belle Epoque Corner Cupola Block (slug belle-epoque-corner-cupola-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/belle-epoque-corner-cupola-36e55c
+- 저장: assets-3d-polyfork belle-epoque-corner-cupola-block/belle-epoque-corner-cupola-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Bingtanghulu Street Cart (slug bingtanghulu-street-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bingtanghulu-street-cart-38aff6
+- 저장: assets-3d-polyfork bingtanghulu-street-cart/bingtanghulu-street-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Bixiga Italian Cantina House (slug bixiga-italian-cantina-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd
+- 저장: assets-3d-polyfork bixiga-italian-cantina-house/bixiga-italian-cantina-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Bund Granite Commercial Block (slug bund-granite-commercial-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bund-granite-commercial-block-42348b
+- 저장: assets-3d-polyfork bund-granite-commercial-block/bund-granite-commercial-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cairo Clipped Ficus Street Tree (slug cairo-clipped-ficus-street-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-clipped-ficus-street-c9715f
+- 저장: assets-3d-polyfork cairo-clipped-ficus-street-tree/cairo-clipped-ficus-street-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cairo man in a galabeya (slug cairo-man-in-a-galabeya), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-man-in-a-galabeya-base
+- 저장: assets-3d-polyfork cairo-man-in-a-galabeya/cairo-man-in-a-galabeya.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cairo Metro Line 1 Train Car (slug cairo-metro-line-1-train-car), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-metro-line-1-e362bf
+- 저장: assets-3d-polyfork cairo-metro-line-1-train-car/cairo-metro-line-1-train-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cairo Red-Brick Apartment Block (slug cairo-red-brick-apartment-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-red-brick-apartment-4602b9
+- 저장: assets-3d-polyfork cairo-red-brick-apartment-block/cairo-red-brick-apartment-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cairo Sabil-Kuttab Corner Fountain House (slug cairo-sabil-kuttab-corner-fountain-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-sabil-kuttab-corner-14c35d
+- 저장: assets-3d-polyfork cairo-sabil-kuttab-corner-fountain-house/cairo-sabil-kuttab-corner-fountain-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cairo Street Name Sign (slug cairo-street-name-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-street-name-sign-4d5bd2
+- 저장: assets-3d-polyfork cairo-street-name-sign/cairo-street-name-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cairo Tuk-Tuk (slug cairo-tuk-tuk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cairo-tuk-tuk-67f85b
+- 저장: assets-3d-polyfork cairo-tuk-tuk/cairo-tuk-tuk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Carioca woman in summer clothes (slug carioca-woman-in-summer-clothes), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carioca-woman-in-summer-clothes-base
+- 저장: assets-3d-polyfork carioca-woman-in-summer-clothes/carioca-woman-in-summer-clothes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Castillo Hidalgo, Cerro Santa Lucia (slug castillo-hidalgo-cerro-santa-lucia), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/castillo-hidalgo-cerro-santa-b3a989
+- 저장: assets-3d-polyfork castillo-hidalgo-cerro-santa-lucia/castillo-hidalgo-cerro-santa-lucia.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Centro Histórico Tezontle Corner Building (slug centro-hist-rico-tezontle-corner-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/centro-hist-rico-tezontle-919a8d
+- 저장: assets-3d-polyfork centro-hist-rico-tezontle-corner-building/centro-hist-rico-tezontle-corner-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Cerro San Cristobal Summit Chapel (slug cerro-san-cristobal-summit-chapel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cerro-san-cristobal-summit-f9d4c5
+- 저장: assets-3d-polyfork cerro-san-cristobal-summit-chapel/cerro-san-cristobal-summit-chapel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Colectivo Stop Shelter (slug colectivo-stop-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colectivo-stop-shelter-513d7f
+- 저장: assets-3d-polyfork colectivo-stop-shelter/colectivo-stop-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Columnar Evergreen Shrub (slug columnar-evergreen-shrub), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/columnar-evergreen-shrub-35a00b
+- 저장: assets-3d-polyfork columnar-evergreen-shrub/columnar-evergreen-shrub.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Combat Robot (slug combat-robot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/combat-robot-17a943
+- 저장: assets-3d-polyfork combat-robot/combat-robot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Comm Satellite (slug comm-satellite), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/comm-satellite-fdc2cd
+- 저장: assets-3d-polyfork comm-satellite/comm-satellite.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Command Center (slug command-center), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/command-center-e65850
+- 저장: assets-3d-polyfork command-center/command-center.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Commander's Camp Stool (slug commander-s-camp-stool), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/commander-s-camp-stool-d7fa4c
+- 저장: assets-3d-polyfork commander-s-camp-stool/commander-s-camp-stool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Commercial Range (slug commercial-range), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/commercial-range-a3b2d8
+- 저장: assets-3d-polyfork commercial-range/commercial-range.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Common Daisy (slug common-daisy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/common-daisy-6b2004
+- 저장: assets-3d-polyfork common-daisy/common-daisy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Common wasp (slug common-wasp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/common-wasp-base
+- 저장: assets-3d-polyfork common-wasp/common-wasp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Comms Dish (slug comms-dish), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/comms-dish-7b129a
+- 저장: assets-3d-polyfork comms-dish/comms-dish.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Commuter (slug commuter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/commuter-381e7f
+- 저장: assets-3d-polyfork commuter/commuter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 팩: Manila Two-Storey Apartment Row (slug manila-two-storey-apartment-row), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/manila-two-storey-apartment-06af5d
+- 저장: assets-3d-polyfork manila-two-storey-apartment-row/manila-two-storey-apartment-row.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 6937→6975, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261227-11 자동 수집 등록 (43팩, 2026-12-27 11:58 KST)
 
 - 팩: 512 by 512 terrain elevation map with layers. (slug oga-512-by-512-terrain-elevation-map-with-layers), 라이선스: CC-BY 3.0, 제작자: Blindman67

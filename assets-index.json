@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv",
+  "generated_from": "catalog.csv@1cce10a15d6ff8801233d2169d172c113b7d8fd3",
   "count": 7126,
   "assets": [
     {
@@ -32,7 +32,7 @@
       "attribution_required": false,
       "ai_generated": false,
       "added": "2026-12-28",
-      "added_at": "2026-12-28T22:17:57+09:00",
+      "added_at": "2026-12-28T22:19:16+09:00",
       "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
       "preview": "daily-sprite-festival-fir-preview.png",
       "download_path": "daily-sprite-festival-fir-128-64.zip",

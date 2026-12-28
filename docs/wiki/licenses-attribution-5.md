@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d81b93d3b5d5397fa2d30b57439fc9cfd47674e5`
+> generated from `catalog.csv@f59bd66259d28b825c8080c17cccf2819400183f`
 
 # 표기가 필요한 에셋 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1926개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1929개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · **5쪽**
 
-현재 쪽: 326행 (전체 1926개).
+현재 쪽: 329행 (전체 1929개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Fun Hyper Casual UI](https://opengameart.org/content/fun-hyper-casual-ui) | AlmostMikhail | CC-BY 3.0 | 필수: AlmostMikhail (opengameart.org), CC-BY 3.0 | 2026-11-22 |
+| [Gay Old Time (Bounce House)](https://opengameart.org/content/gay-old-time-bounce-house) | Haley Halcyon | OGA-BY 4.0 | 필수: Haley Halcyon (opengameart.org), OGA-BY 4.0 | 2026-11-22 |
+| [General](https://polyfork.dev/asset/general-base) | Polyfork | CC-BY 4.0 | General by Polyfork (https://polyfork.dev/asset/general-base), CC BY 4.0 | 2026-11-22 |
 | [Generic video game music](https://opengameart.org/content/generic-video-game-music) | Bonky | OGA-BY 3.0 | 필수: Bonky (opengameart.org), OGA-BY 3.0 | 2026-11-22 |
 | [Human vest shorts](https://polyfork.dev/asset/human-vest-shorts-base) | Polyfork | CC-BY 4.0 | Human vest shorts by Polyfork (https://polyfork.dev/asset/human-vest-shorts-base), CC BY 4.0 | 2026-11-22 |
 | [Jujube Tree](https://polyfork.dev/asset/jujube-tree-0e69dd) | Polyfork | CC-BY 4.0 | Jujube Tree by Polyfork (https://polyfork.dev/asset/jujube-tree-0e69dd), CC BY 4.0 | 2026-11-22 |

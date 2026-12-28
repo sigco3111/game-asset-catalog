@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d81b93d3b5d5397fa2d30b57439fc9cfd47674e5`
+> generated from `catalog.csv@f59bd66259d28b825c8080c17cccf2819400183f`
 
 # 3D 모델 모음 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **5301개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **5304개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 14쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · **11쪽** · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md)
 
-현재 쪽: 400행 (전체 5301개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 5304개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Moon Rock 07](https://polyhaven.com/a/moon_rock_07) | `model-3d` | Greg Zaal, Rico Cilliers, Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moon_rock_07/polyhaven-moon_rock_07.zip) | 2026-12-14 |
+| [Poly Haven Moss 01](https://polyhaven.com/a/moss_01) | `model-3d` | Rob Tuytel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-moss_01/polyhaven-moss_01.zip) | 2026-12-14 |
+| [Poly Haven Mountainside](https://polyhaven.com/a/mountainside) | `model-3d` | Dario Barresi, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/polyhaven-mountainside-v1/polyhaven-mountainside.zip) | 2026-12-14 |
 | [Poly Haven Mounted Fluorescent Lights](https://polyhaven.com/a/mounted_fluorescent_lights) | `model-3d` | Ulan Cabanilla | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-mounted_fluorescent_lights/polyhaven-mounted_fluorescent_lights.zip) | 2026-12-14 |
 | [Poly Haven Mousetrap](https://polyhaven.com/a/mousetrap) | `model-3d` | GreenPixel | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-mousetrap/polyhaven-mousetrap.zip) | 2026-12-14 |
 | [Poly Haven Multi Cleaner 5 Litre](https://polyhaven.com/a/multi_cleaner_5_litre) | `model-3d` | James Ray Cock | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-multi_cleaner_5_litre/polyhaven-multi_cleaner_5_litre.zip) | 2026-12-14 |
@@ -414,6 +417,3 @@
 | [Animated Woman Pack](https://quaternius.com/packs/animatedwoman.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/releases/download/animated-woman-pack-v1/animated-woman-pack.zip) | 2026-12-02 |
 | [Chestnut Cavalry Horse](https://polyfork.dev/asset/chestnut-cavalry-horse-d12395) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/chestnut-cavalry-horse/chestnut-cavalry-horse.zip) | 2026-12-02 |
 | [Grey Officer's Charger](https://polyfork.dev/asset/grey-officer-s-charger-fc0ddd) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/grey-officer-s-charger/grey-officer-s-charger.zip) | 2026-12-02 |
-| [Poly Haven HDRI aarfontein dawn 2](https://polyhaven.com/a/aarfontein_dawn_2) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-dawn-2/aarfontein_dawn_2_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI aarfontein dirt road](https://polyhaven.com/a/aarfontein_dirt_road) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-dirt-road/aarfontein_dirt_road_1k.hdr) | 2026-12-02 |
-| [Poly Haven HDRI aarfontein dusk](https://polyhaven.com/a/aarfontein_dusk) | `model-3d` | Poly Haven | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-3/raw/main/polyhaven-hdri-aarfontein-dusk/aarfontein_dusk_1k.hdr) | 2026-12-02 |

@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d81b93d3b5d5397fa2d30b57439fc9cfd47674e5`
+> generated from `catalog.csv@f59bd66259d28b825c8080c17cccf2819400183f`
 
 # 표기가 필요한 에셋 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1926개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1929개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · **2쪽** · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1926개).
+현재 쪽: 400행 (전체 1929개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Nailgun](https://opengameart.org/content/nailgun) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/nailgun | 2026-12-26 |
+| [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | Polyfork | CC-BY 4.0 | Nine-Headed Hydra by Polyfork (https://polyfork.dev/asset/nine-headed-hydra-def8bf), CC BY 4.0 | 2026-12-26 |
+| [Old Dungeon Characters](https://opengameart.org/content/old-dungeon-characters) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/old-dungeon-characters | 2026-12-26 |
 | [Old props](https://opengameart.org/content/old-props) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/old-props | 2026-12-26 |
 | [Old Table / Desk](https://opengameart.org/content/old-table-desk) | 3dbabylon | CC-BY 3.0 | required: 3dbabylon (OpenGameArt) https://opengameart.org/content/old-table-desk | 2026-12-26 |
 | [Orcish Helm](https://opengameart.org/content/orcish-helm) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/orcish-helm | 2026-12-26 |
@@ -411,6 +414,3 @@
 | [Boulder Field Cluster](https://polyfork.dev/asset/boulder-field-cluster-08e364) | Polyfork | CC-BY 4.0 | Boulder Field Cluster by Polyfork (https://polyfork.dev/asset/boulder-field-cluster-08e364), CC BY 4.0 | 2026-12-21 |
 | [Boundary Fence Run](https://polyfork.dev/asset/boundary-fence-run-ed6782) | Polyfork | CC-BY 4.0 | Boundary Fence Run by Polyfork (https://polyfork.dev/asset/boundary-fence-run-ed6782), CC BY 4.0 | 2026-12-21 |
 | [Bounding Box Cage](https://polyfork.dev/asset/bounding-box-cage-57c3d1) | Polyfork | CC-BY 4.0 | Bounding Box Cage by Polyfork (https://polyfork.dev/asset/bounding-box-cage-57c3d1), CC BY 4.0 | 2026-12-21 |
-| [Bow](https://polyfork.dev/asset/bow-9a225d) | Polyfork | CC-BY 4.0 | Bow by Polyfork (https://polyfork.dev/asset/bow-9a225d), CC BY 4.0 | 2026-12-21 |
-| [Bow-Top Park Railing Run](https://polyfork.dev/asset/bow-top-park-railing-6b4cce) | Polyfork | CC-BY 4.0 | Bow-Top Park Railing Run by Polyfork (https://polyfork.dev/asset/bow-top-park-railing-6b4cce), CC BY 4.0 | 2026-12-21 |
-| [Box Delivery Truck](https://polyfork.dev/asset/box-delivery-truck-4b4d0a) | Polyfork | CC-BY 4.0 | Box Delivery Truck by Polyfork (https://polyfork.dev/asset/box-delivery-truck-4b4d0a), CC BY 4.0 | 2026-12-21 |

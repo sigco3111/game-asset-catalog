@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d81b93d3b5d5397fa2d30b57439fc9cfd47674e5`
+> generated from `catalog.csv@f59bd66259d28b825c8080c17cccf2819400183f`
 
 # 표기가 필요한 에셋 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1926개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1929개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · **4쪽** · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1926개).
+현재 쪽: 400행 (전체 1929개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Aluminium Telephone Booth](https://polyfork.dev/asset/aluminium-telephone-booth-13d41c) | Polyfork | CC-BY 4.0 | Aluminium Telephone Booth by Polyfork (https://polyfork.dev/asset/aluminium-telephone-booth-13d41c), CC BY 4.0 | 2026-12-18 |
+| [Amber Lump](https://polyfork.dev/asset/amber-lump-f3a85d) | Polyfork | CC-BY 4.0 | Amber Lump by Polyfork (https://polyfork.dev/asset/amber-lump-f3a85d), CC BY 4.0 | 2026-12-18 |
+| [Amber-Eyed Root Colossus](https://polyfork.dev/asset/root-colossus-2b995e) | Polyfork | CC-BY 4.0 | Amber-Eyed Root Colossus by Polyfork (https://polyfork.dev/asset/root-colossus-2b995e), CC BY 4.0 | 2026-12-18 |
 | [Ambulance Bay Hatching Decal](https://polyfork.dev/asset/ambulance-bay-hatching-decal-106ff2) | Polyfork | CC-BY 4.0 | Ambulance Bay Hatching Decal by Polyfork (https://polyfork.dev/asset/ambulance-bay-hatching-decal-106ff2), CC BY 4.0 | 2026-12-18 |
 | [Ambulance Van](https://polyfork.dev/asset/ambulance-van-29919a) | Polyfork | CC-BY 4.0 | Ambulance Van by Polyfork (https://polyfork.dev/asset/ambulance-van-29919a), CC BY 4.0 | 2026-12-18 |
 | [Amethyst Ore Deposit](https://polyfork.dev/asset/amethyst-ore-deposit-02d55d) | Polyfork | CC-BY 4.0 | Amethyst Ore Deposit by Polyfork (https://polyfork.dev/asset/amethyst-ore-deposit-02d55d), CC BY 4.0 | 2026-12-18 |
@@ -411,6 +414,3 @@
 | [Column Run](https://polyfork.dev/asset/column-run-018da3) | Polyfork | CC-BY 4.0 | Column Run by Polyfork (https://polyfork.dev/asset/column-run-018da3), CC BY 4.0 | 2026-11-22 |
 | [Container Loader](https://polyfork.dev/asset/container-loader-254a74) | Polyfork | CC-BY 4.0 | Container Loader by Polyfork (https://polyfork.dev/asset/container-loader-254a74), CC BY 4.0 | 2026-11-22 |
 | [Departures Kerb Canopy Run](https://polyfork.dev/asset/departures-kerb-canopy-run-d1ed9e) | Polyfork | CC-BY 4.0 | Departures Kerb Canopy Run by Polyfork (https://polyfork.dev/asset/departures-kerb-canopy-run-d1ed9e), CC BY 4.0 | 2026-11-22 |
-| [Fun Hyper Casual UI](https://opengameart.org/content/fun-hyper-casual-ui) | AlmostMikhail | CC-BY 3.0 | 필수: AlmostMikhail (opengameart.org), CC-BY 3.0 | 2026-11-22 |
-| [Gay Old Time (Bounce House)](https://opengameart.org/content/gay-old-time-bounce-house) | Haley Halcyon | OGA-BY 4.0 | 필수: Haley Halcyon (opengameart.org), OGA-BY 4.0 | 2026-11-22 |
-| [General](https://polyfork.dev/asset/general-base) | Polyfork | CC-BY 4.0 | General by Polyfork (https://polyfork.dev/asset/general-base), CC BY 4.0 | 2026-11-22 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d81b93d3b5d5397fa2d30b57439fc9cfd47674e5`
+> generated from `catalog.csv@f59bd66259d28b825c8080c17cccf2819400183f`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Berlin Currywurst Stand](https://polyfork.dev/asset/berlin-currywurst-stand-16963d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-currywurst-stand/berlin-currywurst-stand.zip) | 2026-12-29 |
+| [Coral Shell Throne](https://polyfork.dev/asset/coral-shell-throne-9fb227) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/coral-shell-throne/coral-shell-throne.zip) | 2026-12-29 |
+| [Osaka street food stroller](https://polyfork.dev/asset/osaka-street-food-stroller-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/osaka-street-food-stroller/osaka-street-food-stroller.zip) | 2026-12-29 |
 | [일일 스프라이트 데모 · 모래시계지기](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-hourglass-keeper-128-64.zip) | 2026-12-29 |
 | [일일 스프라이트 데모 · 봉합 거구](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-stitched-colossus-128-64.zip) | 2026-12-29 |
 | [일일 스프라이트 데모 · 푸른 정령](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-blue-sprite-128-64.zip) | 2026-12-29 |
@@ -110,6 +113,3 @@
 | [Contemporary São Paulo Terrain](https://polyfork.dev/asset/contemporary-s-o-paulo-53063d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-s-o-paulo-terrain/contemporary-s-o-paulo-terrain.zip) | 2026-12-28 |
 | [Contemporary Ōsaka Terrain](https://polyfork.dev/asset/contemporary-saka-terrain-af4886) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-saka-terrain/contemporary-saka-terrain.zip) | 2026-12-28 |
 | [Content Card](https://polyfork.dev/asset/content-card-1e37ea) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/content-card/content-card.zip) | 2026-12-28 |
-| [Context Menu List](https://polyfork.dev/asset/context-menu-list-551201) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/context-menu-list/context-menu-list.zip) | 2026-12-28 |
-| [Contrabassoon](https://polyfork.dev/asset/contrabassoon-d65a7e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contrabassoon/contrabassoon.zip) | 2026-12-28 |
-| [Control Tower](https://polyfork.dev/asset/control-tower-c95a65) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/control-tower/control-tower.zip) | 2026-12-28 |

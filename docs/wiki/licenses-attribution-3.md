@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d81b93d3b5d5397fa2d30b57439fc9cfd47674e5`
+> generated from `catalog.csv@f59bd66259d28b825c8080c17cccf2819400183f`
 
 # 표기가 필요한 에셋 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1926개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1929개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · **3쪽** · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1926개).
+현재 쪽: 400행 (전체 1929개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Bow](https://polyfork.dev/asset/bow-9a225d) | Polyfork | CC-BY 4.0 | Bow by Polyfork (https://polyfork.dev/asset/bow-9a225d), CC BY 4.0 | 2026-12-21 |
+| [Bow-Top Park Railing Run](https://polyfork.dev/asset/bow-top-park-railing-6b4cce) | Polyfork | CC-BY 4.0 | Bow-Top Park Railing Run by Polyfork (https://polyfork.dev/asset/bow-top-park-railing-6b4cce), CC BY 4.0 | 2026-12-21 |
+| [Box Delivery Truck](https://polyfork.dev/asset/box-delivery-truck-4b4d0a) | Polyfork | CC-BY 4.0 | Box Delivery Truck by Polyfork (https://polyfork.dev/asset/box-delivery-truck-4b4d0a), CC BY 4.0 | 2026-12-21 |
 | [Box of Red Wine](https://polyfork.dev/asset/box-of-red-wine-08d2b3) | Polyfork | CC-BY 4.0 | Box of Red Wine by Polyfork (https://polyfork.dev/asset/box-of-red-wine-08d2b3), CC BY 4.0 | 2026-12-21 |
 | [Box Trailer](https://polyfork.dev/asset/box-trailer-2743e6) | Polyfork | CC-BY 4.0 | Box Trailer by Polyfork (https://polyfork.dev/asset/box-trailer-2743e6), CC BY 4.0 | 2026-12-21 |
 | [Boxy Delivery Van](https://polyfork.dev/asset/boxy-delivery-van-a3ceae) | Polyfork | CC-BY 4.0 | Boxy Delivery Van by Polyfork (https://polyfork.dev/asset/boxy-delivery-van-a3ceae), CC BY 4.0 | 2026-12-21 |
@@ -411,6 +414,3 @@
 | [Alpine Hay Barn](https://polyfork.dev/asset/alpine-hay-barn-3965e5) | Polyfork | CC-BY 4.0 | Alpine Hay Barn by Polyfork (https://polyfork.dev/asset/alpine-hay-barn-3965e5), CC BY 4.0 | 2026-12-18 |
 | [Alpine ibex](https://polyfork.dev/asset/alpine-ibex-base) | Polyfork | CC-BY 4.0 | Alpine ibex by Polyfork (https://polyfork.dev/asset/alpine-ibex-base), CC BY 4.0 | 2026-12-18 |
 | [Altar Figurine](https://polyfork.dev/asset/altar-figurine-908964) | Polyfork | CC-BY 4.0 | Altar Figurine by Polyfork (https://polyfork.dev/asset/altar-figurine-908964), CC BY 4.0 | 2026-12-18 |
-| [Aluminium Telephone Booth](https://polyfork.dev/asset/aluminium-telephone-booth-13d41c) | Polyfork | CC-BY 4.0 | Aluminium Telephone Booth by Polyfork (https://polyfork.dev/asset/aluminium-telephone-booth-13d41c), CC BY 4.0 | 2026-12-18 |
-| [Amber Lump](https://polyfork.dev/asset/amber-lump-f3a85d) | Polyfork | CC-BY 4.0 | Amber Lump by Polyfork (https://polyfork.dev/asset/amber-lump-f3a85d), CC BY 4.0 | 2026-12-18 |
-| [Amber-Eyed Root Colossus](https://polyfork.dev/asset/root-colossus-2b995e) | Polyfork | CC-BY 4.0 | Amber-Eyed Root Colossus by Polyfork (https://polyfork.dev/asset/root-colossus-2b995e), CC BY 4.0 | 2026-12-18 |

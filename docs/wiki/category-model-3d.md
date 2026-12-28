@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
+> generated from `catalog.csv@b8749a89ca9096dd249771bee27bc0ed9edad03e`
 
 # 3D 모델 모음
 
@@ -61,7 +61,7 @@
 | [PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | PlayCanvas 예제 원작자들 (모델별 .txt) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-models-ccby/playcanvas-example-models-ccby.zip) | 2026-12-28 |
 | [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | Stephane Agullo, scbenoit | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-splats/playcanvas-example-splats.zip) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
-| [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | `model-3d` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d/threejs-ko-original-3d.zip) | 2026-12-28 |
+| [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | `model-3d` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d.zip) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-leading-man/1970s-leading-man.zip) | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | `model-3d` | Blindman67 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-512-by-512-terrain-elevation-map-with-layers/oga-512-by-512-terrain-elevation-map-with-layers.zip) | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip) | 2026-12-27 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
+> generated from `catalog.csv@b8749a89ca9096dd249771bee27bc0ed9edad03e`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -57,10 +57,10 @@
 | [PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | PlayCanvas 예제 원작자들 (모델별 .txt) | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-models-ccby/playcanvas-example-models-ccby.zip) | 2026-12-28 |
 | [PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | Poly Haven | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/playcanvas-example-hdri/playcanvas-example-hdri.zip) | 2026-12-28 |
 | [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `model-3d` | Stephane Agullo, scbenoit | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-splats/playcanvas-example-splats.zip) | 2026-12-28 |
-| [PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | ambientCG·Poly Haven·Davis3D·PlayCanvas | CC0 1.0 / MIT | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures/playcanvas-example-textures.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | ambientCG·Poly Haven·Davis3D·PlayCanvas | CC0 1.0 / MIT | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures.zip) | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
-| [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | `texture` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures/threejs-ko-original-textures.zip) | 2026-12-28 |
-| [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | `model-3d` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d/threejs-ko-original-3d.zip) | 2026-12-28 |
+| [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | `texture` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures.zip) | 2026-12-28 |
+| [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | `model-3d` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 광장 안내원](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-plaza-usher-128-64.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 기운 곰인형](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-patchwork-teddy-128-64.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 기하학 기록관](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-geometry-archivist-128-64.zip) | 2026-12-28 |

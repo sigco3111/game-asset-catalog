@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b`
+> generated from `catalog.csv@b8749a89ca9096dd249771bee27bc0ed9edad03e`
 
 # 텍스처 모음
 
@@ -16,8 +16,8 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | Poly Haven | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/playcanvas-example-hdri/playcanvas-example-hdri.zip) | 2026-12-28 |
-| [PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | ambientCG·Poly Haven·Davis3D·PlayCanvas | CC0 1.0 / MIT | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures/playcanvas-example-textures.zip) | 2026-12-28 |
-| [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | `texture` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures/threejs-ko-original-textures.zip) | 2026-12-28 |
+| [PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | ambientCG·Poly Haven·Davis3D·PlayCanvas | CC0 1.0 / MIT | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures.zip) | 2026-12-28 |
+| [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | `texture` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures.zip) | 2026-12-28 |
 | [JakSim 지면 텍스처 아틀라스](https://github.com/alexandephilia/JakSim/tree/main/public/assets/ground) | `texture` | ambientCG / JakSim contributors | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/pack-jaksim-ground-atlases/jaksim-ambientcg-ground-atlases.zip) | 2026-12-22 |
 | [일식의 성당 (Sun Knight) 석재 PBR 텍스처 3종](https://polyhaven.com/a/cobblestone_floor_03) | `texture` | Rob Tuytel; Charlotte Baglioni; Dario Barresi; Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/sun-knight-polyhaven-stone/1-sun-knight-polyhaven-stone.zip) | 2026-12-15 |
 | [OpenMMO 지형·건물 재질 (Poly Haven CC0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/environment.md) | `texture` | Poly Haven (재질별 제작자 동봉) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/openmmo-polyhaven-materials/openmmo-polyhaven-materials.zip) | 2026-12-10 |

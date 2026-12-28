@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@de6b1ef683c5949d8b78b5c261ea5cb3c8cb552b",
+  "generated_from": "catalog.csv@b8749a89ca9096dd249771bee27bc0ed9edad03e",
   "count": 7033,
   "assets": [
     {
@@ -265991,7 +265991,7 @@
       "id": "assets-2d-pixel/playcanvas-엔진-한국어판-예제-텍스처-이펙트-cc0-mit",
       "name": "PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)",
       "repo": "assets-2d-pixel",
-      "file": "playcanvas-example-textures/playcanvas-example-textures.zip",
+      "file": "playcanvas-example-textures.zip",
       "type": "2D 텍스처",
       "category": "texture",
       "tags": [
@@ -266016,10 +266016,10 @@
       "added_at": "2026-12-28T08:47:25+09:00",
       "notes": "ambientCG Bricks076A·Ground092C(webp 5장씩), Poly Haven 항공 지형 12장, Canyon 높이맵 2장, caustics 1장(CC0); 크로스해칭 6장(spite, MIT), 렌즈플레어 24장·VFX 플립북/데칼 5장(PlayCanvas 절차 생성, MIT)",
       "preview": "playcanvas-example-textures/preview.webp",
-      "download_path": "playcanvas-example-textures/playcanvas-example-textures.zip",
-      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures/playcanvas-example-textures.zip",
+      "download_path": "playcanvas-example-textures.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures/playcanvas-example-textures.zip"
+        "https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -266029,7 +266029,7 @@
       "id": "assets-3d-lowpoly-2/three-js-한국어판-자체-제작-3d-자산-동물-4-조각-2-풍차",
       "name": "three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)",
       "repo": "assets-3d-lowpoly-2",
-      "file": "threejs-ko-original-3d/threejs-ko-original-3d.zip",
+      "file": "threejs-ko-original-3d.zip",
       "type": "3D 모델",
       "category": "model-3d",
       "tags": [
@@ -266054,10 +266054,10 @@
       "added_at": "2026-12-28T08:47:25+09:00",
       "notes": "three.js 한국어판에서 원본 모델(Mirada·ROME 동물 CC BY-NC-SA, 네페르티티, 스탠퍼드 Lucy, Roger Gerzner 풍차)을 대신해 새로 제작: 동물 GLB 4종(모프 애니메이션), CeramicBeacon.glb·RibbonColumn100k.ply, windmill OBJ 세트(+mtl·텍스처 3장); 원본 아트는 생성에 미사용",
       "preview": null,
-      "download_path": "threejs-ko-original-3d/threejs-ko-original-3d.zip",
-      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d/threejs-ko-original-3d.zip",
+      "download_path": "threejs-ko-original-3d.zip",
+      "download_url": "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d/threejs-ko-original-3d.zip"
+        "https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d.zip"
       ],
       "sample": null,
       "multipart": false,
@@ -266067,7 +266067,7 @@
       "id": "assets-2d-pixel/three-js-한국어판-자체-제작-2d-텍스처-블록-지형-플레어",
       "name": "three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)",
       "repo": "assets-2d-pixel",
-      "file": "threejs-ko-original-textures/threejs-ko-original-textures.zip",
+      "file": "threejs-ko-original-textures.zip",
       "type": "2D 텍스처",
       "category": "texture",
       "tags": [
@@ -266091,10 +266091,10 @@
       "added_at": "2026-12-28T08:47:25+09:00",
       "notes": "블록/복셀 지형 픽셀 텍스처 4장(atlas·grass·dirt·grass_dirt), 절차 생성 렌즈플레어 3장(glow·glow-alpha·halo); ROME 원본(CC BY-NC-SA)·Flourish/Painterly Pack 아트 미사용",
       "preview": "threejs-ko-original-textures/preview.png",
-      "download_path": "threejs-ko-original-textures/threejs-ko-original-textures.zip",
-      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures/threejs-ko-original-textures.zip",
+      "download_path": "threejs-ko-original-textures.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures.zip",
       "download_urls": [
-        "https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures/threejs-ko-original-textures.zip"
+        "https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures.zip"
       ],
       "sample": null,
       "multipart": false,

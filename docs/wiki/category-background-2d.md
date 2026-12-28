@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@715ef0c0aff245dff8e763febe7c40d7375e5455`
+> generated from `catalog.csv@092009c5c0d298d2724a58cd64bf868592f551cd`
 
 # 2D 배경 모음
 

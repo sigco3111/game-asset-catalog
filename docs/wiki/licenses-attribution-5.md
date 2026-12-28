@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b8749a89ca9096dd249771bee27bc0ed9edad03e`
+> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
 
 # 표기가 필요한 에셋 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1835개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1873개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · **5쪽**
 
-현재 쪽: 235행 (전체 1835개).
+현재 쪽: 273행 (전체 1873개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Wine Inn](https://polyfork.dev/asset/wine-inn-a41b12) | Polyfork | CC-BY 4.0 | Wine Inn by Polyfork (https://polyfork.dev/asset/wine-inn-a41b12), CC BY 4.0 | 2026-11-21 |
+| [Wooden Runner Sled](https://polyfork.dev/asset/wooden-runner-sled-30bcc1) | Polyfork | CC-BY 4.0 | Wooden Runner Sled by Polyfork (https://polyfork.dev/asset/wooden-runner-sled-30bcc1), CC BY 4.0 | 2026-11-21 |
+| [2D Pixel Art Retro OS & Horror Icon Pack \| Pixo](https://opengameart.org/content/2d-pixel-art-retro-os-horror-icon-pack-pixo) | Hyperwebster | CC-BY 4.0 | 필수: Hyperwebster (opengameart.org), CC-BY 4.0 | 2026-11-20 |
+| [Activity Icons](https://opengameart.org/content/activity-icons) | StendhalGame | GPL 3.0 | 필수: StendhalGame (opengameart.org), GPL 3.0 | 2026-11-20 |
+| [Afterlight 세리프 웹폰트 3족 (Alegreya·Cinzel)](https://github.com/FriendlyUser/afterlight) | Alegreya Project Authors / Natanael Gama | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-20 |
+| [Ambient Solo Guitar Interludes](https://opengameart.org/content/ambient-solo-guitar-interludes) | SpringySpringo | CC-BY 4.0 | 필수: SpringySpringo (opengameart.org), CC-BY 4.0 | 2026-11-20 |
+| [Battle Drones 바위 타일 텍스처 5종 (심리스 512²)](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
+| [Battle Drones 유닛·건물 아이콘 28종+변형](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
+| [Battle Drones 키아트 (가로·세로 2종)](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
+| [Battle Drones 페인티드 지형 맵 7종 (알베도 타일)](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
+| [Cadle WebAudio 합성 음향 엔진](https://github.com/Humpalumps/Cadle) | Ian Cadle (Humpalumps) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Ian Cadle) | 2026-11-20 |
+| [Clay Wine Jar](https://polyfork.dev/asset/clay-wine-jar-8eea26) | Polyfork | CC-BY 4.0 | Clay Wine Jar by Polyfork (https://polyfork.dev/asset/clay-wine-jar-8eea26), CC BY 4.0 | 2026-11-20 |
+| [Cold Boot 인하우스 생성 음성 484파일](https://github.com/rossinek/cold-boot) | rossinek (Cold Boot) | 알 수 없음 | 권장(미확인): rossinek (github.com/rossinek/cold-boot) | 2026-11-20 |
+| [Cold Boot 토마스 3D 머리 (Lee Perry-Smith 스캔)](https://github.com/rossinek/cold-boot) | Lee Perry-Smith (Infinite Realities) | CC-BY 3.0 | 필수: Tomas's head is based on "Infinite, 3D Head Scan" by Lee Perry-Smith (www.ir-ltd.net), licensed CC BY 3.0, modified | 2026-11-20 |
+| [Concrete Echo FPS 프롭 3D 모델 24종+Soldier](https://github.com/Rikinshah787/Game-Fable-5.2) | Rikinshah787 | 알 수 없음 | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) | 2026-11-20 |
+| [Concrete Echo 콘크리트·플라스터 PBR 텍스처 6쌍](https://github.com/Rikinshah787/Game-Fable-5.2) | Rikinshah787 | 알 수 없음 | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) | 2026-11-20 |
+| [Dark ARPG UI](https://opengameart.org/content/dark-arpg-ui) | vault13dweller | CC-BY 4.0 | 필수: vault13dweller (opengameart.org), CC-BY 4.0 | 2026-11-20 |
+| [everyday-game 절차적 3D 코드 11종 (Three.js)](https://github.com/zhgarylu/everyday-game) | zhgarylu | 알 수 없음 | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) | 2026-11-20 |
+| [Fire Arena](https://polyfork.dev/asset/fire-arena-e2e3ef) | Polyfork | CC-BY 4.0 | Fire Arena by Polyfork (https://polyfork.dev/asset/fire-arena-e2e3ef), CC BY 4.0 | 2026-11-20 |
+| [Fruit Icon Pack](https://opengameart.org/content/fruit-icon-pack) | Moku | CC-BY 3.0 | 필수: Moku (opengameart.org), CC-BY 3.0 | 2026-11-20 |
+| [Graveyard Shift 키아트 (밤비 내리는 주유소 좀비)](https://github.com/ethanplusai/zombies) | ethanplusai | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 ethanplusai) | 2026-11-20 |
+| [Han Weapon Rack](https://polyfork.dev/asset/han-weapon-rack-b51a33) | Polyfork | CC-BY 4.0 | Han Weapon Rack by Polyfork (https://polyfork.dev/asset/han-weapon-rack-b51a33), CC BY 4.0 | 2026-11-20 |
+| [Iron Standing Brazier](https://polyfork.dev/asset/iron-standing-brazier-89d117) | Polyfork | CC-BY 4.0 | Iron Standing Brazier by Polyfork (https://polyfork.dev/asset/iron-standing-brazier-89d117), CC BY 4.0 | 2026-11-20 |
+| [Klarbase 절차적 섬 월드 생성 코드](https://github.com/TanmoyP/klarbase) | TanmoyP and Klarbase contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 TanmoyP and Klarbase contributors) | 2026-11-20 |
+| [LANTERNFALL 절차적 3D RPG 코드 17종](https://github.com/loktar00/lanternfall) | loktar00 | 알 수 없음 | 권장(미확인): loktar00 (github.com/loktar00/lanternfall) | 2026-11-20 |
+| [Opening the Window for Some Fresh Air](https://opengameart.org/content/opening-the-window-for-some-fresh-air) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-20 |
+| [Ox Cart](https://polyfork.dev/asset/ox-cart-c12bca) | Polyfork | CC-BY 4.0 | Ox Cart by Polyfork (https://polyfork.dev/asset/ox-cart-c12bca), CC BY 4.0 | 2026-11-20 |
+| [Papertrails 종이 질감 텍스처 9종](https://github.com/xikhar/papertrails) | xikhar (Shikhar) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Shikhar) | 2026-11-20 |
+| [Papertrails 종이오리기 아트 아틀라스 3종](https://github.com/xikhar/papertrails) | xikhar (Shikhar) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Shikhar) | 2026-11-20 |
+| [Papertrails 팝업북 3D 모델 (타일·여행자)](https://github.com/xikhar/papertrails) | xikhar (Shikhar) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Shikhar) | 2026-11-20 |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | Patch | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Patch, Hugo Duprez) | 2026-11-20 |
+| [Pocket Soccer 3D 경기 효과음·해설 음성 14종](https://github.com/ShaunPrice/soccer-3d) | ShaunPrice | 알 수 없음 | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) | 2026-11-20 |
+| [Pocket Soccer 3D 타이틀 아트워크·앱 아이콘](https://github.com/ShaunPrice/soccer-3d) | ShaunPrice | 알 수 없음 | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) | 2026-11-20 |
+| [Pushback Tug](https://polyfork.dev/asset/pushback-tug-8eab46) | Polyfork | CC-BY 4.0 | Pushback Tug by Polyfork (https://polyfork.dev/asset/pushback-tug-8eab46), CC BY 4.0 | 2026-11-20 |
+| [Runway Tile](https://polyfork.dev/asset/runway-tile-9a2808) | Polyfork | CC-BY 4.0 | Runway Tile by Polyfork (https://polyfork.dev/asset/runway-tile-9a2808), CC BY 4.0 | 2026-11-20 |
+| [Sci-Fi Icons Collection](https://opengameart.org/content/sci-fi-icons-collection) | FlexUnit | CC-BY 4.0 | 필수: FlexUnit (opengameart.org), CC-BY 4.0 | 2026-11-20 |
+| [Shipping Label Printer](https://polyfork.dev/asset/shipping-label-printer-ba8a6a) | Polyfork | CC-BY 4.0 | Shipping Label Printer by Polyfork (https://polyfork.dev/asset/shipping-label-printer-ba8a6a), CC BY 4.0 | 2026-11-20 |
+| [Silkworm Tray Rack](https://polyfork.dev/asset/silkworm-tray-rack-bf6067) | Polyfork | CC-BY 4.0 | Silkworm Tray Rack by Polyfork (https://polyfork.dev/asset/silkworm-tray-rack-bf6067), CC BY 4.0 | 2026-11-20 |
 | [Silly Song 1](https://opengameart.org/content/silly-song-1) | mla | CC-BY 4.0 | 필수: mla (opengameart.org), CC-BY 4.0 | 2026-11-20 |
 | [Sometimes I Feel Like I'm Stuck in Limbo](https://opengameart.org/content/sometimes-i-feel-like-im-stuck-in-limbo) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-20 |
 | [Stake Palisade Run](https://polyfork.dev/asset/stake-palisade-run-548617) | Polyfork | CC-BY 4.0 | Stake Palisade Run by Polyfork (https://polyfork.dev/asset/stake-palisade-run-548617), CC BY 4.0 | 2026-11-20 |

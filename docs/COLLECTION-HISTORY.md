@@ -1,3 +1,159 @@
+### AUTO-20261228-10 자동 수집 등록 (38팩, 2026-12-28 10:43 KST)
+
+- 팩: Arc de Triomphe, Paris (slug arc-de-triomphe-paris), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c
+- 저장: assets-3d-polyfork arc-de-triomphe-paris/arc-de-triomphe-paris.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Concrete Seat Wall Run (slug concrete-seat-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-seat-wall-run-891d1c
+- 저장: assets-3d-polyfork concrete-seat-wall-run/concrete-seat-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Concrete Skate Bump (slug concrete-skate-bump), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-skate-bump-c47f03
+- 저장: assets-3d-polyfork concrete-skate-bump/concrete-skate-bump.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Concrete Skate Ledge (slug concrete-skate-ledge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-skate-ledge-8e6e95
+- 저장: assets-3d-polyfork concrete-skate-ledge/concrete-skate-ledge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Concrete Skate Stair Set (slug concrete-skate-stair-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-skate-stair-set-6bc9c8
+- 저장: assets-3d-polyfork concrete-skate-stair-set/concrete-skate-stair-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Concrete Sphere Bollard (slug concrete-sphere-bollard), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-sphere-bollard-d99a57
+- 저장: assets-3d-polyfork concrete-sphere-bollard/concrete-sphere-bollard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Concrete Transition Module (slug concrete-transition-module), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-transition-module-dc0ddf
+- 저장: assets-3d-polyfork concrete-transition-module/concrete-transition-module.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Concrete Utility Pole with Street Light (slug concrete-utility-pole-with-street-light), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-utility-pole-with-c4e748
+- 저장: assets-3d-polyfork concrete-utility-pole-with-street-light/concrete-utility-pole-with-street-light.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Condesa Art Deco Corner Apartments (slug condesa-art-deco-corner-apartments), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/condesa-art-deco-corner-42a3c3
+- 저장: assets-3d-polyfork condesa-art-deco-corner-apartments/condesa-art-deco-corner-apartments.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Condiment Caddy (slug condiment-caddy), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/condiment-caddy-500e44
+- 저장: assets-3d-polyfork condiment-caddy/condiment-caddy.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Condition Ring (slug condition-ring), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/condition-ring-df5a73
+- 저장: assets-3d-polyfork condition-ring/condition-ring.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Condominium Tower (slug condominium-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/condominium-tower-40c515
+- 저장: assets-3d-polyfork condominium-tower/condominium-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Conductor (slug conductor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/conductor-base
+- 저장: assets-3d-polyfork conductor/conductor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Conductor's Podium (slug conductor-s-podium), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/conductor-s-podium-e53ba7
+- 저장: assets-3d-polyfork conductor-s-podium/conductor-s-podium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Cone (slug cone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cone-8138f5
+- 저장: assets-3d-polyfork cone/cone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Conference Camera Bar (slug conference-camera-bar), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/conference-camera-bar-419e10
+- 저장: assets-3d-polyfork conference-camera-bar/conference-camera-bar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Conical Lamellar Helmet (slug conical-lamellar-helmet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/conical-lamellar-helmet-73231a
+- 저장: assets-3d-polyfork conical-lamellar-helmet/conical-lamellar-helmet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Construct Cube (slug construct-cube), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/construct-cube-1ea9dd
+- 저장: assets-3d-polyfork construct-cube/construct-cube.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Construction Dumpster (slug construction-dumpster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/construction-dumpster-2de7ae
+- 저장: assets-3d-polyfork construction-dumpster/construction-dumpster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Construction Hoarding (slug construction-hoarding), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/construction-hoarding-c286ac
+- 저장: assets-3d-polyfork construction-hoarding/construction-hoarding.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Construction Worker (slug construction-worker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/construction-worker-c1ad8c
+- 저장: assets-3d-polyfork construction-worker/construction-worker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Container Dolly (slug container-dolly), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/container-dolly-0e4b32
+- 저장: assets-3d-polyfork container-dolly/container-dolly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Container Snack Kiosk (slug container-snack-kiosk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/container-snack-kiosk-7036e5
+- 저장: assets-3d-polyfork container-snack-kiosk/container-snack-kiosk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Contemporary Residential Tower (slug contemporary-residential-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-residential-tower-4c1cb6
+- 저장: assets-3d-polyfork contemporary-residential-tower/contemporary-residential-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Contemporary Street Lamp (slug contemporary-street-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-street-lamp-40e800
+- 저장: assets-3d-polyfork contemporary-street-lamp/contemporary-street-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Content Card (slug content-card), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/content-card-1e37ea
+- 저장: assets-3d-polyfork content-card/content-card.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Context Menu List (slug context-menu-list), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/context-menu-list-551201
+- 저장: assets-3d-polyfork context-menu-list/context-menu-list.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Contrabassoon (slug contrabassoon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contrabassoon-d65a7e
+- 저장: assets-3d-polyfork contrabassoon/contrabassoon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Control Tower (slug control-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/control-tower-c95a65
+- 저장: assets-3d-polyfork control-tower/control-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Controllable Food Smoker (slug controllable-food-smoker), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/controllable-food-smoker-aac206
+- 저장: assets-3d-polyfork controllable-food-smoker/controllable-food-smoker.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Convenience Store (slug convenience-store), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/convenience-store-c30e1d
+- 저장: assets-3d-polyfork convenience-store/convenience-store.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Convertible-60s (slug convertible-60s), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/convertible-60s-b76f89
+- 저장: assets-3d-polyfork convertible-60s/convertible-60s.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Convex Traffic Mirror (slug convex-traffic-mirror), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/convex-traffic-mirror-a64d15
+- 저장: assets-3d-polyfork convex-traffic-mirror/convex-traffic-mirror.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Cookie (slug cookie), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cookie-2016bb
+- 저장: assets-3d-polyfork cookie/cookie.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Coolant Cell Canister (slug coolant-cell-canister), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coolant-cell-canister-0ee57e
+- 저장: assets-3d-polyfork coolant-cell-canister/coolant-cell-canister.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Copal Burner (slug copal-burner), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/copal-burner-0b0774
+- 저장: assets-3d-polyfork copal-burner/copal-burner.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: Kyoto Lantern Street Lamp (slug kyoto-lantern-street-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b
+- 저장: assets-3d-polyfork kyoto-lantern-street-lamp/kyoto-lantern-street-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 팩: São Paulo Metro Commuter (slug s-o-paulo-metro-commuter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/s-o-paulo-metro-732959
+- 저장: assets-3d-polyfork s-o-paulo-metro-commuter/s-o-paulo-metro-commuter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7033→7071, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### 2026-12-28 엔진 한국어판·Open Characters 수동 수집 (7팩)
 
 - 요청: 사용자 iMessage 08:32 "three.js 한국어판, 플레이캔버스 엔진 한국어판 에서 활용할 수 있는 에셋이 있다면 에셋 저장소에 추가해줘", 08:35 open-characters 추가 요청

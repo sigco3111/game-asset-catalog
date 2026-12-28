@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a9baca35877c329501e85865a56fece4d85ff121`
+> generated from `catalog.csv@3a268dd4dc626d3c70fa7e57c4887257606c7dc2`
 
 # 이펙트 모음
 

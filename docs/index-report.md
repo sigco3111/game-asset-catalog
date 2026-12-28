@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@a9baca35877c329501e85865a56fece4d85ff121`
-- 데이터 행 수: **7127**
+- 원본: `catalog.csv@3a268dd4dc626d3c70fa7e57c4887257606c7dc2`
+- 데이터 행 수: **7128**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 10,844,805 bytes, `assets-index.min.json` 8,691,113 bytes
+- 파일 크기: `assets-index.json` 10,846,549 bytes, `assets-index.min.json` 8,692,526 bytes
 
 ## 2. 집계
 
@@ -26,7 +26,7 @@
 | assets-3d-lowpoly-2 | 316 |
 | assets-ui-icons | 271 |
 | assets-code | 71 |
-| assets-2d-daily-sprites | 45 |
+| assets-2d-daily-sprites | 46 |
 | assets-2d-portraits | 3 |
 | assets-3d-quaternius | 1 |
 
@@ -38,7 +38,7 @@
 | music | 326 |
 | sfx | 274 |
 | ui | 239 |
-| sprite-2d | 226 |
+| sprite-2d | 227 |
 | other | 213 |
 | effect | 149 |
 | tileset-2d | 146 |
@@ -64,7 +64,7 @@
 | 효과음 | sfx | 274 |
 | 3D | model-3d | 237 |
 | UI·아이콘 | ui | 219 |
-| 2D 스프라이트 | sprite-2d | 181 |
+| 2D 스프라이트 | sprite-2d | 182 |
 | 2D 이펙트 | effect | 124 |
 | 2D | other | 120 |
 | 2D 타일셋 | tileset-2d | 98 |
@@ -151,7 +151,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license_family | 개수 |
 |---|---|
-| cc0 | 5194 |
+| cc0 | 5195 |
 | cc-by | 1765 |
 | mit | 104 |
 | other | 52 |
@@ -161,7 +161,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | license | 개수 |
 |---|---|
-| CC0 | 5180 |
+| CC0 | 5181 |
 | CC-BY 4.0 | 1475 |
 | CC-BY 3.0 | 271 |
 | MIT | 103 |
@@ -255,7 +255,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-26 | 215 |
 | 2026-12-27 | 136 |
 | 2026-12-28 | 147 |
-| 2026-12-29 | 1 |
+| 2026-12-29 | 2 |
 
 ### 상위 태그 30
 
@@ -274,7 +274,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | urban | 413 |
 | man made | 355 |
 | rough | 340 |
-| 2d | 329 |
+| 2d | 330 |
 | indoor | 322 |
 | natural light | 321 |
 | sfx | 270 |
@@ -312,21 +312,21 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 31 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 346 / 7127
+- effect_kind가 하나 이상인 에셋: 346 / 7128
 
-- attribution_required=true: 1926, ai_generated=true: 63, preview 있음: 6544, 분할(split) 행: 155
+- attribution_required=true: 1926, ai_generated=true: 63, preview 있음: 6545, 분할(split) 행: 155
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
 ### 3.1 필수 필드가 빈 행: 0건
 
 
-### 3.2 source_url 중복: 58개 URL에 걸쳐 207행 (한 페이지에서 여러 팩을 만든 경우 포함)
+### 3.2 source_url 중복: 58개 URL에 걸쳐 208행 (한 페이지에서 여러 팩을 만든 경우 포함)
 
 | source_url | 행 수 | id 예시 |
 |---|---|---|
 | https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1 | 22 | assets-2d-daily-sprites/일일-스프라이트-데모-콩-왕실-집사, assets-2d-daily-sprites/일일-스프라이트-데모-크루아상-제빵사, assets-2d-daily-sprites/일일-스프라이트-데모-도토리-수집꾼 |
-| https://github.com/PolygonalMind/initiative-opensource-release | 14 | assets-2d-daily-sprites/일일-스프라이트-데모-모래시계지기, assets-2d-daily-sprites/일일-스프라이트-데모-축제-전나무, assets-2d-daily-sprites/일일-스프라이트-데모-박하사탕-장난꾼 |
+| https://github.com/PolygonalMind/initiative-opensource-release | 15 | assets-2d-daily-sprites/일일-스프라이트-데모-봉합-거구, assets-2d-daily-sprites/일일-스프라이트-데모-모래시계지기, assets-2d-daily-sprites/일일-스프라이트-데모-축제-전나무 |
 | https://github.com/AgenticGameDevs/generated-assets | 8 | assets-3d-lowpoly-2/fjordfall-boats-vehicles, assets-3d-lowpoly-2/fjordfall-buildings, assets-3d-lowpoly-2/fjordfall-characters |
 | https://patch.gg/games/blendi/small-magic | 6 | assets-code/small-magic-주문-vfx-초원-월드-코드-three-js, assets-code/small-magic-파괴-물리-코드-three-avbd-구조물-분해, assets-code/small-magic-합성-사운드-엔진-주문-불-발소리-환경음-전량-코드-합성 |
 | https://patch.gg/games/blendi/solar | 6 | assets-3d-lowpoly-2/solar-나무-우주선-모델-glb-라이트맵-blender-빌드-스크립트, assets-code/solar-절차적-행성-월드-코드-대기-하늘-지형-풀-나무-호수-달, assets-code/solar-우주선-비행-자동조종-조종석-코드-three-js |
@@ -363,7 +363,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 7051행
+- 허용 목록과 정확히 일치: 7052행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 24행 (14종)
 - 허용 목록에 해당하지 않음: **52행** (12종)
 
@@ -421,28 +421,28 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | CSV 줄 | file | 사유 |
 |---|---|---|
-| 1732 | https://raw.githubusercontent.com/sigco3111/assets-2d-pixel/main/cheonha-sambun/cheonha-sambun-assets.zip | 중복 슬래시 |
-| 1972 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-sewer-tunnels/sewer-tunnels.zip | 중복 슬래시 |
-| 1973 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip | 중복 슬래시 |
-| 1977 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip | 중복 슬래시 |
-| 1978 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
-| 1982 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
-| 3457 | oga-3d-car-model-for-unity-unreal-engine-ready-for-car-controller-%f0%9f%9a%97/oga-3d-car-model-for-unity-unreal-engine-ready-for-car-controller-%f0%9f%9a%97.zip | URL 예약문자(?#%) |
-| 3469 | oga-free-low-poly-3d-race-car-model-%f0%9f%8f%8d%ef%b8%8f%f0%9f%8f%81%f0%9f%9a%a6%f0/oga-free-low-poly-3d-race-car-model-%f0%9f%8f%8d%ef%b8%8f%f0%9f%8f%81%f0%9f%9a%a6%f0.zip | URL 예약문자(?#%) |
-| 4188 | releases/download/oga-pseudo%e2%80%91antiquity-v1/oga-pseudo%e2%80%91antiquity.zip | URL 예약문자(?#%) |
-| 4206 | oga-very-low-poly-humano%c3%afd/oga-very-low-poly-humano%c3%afd.zip | URL 예약문자(?#%) |
-| 5243 | https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip | 중복 슬래시 |
-| 5244 | https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip | 중복 슬래시 |
-| 6082 | releases/download/oga-lojen%c3%b6-of-lote-blender-341-36-41-v1/oga-lojen%c3%b6-of-lote-blender-341-36-41.zip | URL 예약문자(?#%) |
-| 6156 | oga-power-stabilizer-estabilizador-de-tensi%c3%b3n/oga-power-stabilizer-estabilizador-de-tensi%c3%b3n.zip | URL 예약문자(?#%) |
-| 6441 | oga-container-contenedor-de-l%c3%adquido/oga-container-contenedor-de-l%c3%adquido.zip | URL 예약문자(?#%) |
-| 6442 | oga-containers-contenedores-de-l%c3%adquidos/oga-containers-contenedores-de-l%c3%adquidos.zip | URL 예약문자(?#%) |
-| 6750 | oga-b%c3%b6%c3%bcing-777/oga-b%c3%b6%c3%bcing-777.zip | URL 예약문자(?#%) |
+| 1733 | https://raw.githubusercontent.com/sigco3111/assets-2d-pixel/main/cheonha-sambun/cheonha-sambun-assets.zip | 중복 슬래시 |
+| 1973 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-sewer-tunnels/sewer-tunnels.zip | 중복 슬래시 |
+| 1974 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip | 중복 슬래시 |
+| 1978 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip | 중복 슬래시 |
+| 1979 | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | 중복 슬래시 |
+| 1983 | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | 중복 슬래시 |
+| 3458 | oga-3d-car-model-for-unity-unreal-engine-ready-for-car-controller-%f0%9f%9a%97/oga-3d-car-model-for-unity-unreal-engine-ready-for-car-controller-%f0%9f%9a%97.zip | URL 예약문자(?#%) |
+| 3470 | oga-free-low-poly-3d-race-car-model-%f0%9f%8f%8d%ef%b8%8f%f0%9f%8f%81%f0%9f%9a%a6%f0/oga-free-low-poly-3d-race-car-model-%f0%9f%8f%8d%ef%b8%8f%f0%9f%8f%81%f0%9f%9a%a6%f0.zip | URL 예약문자(?#%) |
+| 4189 | releases/download/oga-pseudo%e2%80%91antiquity-v1/oga-pseudo%e2%80%91antiquity.zip | URL 예약문자(?#%) |
+| 4207 | oga-very-low-poly-humano%c3%afd/oga-very-low-poly-humano%c3%afd.zip | URL 예약문자(?#%) |
+| 5244 | https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip | 중복 슬래시 |
+| 5245 | https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip | 중복 슬래시 |
+| 6083 | releases/download/oga-lojen%c3%b6-of-lote-blender-341-36-41-v1/oga-lojen%c3%b6-of-lote-blender-341-36-41.zip | URL 예약문자(?#%) |
+| 6157 | oga-power-stabilizer-estabilizador-de-tensi%c3%b3n/oga-power-stabilizer-estabilizador-de-tensi%c3%b3n.zip | URL 예약문자(?#%) |
+| 6442 | oga-container-contenedor-de-l%c3%adquido/oga-container-contenedor-de-l%c3%adquido.zip | URL 예약문자(?#%) |
+| 6443 | oga-containers-contenedores-de-l%c3%adquidos/oga-containers-contenedores-de-l%c3%adquidos.zip | URL 예약문자(?#%) |
+| 6751 | oga-b%c3%b6%c3%bcing-777/oga-b%c3%b6%c3%bcing-777.zip | URL 예약문자(?#%) |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 8건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3795행, 저장소 트리 경로 3332행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3795행, 저장소 트리 경로 3333행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 155행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 7021, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 7022, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
@@ -452,69 +452,69 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 | CSV 줄 | name | repo | 근거 |
 |---|---|---|---|
-| 570 | 삼국지 초상화 660 | assets-2d-portraits | license/notes `AI-generated` |
-| 1732 | 천하삼분 게임 에셋 56 | assets-2d-pixel | license/notes `AI-generated` |
-| 1765 | Fish Model Gallery | assets-3d-lowpoly | notes `AI 생성` |
-| 1829 | 불씨의 서약 아트 | assets-2d-pixel | notes `AI 생성` |
-| 1884 | Asian Girl | assets-3d-lowpoly | notes `AI 생성` |
-| 1885 | Space port kit | assets-3d-lowpoly | notes `AI 생성` |
-| 1886 | 512x512 explosion | assets-2d-pixel | notes `AI 생성` |
-| 1887 | Mini Rocket | assets-3d-lowpoly | notes `AI 생성` |
-| 1888 | 3D Sara - Wizard | assets-3d-lowpoly | notes `AI 생성` |
-| 1889 | Animated Charged Bolt | assets-2d-pixel | notes `AI 생성` |
-| 1890 | Rail Post | assets-3d-lowpoly | notes `AI 생성` |
-| 1891 | Humanoid SoulsLike Animations | assets-3d-lowpoly | notes `AI 생성` |
-| 1892 | B-chan | assets-3d-lowpoly | notes `AI 생성` |
-| 1893 | Lock | assets-3d-lowpoly | notes `AI 생성` |
-| 1894 | Stylized Coin | assets-3d-lowpoly | notes `AI 생성` |
-| 1895 | Dice | assets-3d-lowpoly | notes `AI 생성` |
-| 1896 | Pocket Bleeps – 31 Retro 8-Bit SFX | assets-audio | notes `AI 생성` |
-| 1897 | Cremation Urn | assets-3d-lowpoly | notes `AI 생성` |
-| 1898 | Sumo Arena | assets-3d-lowpoly | notes `AI 생성` |
-| 1899 | Character Guy (Rigged) | assets-3d-lowpoly | notes `AI 생성` |
-| 1900 | Cozy Space SFX: 46 Retro Sound Effects | assets-audio | notes `AI 생성` |
-| 1923 | Low Poly Stalls | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 1939 | Fjordfall Boats & Vehicles | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 1940 | Fjordfall Buildings | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 1941 | Fjordfall Characters | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 1942 | Skybound Six Synthesized SFX | assets-audio | notes `AI 생성` |
-| 1943 | Fjordfall Props | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 1944 | Fjordfall Wildlife | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 1945 | Fjordfall Vegetation | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 1946 | Fjordfall Sound Effects | assets-audio | notes `AI 생성` |
-| 2161 | Starember Field Synthesized SFX | assets-audio | notes `AI 생성` |
-| 2162 | Starember Field Render Modules | assets-code | notes `AI 생성` |
-| 2163 | Starember Field Procedural Character Toolkit | assets-code | notes `AI 생성` |
-| 2167 | 물결 소탕 스프라이트 26 (everyday-game) | assets-2d-pixel | notes `AI 생성` |
-| 2181 | Battle Drones 키아트 (가로·세로 2종) | assets-2d-pixel | notes `AI 생성` |
-| 2182 | Battle Drones 바위 타일 텍스처 5종 (심리스 512²) | assets-2d-pixel | notes `AI 생성` |
-| 2183 | Battle Drones 페인티드 지형 맵 7종 (알베도 타일) | assets-2d-pixel | notes `AI 생성` |
-| 2189 | Pocket Soccer 3D 경기 효과음·해설 음성 14종 | assets-audio | notes `AI 생성` |
-| 2190 | Pocket Soccer 3D 타이틀 아트워크·앱 아이콘 | assets-2d-pixel | notes `AI 생성` |
-| 2386 | Hisar 중세 공성전 3D 모델 12종 (권리 미확인) | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 2387 | Hisar 중세 게임 UI 아이콘 16종·로고 문장 (권리 미확인) | assets-ui-icons | notes `AI 생성` |
-| 2467 | 마문 전당포 인물 일러스트 793 | assets-2d-pixel | notes `AI 생성` |
-| 2468 | 마문 전당포 아이템 아이콘 504 | assets-2d-pixel | notes `AI 생성` |
-| 2469 | 마문 전당포 배경·오브젝트 일러스트 107 | assets-2d-pixel | notes `AI 생성` |
-| 2470 | 마문 전당포 UI 아이콘 55 | assets-ui-icons | notes `AI 생성` |
-| 2527 | Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) | assets-ui-icons | notes `AI 생성` |
-| 2528 | Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성) | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 2614 | The Blue Hour 1920s Characters | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 2625 | Friendlies 브라질 골목 집·계단·식물 (36 GLB) | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 2626 | Friendlies 선수 캐릭터 6종 | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 2627 | Friendlies 벽화·코트·배경 이미지 (19장) | assets-2d-pixel | notes `AI 생성` |
-| 2699 | Petalwake 섬 모델 팩 (GLB, MIT) | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 2700 | Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT) | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 2701 | Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT) | assets-2d-pixel | notes `AI 생성` |
-| 2757 | Tiny RPG CC0 Characters and Portraits | assets-2d-pixel | notes `AI 생성` |
-| 2758 | Anime Style Walkabouts | assets-2d-pixel | notes `AI 생성` |
-| 2776 | Legacy Fantasy 무료 숲 사이드스크롤러 팩 | assets-2d-pixel | notes `AI 생성` |
-| 3455 | 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels) | assets-2d-pixel | notes `AI 생성` |
-| 5988 | Mate o Muerte 2D 픽셀 아트 | assets-2d-pixel | notes `AI 생성` |
-| 7031 | Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종) | assets-3d-lowpoly-2 | notes `AI 생성` |
-| 7081 | 물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
-| 7082 | 물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
-| 7090 | 물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 571 | 삼국지 초상화 660 | assets-2d-portraits | license/notes `AI-generated` |
+| 1733 | 천하삼분 게임 에셋 56 | assets-2d-pixel | license/notes `AI-generated` |
+| 1766 | Fish Model Gallery | assets-3d-lowpoly | notes `AI 생성` |
+| 1830 | 불씨의 서약 아트 | assets-2d-pixel | notes `AI 생성` |
+| 1885 | Asian Girl | assets-3d-lowpoly | notes `AI 생성` |
+| 1886 | Space port kit | assets-3d-lowpoly | notes `AI 생성` |
+| 1887 | 512x512 explosion | assets-2d-pixel | notes `AI 생성` |
+| 1888 | Mini Rocket | assets-3d-lowpoly | notes `AI 생성` |
+| 1889 | 3D Sara - Wizard | assets-3d-lowpoly | notes `AI 생성` |
+| 1890 | Animated Charged Bolt | assets-2d-pixel | notes `AI 생성` |
+| 1891 | Rail Post | assets-3d-lowpoly | notes `AI 생성` |
+| 1892 | Humanoid SoulsLike Animations | assets-3d-lowpoly | notes `AI 생성` |
+| 1893 | B-chan | assets-3d-lowpoly | notes `AI 생성` |
+| 1894 | Lock | assets-3d-lowpoly | notes `AI 생성` |
+| 1895 | Stylized Coin | assets-3d-lowpoly | notes `AI 생성` |
+| 1896 | Dice | assets-3d-lowpoly | notes `AI 생성` |
+| 1897 | Pocket Bleeps – 31 Retro 8-Bit SFX | assets-audio | notes `AI 생성` |
+| 1898 | Cremation Urn | assets-3d-lowpoly | notes `AI 생성` |
+| 1899 | Sumo Arena | assets-3d-lowpoly | notes `AI 생성` |
+| 1900 | Character Guy (Rigged) | assets-3d-lowpoly | notes `AI 생성` |
+| 1901 | Cozy Space SFX: 46 Retro Sound Effects | assets-audio | notes `AI 생성` |
+| 1924 | Low Poly Stalls | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 1940 | Fjordfall Boats & Vehicles | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 1941 | Fjordfall Buildings | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 1942 | Fjordfall Characters | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 1943 | Skybound Six Synthesized SFX | assets-audio | notes `AI 생성` |
+| 1944 | Fjordfall Props | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 1945 | Fjordfall Wildlife | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 1946 | Fjordfall Vegetation | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 1947 | Fjordfall Sound Effects | assets-audio | notes `AI 생성` |
+| 2162 | Starember Field Synthesized SFX | assets-audio | notes `AI 생성` |
+| 2163 | Starember Field Render Modules | assets-code | notes `AI 생성` |
+| 2164 | Starember Field Procedural Character Toolkit | assets-code | notes `AI 생성` |
+| 2168 | 물결 소탕 스프라이트 26 (everyday-game) | assets-2d-pixel | notes `AI 생성` |
+| 2182 | Battle Drones 키아트 (가로·세로 2종) | assets-2d-pixel | notes `AI 생성` |
+| 2183 | Battle Drones 바위 타일 텍스처 5종 (심리스 512²) | assets-2d-pixel | notes `AI 생성` |
+| 2184 | Battle Drones 페인티드 지형 맵 7종 (알베도 타일) | assets-2d-pixel | notes `AI 생성` |
+| 2190 | Pocket Soccer 3D 경기 효과음·해설 음성 14종 | assets-audio | notes `AI 생성` |
+| 2191 | Pocket Soccer 3D 타이틀 아트워크·앱 아이콘 | assets-2d-pixel | notes `AI 생성` |
+| 2387 | Hisar 중세 공성전 3D 모델 12종 (권리 미확인) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2388 | Hisar 중세 게임 UI 아이콘 16종·로고 문장 (권리 미확인) | assets-ui-icons | notes `AI 생성` |
+| 2468 | 마문 전당포 인물 일러스트 793 | assets-2d-pixel | notes `AI 생성` |
+| 2469 | 마문 전당포 아이템 아이콘 504 | assets-2d-pixel | notes `AI 생성` |
+| 2470 | 마문 전당포 배경·오브젝트 일러스트 107 | assets-2d-pixel | notes `AI 생성` |
+| 2471 | 마문 전당포 UI 아이콘 55 | assets-ui-icons | notes `AI 생성` |
+| 2528 | Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) | assets-ui-icons | notes `AI 생성` |
+| 2529 | Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2615 | The Blue Hour 1920s Characters | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2626 | Friendlies 브라질 골목 집·계단·식물 (36 GLB) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2627 | Friendlies 선수 캐릭터 6종 | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2628 | Friendlies 벽화·코트·배경 이미지 (19장) | assets-2d-pixel | notes `AI 생성` |
+| 2700 | Petalwake 섬 모델 팩 (GLB, MIT) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2701 | Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 2702 | Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT) | assets-2d-pixel | notes `AI 생성` |
+| 2758 | Tiny RPG CC0 Characters and Portraits | assets-2d-pixel | notes `AI 생성` |
+| 2759 | Anime Style Walkabouts | assets-2d-pixel | notes `AI 생성` |
+| 2777 | Legacy Fantasy 무료 숲 사이드스크롤러 팩 | assets-2d-pixel | notes `AI 생성` |
+| 3456 | 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels) | assets-2d-pixel | notes `AI 생성` |
+| 5989 | Mate o Muerte 2D 픽셀 아트 | assets-2d-pixel | notes `AI 생성` |
+| 7032 | Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 7082 | 물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
+| 7083 | 물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
+| 7091 | 물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성) | assets-3d-lowpoly-2 | notes `AI 생성` |
 
 - notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 18건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
 - preview가 없는 행: 583건
@@ -606,98 +606,98 @@ catalog.csv·license 값은 수정하지 않았습니다. 아래는 소유자의
 
 | name | repo | CSV 줄 | file |
 |---|---|---|---|
-| Cursor Pack | assets-ui-icons | 1019, 1163 | releases/download/v6.7/cursor-pack-1.zip; releases/download/v6.10/cursor-pack.zip |
-| Forest Tiles | assets-2d-pixel | 775, 1215 | releases/download/v8.22/forest-tiles.zip; releases/download/v8.32/forest-tiles-0.zip |
-| Furniture Kit | assets-3d-lowpoly | 121, 671 | releases/download/v3.0/furniture-kit.zip; releases/download/v8.10/furniture-kit.zip |
-| Hexagon Tiles | assets-2d-pixel | 143, 819 | releases/download/v4.0/hexagon-tiles.zip; releases/download/v8.23/hexagon-tiles-0.zip |
-| Interface Sounds | assets-audio | 64, 882 | kenney_interfacesounds.zip; releases/download/v6.8/interface-sounds.zip |
-| Medals | assets-2d-pixel | 1032, 1387 | releases/download/v8.28/medals-2.zip; releases/download/v8.36/medals-3.zip |
-| Mini Forest | assets-3d-lowpoly | 430, 1903 | releases/download/v8.10/mini-forest.zip; mini-forest/mini-forest.zip |
-| Mobile Controls | assets-2d-pixel | 434, 651 | releases/download/v8.11/mobile-controls.zip; releases/download/v8.19/mobile-controls.zip |
-| Modular Dungeon 2 - 3D Models | assets-3d-lowpoly | 663, 1875 | releases/download/v8.10/modular-dungeon-2-3d-models.zip; modular-dungeon-2/dungeon_collection_2.zip |
-| Pirate Kit | assets-3d-lowpoly | 116, 378 | releases/download/v3.0/pirate-kit.zip; releases/download/v8.9/pirate-kit.zip |
-| Platformer Art Deluxe | assets-2d-pixel | 152, 652 | releases/download/v4.0/platformer-art-deluxe.zip; releases/download/v8.19/platformer-art-deluxe.zip |
-| Sci-Fi Sounds | assets-audio | 1154, 2324 | releases/download/v6.14/sci-fi-sounds.zip; releases/download/sci-fi-sounds/kenney_scifisounds.zip |
-| Tower Defense | assets-2d-pixel | 168, 1420 | releases/download/v4.0/tower-defense.zip; releases/download/v8.37/tower-defense-2.zip |
-| UI Pack | assets-ui-icons | 107, 627 | releases/download/v3.0/ui-pack.zip; releases/download/v6.0/ui-pack.zip |
-| UI Sounds | assets-audio | 764, 1593 | releases/download/v6.5/ui-sounds.zip; ui-sounds/ui-sounds.zip |
-| Weapon Slash - Effect | assets-2d-pixel | 947, 1877 | releases/download/v8.26/weapon-slash-effect.zip; weapon-slash-effect/weapon-slash-everything.zip |
+| Cursor Pack | assets-ui-icons | 1020, 1164 | releases/download/v6.7/cursor-pack-1.zip; releases/download/v6.10/cursor-pack.zip |
+| Forest Tiles | assets-2d-pixel | 776, 1216 | releases/download/v8.22/forest-tiles.zip; releases/download/v8.32/forest-tiles-0.zip |
+| Furniture Kit | assets-3d-lowpoly | 122, 672 | releases/download/v3.0/furniture-kit.zip; releases/download/v8.10/furniture-kit.zip |
+| Hexagon Tiles | assets-2d-pixel | 144, 820 | releases/download/v4.0/hexagon-tiles.zip; releases/download/v8.23/hexagon-tiles-0.zip |
+| Interface Sounds | assets-audio | 65, 883 | kenney_interfacesounds.zip; releases/download/v6.8/interface-sounds.zip |
+| Medals | assets-2d-pixel | 1033, 1388 | releases/download/v8.28/medals-2.zip; releases/download/v8.36/medals-3.zip |
+| Mini Forest | assets-3d-lowpoly | 431, 1904 | releases/download/v8.10/mini-forest.zip; mini-forest/mini-forest.zip |
+| Mobile Controls | assets-2d-pixel | 435, 652 | releases/download/v8.11/mobile-controls.zip; releases/download/v8.19/mobile-controls.zip |
+| Modular Dungeon 2 - 3D Models | assets-3d-lowpoly | 664, 1876 | releases/download/v8.10/modular-dungeon-2-3d-models.zip; modular-dungeon-2/dungeon_collection_2.zip |
+| Pirate Kit | assets-3d-lowpoly | 117, 379 | releases/download/v3.0/pirate-kit.zip; releases/download/v8.9/pirate-kit.zip |
+| Platformer Art Deluxe | assets-2d-pixel | 153, 653 | releases/download/v4.0/platformer-art-deluxe.zip; releases/download/v8.19/platformer-art-deluxe.zip |
+| Sci-Fi Sounds | assets-audio | 1155, 2325 | releases/download/v6.14/sci-fi-sounds.zip; releases/download/sci-fi-sounds/kenney_scifisounds.zip |
+| Tower Defense | assets-2d-pixel | 169, 1421 | releases/download/v4.0/tower-defense.zip; releases/download/v8.37/tower-defense-2.zip |
+| UI Pack | assets-ui-icons | 108, 628 | releases/download/v3.0/ui-pack.zip; releases/download/v6.0/ui-pack.zip |
+| UI Sounds | assets-audio | 765, 1594 | releases/download/v6.5/ui-sounds.zip; ui-sounds/ui-sounds.zip |
+| Weapon Slash - Effect | assets-2d-pixel | 948, 1878 | releases/download/v8.26/weapon-slash-effect.zip; weapon-slash-effect/weapon-slash-everything.zip |
 
-- source_url이 같은 값 58개(207행):
+- source_url이 같은 값 58개(208행):
 
 | source_url | CSV 줄 | name |
 |---|---|---|
-| https://github.com/0xInsiderhq/wild-fields-1648 | 2644, 2645 | Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0); Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0) |
-| https://github.com/AgenticGameDevs/generated-assets | 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946 | Fjordfall Boats & Vehicles; Fjordfall Buildings; Fjordfall Characters; Skybound Six Synthesized SFX; Fjordfall Props; Fjordfall Wildlife; Fjordfall Vegetation; Fjordfall Sound Effects |
-| https://github.com/Bao5ye/dead-precinct | 2400, 2401, 2402 | Dead Precinct 프리렌더 배경 10장 (320×240); Dead Precinct WebAudio 합성 효과음 26종·음악 3곡 코드; Dead Precinct PS1 WebGL 렌더러 코드 |
-| https://github.com/ChrisEdwards/bastionfall | 2632, 2633, 2634 | Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT); Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT); Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT) |
-| https://github.com/Furkiozknn/kale-savunmasi | 2386, 2387, 2388 | Hisar 중세 공성전 3D 모델 12종 (권리 미확인); Hisar 중세 게임 UI 아이콘 16종·로고 문장 (권리 미확인); Hisar 치비 캐릭터 아트 9종 (권리 미확인) |
-| https://github.com/Furkiozknn/kervan | 2383, 2384, 2385 | Kervan 아나톨리아 도시·카라반 3D 모델 11종; Kervan 지형·양피지 텍스처와 하늘 HDR (CC0); Kervan asset-forge 절차적 3D 모델 생성 파이프라인 |
-| https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/tree/672074b73ba276876a19e8816ecdc5241817ab47 | 40, 41 | 일일 스프라이트 데모 · 투기장 야만전사; 일일 스프라이트 데모 · 후드 정찰병 |
-| https://github.com/KiaraMarku/castle-above-the-clouds | 7076, 7077, 7078, 7079 | 「구름 위의 성」 왕실 캐릭터 5종; 「구름 위의 성」 궁정 인물 6종; 「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함); 「구름 위의 성」 효과음 16종 |
-| https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1 | 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28 | 일일 스프라이트 데모 · 콩 왕실 집사; 일일 스프라이트 데모 · 크루아상 제빵사; 일일 스프라이트 데모 · 도토리 수집꾼; 일일 스프라이트 데모 · 광장 안내원; 일일 스프라이트 데모 · 기운 곰인형; 일일 스프라이트 데모 · 기하학 기록관; 일일 스프라이트 데모 · 돼지 항만장; 일일 스프라이트 데모 · 모래여우 정찰꾼; 일일 스프라이트 데모 · 볼트 조립공; 일일 스프라이트 데모 · 초밥 장인; 일일 스프라이트 데모 · 불눈 등대지기; 일일 스프라이트 데모 · 만두 무사; 일일 스프라이트 데모 · 딸기 섭정; 일일 스프라이트 데모 · 잎사귀 채집꾼; 일일 스프라이트 데모 · 해변 관리인; 일일 스프라이트 데모 · 전파 중계원; 일일 스프라이트 데모 · 토템 북지기; 일일 스프라이트 데모 · 오염지 정화병; 일일 스프라이트 데모 · 버섯 요정; 일일 스프라이트 데모 · 빙하 예티; 일일 스프라이트 데모 · 호랑이 격투가; 일일 스프라이트 데모 · 나방 고양이 |
-| https://github.com/PolygonalMind/initiative-opensource-release | 2, 3, 4, 19, 20, 29, 30, 31, 32, 33, 34, 35, 36, 37 | 일일 스프라이트 데모 · 모래시계지기; 일일 스프라이트 데모 · 축제 전나무; 일일 스프라이트 데모 · 박하사탕 장난꾼; 일일 스프라이트 데모 · 서커스 광대; 일일 스프라이트 데모 · 잿불 악동; 일일 스프라이트 데모 · 암초 상어; 일일 스프라이트 데모 · 달빛 소녀; 일일 스프라이트 데모 · 매 정찰병; 일일 스프라이트 데모 · 목장 소; 일일 스프라이트 데모 · 달빛 토끼; 일일 스프라이트 데모 · 뼈 외계 골격; 일일 스프라이트 데모 · 들판 허수아비; 일일 스프라이트 데모 · 네온 무용수; 일일 스프라이트 데모 · 호박 주술사 |
-| https://github.com/Rikinshah787/Game-Fable-5.2 | 2186, 2187 | Concrete Echo FPS 프롭 3D 모델 24종+Soldier; Concrete Echo 콘크리트·플라스터 PBR 텍스처 6쌍 |
-| https://github.com/ShaunPrice/soccer-3d | 2189, 2190 | Pocket Soccer 3D 경기 효과음·해설 음성 14종; Pocket Soccer 3D 타이틀 아트워크·앱 아이콘 |
-| https://github.com/achrefelouafi/AbilityCastingThreeJS | 2321, 2322, 2323 | AbilityCasting 시네마틱 주문 VFX 코드 9종 (Three.js·GLSL); AbilityCasting 결투장·생물·소품 3D 모델 5종 (GLB); AbilityCasting 상어·드래곤·자이로스코프 모델·환경 텍스처 (권리 미확인) |
-| https://github.com/achrefelouafi/CyberCityThreeJS | 1577, 1578 | CyberCity Modular Kit; CyberCity Hover Car |
-| https://github.com/boona13/mykonos-island-voxels | 3455, 3456 | 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels); 미코노스 아이소메트릭 아일랜드 빌더 엔진 코드 (MIT) |
-| https://github.com/edmorais/DungeonForge | 2766, 2767, 2768 | 던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT); 던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT); 던전 포지 풍경·하늘·지형 코드 (MIT) |
-| https://github.com/flatpanda/twin-rails | 2704, 2705, 2706 | Twin Rails WebAudio 합성 사운드 엔진 (MIT); Twin Rails 공원 지형·맵 생성기 (MIT); Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT) |
-| https://github.com/huiskylabs/cold-smoke | 2394, 2395, 2396 | Cold Smoke 절차적 인체 생성 코드 (Human); Cold Smoke WebAudio 음악·효과음 합성 코드; Cold Smoke SDF 메쉬 생성 코드 (Surface Nets) |
-| https://github.com/itsLucas02/lighthouse-cup | 2457, 2458, 2459, 2460 | Lighthouse Cup OKLab 90색 디더링 픽셀 후처리 코드; Lighthouse Cup WebAudio 관중·타격음 합성 코드; Lighthouse Cup 체육관 코트·네트·리깅 선수 생성 코드; Lighthouse Cup 배구 매치 시뮬레이션 엔진·시드 로스터 코드 |
-| https://github.com/jbang2004/long-wind | 2392, 2393 | Long Wind 절차적 환경 생성 코드 (Three.js); Long Wind WebAudio 음악·효과음 합성 코드 |
-| https://github.com/kevintngo/cinderwatch | 3153, 3154, 3155 | Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드; Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js); Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js) |
-| https://github.com/king001gg/Windborne-Courier | 2699, 2700, 2701, 2702, 2703 | Petalwake 섬 모델 팩 (GLB, MIT); Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT); Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT); Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT); Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT) |
-| https://github.com/lqszhsp/dangpu | 2467, 2468, 2469, 2470 | 마문 전당포 인물 일러스트 793; 마문 전당포 아이템 아이콘 504; 마문 전당포 배경·오브젝트 일러스트 107; 마문 전당포 UI 아이콘 55 |
-| https://github.com/majidmanzarpour/threejs-procedural-animals | 2303, 2304 | Procedural Animals 절차적 동물 24종 코드 (three.js); Procedural Animals 베이크 샘플 6종 (.animal) |
-| https://github.com/makerjackie/yarn-planet | 2650, 2651, 2652, 2653 | 털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드; 털실 행성 털실 실 시스템 코드; 털실 행성 합성 음악·효과음 엔진; 털실 행성 절차적 캐릭터 코드 |
-| https://github.com/nanha0130/maple-run-fable | 2749, 2750, 2751 | Maple Run 열차 칸 3D 모델 (GLB); Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas); Maple Run 합성 음악·효과음 코드 (WebAudio) |
-| https://github.com/nearbycoder/every-color-overboard | 7081, 7082, 7083, 7088, 7090 | 물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0); 물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0); 물 위의 모든 색 마블링 도시 코드 (Three.js·물·대리석 셰이더); 물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR); 물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성) |
-| https://github.com/pajama-studio/lowpoly-tree-generator | 2300, 2301 | Lowpoly Tree Generator 절차적 나무 생성 코드; Lowpoly Tree 샘플 모델 6종 (GLB) |
-| https://github.com/rossinek/cold-boot | 2173, 2174, 2191 | Cold Boot 할보르센 3D 머리 (MakeHuman CC0); Cold Boot 토마스 3D 머리 (Lee Perry-Smith 스캔); Cold Boot 인하우스 생성 음성 484파일 |
-| https://github.com/sigco3111/dead-summer | 2630, 2631 | Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0); Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL) |
-| https://github.com/sigco3111/playcanvas-engine-ko | 7032, 7033, 7034, 7035 | PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0); PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0); PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0); PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT) |
-| https://github.com/sigco3111/the-lost-storm-ko | 2149, 2153, 2154 | The Lost Storm Replacement SFX; The Lost Storm CC-BY 4.0 Models; The Lost Storm CC0 PBR Textures |
-| https://github.com/sigco3111/three.js-ko | 7036, 7037 | three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차); three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어) |
-| https://github.com/simonw/battledrones | 2181, 2182, 2183, 2184 | Battle Drones 키아트 (가로·세로 2종); Battle Drones 바위 타일 텍스처 5종 (심리스 512²); Battle Drones 페인티드 지형 맵 7종 (알베도 타일); Battle Drones 유닛·건물 아이콘 28종+변형 |
-| https://github.com/weit0529/gamedemo_by_Fable5.2 | 2161, 2162, 2163 | Starember Field Synthesized SFX; Starember Field Render Modules; Starember Field Procedural Character Toolkit |
-| https://github.com/xikhar/papertrails | 2175, 2176, 2177 | Papertrails 팝업북 3D 모델 (타일·여행자); Papertrails 종이 질감 텍스처 9종; Papertrails 종이오리기 아트 아틀라스 3종 |
-| https://github.com/zhgarylu/everyday-game | 2167, 2168, 2169 | 물결 소탕 스프라이트 26 (everyday-game); 배달 라이더·광저우 드리프트 절차적 3D 코드 (everyday-game); everyday-game 절차적 3D 코드 11종 (Three.js) |
-| https://opengameart.org/content/2d-explosion-animations-2-frame-by-frame | 1127, 1933 | 2D Explosion Animations #2; 2D Explosion Animations #2 \| Frame by frame |
-| https://opengameart.org/content/animated-characters-pack | 38, 371 | 일일 스프라이트 데모 · 신사 수호자; Ultimate Animated Character Pack |
-| https://opengameart.org/content/low-poly-rpg-pack | 372, 1954 | Ultimate RPG Pack; Low Poly RPG Pack |
-| https://opengameart.org/content/lowpoly-modular-dungeon | 376, 1928 | Modular Dungeon Pack; LowPoly Modular Dungeon |
-| https://opengameart.org/content/lowpoly-rpg-characters | 45, 1085 | 일일 스프라이트 데모 · 마법사; LowPoly RPG Characters |
-| https://opengameart.org/content/lowpoly-survival-pack | 377, 1955 | Survival Pack; LowPoly Survival Pack |
-| https://opengameart.org/content/modular-dungeon-2-3d-models | 663, 1875 | Modular Dungeon 2 - 3D Models; Modular Dungeon 2 - 3D Models |
-| https://opengameart.org/content/pocket-bleeps-%E2%80%93-31-retro-8-bit-sfx-free-sampler-cc-by | 1896, 1927 | Pocket Bleeps – 31 Retro 8-Bit SFX; Pocket Bleeps - 31 Retro 8-Bit SFX (Free Sampler, CC-BY) |
-| https://opengameart.org/content/sci-fi-essentials-kit | 206, 207 | Sci-Fi Essentials Kit; Sci-Fi Essentials Kit - 4K Textures |
-| https://opengameart.org/content/weapon-slash-effect | 947, 1877 | Weapon Slash - Effect; Weapon Slash - Effect |
-| https://patch.gg/blendi/motion-lab | 7084, 7085, 7086, 7087, 7089 | 모션 랩 화산·납골당·설원 월드 코드 (Three.js 지형·불·조명); 모션 랩 야수 리깅·보행 모션 코드 (거미·용·식물형); 모션 랩 절차적 오디오 엔진 (용 울음·수호자·서식지 환경음); 모션 랩 영상→리깅 포즈 피팅 파이프라인 (Python); 모션 랩 웹폰트 2족 (Instrument Sans·IBM Plex Mono) |
-| https://patch.gg/games/blendi/dont-look-away | 2528, 2529, 2530, 2531, 2532 | Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성); Don't Look Away 석재·목재 PBR 텍스처 (Poly Haven CC0); Don't Look Away 석조 예배당·천사 시야 판정 코드 (Three.js·TypeScript); Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명); Don't Look Away 웹폰트 (Cormorant Garamond·Manrope, OFL) |
-| https://patch.gg/games/blendi/friendlies | 2625, 2626, 2627 | Friendlies 브라질 골목 집·계단·식물 (36 GLB); Friendlies 선수 캐릭터 6종; Friendlies 벽화·코트·배경 이미지 (19장) |
-| https://patch.gg/games/blendi/small-magic | 2522, 2523, 2524, 2525, 2526, 2527 | Small Magic 주문 VFX·초원 월드 코드 (Three.js); Small Magic 파괴 물리 코드 (three-avbd·구조물 분해); Small Magic 합성 사운드 엔진 (주문·불·발소리·환경음 전량 코드 합성); Small Magic 타이틀 음악 3곡 (Kevin MacLeod); Small Magic 풀밭 발소리 5종 (Kenney); Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) |
-| https://patch.gg/games/blendi/solar | 2533, 2534, 2535, 2536, 2537, 2538 | Solar 나무 우주선 모델 (GLB·라이트맵·Blender 빌드 스크립트); Solar 절차적 행성 월드 코드 (대기·하늘·지형·풀·나무·호수·달); Solar 우주선 비행·자동조종·조종석 코드 (Three.js); Solar 펜 스트로크 레터링·인쇄 코드 (폰트 파일 없이); Solar 합성 사운드 엔진 (WebAudio 전량 코드 합성); Solar 배경음악 2곡 (Kevin MacLeod) |
-| https://patch.gg/games/blendi/the-blue-hour | 2614, 2615, 2616 | The Blue Hour 1920s Characters; The Blue Hour Art Deco Props; The Blue Hour Footsteps & Lighter SFX |
-| https://patch.gg/games/blendi/timberfall | 2560, 2561, 2562, 2563, 2564, 2565 | Timberfall 환경 PBR 텍스처 10종·잎사귀 카드·하늘 HDR (CC0); Timberfall 자연 모델 2종: 관목·이끼 낀 바위 (glTF, CC0, 미리보기는 텍스처 맵); Timberfall 배경음악 (music bed, AI 생성·CC0 dedication); Timberfall 하늘·입자 효과 코드 (three.js, MIT); Timberfall 합성 사운드 엔진 (WebAudio, MIT); Timberfall 재해 시스템 코드 (토네이도·화재·지진·날씨, MIT) |
-| https://polyhaven.com | 2389, 2390 | Long Wind Poly Haven 스캔 텍스처 14종 (PBR 1K/2K); Long Wind Poly Haven 바위 모델 9종 (glTF 1K) |
-| https://quaternius.com/packs/animatedalien.html | 42, 169 | 일일 스프라이트 데모 · 외계인; Animated Alien |
-| https://quaternius.com/packs/animatedrobot.html | 43, 172 | 일일 스프라이트 데모 · 로봇; Animated Robot |
-| https://quaternius.com/packs/knightcharacter.html | 44, 177 | 일일 스프라이트 데모 · 은빛 기사; Knight Character |
+| https://github.com/0xInsiderhq/wild-fields-1648 | 2645, 2646 | Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0); Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0) |
+| https://github.com/AgenticGameDevs/generated-assets | 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947 | Fjordfall Boats & Vehicles; Fjordfall Buildings; Fjordfall Characters; Skybound Six Synthesized SFX; Fjordfall Props; Fjordfall Wildlife; Fjordfall Vegetation; Fjordfall Sound Effects |
+| https://github.com/Bao5ye/dead-precinct | 2401, 2402, 2403 | Dead Precinct 프리렌더 배경 10장 (320×240); Dead Precinct WebAudio 합성 효과음 26종·음악 3곡 코드; Dead Precinct PS1 WebGL 렌더러 코드 |
+| https://github.com/ChrisEdwards/bastionfall | 2633, 2634, 2635 | Bastionfall 합성 사운드·음악 엔진 (WebAudio, MIT); Bastionfall 절차적 타워·몬스터 3D 모델 코드 (three.js, MIT); Bastionfall 하늘섬 헥스 월드·지형·이펙트 코드 (three.js, MIT) |
+| https://github.com/Furkiozknn/kale-savunmasi | 2387, 2388, 2389 | Hisar 중세 공성전 3D 모델 12종 (권리 미확인); Hisar 중세 게임 UI 아이콘 16종·로고 문장 (권리 미확인); Hisar 치비 캐릭터 아트 9종 (권리 미확인) |
+| https://github.com/Furkiozknn/kervan | 2384, 2385, 2386 | Kervan 아나톨리아 도시·카라반 3D 모델 11종; Kervan 지형·양피지 텍스처와 하늘 HDR (CC0); Kervan asset-forge 절차적 3D 모델 생성 파이프라인 |
+| https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/tree/672074b73ba276876a19e8816ecdc5241817ab47 | 41, 42 | 일일 스프라이트 데모 · 투기장 야만전사; 일일 스프라이트 데모 · 후드 정찰병 |
+| https://github.com/KiaraMarku/castle-above-the-clouds | 7077, 7078, 7079, 7080 | 「구름 위의 성」 왕실 캐릭터 5종; 「구름 위의 성」 궁정 인물 6종; 「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함); 「구름 위의 성」 효과음 16종 |
+| https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1 | 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 22, 23, 24, 25, 26, 27, 28, 29 | 일일 스프라이트 데모 · 콩 왕실 집사; 일일 스프라이트 데모 · 크루아상 제빵사; 일일 스프라이트 데모 · 도토리 수집꾼; 일일 스프라이트 데모 · 광장 안내원; 일일 스프라이트 데모 · 기운 곰인형; 일일 스프라이트 데모 · 기하학 기록관; 일일 스프라이트 데모 · 돼지 항만장; 일일 스프라이트 데모 · 모래여우 정찰꾼; 일일 스프라이트 데모 · 볼트 조립공; 일일 스프라이트 데모 · 초밥 장인; 일일 스프라이트 데모 · 불눈 등대지기; 일일 스프라이트 데모 · 만두 무사; 일일 스프라이트 데모 · 딸기 섭정; 일일 스프라이트 데모 · 잎사귀 채집꾼; 일일 스프라이트 데모 · 해변 관리인; 일일 스프라이트 데모 · 전파 중계원; 일일 스프라이트 데모 · 토템 북지기; 일일 스프라이트 데모 · 오염지 정화병; 일일 스프라이트 데모 · 버섯 요정; 일일 스프라이트 데모 · 빙하 예티; 일일 스프라이트 데모 · 호랑이 격투가; 일일 스프라이트 데모 · 나방 고양이 |
+| https://github.com/PolygonalMind/initiative-opensource-release | 2, 3, 4, 5, 20, 21, 30, 31, 32, 33, 34, 35, 36, 37, 38 | 일일 스프라이트 데모 · 봉합 거구; 일일 스프라이트 데모 · 모래시계지기; 일일 스프라이트 데모 · 축제 전나무; 일일 스프라이트 데모 · 박하사탕 장난꾼; 일일 스프라이트 데모 · 서커스 광대; 일일 스프라이트 데모 · 잿불 악동; 일일 스프라이트 데모 · 암초 상어; 일일 스프라이트 데모 · 달빛 소녀; 일일 스프라이트 데모 · 매 정찰병; 일일 스프라이트 데모 · 목장 소; 일일 스프라이트 데모 · 달빛 토끼; 일일 스프라이트 데모 · 뼈 외계 골격; 일일 스프라이트 데모 · 들판 허수아비; 일일 스프라이트 데모 · 네온 무용수; 일일 스프라이트 데모 · 호박 주술사 |
+| https://github.com/Rikinshah787/Game-Fable-5.2 | 2187, 2188 | Concrete Echo FPS 프롭 3D 모델 24종+Soldier; Concrete Echo 콘크리트·플라스터 PBR 텍스처 6쌍 |
+| https://github.com/ShaunPrice/soccer-3d | 2190, 2191 | Pocket Soccer 3D 경기 효과음·해설 음성 14종; Pocket Soccer 3D 타이틀 아트워크·앱 아이콘 |
+| https://github.com/achrefelouafi/AbilityCastingThreeJS | 2322, 2323, 2324 | AbilityCasting 시네마틱 주문 VFX 코드 9종 (Three.js·GLSL); AbilityCasting 결투장·생물·소품 3D 모델 5종 (GLB); AbilityCasting 상어·드래곤·자이로스코프 모델·환경 텍스처 (권리 미확인) |
+| https://github.com/achrefelouafi/CyberCityThreeJS | 1578, 1579 | CyberCity Modular Kit; CyberCity Hover Car |
+| https://github.com/boona13/mykonos-island-voxels | 3456, 3457 | 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels); 미코노스 아이소메트릭 아일랜드 빌더 엔진 코드 (MIT) |
+| https://github.com/edmorais/DungeonForge | 2767, 2768, 2769 | 던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT); 던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT); 던전 포지 풍경·하늘·지형 코드 (MIT) |
+| https://github.com/flatpanda/twin-rails | 2705, 2706, 2707 | Twin Rails WebAudio 합성 사운드 엔진 (MIT); Twin Rails 공원 지형·맵 생성기 (MIT); Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT) |
+| https://github.com/huiskylabs/cold-smoke | 2395, 2396, 2397 | Cold Smoke 절차적 인체 생성 코드 (Human); Cold Smoke WebAudio 음악·효과음 합성 코드; Cold Smoke SDF 메쉬 생성 코드 (Surface Nets) |
+| https://github.com/itsLucas02/lighthouse-cup | 2458, 2459, 2460, 2461 | Lighthouse Cup OKLab 90색 디더링 픽셀 후처리 코드; Lighthouse Cup WebAudio 관중·타격음 합성 코드; Lighthouse Cup 체육관 코트·네트·리깅 선수 생성 코드; Lighthouse Cup 배구 매치 시뮬레이션 엔진·시드 로스터 코드 |
+| https://github.com/jbang2004/long-wind | 2393, 2394 | Long Wind 절차적 환경 생성 코드 (Three.js); Long Wind WebAudio 음악·효과음 합성 코드 |
+| https://github.com/kevintngo/cinderwatch | 3154, 3155, 3156 | Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드; Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js); Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js) |
+| https://github.com/king001gg/Windborne-Courier | 2700, 2701, 2702, 2703, 2704 | Petalwake 섬 모델 팩 (GLB, MIT); Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT); Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT); Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT); Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT) |
+| https://github.com/lqszhsp/dangpu | 2468, 2469, 2470, 2471 | 마문 전당포 인물 일러스트 793; 마문 전당포 아이템 아이콘 504; 마문 전당포 배경·오브젝트 일러스트 107; 마문 전당포 UI 아이콘 55 |
+| https://github.com/majidmanzarpour/threejs-procedural-animals | 2304, 2305 | Procedural Animals 절차적 동물 24종 코드 (three.js); Procedural Animals 베이크 샘플 6종 (.animal) |
+| https://github.com/makerjackie/yarn-planet | 2651, 2652, 2653, 2654 | 털실 행성 툰 셰이더·종이→컬러 부활·하늘 코드; 털실 행성 털실 실 시스템 코드; 털실 행성 합성 음악·효과음 엔진; 털실 행성 절차적 캐릭터 코드 |
+| https://github.com/nanha0130/maple-run-fable | 2750, 2751, 2752 | Maple Run 열차 칸 3D 모델 (GLB); Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas); Maple Run 합성 음악·효과음 코드 (WebAudio) |
+| https://github.com/nearbycoder/every-color-overboard | 7082, 7083, 7084, 7089, 7091 | 물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0); 물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0); 물 위의 모든 색 마블링 도시 코드 (Three.js·물·대리석 셰이더); 물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR); 물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성) |
+| https://github.com/pajama-studio/lowpoly-tree-generator | 2301, 2302 | Lowpoly Tree Generator 절차적 나무 생성 코드; Lowpoly Tree 샘플 모델 6종 (GLB) |
+| https://github.com/rossinek/cold-boot | 2174, 2175, 2192 | Cold Boot 할보르센 3D 머리 (MakeHuman CC0); Cold Boot 토마스 3D 머리 (Lee Perry-Smith 스캔); Cold Boot 인하우스 생성 음성 484파일 |
+| https://github.com/sigco3111/dead-summer | 2631, 2632 | Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0); Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL) |
+| https://github.com/sigco3111/playcanvas-engine-ko | 7033, 7034, 7035, 7036 | PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0); PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0); PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0); PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT) |
+| https://github.com/sigco3111/the-lost-storm-ko | 2150, 2154, 2155 | The Lost Storm Replacement SFX; The Lost Storm CC-BY 4.0 Models; The Lost Storm CC0 PBR Textures |
+| https://github.com/sigco3111/three.js-ko | 7037, 7038 | three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차); three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어) |
+| https://github.com/simonw/battledrones | 2182, 2183, 2184, 2185 | Battle Drones 키아트 (가로·세로 2종); Battle Drones 바위 타일 텍스처 5종 (심리스 512²); Battle Drones 페인티드 지형 맵 7종 (알베도 타일); Battle Drones 유닛·건물 아이콘 28종+변형 |
+| https://github.com/weit0529/gamedemo_by_Fable5.2 | 2162, 2163, 2164 | Starember Field Synthesized SFX; Starember Field Render Modules; Starember Field Procedural Character Toolkit |
+| https://github.com/xikhar/papertrails | 2176, 2177, 2178 | Papertrails 팝업북 3D 모델 (타일·여행자); Papertrails 종이 질감 텍스처 9종; Papertrails 종이오리기 아트 아틀라스 3종 |
+| https://github.com/zhgarylu/everyday-game | 2168, 2169, 2170 | 물결 소탕 스프라이트 26 (everyday-game); 배달 라이더·광저우 드리프트 절차적 3D 코드 (everyday-game); everyday-game 절차적 3D 코드 11종 (Three.js) |
+| https://opengameart.org/content/2d-explosion-animations-2-frame-by-frame | 1128, 1934 | 2D Explosion Animations #2; 2D Explosion Animations #2 \| Frame by frame |
+| https://opengameart.org/content/animated-characters-pack | 39, 372 | 일일 스프라이트 데모 · 신사 수호자; Ultimate Animated Character Pack |
+| https://opengameart.org/content/low-poly-rpg-pack | 373, 1955 | Ultimate RPG Pack; Low Poly RPG Pack |
+| https://opengameart.org/content/lowpoly-modular-dungeon | 377, 1929 | Modular Dungeon Pack; LowPoly Modular Dungeon |
+| https://opengameart.org/content/lowpoly-rpg-characters | 46, 1086 | 일일 스프라이트 데모 · 마법사; LowPoly RPG Characters |
+| https://opengameart.org/content/lowpoly-survival-pack | 378, 1956 | Survival Pack; LowPoly Survival Pack |
+| https://opengameart.org/content/modular-dungeon-2-3d-models | 664, 1876 | Modular Dungeon 2 - 3D Models; Modular Dungeon 2 - 3D Models |
+| https://opengameart.org/content/pocket-bleeps-%E2%80%93-31-retro-8-bit-sfx-free-sampler-cc-by | 1897, 1928 | Pocket Bleeps – 31 Retro 8-Bit SFX; Pocket Bleeps - 31 Retro 8-Bit SFX (Free Sampler, CC-BY) |
+| https://opengameart.org/content/sci-fi-essentials-kit | 207, 208 | Sci-Fi Essentials Kit; Sci-Fi Essentials Kit - 4K Textures |
+| https://opengameart.org/content/weapon-slash-effect | 948, 1878 | Weapon Slash - Effect; Weapon Slash - Effect |
+| https://patch.gg/blendi/motion-lab | 7085, 7086, 7087, 7088, 7090 | 모션 랩 화산·납골당·설원 월드 코드 (Three.js 지형·불·조명); 모션 랩 야수 리깅·보행 모션 코드 (거미·용·식물형); 모션 랩 절차적 오디오 엔진 (용 울음·수호자·서식지 환경음); 모션 랩 영상→리깅 포즈 피팅 파이프라인 (Python); 모션 랩 웹폰트 2족 (Instrument Sans·IBM Plex Mono) |
+| https://patch.gg/games/blendi/dont-look-away | 2529, 2530, 2531, 2532, 2533 | Don't Look Away 천사 석상 4종·예배당 의자 GLB (AI 생성); Don't Look Away 석재·목재 PBR 텍스처 (Poly Haven CC0); Don't Look Away 석조 예배당·천사 시야 판정 코드 (Three.js·TypeScript); Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명); Don't Look Away 웹폰트 (Cormorant Garamond·Manrope, OFL) |
+| https://patch.gg/games/blendi/friendlies | 2626, 2627, 2628 | Friendlies 브라질 골목 집·계단·식물 (36 GLB); Friendlies 선수 캐릭터 6종; Friendlies 벽화·코트·배경 이미지 (19장) |
+| https://patch.gg/games/blendi/small-magic | 2523, 2524, 2525, 2526, 2527, 2528 | Small Magic 주문 VFX·초원 월드 코드 (Three.js); Small Magic 파괴 물리 코드 (three-avbd·구조물 분해); Small Magic 합성 사운드 엔진 (주문·불·발소리·환경음 전량 코드 합성); Small Magic 타이틀 음악 3곡 (Kevin MacLeod); Small Magic 풀밭 발소리 5종 (Kenney); Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) |
+| https://patch.gg/games/blendi/solar | 2534, 2535, 2536, 2537, 2538, 2539 | Solar 나무 우주선 모델 (GLB·라이트맵·Blender 빌드 스크립트); Solar 절차적 행성 월드 코드 (대기·하늘·지형·풀·나무·호수·달); Solar 우주선 비행·자동조종·조종석 코드 (Three.js); Solar 펜 스트로크 레터링·인쇄 코드 (폰트 파일 없이); Solar 합성 사운드 엔진 (WebAudio 전량 코드 합성); Solar 배경음악 2곡 (Kevin MacLeod) |
+| https://patch.gg/games/blendi/the-blue-hour | 2615, 2616, 2617 | The Blue Hour 1920s Characters; The Blue Hour Art Deco Props; The Blue Hour Footsteps & Lighter SFX |
+| https://patch.gg/games/blendi/timberfall | 2561, 2562, 2563, 2564, 2565, 2566 | Timberfall 환경 PBR 텍스처 10종·잎사귀 카드·하늘 HDR (CC0); Timberfall 자연 모델 2종: 관목·이끼 낀 바위 (glTF, CC0, 미리보기는 텍스처 맵); Timberfall 배경음악 (music bed, AI 생성·CC0 dedication); Timberfall 하늘·입자 효과 코드 (three.js, MIT); Timberfall 합성 사운드 엔진 (WebAudio, MIT); Timberfall 재해 시스템 코드 (토네이도·화재·지진·날씨, MIT) |
+| https://polyhaven.com | 2390, 2391 | Long Wind Poly Haven 스캔 텍스처 14종 (PBR 1K/2K); Long Wind Poly Haven 바위 모델 9종 (glTF 1K) |
+| https://quaternius.com/packs/animatedalien.html | 43, 170 | 일일 스프라이트 데모 · 외계인; Animated Alien |
+| https://quaternius.com/packs/animatedrobot.html | 44, 173 | 일일 스프라이트 데모 · 로봇; Animated Robot |
+| https://quaternius.com/packs/knightcharacter.html | 45, 178 | 일일 스프라이트 데모 · 은빛 기사; Knight Character |
 
 ### (b) file 값이 전체 URL인 행
 
 | CSV 줄 | name | file(원본) | download_path(환산) |
 |---|---|---|---|
-| 1732 | 천하삼분 게임 에셋 56 | https://raw.githubusercontent.com/sigco3111/assets-2d-pixel/main/cheonha-sambun/cheonha-sambun-assets.zip | cheonha-sambun/cheonha-sambun-assets.zip |
-| 1972 | Sewer Tunnels | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-sewer-tunnels/sewer-tunnels.zip | releases/download/a105-sewer-tunnels/sewer-tunnels.zip |
-| 1973 | Office/campus buildings and restaurant | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip | releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip |
-| 1977 | Low Poly Mushroom Kit | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip | releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip |
-| 1978 | Aztec Buildings | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | releases/download/a105-aztec-buildings/aztec-buildings.zip |
-| 1982 | spell set | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | releases/download/a107-spell-set/spell-set.zip |
-| 5243 | Little City 피아노 OST | https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip | releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip |
-| 5244 | Little City 가이드 일러스트 | https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip | releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip |
+| 1733 | 천하삼분 게임 에셋 56 | https://raw.githubusercontent.com/sigco3111/assets-2d-pixel/main/cheonha-sambun/cheonha-sambun-assets.zip | cheonha-sambun/cheonha-sambun-assets.zip |
+| 1973 | Sewer Tunnels | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-sewer-tunnels/sewer-tunnels.zip | releases/download/a105-sewer-tunnels/sewer-tunnels.zip |
+| 1974 | Office/campus buildings and restaurant | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip | releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip |
+| 1978 | Low Poly Mushroom Kit | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip | releases/download/a105-low-poly-mushroom-kit/low-poly-mushroom-kit.zip |
+| 1979 | Aztec Buildings | https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/a105-aztec-buildings/aztec-buildings.zip | releases/download/a105-aztec-buildings/aztec-buildings.zip |
+| 1983 | spell set | https://github.com/sigco3111/assets-2d-pixel/releases/download/a107-spell-set/spell-set.zip | releases/download/a107-spell-set/spell-set.zip |
+| 5244 | Little City 피아노 OST | https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip | releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip |
+| 5245 | Little City 가이드 일러스트 | https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip | releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip |
 
 ### (c) 허용 목록 밖의 자체 제작 라이선스 표기 (값 유지, 소유자 확인용)
 
@@ -705,58 +705,58 @@ license가 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 맞춤 문구(`own
 
 | CSV 줄 | name | repo | attribution |
 |---|---|---|---|
-| 570 | 삼국지 초상화 660 | assets-2d-portraits | 불요 (독점권리 보장 아님) |
-| 1732 | 천하삼분 게임 에셋 56 | assets-2d-pixel | 불요 (독점권리 보장 아님) |
-| 1829 | 불씨의 서약 아트 | assets-2d-pixel | optional: 리드어세상 (원작 「불씨의 서약」) |
-| 2152 | Tiny Misc UI | assets-ui-icons | 필수: EmoPreben (opengameart.org), OGA-BY 3.0 |
-| 2153 | The Lost Storm CC-BY 4.0 Models | assets-3d-lowpoly-2 | 항목별 귀속 필수(팩 폴더 CREDITS.txt / CC-BY-4.0.txt) |
-| 2167 | 물결 소탕 스프라이트 26 (everyday-game) | assets-2d-pixel | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) |
-| 2168 | 배달 라이더·광저우 드리프트 절차적 3D 코드 (everyday-game) | assets-code | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) |
-| 2169 | everyday-game 절차적 3D 코드 11종 (Three.js) | assets-code | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) |
-| 2181 | Battle Drones 키아트 (가로·세로 2종) | assets-2d-pixel | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
-| 2182 | Battle Drones 바위 타일 텍스처 5종 (심리스 512²) | assets-2d-pixel | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
-| 2183 | Battle Drones 페인티드 지형 맵 7종 (알베도 타일) | assets-2d-pixel | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
-| 2184 | Battle Drones 유닛·건물 아이콘 28종+변형 | assets-ui-icons | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
-| 2185 | Afterlight 세리프 웹폰트 3족 (Alegreya·Cinzel) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
-| 2186 | Concrete Echo FPS 프롭 3D 모델 24종+Soldier | assets-3d-lowpoly-2 | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) |
-| 2187 | Concrete Echo 콘크리트·플라스터 PBR 텍스처 6쌍 | assets-2d-pixel | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) |
-| 2188 | LANTERNFALL 절차적 3D RPG 코드 17종 | assets-code | 권장(미확인): loktar00 (github.com/loktar00/lanternfall) |
-| 2189 | Pocket Soccer 3D 경기 효과음·해설 음성 14종 | assets-audio | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) |
-| 2190 | Pocket Soccer 3D 타이틀 아트워크·앱 아이콘 | assets-2d-pixel | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) |
-| 2191 | Cold Boot 인하우스 생성 음성 484파일 | assets-audio | 권장(미확인): rossinek (github.com/rossinek/cold-boot) |
-| 2194 | When i'm feeling a bit snowed-in | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 4.0 |
-| 2266 | Nintendo-esque Music 2 | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
-| 2305 | Generic video game music | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
-| 2306 | Nintendo-esque Menu Music | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
-| 2307 | Spooky Month | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
-| 2319 | Gay Old Time (Bounce House) | assets-audio | 필수: Haley Halcyon (opengameart.org), OGA-BY 4.0 |
-| 2323 | AbilityCasting 상어·드래곤·자이로스코프 모델·환경 텍스처 (권리 미확인) | assets-3d-lowpoly-2 | 권장(미확인): mohamedachrefelouafi (github.com/achrefelouafi/AbilityCastingThreeJS), 항목별 원권리자 확인 필요 |
-| 2326 | Galmuri 비트맵 한글 폰트 (Galmuri11·Galmuri14) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
-| 2386 | Hisar 중세 공성전 3D 모델 12종 (권리 미확인) | assets-3d-lowpoly-2 | 권장(미확인): Furkiozknn (github.com/Furkiozknn/kale-savunmasi) |
-| 2387 | Hisar 중세 게임 UI 아이콘 16종·로고 문장 (권리 미확인) | assets-ui-icons | 권장(미확인): Furkiozknn (github.com/Furkiozknn/kale-savunmasi) |
-| 2388 | Hisar 치비 캐릭터 아트 9종 (권리 미확인) | assets-2d-pixel | 권장(미확인): Furkiozknn (github.com/Furkiozknn/kale-savunmasi) |
-| 2391 | Long Wind 수묵 세리프 폰트 4종 (Google Fonts, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
-| 2418 | Cave Background Music | assets-audio | 필수: srlatch477 (opengameart.org), OGA-BY 3.0 |
-| 2421 | Shells | assets-audio | 필수: Guy G. Gamerson (opengameart.org), OGA-BY 4.0 |
-| 2525 | Small Magic 타이틀 음악 3곡 (Kevin MacLeod) | assets-audio | required: Kevin MacLeod (incompetech.com), "Achaidh Cheide" / "Enchanted Valley" / "Evening Fall (Harp)", CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 변경(MP3→OGG) 표기 |
-| 2527 | Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) | assets-ui-icons | 귀속 권장: Patch (@blendi), Small Magic. 재사용 허락 미확인 |
-| 2531 | Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명) | assets-audio | 권장(미확인): Blendi Bylygbashi (patch.gg/games/blendi/dont-look-away). 재사용 허락 미확인, ElevenLabs 약관 확인 필요 |
-| 2532 | Don't Look Away 웹폰트 (Cormorant Garamond·Manrope, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
-| 2538 | Solar 배경음악 2곡 (Kevin MacLeod) | assets-audio | required: Kevin MacLeod (incompetech.com), "Dreams Become Real" / "Floating Cities", CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 변경(MP3→OGG) 표기 |
-| 2606 | Peaceful Adventure | assets-audio | 필수: hellovn (opengameart.org), OGA-BY 3.0 |
-| 2617 | ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
-| 2618 | Level 0 Survive Props | assets-3d-lowpoly | 필수: "Level 0: Survive" Jacky Yao + Backrooms Wiki 개념(Level 0 "Threshold": DivineAtlas, DrAkimoto, RobertGoerman), CC BY-SA 3.0; 동일조건 공유(수정본도 CC BY-SA 3.0 또는 호환) |
-| 2631 | Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지(fonts/LICENSES.txt), 폰트 단독 판매 금지, 수정본 동일 라이선스 |
-| 2776 | Legacy Fantasy 무료 숲 사이드스크롤러 팩 | assets-2d-pixel | 필수: 라이선스 사본 포함 (Apache-2.0); 제작자 표기 권장: Anokolisa |
-| 4895 | 구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces) | assets-ui-icons | 각 폰트 저작권 및 OFL 1.1 고지 보존. 글꼴 단독 판매 금지. 수정본은 동일 라이선스. |
-| 7032 | PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0) | assets-3d-lowpoly-2 | 필수: 모델별 저작자·원본·변경 내역(zip 안 <모델>.txt) |
-| 7033 | PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0) | assets-3d-lowpoly-2 | 필수: 저작자 + superspl.at 원본 링크(zip 안 .txt) |
-| 7034 | PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0) | assets-2d-pixel | 필수: Poly Haven 원본 링크·저작자(zip 안 .txt) |
-| 7036 | three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차) | assets-3d-lowpoly-2 | 불요 (독점권리 보장 아님) |
-| 7037 | three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어) | assets-2d-pixel | 불요 (독점권리 보장 아님) |
-| 7079 | 「구름 위의 성」 효과음 16종 | assets-audio | 표기 불필요 (퍼블릭 도메인, 원작 README 표기) |
-| 7088 | 물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
-| 7089 | 모션 랩 웹폰트 2족 (Instrument Sans·IBM Plex Mono) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 571 | 삼국지 초상화 660 | assets-2d-portraits | 불요 (독점권리 보장 아님) |
+| 1733 | 천하삼분 게임 에셋 56 | assets-2d-pixel | 불요 (독점권리 보장 아님) |
+| 1830 | 불씨의 서약 아트 | assets-2d-pixel | optional: 리드어세상 (원작 「불씨의 서약」) |
+| 2153 | Tiny Misc UI | assets-ui-icons | 필수: EmoPreben (opengameart.org), OGA-BY 3.0 |
+| 2154 | The Lost Storm CC-BY 4.0 Models | assets-3d-lowpoly-2 | 항목별 귀속 필수(팩 폴더 CREDITS.txt / CC-BY-4.0.txt) |
+| 2168 | 물결 소탕 스프라이트 26 (everyday-game) | assets-2d-pixel | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) |
+| 2169 | 배달 라이더·광저우 드리프트 절차적 3D 코드 (everyday-game) | assets-code | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) |
+| 2170 | everyday-game 절차적 3D 코드 11종 (Three.js) | assets-code | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) |
+| 2182 | Battle Drones 키아트 (가로·세로 2종) | assets-2d-pixel | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
+| 2183 | Battle Drones 바위 타일 텍스처 5종 (심리스 512²) | assets-2d-pixel | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
+| 2184 | Battle Drones 페인티드 지형 맵 7종 (알베도 타일) | assets-2d-pixel | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
+| 2185 | Battle Drones 유닛·건물 아이콘 28종+변형 | assets-ui-icons | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) |
+| 2186 | Afterlight 세리프 웹폰트 3족 (Alegreya·Cinzel) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 2187 | Concrete Echo FPS 프롭 3D 모델 24종+Soldier | assets-3d-lowpoly-2 | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) |
+| 2188 | Concrete Echo 콘크리트·플라스터 PBR 텍스처 6쌍 | assets-2d-pixel | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) |
+| 2189 | LANTERNFALL 절차적 3D RPG 코드 17종 | assets-code | 권장(미확인): loktar00 (github.com/loktar00/lanternfall) |
+| 2190 | Pocket Soccer 3D 경기 효과음·해설 음성 14종 | assets-audio | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) |
+| 2191 | Pocket Soccer 3D 타이틀 아트워크·앱 아이콘 | assets-2d-pixel | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) |
+| 2192 | Cold Boot 인하우스 생성 음성 484파일 | assets-audio | 권장(미확인): rossinek (github.com/rossinek/cold-boot) |
+| 2195 | When i'm feeling a bit snowed-in | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 4.0 |
+| 2267 | Nintendo-esque Music 2 | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
+| 2306 | Generic video game music | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
+| 2307 | Nintendo-esque Menu Music | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
+| 2308 | Spooky Month | assets-audio | 필수: Bonky (opengameart.org), OGA-BY 3.0 |
+| 2320 | Gay Old Time (Bounce House) | assets-audio | 필수: Haley Halcyon (opengameart.org), OGA-BY 4.0 |
+| 2324 | AbilityCasting 상어·드래곤·자이로스코프 모델·환경 텍스처 (권리 미확인) | assets-3d-lowpoly-2 | 권장(미확인): mohamedachrefelouafi (github.com/achrefelouafi/AbilityCastingThreeJS), 항목별 원권리자 확인 필요 |
+| 2327 | Galmuri 비트맵 한글 폰트 (Galmuri11·Galmuri14) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 2387 | Hisar 중세 공성전 3D 모델 12종 (권리 미확인) | assets-3d-lowpoly-2 | 권장(미확인): Furkiozknn (github.com/Furkiozknn/kale-savunmasi) |
+| 2388 | Hisar 중세 게임 UI 아이콘 16종·로고 문장 (권리 미확인) | assets-ui-icons | 권장(미확인): Furkiozknn (github.com/Furkiozknn/kale-savunmasi) |
+| 2389 | Hisar 치비 캐릭터 아트 9종 (권리 미확인) | assets-2d-pixel | 권장(미확인): Furkiozknn (github.com/Furkiozknn/kale-savunmasi) |
+| 2392 | Long Wind 수묵 세리프 폰트 4종 (Google Fonts, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 2419 | Cave Background Music | assets-audio | 필수: srlatch477 (opengameart.org), OGA-BY 3.0 |
+| 2422 | Shells | assets-audio | 필수: Guy G. Gamerson (opengameart.org), OGA-BY 4.0 |
+| 2526 | Small Magic 타이틀 음악 3곡 (Kevin MacLeod) | assets-audio | required: Kevin MacLeod (incompetech.com), "Achaidh Cheide" / "Enchanted Valley" / "Evening Fall (Harp)", CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 변경(MP3→OGG) 표기 |
+| 2528 | Small Magic UI 아트 17종 (주문 메달리온·라이프바·로고·로딩) | assets-ui-icons | 귀속 권장: Patch (@blendi), Small Magic. 재사용 허락 미확인 |
+| 2532 | Don't Look Away 효과음 9종 (ElevenLabs 생성, 라이선스 불명) | assets-audio | 권장(미확인): Blendi Bylygbashi (patch.gg/games/blendi/dont-look-away). 재사용 허락 미확인, ElevenLabs 약관 확인 필요 |
+| 2533 | Don't Look Away 웹폰트 (Cormorant Garamond·Manrope, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 2539 | Solar 배경음악 2곡 (Kevin MacLeod) | assets-audio | required: Kevin MacLeod (incompetech.com), "Dreams Become Real" / "Floating Cities", CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 변경(MP3→OGG) 표기 |
+| 2607 | Peaceful Adventure | assets-audio | 필수: hellovn (opengameart.org), OGA-BY 3.0 |
+| 2618 | ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 2619 | Level 0 Survive Props | assets-3d-lowpoly | 필수: "Level 0: Survive" Jacky Yao + Backrooms Wiki 개념(Level 0 "Threshold": DivineAtlas, DrAkimoto, RobertGoerman), CC BY-SA 3.0; 동일조건 공유(수정본도 CC BY-SA 3.0 또는 호환) |
+| 2632 | Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지(fonts/LICENSES.txt), 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 2777 | Legacy Fantasy 무료 숲 사이드스크롤러 팩 | assets-2d-pixel | 필수: 라이선스 사본 포함 (Apache-2.0); 제작자 표기 권장: Anokolisa |
+| 4896 | 구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces) | assets-ui-icons | 각 폰트 저작권 및 OFL 1.1 고지 보존. 글꼴 단독 판매 금지. 수정본은 동일 라이선스. |
+| 7033 | PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0) | assets-3d-lowpoly-2 | 필수: 모델별 저작자·원본·변경 내역(zip 안 <모델>.txt) |
+| 7034 | PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0) | assets-3d-lowpoly-2 | 필수: 저작자 + superspl.at 원본 링크(zip 안 .txt) |
+| 7035 | PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0) | assets-2d-pixel | 필수: Poly Haven 원본 링크·저작자(zip 안 .txt) |
+| 7037 | three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차) | assets-3d-lowpoly-2 | 불요 (독점권리 보장 아님) |
+| 7038 | three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어) | assets-2d-pixel | 불요 (독점권리 보장 아님) |
+| 7080 | 「구름 위의 성」 효과음 16종 | assets-audio | 표기 불필요 (퍼블릭 도메인, 원작 README 표기) |
+| 7089 | 물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
+| 7090 | 모션 랩 웹폰트 2족 (Instrument Sans·IBM Plex Mono) | assets-ui-icons | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 |
 
 ### (d) 분할 업로드 행 정책
 

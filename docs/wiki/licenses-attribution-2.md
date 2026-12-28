@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
+> generated from `catalog.csv@715ef0c0aff245dff8e763febe7c40d7375e5455`
 
 # 표기가 필요한 에셋 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1888개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1926개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · **2쪽** · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1888개).
+현재 쪽: 400행 (전체 1926개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Old props](https://opengameart.org/content/old-props) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/old-props | 2026-12-26 |
+| [Old Table / Desk](https://opengameart.org/content/old-table-desk) | 3dbabylon | CC-BY 3.0 | required: 3dbabylon (OpenGameArt) https://opengameart.org/content/old-table-desk | 2026-12-26 |
+| [Orcish Helm](https://opengameart.org/content/orcish-helm) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/orcish-helm | 2026-12-26 |
+| [Party-Wall Apartment Block](https://polyfork.dev/asset/party-wall-apartment-block-cafb97) | Polyfork | CC-BY 4.0 | Party-Wall Apartment Block by Polyfork (https://polyfork.dev/asset/party-wall-apartment-block-cafb97), CC BY 4.0 | 2026-12-26 |
+| [Path to the house (road. way. route. driveway.)](https://opengameart.org/content/path-to-the-house-road-way-route-driveway) | twochch | CC-BY 3.0 | required: twochch (OpenGameArt) https://opengameart.org/content/path-to-the-house-road-way-route-driveway | 2026-12-26 |
+| [Phoenix Sword](https://opengameart.org/content/phoenix-sword) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/phoenix-sword | 2026-12-26 |
+| [Pipe Wrench](https://opengameart.org/content/pipe-wrench) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/pipe-wrench | 2026-12-26 |
+| [Pixel futuristic soldier](https://opengameart.org/content/pixel-futuristic-soldier) | Danimal | CC-BY 3.0 | required: Danimal (OpenGameArt) https://opengameart.org/content/pixel-futuristic-soldier | 2026-12-26 |
+| [Queen](https://polyfork.dev/asset/queen-base) | Polyfork | CC-BY 4.0 | Queen by Polyfork (https://polyfork.dev/asset/queen-base), CC BY 4.0 | 2026-12-26 |
+| [Raphsod Wyvern (Spaceship)](https://opengameart.org/content/raphsod-wyvern-spaceship) | sossinay | CC-BY 3.0 | required: sossinay (OpenGameArt) https://opengameart.org/content/raphsod-wyvern-spaceship | 2026-12-26 |
+| [Red King](https://opengameart.org/content/red-king) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/red-king | 2026-12-26 |
+| [Rifle-mounted electric shock](https://opengameart.org/content/rifle-mounted-electric-shock) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/rifle-mounted-electric-shock | 2026-12-26 |
+| [Rio City Bus](https://polyfork.dev/asset/rio-city-bus-3b7ebf) | Polyfork | CC-BY 4.0 | Rio City Bus by Polyfork (https://polyfork.dev/asset/rio-city-bus-3b7ebf), CC BY 4.0 | 2026-12-26 |
+| [RoboPK20](https://opengameart.org/content/robopk20) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/robopk20 | 2026-12-26 |
+| [Room and Hallway](https://opengameart.org/content/room-and-hallway) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/room-and-hallway | 2026-12-26 |
+| [Saguaro Cactus Model](https://opengameart.org/content/saguaro-cactus-model) | BJZilberman | CC-BY 3.0 | required: BJZilberman (OpenGameArt) https://opengameart.org/content/saguaro-cactus-model | 2026-12-26 |
+| [Samoyed](https://polyfork.dev/asset/samoyed-base) | Polyfork | CC-BY 4.0 | Samoyed by Polyfork (https://polyfork.dev/asset/samoyed-base), CC BY 4.0 | 2026-12-26 |
+| [Scifi Gun Pack](https://opengameart.org/content/scifi-gun-pack) | Teh\_Bucket | CC-BY 3.0 | required: Teh\_Bucket (OpenGameArt) https://opengameart.org/content/scifi-gun-pack | 2026-12-26 |
+| [Sign Plate 1](https://opengameart.org/content/sign-plate-1) | TMPxyz | CC-BY 3.0 | required: TMPxyz (OpenGameArt) https://opengameart.org/content/sign-plate-1 | 2026-12-26 |
+| [Simple Characters](https://opengameart.org/content/simple-characters-0) | Blocky Modeler | CC-BY 3.0 | required: Blocky Modeler (OpenGameArt) https://opengameart.org/content/simple-characters-0 | 2026-12-26 |
+| [Simple eletric chandelier](https://opengameart.org/content/simple-eletric-chandelier) | lucaslm | CC-BY 3.0 | required: lucaslm (OpenGameArt) https://opengameart.org/content/simple-eletric-chandelier | 2026-12-26 |
+| [Simple Market Stall](https://opengameart.org/content/simple-market-stall) | clericbob | CC-BY 3.0 | required: clericbob (OpenGameArt) https://opengameart.org/content/simple-market-stall | 2026-12-26 |
+| [Small Box of Painkillers](https://opengameart.org/content/small-box-of-painkillers) | YucchiNyan | CC-BY 3.0 | required: YucchiNyan (OpenGameArt) https://opengameart.org/content/small-box-of-painkillers | 2026-12-26 |
+| [SmallRobo](https://opengameart.org/content/smallrobo) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/smallrobo | 2026-12-26 |
+| [StarField Constellation Spaceship](https://opengameart.org/content/starfield-constellation-spaceship) | sossinay | CC-BY 3.0 | required: sossinay (OpenGameArt) https://opengameart.org/content/starfield-constellation-spaceship | 2026-12-26 |
+| [Stylized house 3d](https://opengameart.org/content/stylized-house-3d) | animatedheaven | CC-BY 3.0 | required: animatedheaven (OpenGameArt) https://opengameart.org/content/stylized-house-3d | 2026-12-26 |
+| [Summit games artists by Nathaniel Thompson](https://opengameart.org/content/summit-games-artists-by-nathaniel-thompson) | Natofgood | CC-BY 3.0 | required: Natofgood (OpenGameArt) https://opengameart.org/content/summit-games-artists-by-nathaniel-thompson | 2026-12-26 |
+| [Table Set](https://opengameart.org/content/table-set) | lucaslm | CC-BY 3.0 | required: lucaslm (OpenGameArt) https://opengameart.org/content/table-set | 2026-12-26 |
+| [The Casket](https://opengameart.org/content/the-casket) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/the-casket | 2026-12-26 |
+| [The Player's Book](https://opengameart.org/content/the-players-book) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/the-players-book | 2026-12-26 |
+| [Undead Mage](https://opengameart.org/content/undead-mage) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/undead-mage | 2026-12-26 |
+| [voxel chest](https://opengameart.org/content/voxel-chest) | hugosrnt | CC-BY 3.0 | required: hugosrnt (OpenGameArt) https://opengameart.org/content/voxel-chest | 2026-12-26 |
+| [Voxel Space Vessels](https://opengameart.org/content/voxel-space-vessels) | ragarian | CC-BY 3.0 | required: ragarian (OpenGameArt) https://opengameart.org/content/voxel-space-vessels | 2026-12-26 |
+| [Walker (Rigged)](https://opengameart.org/content/walker-rigged) | Soleam | CC-BY 3.0 | required: Soleam (OpenGameArt) https://opengameart.org/content/walker-rigged | 2026-12-26 |
+| [Watermelon Sword](https://opengameart.org/content/watermelon-sword) | Kutejnikov | CC-BY 3.0 | required: Kutejnikov (OpenGameArt) https://opengameart.org/content/watermelon-sword | 2026-12-26 |
+| [Western Weapons](https://opengameart.org/content/western-weapons) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/western-weapons | 2026-12-26 |
+| [WhiteFort castle set](https://opengameart.org/content/whitefort-castle-set) | destinedtodie | CC-BY 3.0 | required: destinedtodie (OpenGameArt) https://opengameart.org/content/whitefort-castle-set | 2026-12-26 |
+| [Wire Frame Shapes](https://opengameart.org/content/wire-frame-shapes-0) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wire-frame-shapes-0 | 2026-12-26 |
 | [Wire-frame Shapes](https://opengameart.org/content/wire-frame-shapes) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wire-frame-shapes | 2026-12-26 |
 | [Wireframe Spikeballs](https://opengameart.org/content/wireframe-spikeballs) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wireframe-spikeballs | 2026-12-26 |
 | [Wolf 3D Model](https://opengameart.org/content/wolf-3d-model) | 8tibGames | CC-BY 3.0 | required: 8tibGames (OpenGameArt) https://opengameart.org/content/wolf-3d-model | 2026-12-26 |
@@ -376,41 +414,3 @@
 | [Bow](https://polyfork.dev/asset/bow-9a225d) | Polyfork | CC-BY 4.0 | Bow by Polyfork (https://polyfork.dev/asset/bow-9a225d), CC BY 4.0 | 2026-12-21 |
 | [Bow-Top Park Railing Run](https://polyfork.dev/asset/bow-top-park-railing-6b4cce) | Polyfork | CC-BY 4.0 | Bow-Top Park Railing Run by Polyfork (https://polyfork.dev/asset/bow-top-park-railing-6b4cce), CC BY 4.0 | 2026-12-21 |
 | [Box Delivery Truck](https://polyfork.dev/asset/box-delivery-truck-4b4d0a) | Polyfork | CC-BY 4.0 | Box Delivery Truck by Polyfork (https://polyfork.dev/asset/box-delivery-truck-4b4d0a), CC BY 4.0 | 2026-12-21 |
-| [Box of Red Wine](https://polyfork.dev/asset/box-of-red-wine-08d2b3) | Polyfork | CC-BY 4.0 | Box of Red Wine by Polyfork (https://polyfork.dev/asset/box-of-red-wine-08d2b3), CC BY 4.0 | 2026-12-21 |
-| [Box Trailer](https://polyfork.dev/asset/box-trailer-2743e6) | Polyfork | CC-BY 4.0 | Box Trailer by Polyfork (https://polyfork.dev/asset/box-trailer-2743e6), CC BY 4.0 | 2026-12-21 |
-| [Boxy Delivery Van](https://polyfork.dev/asset/boxy-delivery-van-a3ceae) | Polyfork | CC-BY 4.0 | Boxy Delivery Van by Polyfork (https://polyfork.dev/asset/boxy-delivery-van-a3ceae), CC BY 4.0 | 2026-12-21 |
-| [Boxy-sedan-70s](https://polyfork.dev/asset/boxy-sedan-70s-7d55f7) | Polyfork | CC-BY 4.0 | Boxy-sedan-70s by Polyfork (https://polyfork.dev/asset/boxy-sedan-70s-7d55f7), CC BY 4.0 | 2026-12-21 |
-| [Brachiosaurus](https://polyfork.dev/asset/brachiosaurus-base) | Polyfork | CC-BY 4.0 | Brachiosaurus by Polyfork (https://polyfork.dev/asset/brachiosaurus-base), CC BY 4.0 | 2026-12-21 |
-| [Bracket Fungus Log](https://polyfork.dev/asset/bracket-fungus-log-2deef4) | Polyfork | CC-BY 4.0 | Bracket Fungus Log by Polyfork (https://polyfork.dev/asset/bracket-fungus-log-2deef4), CC BY 4.0 | 2026-12-21 |
-| [Brain Coral Head](https://polyfork.dev/asset/brain-coral-head-7db21a) | Polyfork | CC-BY 4.0 | Brain Coral Head by Polyfork (https://polyfork.dev/asset/brain-coral-head-7db21a), CC BY 4.0 | 2026-12-21 |
-| [Brake Coach](https://polyfork.dev/asset/brake-coach-f83456) | Polyfork | CC-BY 4.0 | Brake Coach by Polyfork (https://polyfork.dev/asset/brake-coach-f83456), CC BY 4.0 | 2026-12-21 |
-| [Brass and Glass Railing Run](https://polyfork.dev/asset/brass-and-glass-railing-e6a84e) | Polyfork | CC-BY 4.0 | Brass and Glass Railing Run by Polyfork (https://polyfork.dev/asset/brass-and-glass-railing-e6a84e), CC BY 4.0 | 2026-12-21 |
-| [Brass Candelabra](https://polyfork.dev/asset/brass-candelabra-89ab76) | Polyfork | CC-BY 4.0 | Brass Candelabra by Polyfork (https://polyfork.dev/asset/brass-candelabra-89ab76), CC BY 4.0 | 2026-12-21 |
-| [Brass Lift Door Bay](https://polyfork.dev/asset/brass-lift-door-bay-df3182) | Polyfork | CC-BY 4.0 | Brass Lift Door Bay by Polyfork (https://polyfork.dev/asset/brass-lift-door-bay-df3182), CC BY 4.0 | 2026-12-21 |
-| [Brass Luggage Cart](https://polyfork.dev/asset/brass-luggage-cart-e9f20a) | Polyfork | CC-BY 4.0 | Brass Luggage Cart by Polyfork (https://polyfork.dev/asset/brass-luggage-cart-e9f20a), CC BY 4.0 | 2026-12-21 |
-| [Brass post lamp](https://polyfork.dev/asset/brass-post-lamp-984201) | Polyfork | CC-BY 4.0 | Brass post lamp by Polyfork (https://polyfork.dev/asset/brass-post-lamp-984201), CC BY 4.0 | 2026-12-21 |
-| [Brass Service Bell](https://polyfork.dev/asset/brass-service-bell-5677fb) | Polyfork | CC-BY 4.0 | Brass Service Bell by Polyfork (https://polyfork.dev/asset/brass-service-bell-5677fb), CC BY 4.0 | 2026-12-21 |
-| [Brass water tower](https://polyfork.dev/asset/brass-water-tower-b0c6d9) | Polyfork | CC-BY 4.0 | Brass water tower by Polyfork (https://polyfork.dev/asset/brass-water-tower-b0c6d9), CC BY 4.0 | 2026-12-21 |
-| [Brass-fitted water butt](https://polyfork.dev/asset/brass-fitted-water-butt-3bca1b) | Polyfork | CC-BY 4.0 | Brass-fitted water butt by Polyfork (https://polyfork.dev/asset/brass-fitted-water-butt-3bca1b), CC BY 4.0 | 2026-12-21 |
-| [Brass-Helmed Drowned Diver](https://polyfork.dev/asset/sunken-diver-base) | Polyfork | CC-BY 4.0 | Brass-Helmed Drowned Diver by Polyfork (https://polyfork.dev/asset/sunken-diver-base), CC BY 4.0 | 2026-12-21 |
-| [Bread Loaf](https://polyfork.dev/asset/bread-loaf-0e0ab5) | Polyfork | CC-BY 4.0 | Bread Loaf by Polyfork (https://polyfork.dev/asset/bread-loaf-0e0ab5), CC BY 4.0 | 2026-12-21 |
-| [Breakdown Crane](https://polyfork.dev/asset/breakdown-crane-6a67d9) | Polyfork | CC-BY 4.0 | Breakdown Crane by Polyfork (https://polyfork.dev/asset/breakdown-crane-6a67d9), CC BY 4.0 | 2026-12-21 |
-| [Breakout Sofa Module](https://polyfork.dev/asset/breakout-sofa-module-1bb15e) | Polyfork | CC-BY 4.0 | Breakout Sofa Module by Polyfork (https://polyfork.dev/asset/breakout-sofa-module-1bb15e), CC BY 4.0 | 2026-12-21 |
-| [Breath Scorch Mark](https://polyfork.dev/asset/breath-scorch-mark-73fc72) | Polyfork | CC-BY 4.0 | Breath Scorch Mark by Polyfork (https://polyfork.dev/asset/breath-scorch-mark-73fc72), CC BY 4.0 | 2026-12-21 |
-| [Brick Arch Viaduct Span](https://polyfork.dev/asset/brick-arch-viaduct-span-de5c3c) | Polyfork | CC-BY 4.0 | Brick Arch Viaduct Span by Polyfork (https://polyfork.dev/asset/brick-arch-viaduct-span-de5c3c), CC BY 4.0 | 2026-12-21 |
-| [Brick Church](https://polyfork.dev/asset/brick-church-322885) | Polyfork | CC-BY 4.0 | Brick Church by Polyfork (https://polyfork.dev/asset/brick-church-322885), CC BY 4.0 | 2026-12-21 |
-| [Brick Depot Warehouse](https://polyfork.dev/asset/brick-depot-warehouse-3dd642) | Polyfork | CC-BY 4.0 | Brick Depot Warehouse by Polyfork (https://polyfork.dev/asset/brick-depot-warehouse-3dd642), CC BY 4.0 | 2026-12-21 |
-| [Brick Tenement](https://polyfork.dev/asset/brick-tenement-7d2014) | Polyfork | CC-BY 4.0 | Brick Tenement by Polyfork (https://polyfork.dev/asset/brick-tenement-7d2014), CC BY 4.0 | 2026-12-21 |
-| [Brick-Making Yard](https://polyfork.dev/asset/brick-making-yard-be1f62) | Polyfork | CC-BY 4.0 | Brick-Making Yard by Polyfork (https://polyfork.dev/asset/brick-making-yard-be1f62), CC BY 4.0 | 2026-12-21 |
-| [Briefcase](https://polyfork.dev/asset/briefcase-fbb052) | Polyfork | CC-BY 4.0 | Briefcase by Polyfork (https://polyfork.dev/asset/briefcase-fbb052), CC BY 4.0 | 2026-12-21 |
-| [Broad Algae Frond](https://polyfork.dev/asset/broad-algae-frond-88a644) | Polyfork | CC-BY 4.0 | Broad Algae Frond by Polyfork (https://polyfork.dev/asset/broad-algae-frond-88a644), CC BY 4.0 | 2026-12-21 |
-| [Broad Canopy Shade Tree](https://polyfork.dev/asset/broad-canopy-shade-tree-e7c4a2) | Polyfork | CC-BY 4.0 | Broad Canopy Shade Tree by Polyfork (https://polyfork.dev/asset/broad-canopy-shade-tree-e7c4a2), CC BY 4.0 | 2026-12-21 |
-| [Broadleaf Oak](https://polyfork.dev/asset/broadleaf-oak-997c22) | Polyfork | CC-BY 4.0 | Broadleaf Oak by Polyfork (https://polyfork.dev/asset/broadleaf-oak-997c22), CC BY 4.0 | 2026-12-21 |
-| [Broccoli](https://polyfork.dev/asset/broccoli-69c8b6) | Polyfork | CC-BY 4.0 | Broccoli by Polyfork (https://polyfork.dev/asset/broccoli-69c8b6), CC BY 4.0 | 2026-12-21 |
-| [Broken Cathedral Column](https://polyfork.dev/asset/broken-cathedral-column-edcc8c) | Polyfork | CC-BY 4.0 | Broken Cathedral Column by Polyfork (https://polyfork.dev/asset/broken-cathedral-column-edcc8c), CC BY 4.0 | 2026-12-21 |
-| [Broken Column](https://polyfork.dev/asset/broken-column-3092e3) | Polyfork | CC-BY 4.0 | Broken Column by Polyfork (https://polyfork.dev/asset/broken-column-3092e3), CC BY 4.0 | 2026-12-21 |
-| [Broken Dragon Shackle](https://polyfork.dev/asset/broken-dragon-shackle-624412) | Polyfork | CC-BY 4.0 | Broken Dragon Shackle by Polyfork (https://polyfork.dev/asset/broken-dragon-shackle-624412), CC BY 4.0 | 2026-12-21 |
-| [Broken Heart](https://polyfork.dev/asset/broken-heart-eb3bef) | Polyfork | CC-BY 4.0 | Broken Heart by Polyfork (https://polyfork.dev/asset/broken-heart-eb3bef), CC BY 4.0 | 2026-12-21 |
-| [Broken Stone Column](https://polyfork.dev/asset/broken-stone-column-c91287) | Polyfork | CC-BY 4.0 | Broken Stone Column by Polyfork (https://polyfork.dev/asset/broken-stone-column-c91287), CC BY 4.0 | 2026-12-21 |
-| [Broken-Out Road Tile](https://polyfork.dev/asset/broken-out-road-tile-c9e990) | Polyfork | CC-BY 4.0 | Broken-Out Road Tile by Polyfork (https://polyfork.dev/asset/broken-out-road-tile-c9e990), CC BY 4.0 | 2026-12-21 |
-| [Bronze armoured hoplite](https://polyfork.dev/asset/bronze-armoured-hoplite-base) | Polyfork | CC-BY 4.0 | Bronze armoured hoplite by Polyfork (https://polyfork.dev/asset/bronze-armoured-hoplite-base), CC BY 4.0 | 2026-12-21 |

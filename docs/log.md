@@ -146,3 +146,5 @@
 - 2026-12-11 Quaternius Ultimate Modular Men Pack 수동 수집 (1팩, 사용자 요청: Breakdoze가 쓰는 캐릭터의 원본 확인분): ultimate-modular-men-pack(3D 모델, CC0). Ultimate Modular Women Pack은 2026-11-07 A6 기존 등록분이라 중복 제외. 공식 Drive 원본 111파일 전량 수집·크기 대조 일치, 폴더 단위 part1~4 zip 분할(51MB), Releases(pack-ultimate-modular-men-pack) 첨부. assets-3d-quaternius 첫 팩. catalog.csv 2765→2766
 
 - 2026-12-11 Godot Asset Store: 25MB 초과 CC0 4팩(3D 2·음악 2) 등록. 원본 보존, 대형 2팩은 바이트 분할 후 원본 SHA-256 일치, 미리보기 1MB 이하.
+
+- 2026-12-28 물 위의 모든 색·모션 랩 수동 수집 (10팩, 사용자 요청: 오늘 등록한 저장소 중 활용 가능한 에셋): every-color-overboard-music(배경음악 6곡, CC BY 4.0, AI 생성), every-color-overboard-sfx(효과음 42·환경음 3, CC BY 4.0), every-color-overboard-world-code(JS 22, MIT), every-color-overboard-characters(GLB 9, CC BY 4.0, .bin→GLB 변환), every-color-overboard-fonts(woff2 10, OFL), motion-lab-world-code(JS 34, MIT), motion-lab-beast-motion(JS 18, MIT), motion-lab-audio-code(JS 5, MIT), motion-lab-pose-fit(Python 20, MIT), motion-lab-fonts(TTF 2, OFL). 제외: 목소리 72개(영어 스토리 낭독)·컨셉아트(게임 미사용), 모션 랩 캐릭터·포즈·텍스처(Meshy/Kling/Seedance 생성물 권리 미확인, NOTICES 명시), 장난감 소대(원작 게임 코드 라이선스 없음 → 파일 미수록 등록). catalog.csv 7076→7086

@@ -1,19 +1,20 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd`
+> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
 
 # 표기가 필요한 에셋 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1877개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · **4쪽** · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1877개).
+현재 쪽: 400행 (전체 1878개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Shopping Cart](https://polyfork.dev/asset/shopping-cart-369d44) | Polyfork | CC-BY 4.0 | Shopping Cart by Polyfork (https://polyfork.dev/asset/shopping-cart-369d44), CC BY 4.0 | 2026-12-18 |
 | [Anger Light Cluster](https://polyfork.dev/asset/anger-light-cluster-f13e2d) | Polyfork | CC-BY 4.0 | Anger Light Cluster by Polyfork (https://polyfork.dev/asset/anger-light-cluster-f13e2d), CC BY 4.0 | 2026-12-17 |
 | [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | Polyfork | CC-BY 4.0 | Burrow Cave Mound by Polyfork (https://polyfork.dev/asset/burrow-cave-mound-73112f), CC BY 4.0 | 2026-12-17 |
 | [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | Polyfork | CC-BY 4.0 | Calm Light Cluster by Polyfork (https://polyfork.dev/asset/calm-light-cluster-fc8db2), CC BY 4.0 | 2026-12-17 |
@@ -413,4 +414,3 @@
 | [Strategy Table](https://polyfork.dev/asset/strategy-table-882a29) | Polyfork | CC-BY 4.0 | Strategy Table by Polyfork (https://polyfork.dev/asset/strategy-table-882a29), CC BY 4.0 | 2026-11-21 |
 | [Taxiway Centreline Stud Run](https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020) | Polyfork | CC-BY 4.0 | Taxiway Centreline Stud Run by Polyfork (https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020), CC BY 4.0 | 2026-11-21 |
 | [The Battle Begins (Looping)](https://opengameart.org/content/the-battle-begins-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-21 |
-| [Timber Tower House](https://polyfork.dev/asset/timber-tower-house-494243) | Polyfork | CC-BY 4.0 | Timber Tower House by Polyfork (https://polyfork.dev/asset/timber-tower-house-494243), CC BY 4.0 | 2026-11-21 |

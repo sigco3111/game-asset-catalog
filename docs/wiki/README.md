@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd`
+> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
 
 # 게임 에셋 카탈로그 위키
 
@@ -12,7 +12,7 @@
 - 이 위키의 자동 생성 문서는 직접 고치지 않습니다. 에셋이 바뀌면 두 스크립트를 다시 실행합니다(표준 라이브러리만 사용, 같은 입력이면 같은 출력).
 - 에셋마다 쪽을 따로 만들지 않습니다. 표의 이름을 누르면 제작자의 출처 페이지로 갑니다.
 - 손으로 쓰는 문서는 [사용 장부](usage-ledger.md) 하나뿐이며 생성기가 덮어쓰지 않습니다.
-- 현재 색인: 에셋 **7075개** (`catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd`).
+- 현재 색인: 에셋 **7076개** (`catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`).
 
 ## 링크
 
@@ -29,7 +29,7 @@
 
 ## 표기(attribution) 규칙
 
-- 색인의 `attribution_required`가 참이면(1877개: CC-BY·MIT·GPL) 에셋을 쓰는 프로젝트의 `CREDITS.md`에 제작자·출처·라이선스를 적습니다. 문구 예시는 색인의 `attribution` 값입니다.
+- 색인의 `attribution_required`가 참이면(1878개: CC-BY·MIT·GPL) 에셋을 쓰는 프로젝트의 `CREDITS.md`에 제작자·출처·라이선스를 적습니다. 문구 예시는 색인의 `attribution` 값입니다.
 - CC0는 표기가 필수가 아니며, 색인에는 선택 표기 문구만 있습니다.
 - 쓴 에셋은 [사용 장부](usage-ledger.md)에도 한 줄 기록합니다.
 
@@ -60,9 +60,9 @@
 | `building-3d` | 3D 건물 | 23 | [category-building-3d.md](category-building-3d.md) |
 | `board` | 보드게임 | 5 | [category-board.md](category-board.md) |
 | `puzzle` | 퍼즐 | 2 | [category-puzzle.md](category-puzzle.md) |
-| `other` | 기타 | 207 | [category-other.md](category-other.md) |
+| `other` | 기타 | 208 | [category-other.md](category-other.md) |
 
-합계 7075개. 분류가 400행을 넘는 목록은 `-2` 쪽으로 이어집니다.
+합계 7076개. 분류가 400행을 넘는 목록은 `-2` 쪽으로 이어집니다.
 
 ## 효과 종류별 개수
 

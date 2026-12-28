@@ -1,19 +1,20 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd`
+> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1877개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1877개).
+현재 쪽: 400행 (전체 1878개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Anime Pilot 코드로 만든 아니메 캐릭터 (툰 셰이딩·눈·스프링)](https://github.com/andrewtdiz/anime-pilot) | Andrew DiZenzo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Andrew DiZenzo) | 2026-12-28 |
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | Polyfork | CC-BY 4.0 | Arc de Triomphe, Paris by Polyfork (https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c), CC BY 4.0 | 2026-12-28 |
 | [Commuter Hover Pod](https://polyfork.dev/asset/commuter-hover-pod-5b6307) | Polyfork | CC-BY 4.0 | Commuter Hover Pod by Polyfork (https://polyfork.dev/asset/commuter-hover-pod-5b6307), CC BY 4.0 | 2026-12-28 |
 | [Commuter in a light jacket](https://polyfork.dev/asset/commuter-in-a-light-jacket-base) | Polyfork | CC-BY 4.0 | Commuter in a light jacket by Polyfork (https://polyfork.dev/asset/commuter-in-a-light-jacket-base), CC BY 4.0 | 2026-12-28 |
@@ -413,4 +414,3 @@
 | [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | Polyfork | CC-BY 4.0 | Chakram by Polyfork (https://polyfork.dev/asset/chakram-fe3ecf), CC BY 4.0 | 2026-12-25 |
 | [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | Polyfork | CC-BY 4.0 | Chalkboard Menu Board by Polyfork (https://polyfork.dev/asset/chalkboard-menu-board-a24d9d), CC BY 4.0 | 2026-12-25 |
 | [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | Polyfork | CC-BY 4.0 | Champagne Ice Bucket Stand by Polyfork (https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a), CC BY 4.0 | 2026-12-25 |
-| [Changing Cubicle Row](https://polyfork.dev/asset/changing-cubicle-row-5bac7f) | Polyfork | CC-BY 4.0 | Changing Cubicle Row by Polyfork (https://polyfork.dev/asset/changing-cubicle-row-5bac7f), CC BY 4.0 | 2026-12-25 |

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd`
+> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **7075개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **7076개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | cc0 | CC0 | 5191 | 0 | 예 |
 | cc-by | CC-BY | 1724 | 1724 | 예 |
-| mit | MIT | 98 | 96 | 예 |
+| mit | MIT | 99 | 97 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
 | other | 기타(허용 목록 밖) | 50 | 45 | 아니오 |
 
@@ -31,7 +31,7 @@
 | CC0 | cc0 | X | 5177 |
 | CC-BY 4.0 | cc-by | O | 1434 |
 | CC-BY 3.0 | cc-by | O | 271 |
-| MIT | mit | O | 95 |
+| MIT | mit | O | 96 |
 | 알 수 없음 | other | O | 15 |
 | CC-BY | cc-by | O | 11 |
 | GPL 3.0 | gpl | O | 11 |
@@ -66,7 +66,7 @@
 
 이 문서는 요약입니다. 에셋 단위 목록은 아래 쪽으로 나눠 두었습니다(쪽당 최대 400행).
 
-- [표기가 필요한 에셋](licenses-attribution.md) (총 5쪽) — 1877개
+- [표기가 필요한 에셋](licenses-attribution.md) (총 5쪽) — 1878개
 - [라이선스 비고(license_note)가 있는 에셋](licenses-note.md) — 24개
 - [허용 목록 밖 에셋 (확인 없이 쓰지 마세요)](licenses-other.md) — 50개
 - [AI 생성 표시 에셋](licenses-ai.md) — 60개

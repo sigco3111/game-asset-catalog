@@ -1,19 +1,20 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd`
+> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
 
 # 표기가 필요한 에셋 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1877개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · **3쪽** · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1877개).
+현재 쪽: 400행 (전체 1878개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Bubbling Tripod Cauldron](https://polyfork.dev/asset/bubbling-tripod-cauldron-124e15) | Polyfork | CC-BY 4.0 | Bubbling Tripod Cauldron by Polyfork (https://polyfork.dev/asset/bubbling-tripod-cauldron-124e15), CC BY 4.0 | 2026-12-21 |
 | [Cite Passage Housing](https://polyfork.dev/asset/cite-passage-housing-6275fb) | Polyfork | CC-BY 4.0 | Cite Passage Housing by Polyfork (https://polyfork.dev/asset/cite-passage-housing-6275fb), CC BY 4.0 | 2026-12-21 |
 | [Government Office Block](https://polyfork.dev/asset/government-office-block-b1f549) | Polyfork | CC-BY 4.0 | Government Office Block by Polyfork (https://polyfork.dev/asset/government-office-block-b1f549), CC BY 4.0 | 2026-12-21 |
 | [Gran Torre Santiago](https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a) | Polyfork | CC-BY 4.0 | Gran Torre Santiago by Polyfork (https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a), CC BY 4.0 | 2026-12-21 |
@@ -413,4 +414,3 @@
 | [Rock Cascade Waterfall](https://polyfork.dev/asset/rock-cascade-waterfall-ce12ca) | Polyfork | CC-BY 4.0 | Rock Cascade Waterfall by Polyfork (https://polyfork.dev/asset/rock-cascade-waterfall-ce12ca), CC BY 4.0 | 2026-12-18 |
 | [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) | Polyfork | CC-BY 4.0 | Shaggy monster by Polyfork (https://polyfork.dev/asset/shaggy-monster-base), CC BY 4.0 | 2026-12-18 |
 | [Shipping Container](https://polyfork.dev/asset/shipping-container-4447b5) | Polyfork | CC-BY 4.0 | Shipping Container by Polyfork (https://polyfork.dev/asset/shipping-container-4447b5), CC BY 4.0 | 2026-12-18 |
-| [Shopping Cart](https://polyfork.dev/asset/shopping-cart-369d44) | Polyfork | CC-BY 4.0 | Shopping Cart by Polyfork (https://polyfork.dev/asset/shopping-cart-369d44), CC BY 4.0 | 2026-12-18 |

@@ -1,20 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd`
+> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
 
 # 기타 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `other`(기타)에 해당하는 에셋 **207개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
+분류 `other`(기타)에 해당하는 에셋 **208개**입니다. 라이브러리에서 보기: [?cat=other](https://sigco3111.github.io/game-asset-catalog/?cat=other)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 207행 (전체 207개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 208행 (전체 208개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Anime Pilot 코드로 만든 아니메 캐릭터 (툰 셰이딩·눈·스프링)](https://github.com/andrewtdiz/anime-pilot) | `other` | Andrew DiZenzo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/anime-pilot-character-code/anime-pilot-character-code.zip) | 2026-12-28 |
 | [Aura Clash 한글 UI 이펙트](https://github.com/finktheartist/aura-clash-ui) | `other` | Justin Finkelman | MIT / OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-code/releases/download/pack-weedsjs-aura-clash-20261222/aura-clash-korean-ui-effects.zip) | 2026-12-22 |
 | [WeedsJS 절차적 식생 생성기](https://github.com/maxliebscher/WeedsJS) | `other` | maxliebscher | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/releases/download/pack-weedsjs-aura-clash-20261222/weedsjs-procedural-vegetation-v1.1.zip) | 2026-12-22 |
 | [Little City 가이드 일러스트](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/guide) | `other` | Derek Yao and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/little-city-guide-illustrations-v1/little-city-guide-illustrations.zip) | 2026-12-17 |

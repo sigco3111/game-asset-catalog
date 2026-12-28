@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@2658e5186ff759d33833812cf92dbf9c321983cd",
-  "count": 7075,
+  "generated_from": "catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237",
+  "count": 7076,
   "assets": [
     {
       "id": "assets-2d-daily-sprites/일일-스프라이트-데모-콩-왕실-집사",
@@ -267585,6 +267585,55 @@
         "https://github.com/sigco3111/assets-audio/raw/main/castle-above-clouds-sfx/castle-above-clouds-sfx.zip"
       ],
       "sample": "https://raw.githubusercontent.com/sigco3111/assets-audio/main/previews/castle-above-clouds-sfx_sample.ogg",
+      "multipart": false,
+      "split_parts": []
+    },
+    {
+      "id": "assets-code/anime-pilot-코드로-만든-아니메-캐릭터-툰-셰이딩-눈-스프링",
+      "name": "Anime Pilot 코드로 만든 아니메 캐릭터 (툰 셰이딩·눈·스프링)",
+      "repo": "assets-code",
+      "file": "anime-pilot-character-code/anime-pilot-character-code.zip",
+      "type": "코드 모듈 (캐릭터)",
+      "category": "other",
+      "tags": [
+        "code",
+        "typescript",
+        "threejs",
+        "toon",
+        "cel-shading",
+        "outline",
+        "shader",
+        "eyes",
+        "hair",
+        "spring",
+        "cloth",
+        "character",
+        "anime",
+        "rig",
+        "walk",
+        "셀셰이딩",
+        "툰",
+        "스프링"
+      ],
+      "effect_kind": [],
+      "author": "Andrew DiZenzo",
+      "source_url": "https://github.com/andrewtdiz/anime-pilot",
+      "license": "MIT",
+      "license_note": null,
+      "license_family": "mit",
+      "attribution": "required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Andrew DiZenzo)",
+      "attribution_required": true,
+      "ai_generated": false,
+      "added": "2026-12-28",
+      "added_at": "2026-12-28T11:14:11+09:00",
+      "notes": "셰이더·스프링 등 캐릭터 비종속 기구 7파일(툰 셰이딩·외곽선, 셰이더 눈·깜빡임·시선, 머리·천 스프링, 무릎 보정, 조명) + 제작 방법 문서 5편·compare.py. 코드는 three만 import. 원본 캐릭터 형상·의상·리깅 수치(models/), 엠블럼('MERIDIAN')·프린트 텍스처, 원본이 MIT 제외로 밝힌 참조 도면(prompt/), Clay 전용 베이크 코드는 미수록. 단독 실행 데모 없음, 헤드리스 검증 안 함. MIT 전문 LICENSE 동봉",
+      "preview": null,
+      "download_path": "anime-pilot-character-code/anime-pilot-character-code.zip",
+      "download_url": "https://github.com/sigco3111/assets-code/raw/main/anime-pilot-character-code/anime-pilot-character-code.zip",
+      "download_urls": [
+        "https://github.com/sigco3111/assets-code/raw/main/anime-pilot-character-code/anime-pilot-character-code.zip"
+      ],
+      "sample": null,
       "multipart": false,
       "split_parts": []
     }

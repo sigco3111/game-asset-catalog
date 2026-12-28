@@ -1,19 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
+> generated from `catalog.csv@6a9ed246c5b2151a63f3df094d4fe9602d25f7f8`
 
 # 표기가 필요한 에셋 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1873개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1877개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · **2쪽** · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1873개).
+현재 쪽: 400행 (전체 1877개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Character Sheet](https://polyfork.dev/asset/character-sheet-b91337) | Polyfork | CC-BY 4.0 | Character Sheet by Polyfork (https://polyfork.dev/asset/character-sheet-b91337), CC BY 4.0 | 2026-12-25 |
+| [Charcoal Parrilla](https://polyfork.dev/asset/charcoal-parrilla-8a1731) | Polyfork | CC-BY 4.0 | Charcoal Parrilla by Polyfork (https://polyfork.dev/asset/charcoal-parrilla-8a1731), CC BY 4.0 | 2026-12-25 |
+| [Charcoal Production Kiln](https://polyfork.dev/asset/charcoal-production-kiln-853efe) | Polyfork | CC-BY 4.0 | Charcoal Production Kiln by Polyfork (https://polyfork.dev/asset/charcoal-production-kiln-853efe), CC BY 4.0 | 2026-12-25 |
+| [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | Polyfork | CC-BY 4.0 | Charcoal-Skinned Fire Cultist by Polyfork (https://polyfork.dev/asset/fire-cultist-05e52e), CC BY 4.0 | 2026-12-25 |
 | [Charred Meat Haunch](https://polyfork.dev/asset/charred-meat-haunch-be1ea2) | Polyfork | CC-BY 4.0 | Charred Meat Haunch by Polyfork (https://polyfork.dev/asset/charred-meat-haunch-be1ea2), CC BY 4.0 | 2026-12-25 |
 | [Chaser Bulb Arrow](https://polyfork.dev/asset/chaser-bulb-arrow-7122c6) | Polyfork | CC-BY 4.0 | Chaser Bulb Arrow by Polyfork (https://polyfork.dev/asset/chaser-bulb-arrow-7122c6), CC BY 4.0 | 2026-12-25 |
 | [Check-In Desk Run](https://polyfork.dev/asset/check-in-desk-run-b96c12) | Polyfork | CC-BY 4.0 | Check-In Desk Run by Polyfork (https://polyfork.dev/asset/check-in-desk-run-b96c12), CC BY 4.0 | 2026-12-25 |
@@ -410,7 +414,3 @@
 | [Bubbling Mud Pool](https://polyfork.dev/asset/bubbling-mud-pool-a1c8ac) | Polyfork | CC-BY 4.0 | Bubbling Mud Pool by Polyfork (https://polyfork.dev/asset/bubbling-mud-pool-a1c8ac), CC BY 4.0 | 2026-12-21 |
 | [Bubbling Retort](https://polyfork.dev/asset/bubbling-retort-4f9721) | Polyfork | CC-BY 4.0 | Bubbling Retort by Polyfork (https://polyfork.dev/asset/bubbling-retort-4f9721), CC BY 4.0 | 2026-12-21 |
 | [Bubbling Tripod Cauldron](https://polyfork.dev/asset/bubbling-tripod-cauldron-124e15) | Polyfork | CC-BY 4.0 | Bubbling Tripod Cauldron by Polyfork (https://polyfork.dev/asset/bubbling-tripod-cauldron-124e15), CC BY 4.0 | 2026-12-21 |
-| [Cite Passage Housing](https://polyfork.dev/asset/cite-passage-housing-6275fb) | Polyfork | CC-BY 4.0 | Cite Passage Housing by Polyfork (https://polyfork.dev/asset/cite-passage-housing-6275fb), CC BY 4.0 | 2026-12-21 |
-| [Government Office Block](https://polyfork.dev/asset/government-office-block-b1f549) | Polyfork | CC-BY 4.0 | Government Office Block by Polyfork (https://polyfork.dev/asset/government-office-block-b1f549), CC BY 4.0 | 2026-12-21 |
-| [Gran Torre Santiago](https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a) | Polyfork | CC-BY 4.0 | Gran Torre Santiago by Polyfork (https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a), CC BY 4.0 | 2026-12-21 |
-| [Hanging Lantern String](https://polyfork.dev/asset/hanging-lantern-string-00e560) | Polyfork | CC-BY 4.0 | Hanging Lantern String by Polyfork (https://polyfork.dev/asset/hanging-lantern-string-00e560), CC BY 4.0 | 2026-12-21 |

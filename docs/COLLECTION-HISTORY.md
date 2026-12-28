@@ -1,3 +1,12 @@
+### 2026-12-28 「구름 위의 성」 캐릭터·효과음 수동 수집 (4팩)
+
+- 요청: 사용자 iMessage 10:40 KST, "구름 위의 성" 저장소의 재사용 가능한 에셋을 에셋 도서관에 추가 (한글화 포크 sigco3111/castle-above-the-clouds, 원작 KiaraMarku)
+- 팩: 왕실 캐릭터 5종(assets-3d-lowpoly-5, CC BY 4.0, 릴리스 pack-castle-above-clouds), 궁정 인물 6종(같음), 기사·경비병·하인 3종+애니메이션(같음), 효과음 16종(assets-audio, 퍼블릭 도메인, 저장소 수록)
+- 변환: 게임의 자체 압축 포맷(.bin)을 풀어 표준 GLB로 변환(정점·UV·텍스처 원본 유지), 스킨 모델은 본 팔레트를 glTF 스킨·애니메이션 채널로 옮김, 내장 MP3는 OGG로 재인코딩
+- 포털 등록: catalog.csv 7071→7075, README 총계·저장소 표·합계 갱신, 색인·위키 재생성
+- 중복 확인: Sketchfab 6(Atahan3D)·Prozone·by__Rx·Leonardo Carvalho 모델과 Ivorae·Alderic 등은 카탈로그에 없음. 소품 텍스처(샹들리에·고딕 침대 등)는 Poly Haven 팩으로 이미 보유해 제외
+- 제외: 환경 텍스처 7종(바위·잔디·벽·바닥·지붕·판자·장식)과 하늘 3종은 출처(Poly Haven 계열) 중복 위험이 있어 이번 등록에서 뺌. game-icons.net 아이콘은 이미 다수 보유
+
 ### AUTO-20261228-10 자동 수집 등록 (38팩, 2026-12-28 10:43 KST)
 
 - 팩: Arc de Triomphe, Paris (slug arc-de-triomphe-paris), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
+> generated from `catalog.csv@6a9ed246c5b2151a63f3df094d4fe9602d25f7f8`
 
 # 라이선스 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-에셋 **7071개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
+에셋 **7075개**의 라이선스 사실을 `assets-index.json`에서 그대로 옮긴 문서입니다. 라이선스를 해석하거나 바꿔 적지 않습니다. 의심스러우면 각 에셋의 출처 링크와 zip 안 원본 License 파일을 확인하세요.
 
 ## 허용 라이선스
 
@@ -17,10 +17,10 @@
 | license_family | 이름 | 개수 | 표기 필요 개수 | 허용 목록 |
 |---|---|---|---|---|
 | cc0 | CC0 | 5191 | 0 | 예 |
-| cc-by | CC-BY | 1721 | 1721 | 예 |
+| cc-by | CC-BY | 1724 | 1724 | 예 |
 | mit | MIT | 98 | 96 | 예 |
 | gpl | GPL 2.0/3.0 | 12 | 12 | 예 |
-| other | 기타(허용 목록 밖) | 49 | 44 | 아니오 |
+| other | 기타(허용 목록 밖) | 50 | 45 | 아니오 |
 
 ## 라이선스 문구(license)별 개수
 
@@ -29,7 +29,7 @@
 | license | license_family | 표기 필요 | 개수 |
 |---|---|---|---|
 | CC0 | cc0 | X | 5177 |
-| CC-BY 4.0 | cc-by | O | 1431 |
+| CC-BY 4.0 | cc-by | O | 1434 |
 | CC-BY 3.0 | cc-by | O | 271 |
 | MIT | mit | O | 95 |
 | 알 수 없음 | other | O | 15 |
@@ -60,12 +60,13 @@
 | MIT / OFL-1.1 | mit | O | 1 |
 | OFL 1.1 | other | O | 1 |
 | 원작자 허용 (수정·사용 자유; 그대로 다시 올려 파는 것 금지) | other | X | 1 |
+| 퍼블릭 도메인 | other | O | 1 |
 
 ## 상세 목록
 
 이 문서는 요약입니다. 에셋 단위 목록은 아래 쪽으로 나눠 두었습니다(쪽당 최대 400행).
 
-- [표기가 필요한 에셋](licenses-attribution.md) (총 5쪽) — 1873개
+- [표기가 필요한 에셋](licenses-attribution.md) (총 5쪽) — 1877개
 - [라이선스 비고(license_note)가 있는 에셋](licenses-note.md) — 24개
-- [허용 목록 밖 에셋 (확인 없이 쓰지 마세요)](licenses-other.md) — 49개
+- [허용 목록 밖 에셋 (확인 없이 쓰지 마세요)](licenses-other.md) — 50개
 - [AI 생성 표시 에셋](licenses-ai.md) — 60개

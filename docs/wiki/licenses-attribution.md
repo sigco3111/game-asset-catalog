@@ -1,16 +1,16 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
+> generated from `catalog.csv@6a9ed246c5b2151a63f3df094d4fe9602d25f7f8`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1873개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1877개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1873개).
+현재 쪽: 400행 (전체 1877개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -96,6 +96,10 @@
 | [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | Stephane Agullo, scbenoit | CC BY 4.0 | 필수: 저작자 + superspl.at 원본 링크(zip 안 .txt) | 2026-12-28 |
 | [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | Polyfork | CC-BY 4.0 | São Paulo Metro Commuter by Polyfork (https://polyfork.dev/asset/s-o-paulo-metro-732959), CC BY 4.0 | 2026-12-28 |
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | Polyfork | CC-BY 4.0 | São Paulo Shops with Flats Above by Polyfork (https://polyfork.dev/asset/s-o-paulo-shops-e9f597), CC BY 4.0 | 2026-12-28 |
+| [「구름 위의 성」 궁정 인물 6종](https://github.com/KiaraMarku/castle-above-the-clouds) | 6 (Atahan3D) / Prozone / 각색 Kiara Marku | CC-BY 4.0 | 필수: 6 (Atahan3D), Prozone, 각색 Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 모델별 원본 링크·변경 사항) | 2026-12-28 |
+| [「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함)](https://github.com/KiaraMarku/castle-above-the-clouds) | by\_\_Rx / Leonardo Carvalho / 각색 Kiara Marku | CC-BY 4.0 | 필수: by\_\_Rx, Leonardo Carvalho, 각색 Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 모델별 원본 링크·변경 사항) | 2026-12-28 |
+| [「구름 위의 성」 왕실 캐릭터 5종](https://github.com/KiaraMarku/castle-above-the-clouds) | Kiara Marku | CC-BY 4.0 | 필수: Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 원본 링크·변경 사항) | 2026-12-28 |
+| [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | Kiara Marku | 퍼블릭 도메인 | 표기 불필요 (퍼블릭 도메인, 원작 README 표기) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | Blindman67 | CC-BY 3.0 | required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | Polyfork | CC-BY 4.0 | Aeroexpress Commuter Railcar by Polyfork (https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da), CC BY 4.0 | 2026-12-27 |
@@ -410,7 +414,3 @@
 | [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | Polyfork | CC-BY 4.0 | Chalkboard Menu Board by Polyfork (https://polyfork.dev/asset/chalkboard-menu-board-a24d9d), CC BY 4.0 | 2026-12-25 |
 | [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | Polyfork | CC-BY 4.0 | Champagne Ice Bucket Stand by Polyfork (https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a), CC BY 4.0 | 2026-12-25 |
 | [Changing Cubicle Row](https://polyfork.dev/asset/changing-cubicle-row-5bac7f) | Polyfork | CC-BY 4.0 | Changing Cubicle Row by Polyfork (https://polyfork.dev/asset/changing-cubicle-row-5bac7f), CC BY 4.0 | 2026-12-25 |
-| [Character Sheet](https://polyfork.dev/asset/character-sheet-b91337) | Polyfork | CC-BY 4.0 | Character Sheet by Polyfork (https://polyfork.dev/asset/character-sheet-b91337), CC BY 4.0 | 2026-12-25 |
-| [Charcoal Parrilla](https://polyfork.dev/asset/charcoal-parrilla-8a1731) | Polyfork | CC-BY 4.0 | Charcoal Parrilla by Polyfork (https://polyfork.dev/asset/charcoal-parrilla-8a1731), CC BY 4.0 | 2026-12-25 |
-| [Charcoal Production Kiln](https://polyfork.dev/asset/charcoal-production-kiln-853efe) | Polyfork | CC-BY 4.0 | Charcoal Production Kiln by Polyfork (https://polyfork.dev/asset/charcoal-production-kiln-853efe), CC BY 4.0 | 2026-12-25 |
-| [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | Polyfork | CC-BY 4.0 | Charcoal-Skinned Fire Cultist by Polyfork (https://polyfork.dev/asset/fire-cultist-05e52e), CC BY 4.0 | 2026-12-25 |

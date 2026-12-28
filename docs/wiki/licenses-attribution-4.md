@@ -1,19 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
+> generated from `catalog.csv@6a9ed246c5b2151a63f3df094d4fe9602d25f7f8`
 
 # 표기가 필요한 에셋 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1873개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1877개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · **4쪽** · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1873개).
+현재 쪽: 400행 (전체 1877개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Anger Light Cluster](https://polyfork.dev/asset/anger-light-cluster-f13e2d) | Polyfork | CC-BY 4.0 | Anger Light Cluster by Polyfork (https://polyfork.dev/asset/anger-light-cluster-f13e2d), CC BY 4.0 | 2026-12-17 |
+| [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | Polyfork | CC-BY 4.0 | Burrow Cave Mound by Polyfork (https://polyfork.dev/asset/burrow-cave-mound-73112f), CC BY 4.0 | 2026-12-17 |
+| [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | Polyfork | CC-BY 4.0 | Calm Light Cluster by Polyfork (https://polyfork.dev/asset/calm-light-cluster-fc8db2), CC BY 4.0 | 2026-12-17 |
+| [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | Polyfork | CC-BY 4.0 | Cast-Iron Domed Neoclassical Central Market Hall by Polyfork (https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191), CC BY 4.0 | 2026-12-17 |
 | [Entertainment Building](https://polyfork.dev/asset/entertainment-building-bd3eff) | Polyfork | CC-BY 4.0 | Entertainment Building by Polyfork (https://polyfork.dev/asset/entertainment-building-bd3eff), CC BY 4.0 | 2026-12-17 |
 | [Harbour Lighthouse](https://polyfork.dev/asset/harbour-lighthouse-b80263) | Polyfork | CC-BY 4.0 | Harbour Lighthouse by Polyfork (https://polyfork.dev/asset/harbour-lighthouse-b80263), CC BY 4.0 | 2026-12-17 |
 | [Harbour Tug](https://polyfork.dev/asset/harbour-tug-f3931d) | Polyfork | CC-BY 4.0 | Harbour Tug by Polyfork (https://polyfork.dev/asset/harbour-tug-f3931d), CC BY 4.0 | 2026-12-17 |
@@ -410,7 +414,3 @@
 | [Taxiway Centreline Stud Run](https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020) | Polyfork | CC-BY 4.0 | Taxiway Centreline Stud Run by Polyfork (https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020), CC BY 4.0 | 2026-11-21 |
 | [The Battle Begins (Looping)](https://opengameart.org/content/the-battle-begins-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-21 |
 | [Timber Tower House](https://polyfork.dev/asset/timber-tower-house-494243) | Polyfork | CC-BY 4.0 | Timber Tower House by Polyfork (https://polyfork.dev/asset/timber-tower-house-494243), CC BY 4.0 | 2026-11-21 |
-| [Two-Seat Toboggan](https://polyfork.dev/asset/two-seat-toboggan-09392b) | Polyfork | CC-BY 4.0 | Two-Seat Toboggan by Polyfork (https://polyfork.dev/asset/two-seat-toboggan-09392b), CC BY 4.0 | 2026-11-21 |
-| [Up All Night](https://opengameart.org/content/up-all-night-0) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-21 |
-| [Water Trip-Hammer Mill](https://polyfork.dev/asset/water-trip-hammer-mill-c301d5) | Polyfork | CC-BY 4.0 | Water Trip-Hammer Mill by Polyfork (https://polyfork.dev/asset/water-trip-hammer-mill-c301d5), CC BY 4.0 | 2026-11-21 |
-| [Weeping Willow](https://polyfork.dev/asset/weeping-willow-55e38c) | Polyfork | CC-BY 4.0 | Weeping Willow by Polyfork (https://polyfork.dev/asset/weeping-willow-55e38c), CC BY 4.0 | 2026-11-21 |

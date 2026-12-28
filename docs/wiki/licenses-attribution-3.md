@@ -1,19 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
+> generated from `catalog.csv@6a9ed246c5b2151a63f3df094d4fe9602d25f7f8`
 
 # 표기가 필요한 에셋 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1873개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1877개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · **3쪽** · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1873개).
+현재 쪽: 400행 (전체 1877개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Cite Passage Housing](https://polyfork.dev/asset/cite-passage-housing-6275fb) | Polyfork | CC-BY 4.0 | Cite Passage Housing by Polyfork (https://polyfork.dev/asset/cite-passage-housing-6275fb), CC BY 4.0 | 2026-12-21 |
+| [Government Office Block](https://polyfork.dev/asset/government-office-block-b1f549) | Polyfork | CC-BY 4.0 | Government Office Block by Polyfork (https://polyfork.dev/asset/government-office-block-b1f549), CC BY 4.0 | 2026-12-21 |
+| [Gran Torre Santiago](https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a) | Polyfork | CC-BY 4.0 | Gran Torre Santiago by Polyfork (https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a), CC BY 4.0 | 2026-12-21 |
+| [Hanging Lantern String](https://polyfork.dev/asset/hanging-lantern-string-00e560) | Polyfork | CC-BY 4.0 | Hanging Lantern String by Polyfork (https://polyfork.dev/asset/hanging-lantern-string-00e560), CC BY 4.0 | 2026-12-21 |
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | Polyfork | CC-BY 4.0 | Japanese Black Pine by Polyfork (https://polyfork.dev/asset/japanese-black-pine-153c54), CC BY 4.0 | 2026-12-21 |
 | [Pedestrian Deck Module](https://polyfork.dev/asset/pedestrian-deck-module-6f7d81) | Polyfork | CC-BY 4.0 | Pedestrian Deck Module by Polyfork (https://polyfork.dev/asset/pedestrian-deck-module-6f7d81), CC BY 4.0 | 2026-12-21 |
 | [Plaza de Armas Glorieta](https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a) | Polyfork | CC-BY 4.0 | Plaza de Armas Glorieta by Polyfork (https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a), CC BY 4.0 | 2026-12-21 |
@@ -410,7 +414,3 @@
 | [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) | Polyfork | CC-BY 4.0 | Shaggy monster by Polyfork (https://polyfork.dev/asset/shaggy-monster-base), CC BY 4.0 | 2026-12-18 |
 | [Shipping Container](https://polyfork.dev/asset/shipping-container-4447b5) | Polyfork | CC-BY 4.0 | Shipping Container by Polyfork (https://polyfork.dev/asset/shipping-container-4447b5), CC BY 4.0 | 2026-12-18 |
 | [Shopping Cart](https://polyfork.dev/asset/shopping-cart-369d44) | Polyfork | CC-BY 4.0 | Shopping Cart by Polyfork (https://polyfork.dev/asset/shopping-cart-369d44), CC BY 4.0 | 2026-12-18 |
-| [Anger Light Cluster](https://polyfork.dev/asset/anger-light-cluster-f13e2d) | Polyfork | CC-BY 4.0 | Anger Light Cluster by Polyfork (https://polyfork.dev/asset/anger-light-cluster-f13e2d), CC BY 4.0 | 2026-12-17 |
-| [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | Polyfork | CC-BY 4.0 | Burrow Cave Mound by Polyfork (https://polyfork.dev/asset/burrow-cave-mound-73112f), CC BY 4.0 | 2026-12-17 |
-| [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | Polyfork | CC-BY 4.0 | Calm Light Cluster by Polyfork (https://polyfork.dev/asset/calm-light-cluster-fc8db2), CC BY 4.0 | 2026-12-17 |
-| [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | Polyfork | CC-BY 4.0 | Cast-Iron Domed Neoclassical Central Market Hall by Polyfork (https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191), CC BY 4.0 | 2026-12-17 |

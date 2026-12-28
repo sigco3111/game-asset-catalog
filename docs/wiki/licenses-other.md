@@ -1,14 +1,14 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
+> generated from `catalog.csv@6a9ed246c5b2151a63f3df094d4fe9602d25f7f8`
 
 # 허용 목록 밖 에셋 (확인 없이 쓰지 마세요)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 **49개**입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
+license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 **50개**입니다. **do not use without checking** — 사용하기 전에 라이선스 문구와 출처를 직접 확인하세요.
 
-현재 쪽: 49행 (전체 49개).
+현재 쪽: 50행 (전체 50개).
 
 | 이름 | license_family | 라이선스 | 표기 필요 | AI 생성 | 추가일 |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ license_family가 `cc0`·`cc-by`·`mit`·`gpl`이 아닌 에셋 **49개**입니�
 | [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | other | CC BY 4.0 | O | X | 2026-12-28 |
 | [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | other | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | 2026-12-28 |
 | [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | other | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | 2026-12-28 |
+| [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | other | 퍼블릭 도메인 | O | X | 2026-12-28 |
 | [구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces)](https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/licenses/ATTRIBUTION.md) | other | OFL 1.1 | O | X | 2026-12-17 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | other | Apache-2.0 | O | O | 2026-12-10 |
 | [Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)](https://github.com/sigco3111/dead-summer) | other | OFL-1.1 | O | X | 2026-11-30 |

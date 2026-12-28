@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@41f600aa5f78414bf803a6a82e189ba7b0171524`
+> generated from `catalog.csv@6a9ed246c5b2151a63f3df094d4fe9602d25f7f8`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -99,6 +99,10 @@
 | [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/s-o-paulo-shops-with-flats-above/s-o-paulo-shops-with-flats-above.zip) | 2026-12-28 |
 | [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | `texture` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures.zip) | 2026-12-28 |
 | [three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)](https://github.com/sigco3111/three.js-ko) | `model-3d` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/threejs-ko-original-3d.zip) | 2026-12-28 |
+| [「구름 위의 성」 궁정 인물 6종](https://github.com/KiaraMarku/castle-above-the-clouds) | `character-3d` | 6 (Atahan3D) / Prozone / 각색 Kiara Marku | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/pack-castle-above-clouds/castle-above-clouds-court-characters.zip) | 2026-12-28 |
+| [「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함)](https://github.com/KiaraMarku/castle-above-the-clouds) | `character-3d` | by\_\_Rx / Leonardo Carvalho / 각색 Kiara Marku | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/pack-castle-above-clouds/castle-above-clouds-citizens.zip) | 2026-12-28 |
+| [「구름 위의 성」 왕실 캐릭터 5종](https://github.com/KiaraMarku/castle-above-the-clouds) | `character-3d` | Kiara Marku | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/pack-castle-above-clouds/castle-above-clouds-royal-characters.zip) | 2026-12-28 |
+| [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | `sfx` | Kiara Marku | 퍼블릭 도메인 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/castle-above-clouds-sfx/castle-above-clouds-sfx.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 광장 안내원](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-plaza-usher-128-64.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 기운 곰인형](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-patchwork-teddy-128-64.zip) | 2026-12-28 |
 | [일일 스프라이트 데모 · 기하학 기록관](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-geometry-archivist-128-64.zip) | 2026-12-28 |
@@ -109,7 +113,3 @@
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | `model-3d` | Blindman67 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-512-by-512-terrain-elevation-map-with-layers/oga-512-by-512-terrain-elevation-map-with-layers.zip) | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip) | 2026-12-27 |
 | [Al-Azhar Mosque, Cairo](https://polyfork.dev/asset/al-azhar-mosque-cairo-5907e8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/al-azhar-mosque-cairo/al-azhar-mosque-cairo.zip) | 2026-12-27 |
-| [Alameda Boulevard Tile](https://polyfork.dev/asset/alameda-boulevard-tile-1d7c46) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alameda-boulevard-tile/alameda-boulevard-tile.zip) | 2026-12-27 |
-| [Animated 3D models](https://opengameart.org/content/animated-3d-models-0) | `model-3d` | OlyaK | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-animated-3d-models-0-v1/oga-animated-3d-models-0.zip) | 2026-12-27 |
-| [Art Deco Apartment House](https://polyfork.dev/asset/art-deco-apartment-house-a7856b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/art-deco-apartment-house/art-deco-apartment-house.zip) | 2026-12-27 |
-| [Baby Rattle](https://opengameart.org/content/baby-rattle-0) | `model-3d` | Cheese and Crackers | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-baby-rattle-0/oga-baby-rattle-0.zip) | 2026-12-27 |

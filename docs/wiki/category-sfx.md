@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
+> generated from `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
 
 # 효과음 모음
 
@@ -16,7 +16,7 @@
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | `sfx` | Kiara Marku | 퍼블릭 도메인 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/castle-above-clouds-sfx/castle-above-clouds-sfx.zip) | 2026-12-28 |
-| [물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `sfx` | nearbycoder | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/every-color-overboard-sfx/every-color-overboard-sfx.zip) | 2026-12-28 |
+| [물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `sfx` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/every-color-overboard-sfx/every-color-overboard-sfx.zip) | 2026-12-28 |
 | [Rainstrike 합성 격투 효과음](https://github.com/Baylel-Games/susuki/tree/main/examples/rainstrike) | `sfx` | Baylel Games | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/pack-rainstrike-combat-sfx/rainstrike-original-combat-sfx.zip) | 2026-12-22 |
 | [Glitch Kit (글리치 효과음 300)](https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/) | `sfx` | Vita Mirae | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/glitch-kit-v1/glitch-kit.zip) | 2026-12-10 |
 | [OpenMMO 낚시·날씨 효과음 (CC0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/sfx.md) | `sfx` | Kenney · rubberduck · Kresiek The Furry | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/openmmo-cc0-fishing-weather/openmmo-cc0-fishing-weather.zip) | 2026-12-10 |

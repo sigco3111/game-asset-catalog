@@ -1,19 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
+> generated from `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
 
 # AI 생성 표시 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`ai_generated`가 참인 에셋 **61개**입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
+`ai_generated`가 참인 에셋 **63개**입니다. 라이브러리에서는 `?ai=0`으로 제외할 수 있습니다.
 
-현재 쪽: 61행 (전체 61개).
+현재 쪽: 63행 (전체 63개).
 
 | 이름 | 분류 | 라이선스 계열 | 추가일 |
 |---|---|---|---|
 | [Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종)](https://github.com/ammosu/open-characters) | `model-3d` | cc0 | 2026-12-28 |
+| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `music` | cc-by | 2026-12-28 |
 | [물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `character-3d` | cc-by | 2026-12-28 |
+| [물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `sfx` | cc-by | 2026-12-28 |
 | [Mate o Muerte 2D 픽셀 아트](https://github.com/Gentleman-Programming/mate-o-muerte) | `sprite-2d` | mit | 2026-12-22 |
 | [미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels)](https://github.com/boona13/mykonos-island-voxels) | `sprite-2d` | mit | 2026-12-16 |
 | [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | `sprite-2d` | other | 2026-12-10 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
+> generated from `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -110,6 +110,6 @@
 | [모션 랩 절차적 오디오 엔진 (용 울음·수호자·서식지 환경음)](https://patch.gg/blendi/motion-lab) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/motion-lab-audio-code/motion-lab-audio-code.zip) | 2026-12-28 |
 | [모션 랩 화산·납골당·설원 월드 코드 (Three.js 지형·불·조명)](https://patch.gg/blendi/motion-lab) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/motion-lab-world-code/motion-lab-world-code.zip) | 2026-12-28 |
 | [물 위의 모든 색 마블링 도시 코드 (Three.js·물·대리석 셰이더)](https://github.com/nearbycoder/every-color-overboard) | `other` | nearbycoder | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/every-color-overboard-world-code/every-color-overboard-world-code.zip) | 2026-12-28 |
-| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `music` | nearbycoder | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/every-color-overboard-music/every-color-overboard-music.zip) | 2026-12-28 |
+| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `music` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/every-color-overboard-music/every-color-overboard-music.zip) | 2026-12-28 |
 | [물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR)](https://github.com/nearbycoder/every-color-overboard) | `font` | Bastien Sozeau / Juan Pablo del Peral (Huerta Tipográfica) / Google | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/every-color-overboard-fonts/every-color-overboard-fonts.zip) | 2026-12-28 |
 | [물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `character-3d` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/every-color-overboard-characters/every-color-overboard-characters.zip) | 2026-12-28 |

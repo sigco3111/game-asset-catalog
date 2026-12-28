@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
+> generated from `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
 
 # 음악 모음
 
@@ -15,7 +15,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
-| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `music` | nearbycoder | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/every-color-overboard-music/every-color-overboard-music.zip) | 2026-12-28 |
+| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `music` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/every-color-overboard-music/every-color-overboard-music.zip) | 2026-12-28 |
 | [Little City 피아노 OST](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/music) | `music` | Derek Yao and contributors | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/little-city-piano-ost-v1/little-city-piano-ost.zip) | 2026-12-17 |
 | [Super 16-Bit Sounds](https://store.godotengine.org/asset/dylann-taylor/super-16-bit-sounds/) | `music` | Dylann Taylor | CC0 | X | X | 4개 분할 | 2026-12-11 |
 | [The World Fell Silent](https://store.godotengine.org/asset/tsorthan-grove/the-world-fell-silent/) | `music` | Tsorthan Grove | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/releases/download/the-world-fell-silent-godot-v1/the-world-fell-silent.zip) | 2026-12-11 |

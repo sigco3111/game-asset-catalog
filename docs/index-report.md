@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
+- 원본: `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
 - 데이터 행 수: **7086**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 10,778,814 bytes, `assets-index.min.json` 8,636,315 bytes
+- 파일 크기: `assets-index.json` 10,778,848 bytes, `assets-index.min.json` 8,636,349 bytes
 
 ## 2. 집계
 
@@ -313,7 +313,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 - effect_kind가 하나 이상인 에셋: 345 / 7086
 
-- attribution_required=true: 1888, ai_generated=true: 61, preview 있음: 6503, 분할(split) 행: 155
+- attribution_required=true: 1888, ai_generated=true: 63, preview 있음: 6503, 분할(split) 행: 155
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -446,7 +446,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 ### 3.7 기타 관찰
 
 - category가 `other`인 행: 213 (원본 type 분포: 2D 120, 코드 모듈 (3D) 34, 코드 모듈 (오디오) 9, 코드 모듈 (음향) 6, 2D 일러스트 4, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, model-3d 3, 코드 모듈 (캐릭터) 3, 코드 모듈 (3D 월드) 3, 코드 모듈 (UI) 2, 코드 모듈 (도구) 2, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (생성기) 1, 코드 모듈 1, 코드 모듈 (캐릭터·타워) 1, 코드 모듈 (월드·이펙트) 1, 코드 모듈 (2D 엔진) 1, 코드 모듈 (3D 환경·이펙트) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
-- notes에 `AI 생성` 문자열이 있는 행 199건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 59건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 61건.
+- notes에 `AI 생성` 문자열이 있는 행 201건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 61건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 63건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
 | CSV 줄 | name | repo | 근거 |
@@ -511,9 +511,11 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 3452 | 미코노스 아일랜드 아이소메트릭 스프라이트 111종 (Mykonos Island Voxels) | assets-2d-pixel | notes `AI 생성` |
 | 5985 | Mate o Muerte 2D 픽셀 아트 | assets-2d-pixel | notes `AI 생성` |
 | 7028 | Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 7078 | 물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
+| 7079 | 물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
 | 7087 | 물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성) | assets-3d-lowpoly-2 | notes `AI 생성` |
 
-- notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 20건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
+- notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 18건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
 - preview가 없는 행: 583건
 
 ## 4. 샘플 링크 점검 (전수 점검 아님, 표본)

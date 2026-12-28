@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
+> generated from `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
 
 # 2D 타일셋 모음
 

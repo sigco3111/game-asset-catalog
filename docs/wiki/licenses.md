@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
+> generated from `catalog.csv@c3a77e5853084a337f553e80b9b62ee751be0e51`
 
 # 라이선스 모음
 
@@ -69,4 +69,4 @@
 - [표기가 필요한 에셋](licenses-attribution.md) (총 5쪽) — 1888개
 - [라이선스 비고(license_note)가 있는 에셋](licenses-note.md) — 24개
 - [허용 목록 밖 에셋 (확인 없이 쓰지 마세요)](licenses-other.md) — 52개
-- [AI 생성 표시 에셋](licenses-ai.md) — 61개
+- [AI 생성 표시 에셋](licenses-ai.md) — 63개

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1cce10a15d6ff8801233d2169d172c113b7d8fd3`
+> generated from `catalog.csv@a9baca35877c329501e85865a56fece4d85ff121`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 모래시계지기](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-hourglass-keeper-128-64.zip) | 2026-12-29 |
 | [Anime Pilot 코드로 만든 아니메 캐릭터 (툰 셰이딩·눈·스프링)](https://github.com/andrewtdiz/anime-pilot) | `other` | Andrew DiZenzo | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/anime-pilot-character-code/anime-pilot-character-code.zip) | 2026-12-28 |
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/arc-de-triomphe-paris/arc-de-triomphe-paris.zip) | 2026-12-28 |
 | [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/avenida-paulista-office-tower/avenida-paulista-office-tower.zip) | 2026-12-28 |
@@ -112,4 +113,3 @@
 | [Control Tower](https://polyfork.dev/asset/control-tower-c95a65) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/control-tower/control-tower.zip) | 2026-12-28 |
 | [Controllable Food Smoker](https://polyfork.dev/asset/controllable-food-smoker-aac206) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/controllable-food-smoker/controllable-food-smoker.zip) | 2026-12-28 |
 | [Convenience Store](https://polyfork.dev/asset/convenience-store-c30e1d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/convenience-store/convenience-store.zip) | 2026-12-28 |
-| [Convertible-60s](https://polyfork.dev/asset/convertible-60s-b76f89) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/convertible-60s/convertible-60s.zip) | 2026-12-28 |

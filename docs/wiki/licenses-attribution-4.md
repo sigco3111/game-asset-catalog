@@ -1,19 +1,29 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
+> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
 
 # 표기가 필요한 에셋 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1888개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · **4쪽** · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1878개).
+현재 쪽: 400행 (전체 1888개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Ferris Wheel (88218a)](https://polyfork.dev/asset/ferris-wheel-88218a) | Polyfork | CC-BY 4.0 | Ferris Wheel by Polyfork (https://polyfork.dev/asset/ferris-wheel-88218a), CC BY 4.0 | 2026-12-18 |
+| [Flaming Pearl](https://polyfork.dev/asset/flaming-pearl-40f1aa) | Polyfork | CC-BY 4.0 | Flaming Pearl by Polyfork (https://polyfork.dev/asset/flaming-pearl-40f1aa), CC BY 4.0 | 2026-12-18 |
+| [Harbour Gantry Crane](https://polyfork.dev/asset/harbour-gantry-crane-69be48) | Polyfork | CC-BY 4.0 | Harbour Gantry Crane by Polyfork (https://polyfork.dev/asset/harbour-gantry-crane-69be48), CC BY 4.0 | 2026-12-18 |
+| [Mooring Buoy](https://polyfork.dev/asset/mooring-buoy-41c141) | Polyfork | CC-BY 4.0 | Mooring Buoy by Polyfork (https://polyfork.dev/asset/mooring-buoy-41c141), CC BY 4.0 | 2026-12-18 |
+| [Motor Cruiser](https://polyfork.dev/asset/motor-cruiser-79b1a7) | Polyfork | CC-BY 4.0 | Motor Cruiser by Polyfork (https://polyfork.dev/asset/motor-cruiser-79b1a7), CC BY 4.0 | 2026-12-18 |
+| [Neutral Mask](https://polyfork.dev/asset/neutral-mask-3baec9) | Polyfork | CC-BY 4.0 | Neutral Mask by Polyfork (https://polyfork.dev/asset/neutral-mask-3baec9), CC BY 4.0 | 2026-12-18 |
+| [Quay Wall Run](https://polyfork.dev/asset/quay-wall-run-cec8c1) | Polyfork | CC-BY 4.0 | Quay Wall Run by Polyfork (https://polyfork.dev/asset/quay-wall-run-cec8c1), CC BY 4.0 | 2026-12-18 |
+| [Rock Cascade Waterfall](https://polyfork.dev/asset/rock-cascade-waterfall-ce12ca) | Polyfork | CC-BY 4.0 | Rock Cascade Waterfall by Polyfork (https://polyfork.dev/asset/rock-cascade-waterfall-ce12ca), CC BY 4.0 | 2026-12-18 |
+| [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) | Polyfork | CC-BY 4.0 | Shaggy monster by Polyfork (https://polyfork.dev/asset/shaggy-monster-base), CC BY 4.0 | 2026-12-18 |
+| [Shipping Container](https://polyfork.dev/asset/shipping-container-4447b5) | Polyfork | CC-BY 4.0 | Shipping Container by Polyfork (https://polyfork.dev/asset/shipping-container-4447b5), CC BY 4.0 | 2026-12-18 |
 | [Shopping Cart](https://polyfork.dev/asset/shopping-cart-369d44) | Polyfork | CC-BY 4.0 | Shopping Cart by Polyfork (https://polyfork.dev/asset/shopping-cart-369d44), CC BY 4.0 | 2026-12-18 |
 | [Anger Light Cluster](https://polyfork.dev/asset/anger-light-cluster-f13e2d) | Polyfork | CC-BY 4.0 | Anger Light Cluster by Polyfork (https://polyfork.dev/asset/anger-light-cluster-f13e2d), CC BY 4.0 | 2026-12-17 |
 | [Burrow Cave Mound](https://polyfork.dev/asset/burrow-cave-mound-73112f) | Polyfork | CC-BY 4.0 | Burrow Cave Mound by Polyfork (https://polyfork.dev/asset/burrow-cave-mound-73112f), CC BY 4.0 | 2026-12-17 |
@@ -404,13 +414,3 @@
 | [Lit Taxiway Sign](https://polyfork.dev/asset/lit-taxiway-sign-206955) | Polyfork | CC-BY 4.0 | Lit Taxiway Sign by Polyfork (https://polyfork.dev/asset/lit-taxiway-sign-206955), CC BY 4.0 | 2026-11-21 |
 | [My Cookie Fell Apart](https://opengameart.org/content/my-cookie-fell-apart) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-21 |
 | [Netted Tree Bundle](https://polyfork.dev/asset/netted-tree-bundle-1bd759) | Polyfork | CC-BY 4.0 | Netted Tree Bundle by Polyfork (https://polyfork.dev/asset/netted-tree-bundle-1bd759), CC BY 4.0 | 2026-11-21 |
-| [Nintendo-esque Music 2](https://opengameart.org/content/nintendo-esque-music-2) | Bonky | OGA-BY 3.0 | 필수: Bonky (opengameart.org), OGA-BY 3.0 | 2026-11-21 |
-| [Official's Horse Carriage](https://polyfork.dev/asset/official-s-horse-carriage-90d177) | Polyfork | CC-BY 4.0 | Official's Horse Carriage by Polyfork (https://polyfork.dev/asset/official-s-horse-carriage-90d177), CC BY 4.0 | 2026-11-21 |
-| [Remembering Something I Forgot](https://opengameart.org/content/remembering-something-i-forgot) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-21 |
-| [Saturday Morning](https://opengameart.org/content/saturday-morning) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-21 |
-| [Stable](https://polyfork.dev/asset/stable-57d8b1) | Polyfork | CC-BY 4.0 | Stable by Polyfork (https://polyfork.dev/asset/stable-57d8b1), CC BY 4.0 | 2026-11-21 |
-| [Stone Guardian Beast](https://polyfork.dev/asset/stone-guardian-beast-663ee9) | Polyfork | CC-BY 4.0 | Stone Guardian Beast by Polyfork (https://polyfork.dev/asset/stone-guardian-beast-663ee9), CC BY 4.0 | 2026-11-21 |
-| [Stories of Long Ago (Looping)](https://opengameart.org/content/stories-of-long-ago-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-21 |
-| [Strategy Table](https://polyfork.dev/asset/strategy-table-882a29) | Polyfork | CC-BY 4.0 | Strategy Table by Polyfork (https://polyfork.dev/asset/strategy-table-882a29), CC BY 4.0 | 2026-11-21 |
-| [Taxiway Centreline Stud Run](https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020) | Polyfork | CC-BY 4.0 | Taxiway Centreline Stud Run by Polyfork (https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020), CC BY 4.0 | 2026-11-21 |
-| [The Battle Begins (Looping)](https://opengameart.org/content/the-battle-begins-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-21 |

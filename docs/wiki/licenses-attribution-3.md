@@ -1,19 +1,29 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
+> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
 
 # 표기가 필요한 에셋 (3쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1888개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · **3쪽** · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1878개).
+현재 쪽: 400행 (전체 1888개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Bronze Brazier](https://polyfork.dev/asset/bronze-brazier-45d694) | Polyfork | CC-BY 4.0 | Bronze Brazier by Polyfork (https://polyfork.dev/asset/bronze-brazier-45d694), CC BY 4.0 | 2026-12-21 |
+| [Bronze Lamp Stand](https://polyfork.dev/asset/bronze-lamp-stand-59b9d2) | Polyfork | CC-BY 4.0 | Bronze Lamp Stand by Polyfork (https://polyfork.dev/asset/bronze-lamp-stand-59b9d2), CC BY 4.0 | 2026-12-21 |
+| [Bronze-Armoured Hoplite](https://polyfork.dev/asset/bronze-armoured-hoplite-28a77a) | Polyfork | CC-BY 4.0 | Bronze-Armoured Hoplite by Polyfork (https://polyfork.dev/asset/bronze-armoured-hoplite-28a77a), CC BY 4.0 | 2026-12-21 |
+| [Brood Nest](https://polyfork.dev/asset/brood-nest-1d3e6b) | Polyfork | CC-BY 4.0 | Brood Nest by Polyfork (https://polyfork.dev/asset/brood-nest-1d3e6b), CC BY 4.0 | 2026-12-21 |
+| [Brooding Hearthstone](https://polyfork.dev/asset/brooding-hearthstone-7546be) | Polyfork | CC-BY 4.0 | Brooding Hearthstone by Polyfork (https://polyfork.dev/asset/brooding-hearthstone-7546be), CC BY 4.0 | 2026-12-21 |
+| [Brownstone Row House](https://polyfork.dev/asset/brownstone-row-house-1b84fd) | Polyfork | CC-BY 4.0 | Brownstone Row House by Polyfork (https://polyfork.dev/asset/brownstone-row-house-1b84fd), CC BY 4.0 | 2026-12-21 |
+| [Bubble-Tip Anemone](https://polyfork.dev/asset/bubble-tip-anemone-eab5d3) | Polyfork | CC-BY 4.0 | Bubble-Tip Anemone by Polyfork (https://polyfork.dev/asset/bubble-tip-anemone-eab5d3), CC BY 4.0 | 2026-12-21 |
+| [Bubbler Jukebox](https://polyfork.dev/asset/bubbler-jukebox-ff71f2) | Polyfork | CC-BY 4.0 | Bubbler Jukebox by Polyfork (https://polyfork.dev/asset/bubbler-jukebox-ff71f2), CC BY 4.0 | 2026-12-21 |
+| [Bubbling Mud Pool](https://polyfork.dev/asset/bubbling-mud-pool-a1c8ac) | Polyfork | CC-BY 4.0 | Bubbling Mud Pool by Polyfork (https://polyfork.dev/asset/bubbling-mud-pool-a1c8ac), CC BY 4.0 | 2026-12-21 |
+| [Bubbling Retort](https://polyfork.dev/asset/bubbling-retort-4f9721) | Polyfork | CC-BY 4.0 | Bubbling Retort by Polyfork (https://polyfork.dev/asset/bubbling-retort-4f9721), CC BY 4.0 | 2026-12-21 |
 | [Bubbling Tripod Cauldron](https://polyfork.dev/asset/bubbling-tripod-cauldron-124e15) | Polyfork | CC-BY 4.0 | Bubbling Tripod Cauldron by Polyfork (https://polyfork.dev/asset/bubbling-tripod-cauldron-124e15), CC BY 4.0 | 2026-12-21 |
 | [Cite Passage Housing](https://polyfork.dev/asset/cite-passage-housing-6275fb) | Polyfork | CC-BY 4.0 | Cite Passage Housing by Polyfork (https://polyfork.dev/asset/cite-passage-housing-6275fb), CC BY 4.0 | 2026-12-21 |
 | [Government Office Block](https://polyfork.dev/asset/government-office-block-b1f549) | Polyfork | CC-BY 4.0 | Government Office Block by Polyfork (https://polyfork.dev/asset/government-office-block-b1f549), CC BY 4.0 | 2026-12-21 |
@@ -404,13 +414,3 @@
 | [Brick Harbour Warehouse](https://polyfork.dev/asset/brick-harbour-warehouse-ff7929) | Polyfork | CC-BY 4.0 | Brick Harbour Warehouse by Polyfork (https://polyfork.dev/asset/brick-harbour-warehouse-ff7929), CC BY 4.0 | 2026-12-18 |
 | [Container Truck](https://polyfork.dev/asset/container-truck-c88f08) | Polyfork | CC-BY 4.0 | Container Truck by Polyfork (https://polyfork.dev/asset/container-truck-c88f08), CC BY 4.0 | 2026-12-18 |
 | [Delivery Tricycle](https://polyfork.dev/asset/delivery-tricycle-843727) | Polyfork | CC-BY 4.0 | Delivery Tricycle by Polyfork (https://polyfork.dev/asset/delivery-tricycle-843727), CC BY 4.0 | 2026-12-18 |
-| [Ferris Wheel (88218a)](https://polyfork.dev/asset/ferris-wheel-88218a) | Polyfork | CC-BY 4.0 | Ferris Wheel by Polyfork (https://polyfork.dev/asset/ferris-wheel-88218a), CC BY 4.0 | 2026-12-18 |
-| [Flaming Pearl](https://polyfork.dev/asset/flaming-pearl-40f1aa) | Polyfork | CC-BY 4.0 | Flaming Pearl by Polyfork (https://polyfork.dev/asset/flaming-pearl-40f1aa), CC BY 4.0 | 2026-12-18 |
-| [Harbour Gantry Crane](https://polyfork.dev/asset/harbour-gantry-crane-69be48) | Polyfork | CC-BY 4.0 | Harbour Gantry Crane by Polyfork (https://polyfork.dev/asset/harbour-gantry-crane-69be48), CC BY 4.0 | 2026-12-18 |
-| [Mooring Buoy](https://polyfork.dev/asset/mooring-buoy-41c141) | Polyfork | CC-BY 4.0 | Mooring Buoy by Polyfork (https://polyfork.dev/asset/mooring-buoy-41c141), CC BY 4.0 | 2026-12-18 |
-| [Motor Cruiser](https://polyfork.dev/asset/motor-cruiser-79b1a7) | Polyfork | CC-BY 4.0 | Motor Cruiser by Polyfork (https://polyfork.dev/asset/motor-cruiser-79b1a7), CC BY 4.0 | 2026-12-18 |
-| [Neutral Mask](https://polyfork.dev/asset/neutral-mask-3baec9) | Polyfork | CC-BY 4.0 | Neutral Mask by Polyfork (https://polyfork.dev/asset/neutral-mask-3baec9), CC BY 4.0 | 2026-12-18 |
-| [Quay Wall Run](https://polyfork.dev/asset/quay-wall-run-cec8c1) | Polyfork | CC-BY 4.0 | Quay Wall Run by Polyfork (https://polyfork.dev/asset/quay-wall-run-cec8c1), CC BY 4.0 | 2026-12-18 |
-| [Rock Cascade Waterfall](https://polyfork.dev/asset/rock-cascade-waterfall-ce12ca) | Polyfork | CC-BY 4.0 | Rock Cascade Waterfall by Polyfork (https://polyfork.dev/asset/rock-cascade-waterfall-ce12ca), CC BY 4.0 | 2026-12-18 |
-| [Shaggy monster](https://polyfork.dev/asset/shaggy-monster-base) | Polyfork | CC-BY 4.0 | Shaggy monster by Polyfork (https://polyfork.dev/asset/shaggy-monster-base), CC BY 4.0 | 2026-12-18 |
-| [Shipping Container](https://polyfork.dev/asset/shipping-container-4447b5) | Polyfork | CC-BY 4.0 | Shipping Container by Polyfork (https://polyfork.dev/asset/shipping-container-4447b5), CC BY 4.0 | 2026-12-18 |

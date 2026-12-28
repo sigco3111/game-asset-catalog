@@ -1,19 +1,29 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
+> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
 
 # 표기가 필요한 에셋 (5쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1888개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · **5쪽**
 
-현재 쪽: 278행 (전체 1878개).
+현재 쪽: 288행 (전체 1888개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Nintendo-esque Music 2](https://opengameart.org/content/nintendo-esque-music-2) | Bonky | OGA-BY 3.0 | 필수: Bonky (opengameart.org), OGA-BY 3.0 | 2026-11-21 |
+| [Official's Horse Carriage](https://polyfork.dev/asset/official-s-horse-carriage-90d177) | Polyfork | CC-BY 4.0 | Official's Horse Carriage by Polyfork (https://polyfork.dev/asset/official-s-horse-carriage-90d177), CC BY 4.0 | 2026-11-21 |
+| [Remembering Something I Forgot](https://opengameart.org/content/remembering-something-i-forgot) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-21 |
+| [Saturday Morning](https://opengameart.org/content/saturday-morning) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-21 |
+| [Stable](https://polyfork.dev/asset/stable-57d8b1) | Polyfork | CC-BY 4.0 | Stable by Polyfork (https://polyfork.dev/asset/stable-57d8b1), CC BY 4.0 | 2026-11-21 |
+| [Stone Guardian Beast](https://polyfork.dev/asset/stone-guardian-beast-663ee9) | Polyfork | CC-BY 4.0 | Stone Guardian Beast by Polyfork (https://polyfork.dev/asset/stone-guardian-beast-663ee9), CC BY 4.0 | 2026-11-21 |
+| [Stories of Long Ago (Looping)](https://opengameart.org/content/stories-of-long-ago-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-21 |
+| [Strategy Table](https://polyfork.dev/asset/strategy-table-882a29) | Polyfork | CC-BY 4.0 | Strategy Table by Polyfork (https://polyfork.dev/asset/strategy-table-882a29), CC BY 4.0 | 2026-11-21 |
+| [Taxiway Centreline Stud Run](https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020) | Polyfork | CC-BY 4.0 | Taxiway Centreline Stud Run by Polyfork (https://polyfork.dev/asset/taxiway-centreline-stud-run-7a6020), CC BY 4.0 | 2026-11-21 |
+| [The Battle Begins (Looping)](https://opengameart.org/content/the-battle-begins-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-21 |
 | [Timber Tower House](https://polyfork.dev/asset/timber-tower-house-494243) | Polyfork | CC-BY 4.0 | Timber Tower House by Polyfork (https://polyfork.dev/asset/timber-tower-house-494243), CC BY 4.0 | 2026-11-21 |
 | [Two-Seat Toboggan](https://polyfork.dev/asset/two-seat-toboggan-09392b) | Polyfork | CC-BY 4.0 | Two-Seat Toboggan by Polyfork (https://polyfork.dev/asset/two-seat-toboggan-09392b), CC BY 4.0 | 2026-11-21 |
 | [Up All Night](https://opengameart.org/content/up-all-night-0) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-21 |

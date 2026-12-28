@@ -1,19 +1,29 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
+> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
 
 # 표기가 필요한 에셋 (2쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1888개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · **2쪽** · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1878개).
+현재 쪽: 400행 (전체 1888개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Wire-frame Shapes](https://opengameart.org/content/wire-frame-shapes) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wire-frame-shapes | 2026-12-26 |
+| [Wireframe Spikeballs](https://opengameart.org/content/wireframe-spikeballs) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wireframe-spikeballs | 2026-12-26 |
+| [Wolf 3D Model](https://opengameart.org/content/wolf-3d-model) | 8tibGames | CC-BY 3.0 | required: 8tibGames (OpenGameArt) https://opengameart.org/content/wolf-3d-model | 2026-12-26 |
+| [Wooden Squared Door](https://opengameart.org/content/wooden-squared-door) | lucaslm | CC-BY 3.0 | required: lucaslm (OpenGameArt) https://opengameart.org/content/wooden-squared-door | 2026-12-26 |
+| [Your average Mosin](https://opengameart.org/content/your-average-mosin) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/your-average-mosin | 2026-12-26 |
+| [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | Polyfork | CC-BY 4.0 | Biblioteca Nacional, Santiago by Polyfork (https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f), CC BY 4.0 | 2026-12-25 |
+| [Cafe customer (r-base)](https://polyfork.dev/asset/cafe-customer-base) | Polyfork | CC-BY 4.0 | Cafe customer by Polyfork (https://polyfork.dev/asset/cafe-customer-base), CC BY 4.0 | 2026-12-25 |
+| [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | Polyfork | CC-BY 4.0 | Chakram by Polyfork (https://polyfork.dev/asset/chakram-fe3ecf), CC BY 4.0 | 2026-12-25 |
+| [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | Polyfork | CC-BY 4.0 | Chalkboard Menu Board by Polyfork (https://polyfork.dev/asset/chalkboard-menu-board-a24d9d), CC BY 4.0 | 2026-12-25 |
+| [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | Polyfork | CC-BY 4.0 | Champagne Ice Bucket Stand by Polyfork (https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a), CC BY 4.0 | 2026-12-25 |
 | [Changing Cubicle Row](https://polyfork.dev/asset/changing-cubicle-row-5bac7f) | Polyfork | CC-BY 4.0 | Changing Cubicle Row by Polyfork (https://polyfork.dev/asset/changing-cubicle-row-5bac7f), CC BY 4.0 | 2026-12-25 |
 | [Character Sheet](https://polyfork.dev/asset/character-sheet-b91337) | Polyfork | CC-BY 4.0 | Character Sheet by Polyfork (https://polyfork.dev/asset/character-sheet-b91337), CC BY 4.0 | 2026-12-25 |
 | [Charcoal Parrilla](https://polyfork.dev/asset/charcoal-parrilla-8a1731) | Polyfork | CC-BY 4.0 | Charcoal Parrilla by Polyfork (https://polyfork.dev/asset/charcoal-parrilla-8a1731), CC BY 4.0 | 2026-12-25 |
@@ -404,13 +414,3 @@
 | [Broken Stone Column](https://polyfork.dev/asset/broken-stone-column-c91287) | Polyfork | CC-BY 4.0 | Broken Stone Column by Polyfork (https://polyfork.dev/asset/broken-stone-column-c91287), CC BY 4.0 | 2026-12-21 |
 | [Broken-Out Road Tile](https://polyfork.dev/asset/broken-out-road-tile-c9e990) | Polyfork | CC-BY 4.0 | Broken-Out Road Tile by Polyfork (https://polyfork.dev/asset/broken-out-road-tile-c9e990), CC BY 4.0 | 2026-12-21 |
 | [Bronze armoured hoplite](https://polyfork.dev/asset/bronze-armoured-hoplite-base) | Polyfork | CC-BY 4.0 | Bronze armoured hoplite by Polyfork (https://polyfork.dev/asset/bronze-armoured-hoplite-base), CC BY 4.0 | 2026-12-21 |
-| [Bronze Brazier](https://polyfork.dev/asset/bronze-brazier-45d694) | Polyfork | CC-BY 4.0 | Bronze Brazier by Polyfork (https://polyfork.dev/asset/bronze-brazier-45d694), CC BY 4.0 | 2026-12-21 |
-| [Bronze Lamp Stand](https://polyfork.dev/asset/bronze-lamp-stand-59b9d2) | Polyfork | CC-BY 4.0 | Bronze Lamp Stand by Polyfork (https://polyfork.dev/asset/bronze-lamp-stand-59b9d2), CC BY 4.0 | 2026-12-21 |
-| [Bronze-Armoured Hoplite](https://polyfork.dev/asset/bronze-armoured-hoplite-28a77a) | Polyfork | CC-BY 4.0 | Bronze-Armoured Hoplite by Polyfork (https://polyfork.dev/asset/bronze-armoured-hoplite-28a77a), CC BY 4.0 | 2026-12-21 |
-| [Brood Nest](https://polyfork.dev/asset/brood-nest-1d3e6b) | Polyfork | CC-BY 4.0 | Brood Nest by Polyfork (https://polyfork.dev/asset/brood-nest-1d3e6b), CC BY 4.0 | 2026-12-21 |
-| [Brooding Hearthstone](https://polyfork.dev/asset/brooding-hearthstone-7546be) | Polyfork | CC-BY 4.0 | Brooding Hearthstone by Polyfork (https://polyfork.dev/asset/brooding-hearthstone-7546be), CC BY 4.0 | 2026-12-21 |
-| [Brownstone Row House](https://polyfork.dev/asset/brownstone-row-house-1b84fd) | Polyfork | CC-BY 4.0 | Brownstone Row House by Polyfork (https://polyfork.dev/asset/brownstone-row-house-1b84fd), CC BY 4.0 | 2026-12-21 |
-| [Bubble-Tip Anemone](https://polyfork.dev/asset/bubble-tip-anemone-eab5d3) | Polyfork | CC-BY 4.0 | Bubble-Tip Anemone by Polyfork (https://polyfork.dev/asset/bubble-tip-anemone-eab5d3), CC BY 4.0 | 2026-12-21 |
-| [Bubbler Jukebox](https://polyfork.dev/asset/bubbler-jukebox-ff71f2) | Polyfork | CC-BY 4.0 | Bubbler Jukebox by Polyfork (https://polyfork.dev/asset/bubbler-jukebox-ff71f2), CC BY 4.0 | 2026-12-21 |
-| [Bubbling Mud Pool](https://polyfork.dev/asset/bubbling-mud-pool-a1c8ac) | Polyfork | CC-BY 4.0 | Bubbling Mud Pool by Polyfork (https://polyfork.dev/asset/bubbling-mud-pool-a1c8ac), CC BY 4.0 | 2026-12-21 |
-| [Bubbling Retort](https://polyfork.dev/asset/bubbling-retort-4f9721) | Polyfork | CC-BY 4.0 | Bubbling Retort by Polyfork (https://polyfork.dev/asset/bubbling-retort-4f9721), CC BY 4.0 | 2026-12-21 |

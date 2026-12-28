@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
+> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-27.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-28.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
@@ -104,12 +104,12 @@
 | [「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함)](https://github.com/KiaraMarku/castle-above-the-clouds) | `character-3d` | by\_\_Rx / Leonardo Carvalho / 각색 Kiara Marku | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/pack-castle-above-clouds/castle-above-clouds-citizens.zip) | 2026-12-28 |
 | [「구름 위의 성」 왕실 캐릭터 5종](https://github.com/KiaraMarku/castle-above-the-clouds) | `character-3d` | Kiara Marku | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/pack-castle-above-clouds/castle-above-clouds-royal-characters.zip) | 2026-12-28 |
 | [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | `sfx` | Kiara Marku | 퍼블릭 도메인 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/castle-above-clouds-sfx/castle-above-clouds-sfx.zip) | 2026-12-28 |
-| [일일 스프라이트 데모 · 광장 안내원](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-plaza-usher-128-64.zip) | 2026-12-28 |
-| [일일 스프라이트 데모 · 기운 곰인형](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-patchwork-teddy-128-64.zip) | 2026-12-28 |
-| [일일 스프라이트 데모 · 기하학 기록관](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-geometry-archivist-128-64.zip) | 2026-12-28 |
-| [일일 스프라이트 데모 · 도토리 수집꾼](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-acorn-picker-128-64.zip) | 2026-12-28 |
-| [일일 스프라이트 데모 · 콩 왕실 집사](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-bean-steward-128-64.zip) | 2026-12-28 |
-| [일일 스프라이트 데모 · 크루아상 제빵사](https://github.com/PolygonalMind/100Avatars/releases/tag/v24.02.1) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-crescent-baker-128-64.zip) | 2026-12-28 |
-| [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1970s-leading-man/1970s-leading-man.zip) | 2026-12-27 |
-| [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | `model-3d` | Blindman67 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-512-by-512-terrain-elevation-map-with-layers/oga-512-by-512-terrain-elevation-map-with-layers.zip) | 2026-12-27 |
-| [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aeroexpress-commuter-railcar/aeroexpress-commuter-railcar.zip) | 2026-12-27 |
+| [모션 랩 야수 리깅·보행 모션 코드 (거미·용·식물형)](https://patch.gg/blendi/motion-lab) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/motion-lab-beast-motion/motion-lab-beast-motion.zip) | 2026-12-28 |
+| [모션 랩 영상→리깅 포즈 피팅 파이프라인 (Python)](https://patch.gg/blendi/motion-lab) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/motion-lab-pose-fit/motion-lab-pose-fit.zip) | 2026-12-28 |
+| [모션 랩 웹폰트 2족 (Instrument Sans·IBM Plex Mono)](https://patch.gg/blendi/motion-lab) | `font` | The Instrument Sans Project Authors / IBM Corp. | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/motion-lab-fonts/motion-lab-fonts.zip) | 2026-12-28 |
+| [모션 랩 절차적 오디오 엔진 (용 울음·수호자·서식지 환경음)](https://patch.gg/blendi/motion-lab) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/motion-lab-audio-code/motion-lab-audio-code.zip) | 2026-12-28 |
+| [모션 랩 화산·납골당·설원 월드 코드 (Three.js 지형·불·조명)](https://patch.gg/blendi/motion-lab) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/motion-lab-world-code/motion-lab-world-code.zip) | 2026-12-28 |
+| [물 위의 모든 색 마블링 도시 코드 (Three.js·물·대리석 셰이더)](https://github.com/nearbycoder/every-color-overboard) | `other` | nearbycoder | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/every-color-overboard-world-code/every-color-overboard-world-code.zip) | 2026-12-28 |
+| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | `music` | nearbycoder | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/every-color-overboard-music/every-color-overboard-music.zip) | 2026-12-28 |
+| [물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR)](https://github.com/nearbycoder/every-color-overboard) | `font` | Bastien Sozeau / Juan Pablo del Peral (Huerta Tipográfica) / Google | OFL-1.1 | O | X | [다운로드](https://github.com/sigco3111/assets-ui-icons/raw/main/every-color-overboard-fonts/every-color-overboard-fonts.zip) | 2026-12-28 |
+| [물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성)](https://github.com/nearbycoder/every-color-overboard) | `character-3d` | nearbycoder | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/every-color-overboard-characters/every-color-overboard-characters.zip) | 2026-12-28 |

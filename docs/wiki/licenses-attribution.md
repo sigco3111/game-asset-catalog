@@ -1,16 +1,16 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@599f3978d5a108022705c8b9c639bed1c259a237`
+> generated from `catalog.csv@3f84d1abbd8ea15d48d98015adae0d9e99e25a7b`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1878개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1888개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1878개).
+현재 쪽: 400행 (전체 1888개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -101,6 +101,16 @@
 | [「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함)](https://github.com/KiaraMarku/castle-above-the-clouds) | by\_\_Rx / Leonardo Carvalho / 각색 Kiara Marku | CC-BY 4.0 | 필수: by\_\_Rx, Leonardo Carvalho, 각색 Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 모델별 원본 링크·변경 사항) | 2026-12-28 |
 | [「구름 위의 성」 왕실 캐릭터 5종](https://github.com/KiaraMarku/castle-above-the-clouds) | Kiara Marku | CC-BY 4.0 | 필수: Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 원본 링크·변경 사항) | 2026-12-28 |
 | [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | Kiara Marku | 퍼블릭 도메인 | 표기 불필요 (퍼블릭 도메인, 원작 README 표기) | 2026-12-28 |
+| [모션 랩 야수 리깅·보행 모션 코드 (거미·용·식물형)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
+| [모션 랩 영상→리깅 포즈 피팅 파이프라인 (Python)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
+| [모션 랩 웹폰트 2족 (Instrument Sans·IBM Plex Mono)](https://patch.gg/blendi/motion-lab) | The Instrument Sans Project Authors / IBM Corp. | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-12-28 |
+| [모션 랩 절차적 오디오 엔진 (용 울음·수호자·서식지 환경음)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
+| [모션 랩 화산·납골당·설원 월드 코드 (Three.js 지형·불·조명)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
+| [물 위의 모든 색 마블링 도시 코드 (Three.js·물·대리석 셰이더)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 nearbycoder) | 2026-12-28 |
+| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | CC-BY 4.0 | 필수: Every Color Overboard by nearbycoder, CC BY 4.0 (https://github.com/nearbycoder/every-color-overboard) | 2026-12-28 |
+| [물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR)](https://github.com/nearbycoder/every-color-overboard) | Bastien Sozeau / Juan Pablo del Peral (Huerta Tipográfica) / Google | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-12-28 |
+| [물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | CC-BY 4.0 | 필수: Every Color Overboard by nearbycoder, CC BY 4.0 (https://github.com/nearbycoder/every-color-overboard) | 2026-12-28 |
+| [물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | CC-BY 4.0 | 필수: Every Color Overboard by nearbycoder, CC BY 4.0 (https://github.com/nearbycoder/every-color-overboard) | 2026-12-28 |
 | [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
 | [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | Blindman67 | CC-BY 3.0 | required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers | 2026-12-27 |
 | [Aeroexpress Commuter Railcar](https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da) | Polyfork | CC-BY 4.0 | Aeroexpress Commuter Railcar by Polyfork (https://polyfork.dev/asset/aeroexpress-commuter-railcar-58a8da), CC BY 4.0 | 2026-12-27 |
@@ -404,13 +414,3 @@
 | [Western Weapons](https://opengameart.org/content/western-weapons) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/western-weapons | 2026-12-26 |
 | [WhiteFort castle set](https://opengameart.org/content/whitefort-castle-set) | destinedtodie | CC-BY 3.0 | required: destinedtodie (OpenGameArt) https://opengameart.org/content/whitefort-castle-set | 2026-12-26 |
 | [Wire Frame Shapes](https://opengameart.org/content/wire-frame-shapes-0) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wire-frame-shapes-0 | 2026-12-26 |
-| [Wire-frame Shapes](https://opengameart.org/content/wire-frame-shapes) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wire-frame-shapes | 2026-12-26 |
-| [Wireframe Spikeballs](https://opengameart.org/content/wireframe-spikeballs) | EZduzziteh | CC-BY 3.0 | required: EZduzziteh (OpenGameArt) https://opengameart.org/content/wireframe-spikeballs | 2026-12-26 |
-| [Wolf 3D Model](https://opengameart.org/content/wolf-3d-model) | 8tibGames | CC-BY 3.0 | required: 8tibGames (OpenGameArt) https://opengameart.org/content/wolf-3d-model | 2026-12-26 |
-| [Wooden Squared Door](https://opengameart.org/content/wooden-squared-door) | lucaslm | CC-BY 3.0 | required: lucaslm (OpenGameArt) https://opengameart.org/content/wooden-squared-door | 2026-12-26 |
-| [Your average Mosin](https://opengameart.org/content/your-average-mosin) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/your-average-mosin | 2026-12-26 |
-| [Biblioteca Nacional, Santiago](https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f) | Polyfork | CC-BY 4.0 | Biblioteca Nacional, Santiago by Polyfork (https://polyfork.dev/asset/biblioteca-nacional-santiago-bc299f), CC BY 4.0 | 2026-12-25 |
-| [Cafe customer (r-base)](https://polyfork.dev/asset/cafe-customer-base) | Polyfork | CC-BY 4.0 | Cafe customer by Polyfork (https://polyfork.dev/asset/cafe-customer-base), CC BY 4.0 | 2026-12-25 |
-| [Chakram](https://polyfork.dev/asset/chakram-fe3ecf) | Polyfork | CC-BY 4.0 | Chakram by Polyfork (https://polyfork.dev/asset/chakram-fe3ecf), CC BY 4.0 | 2026-12-25 |
-| [Chalkboard Menu Board](https://polyfork.dev/asset/chalkboard-menu-board-a24d9d) | Polyfork | CC-BY 4.0 | Chalkboard Menu Board by Polyfork (https://polyfork.dev/asset/chalkboard-menu-board-a24d9d), CC BY 4.0 | 2026-12-25 |
-| [Champagne Ice Bucket Stand](https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a) | Polyfork | CC-BY 4.0 | Champagne Ice Bucket Stand by Polyfork (https://polyfork.dev/asset/champagne-ice-bucket-stand-5b9d7a), CC BY 4.0 | 2026-12-25 |

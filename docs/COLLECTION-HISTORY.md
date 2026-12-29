@@ -1,3 +1,12 @@
+### NVIDIA SimReady 등록 (2,595팩, 2026-12-29 KST)
+
+- 팩: NVIDIA SimReady Assets 웹용 GLB 변환본 2,595종 (assets-3d-simready)
+- 라이선스: CC-BY 4.0 (원본 https://huggingface.co/datasets/nvidia/simready-assets, GLB 변환 CodePawl/simready-glb)
+- 표기: NVIDIA SimReady Assets (CC BY 4.0), GLB 변환 CodePawl/simready-glb — 원저작자 NVIDIA, 변경(변환) 사실 표시
+- 구성: 팩마다 meta.json·pack.md·CREDITS·LICENSE-SOURCE·CC BY 4.0 전문·preview.webp, ZIP은 릴리스 자산(simready-v1~v3)
+- 포털 등록: catalog.csv 8,235→10,830 (기존 행 불변 확인)
+- 주의: NVIDIA 상표·로고는 라이선스 범위 밖. GLB는 meshopt 압축이라 three.js에서 MeshoptDecoder 필요. 고폴리곤 모델은 게임용 감축 필요.
+
 ### 공공AX 모델링 시리즈 등록 (1,065팩, 2026-12-29 KST)
 
 - 팩: 공공AX 온담시 656 + Tripo Max 409 (assets-3d-publicax)

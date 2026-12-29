@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@9e3d7abc80d826a299dbf63e9da8cad1a4506a2e`
-- 데이터 행 수: **7170**
+- 원본: `catalog.csv@e015289c1633a12ffc50e8f6bd29f8407cd9506c`
+- 데이터 행 수: **8235**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 10,907,943 bytes, `assets-index.min.json` 8,742,601 bytes
+- 파일 크기: `assets-index.json` 12,989,665 bytes, `assets-index.min.json` 10,425,873 bytes
 
 ## 2. 집계
 
@@ -19,6 +19,7 @@
 | assets-3d-lowpoly-5 | 1802 |
 | assets-3d-polyfork | 1373 |
 | assets-3d-lowpoly-4 | 1067 |
+| assets-3d-publicax | 1065 |
 | assets-2d-pixel | 751 |
 | assets-audio | 605 |
 | assets-3d-lowpoly | 516 |
@@ -34,21 +35,21 @@
 
 | category | 개수 |
 |---|---|
-| model-3d | 5342 |
+| model-3d | 6087 |
 | music | 326 |
 | sfx | 274 |
 | ui | 239 |
 | sprite-2d | 228 |
 | other | 213 |
+| character-3d | 162 |
 | effect | 149 |
 | tileset-2d | 146 |
+| vehicle-3d | 121 |
+| building-3d | 109 |
 | texture | 81 |
 | icon | 43 |
-| character-3d | 39 |
 | background-2d | 32 |
-| building-3d | 23 |
 | font | 10 |
-| vehicle-3d | 10 |
 | board | 5 |
 | map-2d | 3 |
 | voice | 3 |
@@ -59,31 +60,33 @@
 
 | type(원본) | category | 개수 |
 |---|---|---|
-| 3D 모델 | model-3d | 5027 |
+| 3D 모델 | model-3d | 5289 |
 | 음악 | music | 302 |
 | 효과음 | sfx | 274 |
+| 3D 캐릭터 의상 | model-3d | 268 |
 | 3D | model-3d | 237 |
 | UI·아이콘 | ui | 219 |
+| 3D 소품 | model-3d | 200 |
 | 2D 스프라이트 | sprite-2d | 183 |
+| 3D 캐릭터 | character-3d | 162 |
 | 2D 이펙트 | effect | 124 |
+| 3D 탈것 | vehicle-3d | 121 |
 | 2D | other | 120 |
+| 3D 건물 | building-3d | 109 |
 | 2D 타일셋 | tileset-2d | 98 |
 | 2D 텍스처 | texture | 77 |
 | 2D | tileset-2d | 48 |
+| 3D 자연 | model-3d | 42 |
 | 아이콘 | icon | 42 |
-| 3D 캐릭터 | character-3d | 39 |
 | 코드 모듈 (3D) | other | 34 |
 | 2D | sprite-2d | 29 |
 | 3D 모듈 키트 | model-3d | 26 |
 | 배경음악 | music | 24 |
-| 3D 건물 | building-3d | 23 |
 | 2D 배경 | background-2d | 22 |
-| 3D 소품 | model-3d | 22 |
 | 2D | effect | 20 |
 | 2D 캐릭터 | sprite-2d | 15 |
 | 2D UI | ui | 13 |
 | 2D | background-2d | 10 |
-| 3D 탈것 | vehicle-3d | 10 |
 | 코드 모듈 (오디오) | other | 9 |
 | 폰트 | font | 9 |
 | 3D 무기 | model-3d | 8 |
@@ -95,7 +98,6 @@
 | 2D | texture | 4 |
 | 2D 일러스트 | other | 4 |
 | 2D·텍스처 | other | 4 |
-| 3D 자연 | model-3d | 4 |
 | 코드 모듈 (렌더링) | other | 4 |
 | 텍스처 | other | 4 |
 | 2D 맵 | map-2d | 3 |
@@ -117,7 +119,6 @@
 | 2D 초상화 | other | 1 |
 | 2D 컨셉아트 | other | 1 |
 | 3D 모듈러 | model-3d | 1 |
-| 3D 캐릭터 의상 | model-3d | 1 |
 | HDRI 환경맵 | other | 1 |
 | sfx | other | 1 |
 | 소스 프로젝트 | other | 1 |
@@ -152,7 +153,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | license_family | 개수 |
 |---|---|
 | cc0 | 5196 |
-| cc-by | 1806 |
+| cc-by | 2871 |
 | mit | 104 |
 | other | 52 |
 | gpl | 12 |
@@ -162,7 +163,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | license | 개수 |
 |---|---|
 | CC0 | 5182 |
-| CC-BY 4.0 | 1516 |
+| CC-BY 4.0 | 2581 |
 | CC-BY 3.0 | 271 |
 | MIT | 103 |
 | 알 수 없음 | 15 |
@@ -255,55 +256,55 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-26 | 215 |
 | 2026-12-27 | 136 |
 | 2026-12-28 | 147 |
-| 2026-12-29 | 44 |
+| 2026-12-29 | 1109 |
 
 ### 상위 태그 30
 
 | tag | 개수 |
 |---|---|
-| 3d | 5089 |
+| 3d | 6154 |
 | cc0 | 3118 |
 | poly haven | 2344 |
 | lowpoly | 1604 |
 | polyfork | 1379 |
 | outdoor | 1146 |
 | opengameart | 1127 |
+| public-ax | 1065 |
+| publicax | 1065 |
 | hdri | 996 |
 | texture | 970 |
+| blender | 832 |
+| ondam | 656 |
 | nature | 650 |
+| static | 604 |
+| animation | 525 |
+| ai-generated | 438 |
 | urban | 413 |
+| max | 409 |
+| tripo | 409 |
+| model | 379 |
 | man made | 355 |
 | rough | 340 |
 | 2d | 331 |
 | indoor | 322 |
 | natural light | 321 |
+| 온담시 | 292 |
 | sfx | 270 |
-| tree | 269 |
-| props | 252 |
-| floor | 249 |
-| music | 248 |
-| sun | 230 |
-| wall | 228 |
-| wood | 227 |
-| old | 211 |
-| grass | 197 |
-| rock | 189 |
-| ui·아이콘 | 182 |
-| weathered | 179 |
-| blender | 176 |
+| tree | 270 |
+| 공공시설 | 261 |
 
 ### effect_kind별 (키워드 일치 기준, 하나의 에셋이 여러 종류에 속할 수 있음)
 
 | effect_kind | 개수 |
 |---|---|
 | hit | 52 |
-| impact | 51 |
+| impact | 52 |
 | magic | 119 |
 | explosion | 74 |
-| lightning | 46 |
+| lightning | 53 |
 | fire | 82 |
-| ice | 32 |
-| wind | 27 |
+| ice | 33 |
+| wind | 42 |
 | heal | 17 |
 | laser | 18 |
 | particle | 42 |
@@ -312,9 +313,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 31 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 346 / 7170
+- effect_kind가 하나 이상인 에셋: 369 / 8235
 
-- attribution_required=true: 1967, ai_generated=true: 63, preview 있음: 6587, 분할(split) 행: 155
+- attribution_required=true: 3032, ai_generated=true: 472, preview 있음: 7652, 분할(split) 행: 155
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -363,7 +364,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 7094행
+- 허용 목록과 정확히 일치: 8159행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 24행 (14종)
 - 허용 목록에 해당하지 않음: **52행** (12종)
 
@@ -415,7 +416,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx, assets-2d-pixel/미코노스-아일랜드-아이소메트릭-스프라이트-111종-mykonos-island-voxels
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 336건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 16건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56, assets-2d-pixel/픽셀-무기-상점-오리지널-무기-스프라이트-3종-p-9-smg-12-rpg-x, assets-3d-lowpoly-2/three-js-한국어판-자체-제작-3d-자산-동물-4-조각-2-풍차, assets-2d-pixel/three-js-한국어판-자체-제작-2d-텍스처-블록-지형-플레어)
-- 참고: attribution_required=true인 행 1967건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 3032건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 17건
 
@@ -439,15 +440,15 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 6444 | oga-containers-contenedores-de-l%c3%adquidos/oga-containers-contenedores-de-l%c3%adquidos.zip | URL 예약문자(?#%) |
 | 6752 | oga-b%c3%b6%c3%bcing-777/oga-b%c3%b6%c3%bcing-777.zip | URL 예약문자(?#%) |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 8건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 3795행, 저장소 트리 경로 3375행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 4860행, 저장소 트리 경로 3375행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 155행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 7064, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 8129, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
 - category가 `other`인 행: 213 (원본 type 분포: 2D 120, 코드 모듈 (3D) 34, 코드 모듈 (오디오) 9, 코드 모듈 (음향) 6, 2D 일러스트 4, 텍스처 4, 코드 모듈 (렌더링) 4, 2D·텍스처 4, model-3d 3, 코드 모듈 (캐릭터) 3, 코드 모듈 (3D 월드) 3, 코드 모듈 (UI) 2, 코드 모듈 (도구) 2, 2D 컨셉아트 1, 2D 초상화 1, sfx 1, 오디오 1, 재질 1, HDRI 환경맵 1, 소스 프로젝트 1, 코드 모듈 (3D 장면) 1, 코드 모듈 (게임 로직) 1, 코드 모듈 (생성기) 1, 코드 모듈 1, 코드 모듈 (캐릭터·타워) 1, 코드 모듈 (월드·이펙트) 1, 코드 모듈 (2D 엔진) 1, 코드 모듈 (3D 환경·이펙트) 1) — 원본 type이 `2D`처럼 모호하면 추측하지 않고 other로 둠.
-- notes에 `AI 생성` 문자열이 있는 행 201건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 61건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 63건.
+- notes에 `AI 생성` 문자열이 있는 행 610건 중 `AI 생성 아님`/`AI 생성 여부 …` 형태의 부정·불명 표현을 제외한 행 470건, 그리고 license/notes에 `AI-generated`/`AI generated`/`AI 생성물`이 긍정 의미로 있는 행을 ai_generated=true로 판정: 총 472건.
 - `AI 생성 아님`/`AI 생성 여부` 표기만 있는 행 중 true가 된 행: 0건
 
 | CSV 줄 | name | repo | 근거 |
@@ -515,6 +516,415 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 7083 | 물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
 | 7084 | 물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0) | assets-audio | notes `AI 생성` |
 | 7092 | 물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성) | assets-3d-lowpoly-2 | notes `AI 생성` |
+| 7828 | 공공AX Tripo · 아담형 P03 가는 선형 | assets-3d-publicax | notes `AI 생성` |
+| 7829 | 공공AX Tripo · 아담형 P02 탄탄형 | assets-3d-publicax | notes `AI 생성` |
+| 7830 | 공공AX Tripo · 아담형 P01 균형형 | assets-3d-publicax | notes `AI 생성` |
+| 7831 | 공공AX Tripo · 턱선 연구 B10 긴 다리형 | assets-3d-publicax | notes `AI 생성` |
+| 7832 | 공공AX Tripo · 턱선 연구 B09 곡선 균형형 | assets-3d-publicax | notes `AI 생성` |
+| 7833 | 공공AX Tripo · 턱선 연구 B08 아담한 운동형 | assets-3d-publicax | notes `AI 생성` |
+| 7834 | 공공AX Tripo · 턱선 연구 B07 무용수형 | assets-3d-publicax | notes `AI 생성` |
+| 7835 | 공공AX Tripo · 위그40 H40 플라워 하프업 번 (TRIPO-008) | assets-3d-publicax | notes `AI 생성` |
+| 7836 | 공공AX Tripo · 위그40 H30 비대칭 트윈테일 (TRIPO-009) | assets-3d-publicax | notes `AI 생성` |
+| 7837 | 공공AX Tripo · 위그40 H11 스트레이트 롭 (TRIPO-010) | assets-3d-publicax | notes `AI 생성` |
+| 7838 | 공공AX Tripo · 위그40 H01 둥근 단발·일자 앞머리 (TRIPO-011) | assets-3d-publicax | notes `AI 생성` |
+| 7839 | 공공AX Tripo · 위그40 H06 픽시 풀캡 (TRIPO-012) | assets-3d-publicax | notes `AI 생성` |
+| 7840 | 공공AX Tripo · 위그40 H39 프렌치 트위스트 | assets-3d-publicax | notes `AI 생성` |
+| 7841 | 공공AX Tripo · 위그40 H40 플라워 하프업 번 (TRIPO-014) | assets-3d-publicax | notes `AI 생성` |
+| 7842 | 공공AX Tripo · 위그40 H38 브레이드 업두 | assets-3d-publicax | notes `AI 생성` |
+| 7843 | 공공AX Tripo · 위그40 H36 로우 시뇽 | assets-3d-publicax | notes `AI 생성` |
+| 7844 | 공공AX Tripo · 위그40 H37 하이 번·커튼락 | assets-3d-publicax | notes `AI 생성` |
+| 7845 | 공공AX Tripo · 위그40 H35 피시테일 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 7846 | 공공AX Tripo · 위그40 H33 사이드 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 7847 | 공공AX Tripo · 위그40 H34 브레이드 크라운 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 7848 | 공공AX Tripo · 위그40 H32 트윈 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 7849 | 공공AX Tripo · 위그40 H31 싱글 크라운 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 7850 | 공공AX Tripo · 위그40 H30 비대칭 트윈테일 (TRIPO-023) | assets-3d-publicax | notes `AI 생성` |
+| 7851 | 공공AX Tripo · 위그40 H29 더블 스페이스번 | assets-3d-publicax | notes `AI 생성` |
+| 7852 | 공공AX Tripo · 위그40 H27 로우 트윈테일 | assets-3d-publicax | notes `AI 생성` |
+| 7853 | 공공AX Tripo · 위그40 H28 트윈번 롱락 | assets-3d-publicax | notes `AI 생성` |
+| 7854 | 공공AX Tripo · 위그40 H26 하이 트윈테일 | assets-3d-publicax | notes `AI 생성` |
+| 7855 | 공공AX Tripo · 위그40 H24 버블 포니테일 | assets-3d-publicax | notes `AI 생성` |
+| 7856 | 공공AX Tripo · 위그40 H25 루즈 하프업 | assets-3d-publicax | notes `AI 생성` |
+| 7857 | 공공AX Tripo · 위그40 H23 사이드 포니테일 | assets-3d-publicax | notes `AI 생성` |
+| 7858 | 공공AX Tripo · 위그40 H22 로우 포니테일 | assets-3d-publicax | notes `AI 생성` |
+| 7859 | 공공AX Tripo · 위그40 H21 하이 포니테일 | assets-3d-publicax | notes `AI 생성` |
+| 7860 | 공공AX Tripo · 위그40 H20 롱 레이어드 스윕 | assets-3d-publicax | notes `AI 생성` |
+| 7861 | 공공AX Tripo · 위그40 H19 프린세스 컬 | assets-3d-publicax | notes `AI 생성` |
+| 7862 | 공공AX Tripo · 위그40 H18 롱 히메컷 | assets-3d-publicax | notes `AI 생성` |
+| 7863 | 공공AX Tripo · 위그40 H17 롱 스트레이트 | assets-3d-publicax | notes `AI 생성` |
+| 7864 | 공공AX Tripo · 위그40 H16 롱 소프트 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 7865 | 공공AX Tripo · 위그40 H15 슬릭 쇄골컷 | assets-3d-publicax | notes `AI 생성` |
+| 7866 | 공공AX Tripo · 위그40 H14 인워드 미드보브 | assets-3d-publicax | notes `AI 생성` |
+| 7867 | 공공AX Tripo · 위그40 H13 레이어드 미디엄 | assets-3d-publicax | notes `AI 생성` |
+| 7868 | 공공AX Tripo · 위그40 H12 웨이브 롭 | assets-3d-publicax | notes `AI 생성` |
+| 7869 | 공공AX Tripo · 위그40 H11 스트레이트 롭 (TRIPO-042) | assets-3d-publicax | notes `AI 생성` |
+| 7870 | 공공AX Tripo · 위그40 H10 컴팩트 크롭 | assets-3d-publicax | notes `AI 생성` |
+| 7871 | 공공AX Tripo · 위그40 H09 둥근 플러피 샤기 | assets-3d-publicax | notes `AI 생성` |
+| 7872 | 공공AX Tripo · 위그40 H08 레이어드 숏 | assets-3d-publicax | notes `AI 생성` |
+| 7873 | 공공AX Tripo · 위그40 H07 소프트 울프컷 | assets-3d-publicax | notes `AI 생성` |
+| 7874 | 공공AX Tripo · 위그40 H06 픽시 풀캡 (TRIPO-047) | assets-3d-publicax | notes `AI 생성` |
+| 7875 | 공공AX Tripo · 위그40 H05 라운드 단발·사이드락 | assets-3d-publicax | notes `AI 생성` |
+| 7876 | 공공AX Tripo · 위그40 H03 페이지보이 컬 단발 | assets-3d-publicax | notes `AI 생성` |
+| 7877 | 공공AX Tripo · 위그40 H04 소프트 A라인 단발 | assets-3d-publicax | notes `AI 생성` |
+| 7878 | 공공AX Tripo · 위그40 H02 비대칭 사이드 단발 | assets-3d-publicax | notes `AI 생성` |
+| 7879 | 공공AX Tripo · 위그40 H01 둥근 단발·일자 앞머리 (TRIPO-052) | assets-3d-publicax | notes `AI 생성` |
+| 7880 | 공공AX Tripo · 얼음 늑대 · 클론 | assets-3d-publicax | notes `AI 생성` |
+| 7881 | 공공AX Tripo · 선물용 틴 케이스 | assets-3d-publicax | notes `AI 생성` |
+| 7882 | 공공AX Tripo · 옷장 W11 로즈 자수 크림 블라우스 (TRIPO-055) | assets-3d-publicax | notes `AI 생성` |
+| 7883 | 공공AX Tripo · 옷장 W20 글레이셔 후드 레인코트 | assets-3d-publicax | notes `AI 생성` |
+| 7884 | 공공AX Tripo · 옷장 W19 와인 브로케이드 코르셋 베스트 | assets-3d-publicax | notes `AI 생성` |
+| 7885 | 공공AX Tripo · 옷장 W18 코퍼 인디고 비대칭 플레어 오버스커트 | assets-3d-publicax | notes `AI 생성` |
+| 7886 | 공공AX Tripo · 옷장 W17 화이트 코발트 바시티 집 베스트 | assets-3d-publicax | notes `AI 생성` |
+| 7887 | 공공AX Tripo · 옷장 W16 라일락 리본 발레 랩 카디건 | assets-3d-publicax | notes `AI 생성` |
+| 7888 | 공공AX Tripo · 옷장 W15 에메랄드 할리퀸 스테이지 테일코트 | assets-3d-publicax | notes `AI 생성` |
+| 7889 | 공공AX Tripo · 옷장 W14 플럼 체크 서스펜더 피나포어 | assets-3d-publicax | notes `AI 생성` |
+| 7890 | 공공AX Tripo · 옷장 W13 콘플라워 퍼프 데님 재킷 | assets-3d-publicax | notes `AI 생성` |
+| 7891 | 공공AX Tripo · 옷장 W12 블랙 터쿼이즈 사이버 유틸리티 베스트 | assets-3d-publicax | notes `AI 생성` |
+| 7892 | 공공AX Tripo · 옷장 W10 실버 블루 레이싱 재킷 | assets-3d-publicax | notes `AI 생성` |
+| 7893 | 공공AX Tripo · 옷장 W09 라벤더 스타 패시멘터리 미니 케이플릿 | assets-3d-publicax | notes `AI 생성` |
+| 7894 | 공공AX Tripo · 옷장 W08 라즈베리 아이돌 플리츠 스커트 | assets-3d-publicax | notes `AI 생성` |
+| 7895 | 공공AX Tripo · 옷장 W07 잉크 플럼 고딕 레이어드 스커트 | assets-3d-publicax | notes `AI 생성` |
+| 7896 | 공공AX Tripo · 옷장 W06 애프리콧 더블 브레스티드 웨이스트코트 | assets-3d-publicax | notes `AI 생성` |
+| 7897 | 공공AX Tripo · 옷장 W05 블루 수국 모던 저고리 재킷 | assets-3d-publicax | notes `AI 생성` |
+| 7898 | 공공AX Tripo · 옷장 W04 블랙 체리 벨벳 퍼포먼스 보디스 | assets-3d-publicax | notes `AI 생성` |
+| 7899 | 공공AX Tripo · 옷장 W03 민트 버터플라이 볼레로 | assets-3d-publicax | notes `AI 생성` |
+| 7900 | 공공AX Tripo · 옷장 W02 스트로베리 크롭 봄버 | assets-3d-publicax | notes `AI 생성` |
+| 7901 | 공공AX Tripo · 옷장 W01 미드나이트 네이비 아이보리 세일러 재킷 | assets-3d-publicax | notes `AI 생성` |
+| 7902 | 공공AX Tripo · 옷장 W11 로즈 자수 크림 블라우스 (TRIPO-075) | assets-3d-publicax | notes `AI 생성` |
+| 7903 | 공공AX Tripo · 조합 F02-B06 얼굴 02 · 체형 06 (TRIPO-076) | assets-3d-publicax | notes `AI 생성` |
+| 7904 | 공공AX Tripo · 조합 F06-B06 얼굴 06 · 체형 06 | assets-3d-publicax | notes `AI 생성` |
+| 7905 | 공공AX Tripo · 조합 F06-B05 얼굴 06 · 체형 05 | assets-3d-publicax | notes `AI 생성` |
+| 7906 | 공공AX Tripo · 조합 F06-B04 얼굴 06 · 체형 04 | assets-3d-publicax | notes `AI 생성` |
+| 7907 | 공공AX Tripo · 조합 F06-B03 얼굴 06 · 체형 03 | assets-3d-publicax | notes `AI 생성` |
+| 7908 | 공공AX Tripo · 조합 F06-B02 얼굴 06 · 체형 02 | assets-3d-publicax | notes `AI 생성` |
+| 7909 | 공공AX Tripo · 조합 F06-B01 얼굴 06 · 체형 01 | assets-3d-publicax | notes `AI 생성` |
+| 7910 | 공공AX Tripo · 조합 F05-B06 얼굴 05 · 체형 06 | assets-3d-publicax | notes `AI 생성` |
+| 7911 | 공공AX Tripo · 조합 F05-B05 얼굴 05 · 체형 05 | assets-3d-publicax | notes `AI 생성` |
+| 7912 | 공공AX Tripo · 조합 F05-B04 얼굴 05 · 체형 04 | assets-3d-publicax | notes `AI 생성` |
+| 7913 | 공공AX Tripo · 조합 F05-B03 얼굴 05 · 체형 03 | assets-3d-publicax | notes `AI 생성` |
+| 7914 | 공공AX Tripo · 조합 F05-B02 얼굴 05 · 체형 02 | assets-3d-publicax | notes `AI 생성` |
+| 7915 | 공공AX Tripo · 조합 F05-B01 얼굴 05 · 체형 01 | assets-3d-publicax | notes `AI 생성` |
+| 7916 | 공공AX Tripo · 조합 F04-B06 얼굴 04 · 체형 06 | assets-3d-publicax | notes `AI 생성` |
+| 7917 | 공공AX Tripo · 조합 F04-B05 얼굴 04 · 체형 05 | assets-3d-publicax | notes `AI 생성` |
+| 7918 | 공공AX Tripo · 조합 F04-B04 얼굴 04 · 체형 04 | assets-3d-publicax | notes `AI 생성` |
+| 7919 | 공공AX Tripo · 조합 F04-B03 얼굴 04 · 체형 03 | assets-3d-publicax | notes `AI 생성` |
+| 7920 | 공공AX Tripo · 조합 F04-B02 얼굴 04 · 체형 02 | assets-3d-publicax | notes `AI 생성` |
+| 7921 | 공공AX Tripo · 조합 F04-B01 얼굴 04 · 체형 01 | assets-3d-publicax | notes `AI 생성` |
+| 7922 | 공공AX Tripo · 조합 F03-B06 얼굴 03 · 체형 06 | assets-3d-publicax | notes `AI 생성` |
+| 7923 | 공공AX Tripo · 조합 F03-B05 얼굴 03 · 체형 05 | assets-3d-publicax | notes `AI 생성` |
+| 7924 | 공공AX Tripo · 조합 F03-B04 얼굴 03 · 체형 04 | assets-3d-publicax | notes `AI 생성` |
+| 7925 | 공공AX Tripo · 조합 F03-B03 얼굴 03 · 체형 03 | assets-3d-publicax | notes `AI 생성` |
+| 7926 | 공공AX Tripo · 조합 F03-B02 얼굴 03 · 체형 02 | assets-3d-publicax | notes `AI 생성` |
+| 7927 | 공공AX Tripo · 조합 F03-B01 얼굴 03 · 체형 01 | assets-3d-publicax | notes `AI 생성` |
+| 7928 | 공공AX Tripo · 조합 F02-B06 얼굴 02 · 체형 06 (TRIPO-101) | assets-3d-publicax | notes `AI 생성` |
+| 7929 | 공공AX Tripo · 조합 F02-B05 얼굴 02 · 체형 05 | assets-3d-publicax | notes `AI 생성` |
+| 7930 | 공공AX Tripo · 조합 F02-B04 얼굴 02 · 체형 04 | assets-3d-publicax | notes `AI 생성` |
+| 7931 | 공공AX Tripo · 조합 F02-B03 얼굴 02 · 체형 03 | assets-3d-publicax | notes `AI 생성` |
+| 7932 | 공공AX Tripo · 조합 F02-B02 얼굴 02 · 체형 02 | assets-3d-publicax | notes `AI 생성` |
+| 7933 | 공공AX Tripo · 조합 F02-B01 얼굴 02 · 체형 01 | assets-3d-publicax | notes `AI 생성` |
+| 7934 | 공공AX Tripo · 조합 F01-B06 얼굴 01 · 체형 06 | assets-3d-publicax | notes `AI 생성` |
+| 7935 | 공공AX Tripo · 조합 F01-B05 얼굴 01 · 체형 05 | assets-3d-publicax | notes `AI 생성` |
+| 7936 | 공공AX Tripo · 조합 F01-B04 얼굴 01 · 체형 04 | assets-3d-publicax | notes `AI 생성` |
+| 7937 | 공공AX Tripo · 조합 F01-B03 얼굴 01 · 체형 03 | assets-3d-publicax | notes `AI 생성` |
+| 7938 | 공공AX Tripo · 조합 F01-B02 얼굴 01 · 체형 02 | assets-3d-publicax | notes `AI 생성` |
+| 7939 | 공공AX Tripo · 조합 F01-B01 얼굴 01 · 체형 01 | assets-3d-publicax | notes `AI 생성` |
+| 7940 | 공공AX Tripo · 체형 suzu 스즈 | assets-3d-publicax | notes `AI 생성` |
+| 7941 | 공공AX Tripo · 체형 momo 모모 | assets-3d-publicax | notes `AI 생성` |
+| 7942 | 공공AX Tripo · 애니메이션 소녀 · 12월 8일 | assets-3d-publicax | notes `AI 생성` |
+| 7943 | 공공AX Tripo · 아이 E10 와인 로즈 넓은 눈 | assets-3d-publicax | notes `AI 생성` |
+| 7944 | 공공AX Tripo · 아이 E09 라일락 로즈 반달눈 | assets-3d-publicax | notes `AI 생성` |
+| 7945 | 공공AX Tripo · 아이 E08 베리 로즈 동그란 눈 | assets-3d-publicax | notes `AI 생성` |
+| 7946 | 공공AX Tripo · 아이 E07 모브 로즈 반눈 | assets-3d-publicax | notes `AI 생성` |
+| 7947 | 공공AX Tripo · 아이 E06 살구빛 로즈 강아지눈 | assets-3d-publicax | notes `AI 생성` |
+| 7948 | 공공AX Tripo · 아이 E05 허니핑크 초승달눈 | assets-3d-publicax | notes `AI 생성` |
+| 7949 | 공공AX Tripo · 아이 E04 하늘빛 코랄 처진 눈 | assets-3d-publicax | notes `AI 생성` |
+| 7950 | 공공AX Tripo · 아이 E03 민트 오팔 동그란 눈 | assets-3d-publicax | notes `AI 생성` |
+| 7951 | 공공AX Tripo · 아이 E02 라벤더 오팔 반눈 | assets-3d-publicax | notes `AI 생성` |
+| 7952 | 공공AX Tripo · 아이 E01 로즈 오팔 강아지눈 | assets-3d-publicax | notes `AI 생성` |
+| 7953 | 공공AX Tripo · 스튜디오 H99 로즈 모카 플립 | assets-3d-publicax | notes `AI 생성` |
+| 7954 | 공공AX Tripo · 스튜디오 H98 아이스 블루 헤일로 번 | assets-3d-publicax | notes `AI 생성` |
+| 7955 | 공공AX Tripo · 스튜디오 H97 실버 애시 비대칭 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7956 | 공공AX Tripo · 스튜디오 H92 스모키 블런트 컷 | assets-3d-publicax | notes `AI 생성` |
+| 7957 | 공공AX Tripo · 스튜디오 H94 솜사탕 샤기 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7958 | 공공AX Tripo · 스튜디오 H91 카라멜 리본 트윈 | assets-3d-publicax | notes `AI 생성` |
+| 7959 | 공공AX Tripo · 스튜디오 H90 미드나이트 픽시 | assets-3d-publicax | notes `AI 생성` |
+| 7960 | 공공AX Tripo · 스튜디오 H80 아쿠아 크라운 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 7961 | 공공AX Tripo · 스튜디오 H88 라일락 브레이드 업두 | assets-3d-publicax | notes `AI 생성` |
+| 7962 | 공공AX Tripo · 스튜디오 H79 와인 언밸런스 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7963 | 공공AX Tripo · 스튜디오 H78 백장미 트윈테일 | assets-3d-publicax | notes `AI 생성` |
+| 7964 | 공공AX Tripo · 스튜디오 H76 밤송이 하이 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7965 | 공공AX Tripo · 스튜디오 H75 서리꽃 땋은 머리 | assets-3d-publicax | notes `AI 생성` |
+| 7966 | 공공AX Tripo · 스튜디오 H77 그레이 허시 컷 | assets-3d-publicax | notes `AI 생성` |
+| 7967 | 공공AX Tripo · 스튜디오 H74 진주핀 초코 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7968 | 공공AX Tripo · 스튜디오 H72 라일락 리본 드릴 | assets-3d-publicax | notes `AI 생성` |
+| 7969 | 공공AX Tripo · 스튜디오 H71 꽃핀 차콜 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7970 | 공공AX Tripo · 스튜디오 H73 나비핀 핑크 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 7971 | 공공AX Tripo · 스튜디오 H70 세이지 물결 레이어 | assets-3d-publicax | notes `AI 생성` |
+| 7972 | 공공AX Tripo · 스튜디오 H68 남빛 사이드뱅 롱 | assets-3d-publicax | notes `AI 생성` |
+| 7973 | 공공AX Tripo · 스튜디오 H69 금빛 트윈 링렛 | assets-3d-publicax | notes `AI 생성` |
+| 7974 | 공공AX Tripo · 스튜디오 H67 실버 라운드 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7975 | 공공AX Tripo · 스튜디오 H64 흑진주 하이 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7976 | 공공AX Tripo · 스튜디오 H60 청록 로우 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7977 | 공공AX Tripo · 스튜디오 H62 체리 코르크 트윈 | assets-3d-publicax | notes `AI 생성` |
+| 7978 | 공공AX Tripo · 스튜디오 H58 은빛 땋은 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7979 | 공공AX Tripo · 스튜디오 H59 말린 장미 단발 | assets-3d-publicax | notes `AI 생성` |
+| 7980 | 공공AX Tripo · 스튜디오 H57 흑연빛 윙 레이어 | assets-3d-publicax | notes `AI 생성` |
+| 7981 | 공공AX Tripo · 스튜디오 H53 라벤더 헤일로 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 7982 | 공공AX Tripo · 스튜디오 H52 흑청 시스루 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7983 | 공공AX Tripo · 스튜디오 H56 잔홍빛 커튼 컷 | assets-3d-publicax | notes `AI 생성` |
+| 7984 | 공공AX Tripo · 스튜디오 H51 모카 로맨틱 컬 | assets-3d-publicax | notes `AI 생성` |
+| 7985 | 공공AX Tripo · 스튜디오 H48 소다 블런트 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7986 | 공공AX Tripo · 스튜디오 H46 살구 브레이드 크라운 | assets-3d-publicax | notes `AI 생성` |
+| 7987 | 공공AX Tripo · 스튜디오 H49 꿀빛 로우 트윈 | assets-3d-publicax | notes `AI 생성` |
+| 7988 | 공공AX Tripo · 스튜디오 H45 포도빛 트윈 드릴 | assets-3d-publicax | notes `AI 생성` |
+| 7989 | 공공AX Tripo · 스튜디오 H42 비취 리본 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7990 | 공공AX Tripo · 스튜디오 H44 코발트 샤기 컷 | assets-3d-publicax | notes `AI 생성` |
+| 7991 | 공공AX Tripo · 스튜디오 H41 로즈골드 웨이브 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7992 | 공공AX Tripo · 스튜디오 H33 민트 페더 컷 | assets-3d-publicax | notes `AI 생성` |
+| 7993 | 공공AX Tripo · 스튜디오 H39 네온 포인트 보브 | assets-3d-publicax | notes `AI 생성` |
+| 7994 | 공공AX Tripo · 스튜디오 H32 별빛 사이드 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7995 | 공공AX Tripo · 스튜디오 H35 라일락 히메 롱 | assets-3d-publicax | notes `AI 생성` |
+| 7996 | 공공AX Tripo · 스튜디오 H63 은회색 에어 숏 | assets-3d-publicax | notes `AI 생성` |
+| 7997 | 공공AX Tripo · 스튜디오 H65 코랄 플레어 샤그 | assets-3d-publicax | notes `AI 생성` |
+| 7998 | 공공AX Tripo · 스튜디오 H55 별핀 블루 포니 | assets-3d-publicax | notes `AI 생성` |
+| 7999 | 공공AX Tripo · 스튜디오 H61 바닐라 히메 롱 | assets-3d-publicax | notes `AI 생성` |
+| 8000 | 공공AX Tripo · 스튜디오 H50 자두 비대칭 쇼트 | assets-3d-publicax | notes `AI 생성` |
+| 8001 | 공공AX Tripo · 스튜디오 H54 벚꽃 페더 레이어 | assets-3d-publicax | notes `AI 생성` |
+| 8002 | 공공AX Tripo · 스튜디오 H47 은빛 사선 보브 | assets-3d-publicax | notes `AI 생성` |
+| 8003 | 공공AX Tripo · 스튜디오 H40 숲빛 사이드 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 8004 | 공공AX Tripo · 스튜디오 H38 진주 트윈 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 8005 | 공공AX Tripo · 스튜디오 H36 밤색 커튼 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 8006 | 공공AX Tripo · 스튜디오 H37 먹빛 울프 레이어 | assets-3d-publicax | notes `AI 생성` |
+| 8007 | 공공AX Tripo · 스튜디오 H34 복숭아 드릴 트윈 | assets-3d-publicax | notes `AI 생성` |
+| 8008 | 공공AX Tripo · 스튜디오 H96 베리 로우 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8009 | 공공AX Tripo · 스튜디오 H43 진주 더블 번 | assets-3d-publicax | notes `AI 생성` |
+| 8010 | 공공AX Tripo · 스튜디오 H66 밤색 왕관 땋기 | assets-3d-publicax | notes `AI 생성` |
+| 8011 | 공공AX Tripo · 스튜디오 H100 오로라 하이 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8012 | 공공AX Tripo · 스튜디오 H87 자수정 롱 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 8013 | 공공AX Tripo · 스튜디오 H95 에메랄드 사이드 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 8014 | 공공AX Tripo · 스튜디오 H93 자수정 사이드 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8015 | 공공AX Tripo · 스튜디오 H89 로즈 페탈 롱 보브 | assets-3d-publicax | notes `AI 생성` |
+| 8016 | 공공AX Tripo · 스튜디오 H83 실버 리본 트윈 | assets-3d-publicax | notes `AI 생성` |
+| 8017 | 공공AX Tripo · 스튜디오 H86 밀크티 히메컷 | assets-3d-publicax | notes `AI 생성` |
+| 8018 | 공공AX Tripo · 스튜디오 H85 꽃장식 청록 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8019 | 공공AX Tripo · 스튜디오 H82 투톤 잉크 울프 | assets-3d-publicax | notes `AI 생성` |
+| 8020 | 공공AX Tripo · 스튜디오 H84 코랄 하트 보브 | assets-3d-publicax | notes `AI 생성` |
+| 8021 | 공공AX Tripo · 스튜디오 H81 체스넛 사이드 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 8022 | 공공AX Tripo · 스튜디오 F10 작은 포인트 | assets-3d-publicax | notes `AI 생성` |
+| 8023 | 공공AX Tripo · 스튜디오 F09 소프트 다이아 | assets-3d-publicax | notes `AI 생성` |
+| 8024 | 공공AX Tripo · 스튜디오 F08 롱 오벌 | assets-3d-publicax | notes `AI 생성` |
+| 8025 | 공공AX Tripo · 스튜디오 F07 볼륨 치크 | assets-3d-publicax | notes `AI 생성` |
+| 8026 | 공공AX Tripo · 스튜디오 F06 작은 라운드 | assets-3d-publicax | notes `AI 생성` |
+| 8027 | 공공AX Tripo · 스튜디오 F05 슬림 V라인 | assets-3d-publicax | notes `AI 생성` |
+| 8028 | 공공AX Tripo · 스튜디오 F04 부드러운 스퀘어 | assets-3d-publicax | notes `AI 생성` |
+| 8029 | 공공AX Tripo · 스튜디오 F03 맑은 오벌 | assets-3d-publicax | notes `AI 생성` |
+| 8030 | 공공AX Tripo · 스튜디오 F02 소프트 하트 | assets-3d-publicax | notes `AI 생성` |
+| 8031 | 공공AX Tripo · 스튜디오 H31 딸기 리본 트윈루프 | assets-3d-publicax | notes `AI 생성` |
+| 8032 | 공공AX Tripo · 스튜디오 F01 포근한 라운드 | assets-3d-publicax | notes `AI 생성` |
+| 8033 | 공공AX Tripo · 스튜디오 H30 다크 로우 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8034 | 공공AX Tripo · 스튜디오 B30 스타 댄서 | assets-3d-publicax | notes `AI 생성` |
+| 8035 | 공공AX Tripo · 스튜디오 H29 피치 롱 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 8036 | 공공AX Tripo · 스튜디오 E30 나비 사슴 | assets-3d-publicax | notes `AI 생성` |
+| 8037 | 공공AX Tripo · 스튜디오 B29 롤러 팝 | assets-3d-publicax | notes `AI 생성` |
+| 8038 | 공공AX Tripo · 스튜디오 H28 라벤더 사이드 스윕 | assets-3d-publicax | notes `AI 생성` |
+| 8039 | 공공AX Tripo · 스튜디오 E29 부엉이 깃 | assets-3d-publicax | notes `AI 생성` |
+| 8040 | 공공AX Tripo · 스튜디오 B28 장미 곡선 | assets-3d-publicax | notes `AI 생성` |
+| 8041 | 공공AX Tripo · 스튜디오 H27 로즈 로우 트윈테일 | assets-3d-publicax | notes `AI 생성` |
+| 8042 | 공공AX Tripo · 스튜디오 E28 천사 새 | assets-3d-publicax | notes `AI 생성` |
+| 8043 | 공공AX Tripo · 스튜디오 B21 실크 스트레이트 | assets-3d-publicax | notes `AI 생성` |
+| 8044 | 공공AX Tripo · 스튜디오 E27 스라소니 깃털 | assets-3d-publicax | notes `AI 생성` |
+| 8045 | 공공AX Tripo · 스튜디오 H26 브라운 롱 보브 | assets-3d-publicax | notes `AI 생성` |
+| 8046 | 공공AX Tripo · 스튜디오 B20 별빛 롱레그 | assets-3d-publicax | notes `AI 생성` |
+| 8047 | 공공AX Tripo · 스튜디오 E26 물개 리본 | assets-3d-publicax | notes `AI 생성` |
+| 8048 | 공공AX Tripo · 스튜디오 H25 라벤더 트윈 드릴 | assets-3d-publicax | notes `AI 생성` |
+| 8049 | 공공AX Tripo · 스튜디오 E25 양 꽃송이 | assets-3d-publicax | notes `AI 생성` |
+| 8050 | 공공AX Tripo · 스튜디오 B19 새싹 슬림 | assets-3d-publicax | notes `AI 생성` |
+| 8051 | 공공AX Tripo · 스튜디오 H24 핑크 더블 번 | assets-3d-publicax | notes `AI 생성` |
+| 8052 | 공공AX Tripo · 스튜디오 B18 리본 코르셋 | assets-3d-publicax | notes `AI 생성` |
+| 8053 | 공공AX Tripo · 스튜디오 E24 순록 방울 | assets-3d-publicax | notes `AI 생성` |
+| 8054 | 공공AX Tripo · 스튜디오 H23 퍼플 롱 레이어 | assets-3d-publicax | notes `AI 생성` |
+| 8055 | 공공AX Tripo · 스튜디오 B17 베리 쇼트 | assets-3d-publicax | notes `AI 생성` |
+| 8056 | 공공AX Tripo · 스튜디오 H22 화이트 브레이드 헤일로 | assets-3d-publicax | notes `AI 생성` |
+| 8057 | 공공AX Tripo · 스튜디오 E23 말 가죽 | assets-3d-publicax | notes `AI 생성` |
+| 8058 | 공공AX Tripo · 스튜디오 B16 구름 곡선 | assets-3d-publicax | notes `AI 생성` |
+| 8059 | 공공AX Tripo · 스튜디오 H21 피치 사이드 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8060 | 공공AX Tripo · 스튜디오 E22 붉은 여우 꽃 | assets-3d-publicax | notes `AI 생성` |
+| 8061 | 공공AX Tripo · 스튜디오 B27 루나 발키리 | assets-3d-publicax | notes `AI 생성` |
+| 8062 | 공공AX Tripo · 스튜디오 E21 코알라 잎 | assets-3d-publicax | notes `AI 생성` |
+| 8063 | 공공AX Tripo · 스튜디오 H20 라벤더 숏 컷 | assets-3d-publicax | notes `AI 생성` |
+| 8064 | 공공AX Tripo · 스튜디오 B26 꼬마 선장 | assets-3d-publicax | notes `AI 생성` |
+| 8065 | 공공AX Tripo · 스튜디오 E20 판다 매듭 | assets-3d-publicax | notes `AI 생성` |
+| 8066 | 공공AX Tripo · 스튜디오 H19 블런트 하이 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8067 | 공공AX Tripo · 스튜디오 B25 데일리 아이돌 | assets-3d-publicax | notes `AI 생성` |
+| 8068 | 공공AX Tripo · 스튜디오 E19 수달 리본 | assets-3d-publicax | notes `AI 생성` |
+| 8069 | 공공AX Tripo · 스튜디오 H18 라벤더 스파이럴 컬 | assets-3d-publicax | notes `AI 생성` |
+| 8070 | 공공AX Tripo · 스튜디오 B24 백조 무희 | assets-3d-publicax | notes `AI 생성` |
+| 8071 | 공공AX Tripo · 스튜디오 E18 다람쥐 꽃 | assets-3d-publicax | notes `AI 생성` |
+| 8072 | 공공AX Tripo · 스튜디오 H17 업두 롱 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 8073 | 공공AX Tripo · 스튜디오 B23 런웨이 스타 | assets-3d-publicax | notes `AI 생성` |
+| 8074 | 공공AX Tripo · 스튜디오 E17 너구리 도토리 | assets-3d-publicax | notes `AI 생성` |
+| 8075 | 공공AX Tripo · 스튜디오 H16 네이비 라운드 보브 | assets-3d-publicax | notes `AI 생성` |
+| 8076 | 공공AX Tripo · 스튜디오 B22 버들 요정 | assets-3d-publicax | notes `AI 생성` |
+| 8077 | 공공AX Tripo · 스튜디오 H15 다크 리본 트윈테일 | assets-3d-publicax | notes `AI 생성` |
+| 8078 | 공공AX Tripo · 스튜디오 E16 표범 장식 | assets-3d-publicax | notes `AI 생성` |
+| 8079 | 공공AX Tripo · 스튜디오 B15 복숭아 하이힙 | assets-3d-publicax | notes `AI 생성` |
+| 8080 | 공공AX Tripo · 스튜디오 H14 사이드 브레이드 | assets-3d-publicax | notes `AI 생성` |
+| 8081 | 공공AX Tripo · 스튜디오 E15 호랑이 골드 | assets-3d-publicax | notes `AI 생성` |
+| 8082 | 공공AX Tripo · 스튜디오 B12 아이스 리본 | assets-3d-publicax | notes `AI 생성` |
+| 8083 | 공공AX Tripo · 스튜디오 H13 핑크 셰기 컷 | assets-3d-publicax | notes `AI 생성` |
+| 8084 | 공공AX Tripo · 스튜디오 E14 박쥐 리본 | assets-3d-publicax | notes `AI 생성` |
+| 8085 | 공공AX Tripo · 스튜디오 B11 숲속 레인저 | assets-3d-publicax | notes `AI 생성` |
+| 8086 | 공공AX Tripo · 스튜디오 H12 브레이드 트윈테일 | assets-3d-publicax | notes `AI 생성` |
+| 8087 | 공공AX Tripo · 스튜디오 E13 보라 드래곤 | assets-3d-publicax | notes `AI 생성` |
+| 8088 | 공공AX Tripo · 스튜디오 B10 웨이브 아이돌 | assets-3d-publicax | notes `AI 생성` |
+| 8089 | 공공AX Tripo · 스튜디오 H11 레이어드 울프 컷 | assets-3d-publicax | notes `AI 생성` |
+| 8090 | 공공AX Tripo · 스튜디오 E12 장식 숫양 | assets-3d-publicax | notes `AI 생성` |
+| 8091 | 공공AX Tripo · 스튜디오 B09 달빛 기사 | assets-3d-publicax | notes `AI 생성` |
+| 8092 | 공공AX Tripo · 스튜디오 H10 로즈 하이 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8093 | 공공AX Tripo · 스튜디오 E11 꽃 염소 | assets-3d-publicax | notes `AI 생성` |
+| 8094 | 공공AX Tripo · 스튜디오 B08 캣 스텝 | assets-3d-publicax | notes `AI 생성` |
+| 8095 | 공공AX Tripo · 스튜디오 H09 더블 번 컬 | assets-3d-publicax | notes `AI 생성` |
+| 8096 | 공공AX Tripo · 스튜디오 E10 얼룩 송아지 | assets-3d-publicax | notes `AI 생성` |
+| 8097 | 공공AX Tripo · 스튜디오 B07 리듬 리본 | assets-3d-publicax | notes `AI 생성` |
+| 8098 | 공공AX Tripo · 스튜디오 E09 늘어진 토끼 | assets-3d-publicax | notes `AI 생성` |
+| 8099 | 공공AX Tripo · 스튜디오 H08 로우 사이드 포니 | assets-3d-publicax | notes `AI 생성` |
+| 8100 | 공공AX Tripo · 스튜디오 B06 요정 발레 | assets-3d-publicax | notes `AI 생성` |
+| 8101 | 공공AX Tripo · 스튜디오 E08 생쥐 벨 | assets-3d-publicax | notes `AI 생성` |
+| 8102 | 공공AX Tripo · 스튜디오 H07 피치 라운드 보브 | assets-3d-publicax | notes `AI 생성` |
+| 8103 | 공공AX Tripo · 스튜디오 B05 치어 스텝 | assets-3d-publicax | notes `AI 생성` |
+| 8104 | 공공AX Tripo · 스튜디오 E07 강아지 가죽 | assets-3d-publicax | notes `AI 생성` |
+| 8105 | 공공AX Tripo · 스튜디오 H06 퍼플 픽시 | assets-3d-publicax | notes `AI 생성` |
+| 8106 | 공공AX Tripo · 스튜디오 B04 작은 복숭아 | assets-3d-publicax | notes `AI 생성` |
+| 8107 | 공공AX Tripo · 스튜디오 E06 늑대 체인 | assets-3d-publicax | notes `AI 생성` |
+| 8108 | 공공AX Tripo · 스튜디오 H05 플라워 브레이드 번 | assets-3d-publicax | notes `AI 생성` |
+| 8109 | 공공AX Tripo · 스튜디오 E05 사슴 꽃가지 | assets-3d-publicax | notes `AI 생성` |
+| 8110 | 공공AX Tripo · 스튜디오 B03 콩알 직선 | assets-3d-publicax | notes `AI 생성` |
+| 8111 | 공공AX Tripo · 스튜디오 H04 라벤더 소프트 웨이브 | assets-3d-publicax | notes `AI 생성` |
+| 8112 | 공공AX Tripo · 스튜디오 E04 곰 체크 리본 | assets-3d-publicax | notes `AI 생성` |
+| 8113 | 공공AX Tripo · 스튜디오 H03 리본 트윈테일 | assets-3d-publicax | notes `AI 생성` |
+| 8114 | 공공AX Tripo · 스튜디오 B02 미니 리본 | assets-3d-publicax | notes `AI 생성` |
+| 8115 | 공공AX Tripo · 스튜디오 B14 달빛 모래시계 | assets-3d-publicax | notes `AI 생성` |
+| 8116 | 공공AX Tripo · 스튜디오 H02 다크 롱 스트레이트 | assets-3d-publicax | notes `AI 생성` |
+| 8117 | 공공AX Tripo · 스튜디오 E03 흰 토끼 방울 | assets-3d-publicax | notes `AI 생성` |
+| 8118 | 공공AX Tripo · 스튜디오 B13 하트 라인 | assets-3d-publicax | notes `AI 생성` |
+| 8119 | 공공AX Tripo · 스튜디오 H01 핑크 플러피 보브 | assets-3d-publicax | notes `AI 생성` |
+| 8120 | 공공AX Tripo · 스튜디오 E02 여우 매듭 | assets-3d-publicax | notes `AI 생성` |
+| 8121 | 공공AX Tripo · 스튜디오 B01 포켓 팝 | assets-3d-publicax | notes `AI 생성` |
+| 8122 | 공공AX Tripo · 스튜디오 E01 검은 고양이 방울 | assets-3d-publicax | notes `AI 생성` |
+| 8123 | 공공AX Tripo · 애니메이션 소녀 · 12월 6일 | assets-3d-publicax | notes `AI 생성` |
+| 8124 | 공공AX Tripo · 플럼 아케이드 V2 | assets-3d-publicax | notes `AI 생성` |
+| 8125 | 공공AX Tripo · 잉크 매그파이 | assets-3d-publicax | notes `AI 생성` |
+| 8126 | 공공AX Tripo · 라임 쿠리어 | assets-3d-publicax | notes `AI 생성` |
+| 8127 | 공공AX Tripo · 플럼 아케이드 | assets-3d-publicax | notes `AI 생성` |
+| 8128 | 공공AX Tripo · 체리 라디오 | assets-3d-publicax | notes `AI 생성` |
+| 8129 | 공공AX Tripo · VT30 16 밤색 빵연구원 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8130 | 공공AX Tripo · VT30 14 청록 도서관 사서 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8131 | 공공AX Tripo · VT30 11 산호 수족관 해설사 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8132 | 공공AX Tripo · VT30 13 복숭아 바람연 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8133 | 공공AX Tripo · VT30 12 자두 시계수리공 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8134 | 공공AX Tripo · VT30 19 회색 여우철도원 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8135 | 공공AX Tripo · VT30 11 산호 수족관 해설사 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8136 | 공공AX Tripo · VT30 19 회색 여우철도원 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8137 | 공공AX Tripo · VT30 12 자두 시계수리공 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8138 | 공공AX Tripo · VT30 13 복숭아 바람연 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8139 | 공공AX Tripo · VT30 15 레몬 구름기상캐스터 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8140 | 공공AX Tripo · VT30 16 밤색 빵연구원 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8141 | 공공AX Tripo · VT30 15 레몬 구름기상캐스터 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8142 | 공공AX Tripo · VT30 17 보라 해저전보원 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8143 | 공공AX Tripo · VT30 20 하늘색 정원천문가 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8144 | 공공AX Tripo · VT30 15 레몬 구름기상캐스터 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8145 | 공공AX Tripo · VT30 14 청록 도서관 사서 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8146 | 공공AX Tripo · VT30 17 보라 해저전보원 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8147 | 공공AX Tripo · VT30 17 보라 해저전보원 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8148 | 공공AX Tripo · VT30 13 복숭아 바람연 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8149 | 공공AX Tripo · VT30 18 장미 유리공예가 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8150 | 공공AX Tripo · VT30 19 회색 여우철도원 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8151 | 공공AX Tripo · VT30 18 장미 유리공예가 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8152 | 공공AX Tripo · VT30 12 자두 시계수리공 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8153 | 공공AX Tripo · VT30 20 하늘색 정원천문가 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8154 | 공공AX Tripo · VT30 18 장미 유리공예가 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8155 | 공공AX Tripo · VT30 16 밤색 빵연구원 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8156 | 공공AX Tripo · VT30 14 청록 도서관 사서 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8157 | 공공AX Tripo · VT30 20 하늘색 정원천문가 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8158 | 공공AX Tripo · VT30 11 산호 수족관 해설사 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8159 | 공공AX Tripo · VT30 06 라임 정원사 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8160 | 공공AX Tripo · VT30 07 코발트 우체부 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8161 | 공공AX Tripo · VT30 06 라임 정원사 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8162 | 공공AX Tripo · VT30 10 버터 소나무 음악가 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8163 | 공공AX Tripo · VT30 07 코발트 우체부 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8164 | 공공AX Tripo · VT30 08 살구 도예가 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8165 | 공공AX Tripo · VT30 08 살구 도예가 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8166 | 공공AX Tripo · VT30 07 코발트 우체부 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8167 | 공공AX Tripo · VT30 09 은하 지도제작자 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8168 | 공공AX Tripo · VT30 10 버터 소나무 음악가 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8169 | 공공AX Tripo · VT30 09 은하 지도제작자 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8170 | 공공AX Tripo · VT30 09 은하 지도제작자 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8171 | 공공AX Tripo · VT30 10 버터 소나무 음악가 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8172 | 공공AX Tripo · VT30 08 살구 도예가 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8173 | 공공AX Tripo · VT30 06 라임 정원사 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8174 | 공공AX Tripo · VT30 04 허니 탐정 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8175 | 공공AX Tripo · VT30 05 아쿠아 젤리 아이돌 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8176 | 공공AX Tripo · VT30 04 허니 탐정 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8177 | 공공AX Tripo · VT30 04 허니 탐정 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8178 | 공공AX Tripo · VT30 05 아쿠아 젤리 아이돌 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8179 | 공공AX Tripo · VT30 02 민트 구름토끼 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8180 | 공공AX Tripo · VT30 05 아쿠아 젤리 아이돌 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8181 | 공공AX Tripo · VT30 02 민트 구름토끼 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8182 | 공공AX Tripo · VT30 02 민트 구름토끼 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8183 | 공공AX Tripo · VT30 03 라일락 달마녀 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8184 | 공공AX Tripo · VT30 03 라일락 달마녀 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8185 | 공공AX Tripo · VT30 03 라일락 달마녀 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8186 | 공공AX Tripo · VT30 28 연보라 우편천문대원 | assets-3d-publicax | notes `AI 생성` |
+| 8187 | 공공AX Tripo · VT30 29 카키 열대식물 큐레이터 | assets-3d-publicax | notes `AI 생성` |
+| 8188 | 공공AX Tripo · VT30 24 백합 수면연구자 | assets-3d-publicax | notes `AI 생성` |
+| 8189 | 공공AX Tripo · VT30 30 은빛 북극항해사 | assets-3d-publicax | notes `AI 생성` |
+| 8190 | 공공AX Tripo · VT30 27 유자 등대지기 | assets-3d-publicax | notes `AI 생성` |
+| 8191 | 공공AX Tripo · VT30 26 은방울 숲의사 | assets-3d-publicax | notes `AI 생성` |
+| 8192 | 공공AX Tripo · VT30 25 주홍 사막기록원 | assets-3d-publicax | notes `AI 생성` |
+| 8193 | 공공AX Tripo · VT30 23 호박 숲목수 | assets-3d-publicax | notes `AI 생성` |
+| 8194 | 공공AX Tripo · VT30 22 청람 라디오 작가 | assets-3d-publicax | notes `AI 생성` |
+| 8195 | 공공AX Tripo · VT30 21 철빛 산악구조대원 | assets-3d-publicax | notes `AI 생성` |
+| 8196 | 공공AX Tripo · VT30 01 피치 네코 의상 | assets-3d-publicax | notes `AI 생성` |
+| 8197 | 공공AX Tripo · VT30 01 피치 네코 헤어 | assets-3d-publicax | notes `AI 생성` |
+| 8198 | 공공AX Tripo · VT30 01 피치 네코 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8199 | 공공AX Tripo · 에뭉 차콜 · 풍성한 곱슬머리 | assets-3d-publicax | notes `AI 생성` |
+| 8200 | 공공AX Tripo · 에뭉 차콜 · 둥근 중단발 | assets-3d-publicax | notes `AI 생성` |
+| 8201 | 공공AX Tripo · 에뭉 차콜 · 셀 셰이딩 | assets-3d-publicax | notes `AI 생성` |
+| 8202 | 공공AX Tripo · 에뭉 차콜 · 가벼운 앞머리 | assets-3d-publicax | notes `AI 생성` |
+| 8203 | 공공AX Tripo · 에뭉 · 머리 포함 전신 | assets-3d-publicax | notes `AI 생성` |
+| 8204 | 공공AX Tripo · 에뭉 · 남성 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8205 | 공공AX Tripo · 에뭉 · 소년 얼굴 | assets-3d-publicax | notes `AI 생성` |
+| 8206 | 공공AX Tripo · 에뭉 차콜 · 짧은 앞머리 | assets-3d-publicax | notes `AI 생성` |
+| 8207 | 공공AX Tripo · 에뭉 팬 햄스터 02 | assets-3d-publicax | notes `AI 생성` |
+| 8208 | 공공AX Tripo · 에뭉 팬 햄스터 01 | assets-3d-publicax | notes `AI 생성` |
+| 8209 | 공공AX Tripo · 에뭉 · 차콜 슬랙스 | assets-3d-publicax | notes `AI 생성` |
+| 8210 | 공공AX Tripo · 에뭉 · 네이비 재킷 | assets-3d-publicax | notes `AI 생성` |
+| 8211 | 공공AX Tripo · 에뭉 실버 · 울프컷 02 | assets-3d-publicax | notes `AI 생성` |
+| 8212 | 공공AX Tripo · 에뭉 · 애니메이션 바디 | assets-3d-publicax | notes `AI 생성` |
+| 8213 | 공공AX Tripo · 에뭉 실버 · 울프컷 01 | assets-3d-publicax | notes `AI 생성` |
+| 8214 | 공공AX Tripo · 현대식 2층 주택 | assets-3d-publicax | notes `AI 생성` |
+| 8215 | 공공AX Tripo · 산호색 코티지 | assets-3d-publicax | notes `AI 생성` |
+| 8216 | 공공AX Tripo · 미니 여성 캐릭터 | assets-3d-publicax | notes `AI 생성` |
+| 8217 | 공공AX Tripo · 마을 안내 키오스크 | assets-3d-publicax | notes `AI 생성` |
+| 8218 | 공공AX Tripo · 한국형 현대 주택 | assets-3d-publicax | notes `AI 생성` |
+| 8219 | 공공AX Tripo · 모루 · 소년 리깅 | assets-3d-publicax | notes `AI 생성` |
+| 8220 | 공공AX Tripo · 큐트 C · 라일락 버니 | assets-3d-publicax | notes `AI 생성` |
+| 8221 | 공공AX Tripo · 큐트 B · 밀크 블루 | assets-3d-publicax | notes `AI 생성` |
+| 8222 | 공공AX Tripo · 큐트 A · 로즈 네코 | assets-3d-publicax | notes `AI 생성` |
+| 8223 | 공공AX Tripo · 로즈 · 리깅 연구 | assets-3d-publicax | notes `AI 생성` |
+| 8224 | 공공AX Tripo · 조경수 | assets-3d-publicax | notes `AI 생성` |
+| 8225 | 공공AX Tripo · 소형 세단 · A | assets-3d-publicax | notes `AI 생성` |
+| 8226 | 공공AX Tripo · 소형 세단 · B | assets-3d-publicax | notes `AI 생성` |
+| 8227 | 공공AX Tripo · 아파트 14층 · A | assets-3d-publicax | notes `AI 생성` |
+| 8228 | 공공AX Tripo · 아파트 14층 · B | assets-3d-publicax | notes `AI 생성` |
+| 8229 | 공공AX Tripo · 동네 3층 건물 · A | assets-3d-publicax | notes `AI 생성` |
+| 8230 | 공공AX Tripo · 동네 3층 건물 · B | assets-3d-publicax | notes `AI 생성` |
+| 8231 | 공공AX Tripo · 동네 3층 건물 · C | assets-3d-publicax | notes `AI 생성` |
+| 8232 | 공공AX Tripo · 동네 3층 건물 · D | assets-3d-publicax | notes `AI 생성` |
+| 8233 | 공공AX Tripo · 소형 세단 4K | assets-3d-publicax | notes `AI 생성` |
+| 8234 | 공공AX Tripo · 아파트 4K | assets-3d-publicax | notes `AI 생성` |
+| 8235 | 공공AX Tripo · 저층 벽돌 건물 4K | assets-3d-publicax | notes `AI 생성` |
+| 8236 | 공공AX Tripo · 청색 상의 인물 · T 포즈 | assets-3d-publicax | notes `AI 생성` |
 
 - notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 18건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
 - preview가 없는 행: 583건

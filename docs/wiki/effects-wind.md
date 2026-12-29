@@ -1,21 +1,36 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9e3d7abc80d826a299dbf63e9da8cad1a4506a2e`
+> generated from `catalog.csv@e015289c1633a12ffc50e8f6bd29f8407cd9506c`
 
 # 바람 이펙트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-효과 종류 `wind`(바람)에 해당하는 에셋 **27개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
+효과 종류 `wind`(바람)에 해당하는 에셋 **42개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
 라이브러리에서 보기: [?fx=wind](https://sigco3111.github.io/game-asset-catalog/?fx=wind)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 27행 (전체 27개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 42행 (전체 42개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [공공AX Tripo · VT30 13 복숭아 바람연 바디](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-305.zip) | `character-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/tripo-v1/tripo-305.zip) | 2026-12-29 |
+| [공공AX Tripo · VT30 13 복숭아 바람연 의상](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-321.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/tripo-v1/tripo-321.zip) | 2026-12-29 |
+| [공공AX Tripo · VT30 13 복숭아 바람연 헤어](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-311.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | O | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/tripo-v1/tripo-311.zip) | 2026-12-29 |
+| [공공AX 온담시 · 고리 달의 첫 기차 야외 스크린](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN05.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-cin05.zip) | 2026-12-29 |
+| [공공AX 온담시 · 다홍빛 영화관 두 자리](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN04.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-cin04.zip) | 2026-12-29 |
+| [공공AX 온담시 · 달콤한 팝콘 손수레](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN06.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-cin06.zip) | 2026-12-29 |
+| [공공AX 온담시 · 바닷바람 관측대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O18.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-o18.zip) | 2026-12-29 |
+| [공공AX 온담시 · 바람결 줄무늬 해먹](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P19.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-p19.zip) | 2026-12-29 |
+| [공공AX 온담시 · 별 무리 바람 조각](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL19.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-byl19.zip) | 2026-12-29 |
+| [공공AX 온담시 · 보리바람 방앗간](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/S07.zip) | `building-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-s07.zip) | 2026-12-29 |
+| [공공AX 온담시 · 솔바람 두 릴 영사기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN01.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-cin01.zip) | 2026-12-29 |
+| [공공AX 온담시 · 솔바람 영화제 매표소](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN03.zip) | `building-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-cin03.zip) | 2026-12-29 |
+| [공공AX 온담시 · 솔바람 영화제 슬레이트](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN02.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-cin02.zip) | 2026-12-29 |
+| [공공AX 온담시 · 잎새 풍력 가로등](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R10.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-r10.zip) | 2026-12-29 |
+| [공공AX 온담시 · 햇솔 바람발전기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R01.zip) | `model-3d` | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-publicax/releases/download/ondam-v1/ondam-r01.zip) | 2026-12-29 |
 | [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | `sfx` | Kiara Marku | 퍼블릭 도메인 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/castle-above-clouds-sfx/castle-above-clouds-sfx.zip) | 2026-12-28 |
 | [모션 랩 화산·납골당·설원 월드 코드 (Three.js 지형·불·조명)](https://patch.gg/blendi/motion-lab) | `other` | Patch (@blendi) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-code/raw/main/motion-lab-world-code/motion-lab-world-code.zip) | 2026-12-28 |
 | [Poly Haven Mpumalanga Veld (HDRI)](https://polyhaven.com/a/mpumalanga_veld) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-mpumalanga_veld-v1/polyhaven-mpumalanga_veld.zip) | 2026-12-17 |

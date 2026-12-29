@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@08a2aff1a743bfb9a228a6bca987c9b51483f0a1`
+> generated from `catalog.csv@7ad317bdc2b43a8ea271141df8c1966eae62b9ae`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 우편 분류원](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-letter-sorter-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 해바라기 안내원](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-sunflower-guide-128-64.zip) | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-leading-lady/1960s-leading-lady.zip) | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip) | 2026-12-29 |
@@ -112,4 +113,3 @@
 | [NVIDIA SimReady · bandage\_medical\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/bandage-medical-a01.zip) | 2026-12-29 |
 | [NVIDIA SimReady · bandage\_medical\_a03](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/bandage-medical-a03.zip) | 2026-12-29 |
 | [NVIDIA SimReady · bandage\_medical\_a04](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/bandage-medical-a04.zip) | 2026-12-29 |
-| [NVIDIA SimReady · barrier\_fence\_metal\_a02](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/barrier-fence-metal-a02.zip) | 2026-12-29 |

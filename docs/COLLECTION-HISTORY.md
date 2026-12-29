@@ -1,3 +1,159 @@
+### AUTO-20261229-12 자동 수집 등록 (38팩, 2026-12-29 12:42 KST)
+
+- 팩: Berlin New-Build Apartment House (slug berlin-new-build-apartment-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9
+- 저장: assets-3d-polyfork berlin-new-build-apartment-house/berlin-new-build-apartment-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Berlin WBS 70 Plattenbau Slab (slug berlin-wbs-70-plattenbau-slab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271
+- 저장: assets-3d-polyfork berlin-wbs-70-plattenbau-slab/berlin-wbs-70-plattenbau-slab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Copper Ore Chunk (slug copper-ore-chunk), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/copper-ore-chunk-258509
+- 저장: assets-3d-polyfork copper-ore-chunk/copper-ore-chunk.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Copper Ore Deposit (slug copper-ore-deposit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/copper-ore-deposit-d5e58b
+- 저장: assets-3d-polyfork copper-ore-deposit/copper-ore-deposit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Coral Bommie (slug coral-bommie), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coral-bommie-772b22
+- 저장: assets-3d-polyfork coral-bommie/coral-bommie.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Coral Frag Plug (slug coral-frag-plug), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coral-frag-plug-700f7d
+- 저장: assets-3d-polyfork coral-frag-plug/coral-frag-plug.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Coral Frag Rack (slug coral-frag-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coral-frag-rack-a0e7f9
+- 저장: assets-3d-polyfork coral-frag-rack/coral-frag-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Coral Pinnacle (slug coral-pinnacle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coral-pinnacle-0d9756
+- 저장: assets-3d-polyfork coral-pinnacle/coral-pinnacle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Coral Reef Terrain (slug coral-reef-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coral-reef-terrain-282969
+- 저장: assets-3d-polyfork coral-reef-terrain/coral-reef-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Coral Rubble Seabed Tile (slug coral-rubble-seabed-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coral-rubble-seabed-tile-772a1f
+- 저장: assets-3d-polyfork coral-rubble-seabed-tile/coral-rubble-seabed-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Coralline Encrusting Patch (slug coralline-encrusting-patch), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coralline-encrusting-patch-9c403a
+- 저장: assets-3d-polyfork coralline-encrusting-patch/coralline-encrusting-patch.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Cordwood Pile (slug cordwood-pile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cordwood-pile-b5229b
+- 저장: assets-3d-polyfork cordwood-pile/cordwood-pile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Core Drill Rig (slug core-drill-rig), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/core-drill-rig-3b355e
+- 저장: assets-3d-polyfork core-drill-rig/core-drill-rig.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Core Rulebook (slug core-rulebook), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/core-rulebook-4aedc7
+- 저장: assets-3d-polyfork core-rulebook/core-rulebook.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corked Potion Vial (slug corked-potion-vial), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corked-potion-vial-a6e7e9
+- 저장: assets-3d-polyfork corked-potion-vial/corked-potion-vial.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corn Cob (slug corn-cob), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corn-cob-769fd8
+- 저장: assets-3d-polyfork corn-cob/corn-cob.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corn Crop (slug corn-crop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corn-crop-b71f2f
+- 저장: assets-3d-polyfork corn-crop/corn-crop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corn Maze Wall Run (slug corn-maze-wall-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corn-maze-wall-run-22b0da
+- 저장: assets-3d-polyfork corn-maze-wall-run/corn-maze-wall-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corner Botequim Building (slug corner-botequim-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-botequim-building-d9b14f
+- 저장: assets-3d-polyfork corner-botequim-building/corner-botequim-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corner Flag (slug corner-flag), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-flag-0b43b0
+- 저장: assets-3d-polyfork corner-flag/corner-flag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corner Restaurant Unit (slug corner-restaurant-unit), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-restaurant-unit-d85304
+- 저장: assets-3d-polyfork corner-restaurant-unit/corner-restaurant-unit.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corner Shop (slug corner-shop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-shop-5aec8c
+- 저장: assets-3d-polyfork corner-shop/corner-shop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corner Shophouse (slug corner-shophouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-shophouse-ad15c2
+- 저장: assets-3d-polyfork corner-shophouse/corner-shophouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corner Tenement (slug corner-tenement), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-tenement-92fb62
+- 저장: assets-3d-polyfork corner-tenement/corner-tenement.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corner Yagura Turret (slug corner-yagura-turret), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corner-yagura-turret-950468
+- 저장: assets-3d-polyfork corner-yagura-turret/corner-yagura-turret.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corral Fence Run (slug corral-fence-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corral-fence-run-163ad7
+- 저장: assets-3d-polyfork corral-fence-run/corral-fence-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corralero Horse (slug corralero-horse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corralero-horse-313f1a
+- 저장: assets-3d-polyfork corralero-horse/corralero-horse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Correo Central, Santiago (slug correo-central-santiago), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/correo-central-santiago-68f172
+- 저장: assets-3d-polyfork correo-central-santiago/correo-central-santiago.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corridor Corner (slug corridor-corner), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corridor-corner-8661f8
+- 저장: assets-3d-polyfork corridor-corner/corridor-corner.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corridor Handrail Run (slug corridor-handrail-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corridor-handrail-run-cc6555
+- 저장: assets-3d-polyfork corridor-handrail-run/corridor-handrail-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corridor Section (slug corridor-section), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corridor-section-ca3da4
+- 저장: assets-3d-polyfork corridor-section/corridor-section.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corridor T Junction (slug corridor-t-junction), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corridor-t-junction-237109
+- 저장: assets-3d-polyfork corridor-t-junction/corridor-t-junction.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corroded Drum (slug corroded-drum), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corroded-drum-fc75cf
+- 저장: assets-3d-polyfork corroded-drum/corroded-drum.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corrugated awning (slug corrugated-awning), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corrugated-awning-e758eb
+- 저장: assets-3d-polyfork corrugated-awning/corrugated-awning.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Corrugated Grain Bin (slug corrugated-grain-bin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/corrugated-grain-bin-5a86d5
+- 저장: assets-3d-polyfork corrugated-grain-bin/corrugated-grain-bin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Costanera Center Retail Mall Podium (slug costanera-center-retail-mall-podium), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/costanera-center-retail-mall-26a1bb
+- 저장: assets-3d-polyfork costanera-center-retail-mall-podium/costanera-center-retail-mall-podium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Costume Rack (slug costume-rack), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/costume-rack-fb89ad
+- 저장: assets-3d-polyfork costume-rack/costume-rack.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 팩: Oude Kerk, Amsterdam (slug oude-kerk-amsterdam), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/oude-kerk-amsterdam-fc0772
+- 저장: assets-3d-polyfork oude-kerk-amsterdam/oude-kerk-amsterdam.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 7132→7170, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261229-05 자동 수집 등록 (3팩, 2026-12-29 05:49 KST)
 
 - 팩: Berlin Currywurst Stand (slug berlin-currywurst-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork

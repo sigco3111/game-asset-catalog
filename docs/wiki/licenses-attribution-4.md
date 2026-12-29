@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4c3611a22eee3567c0820ccf3149eab5f7e9590f`
+> generated from `catalog.csv@9e3d7abc80d826a299dbf63e9da8cad1a4506a2e`
 
 # 표기가 필요한 에셋 (4쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1929개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1967개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · **4쪽** · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1929개).
+현재 쪽: 400행 (전체 1967개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Agile Starfighter](https://polyfork.dev/asset/agile-starfighter-89805f) | Polyfork | CC-BY 4.0 | Agile Starfighter by Polyfork (https://polyfork.dev/asset/agile-starfighter-89805f), CC BY 4.0 | 2026-12-18 |
+| [Agility Bag Set](https://polyfork.dev/asset/agility-bag-set-e25fcd) | Polyfork | CC-BY 4.0 | Agility Bag Set by Polyfork (https://polyfork.dev/asset/agility-bag-set-e25fcd), CC BY 4.0 | 2026-12-18 |
+| [Agility Ladder](https://polyfork.dev/asset/agility-ladder-2a8267) | Polyfork | CC-BY 4.0 | Agility Ladder by Polyfork (https://polyfork.dev/asset/agility-ladder-2a8267), CC BY 4.0 | 2026-12-18 |
+| [Ahu Platform Bay](https://polyfork.dev/asset/ahu-platform-bay-ffe2b7) | Polyfork | CC-BY 4.0 | Ahu Platform Bay by Polyfork (https://polyfork.dev/asset/ahu-platform-bay-ffe2b7), CC BY 4.0 | 2026-12-18 |
+| [Air Ambulance Helicopter](https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc) | Polyfork | CC-BY 4.0 | Air Ambulance Helicopter by Polyfork (https://polyfork.dev/asset/air-ambulance-helicopter-ed9acc), CC BY 4.0 | 2026-12-18 |
+| [Air and Water Post](https://polyfork.dev/asset/air-and-water-post-44487a) | Polyfork | CC-BY 4.0 | Air and Water Post by Polyfork (https://polyfork.dev/asset/air-and-water-post-44487a), CC BY 4.0 | 2026-12-18 |
+| [Air Shower Airlock Cabin](https://polyfork.dev/asset/air-shower-airlock-cabin-ed83ae) | Polyfork | CC-BY 4.0 | Air Shower Airlock Cabin by Polyfork (https://polyfork.dev/asset/air-shower-airlock-cabin-ed83ae), CC BY 4.0 | 2026-12-18 |
+| [Air Traffic Radar Mast](https://polyfork.dev/asset/air-traffic-radar-mast-3e5642) | Polyfork | CC-BY 4.0 | Air Traffic Radar Mast by Polyfork (https://polyfork.dev/asset/air-traffic-radar-mast-3e5642), CC BY 4.0 | 2026-12-18 |
+| [Air-Con Unit](https://polyfork.dev/asset/air-con-unit-9fadc2) | Polyfork | CC-BY 4.0 | Air-Con Unit by Polyfork (https://polyfork.dev/asset/air-con-unit-9fadc2), CC BY 4.0 | 2026-12-18 |
+| [Aircraft Maintenance Engineer](https://polyfork.dev/asset/aircraft-maintenance-engineer-8bd28d) | Polyfork | CC-BY 4.0 | Aircraft Maintenance Engineer by Polyfork (https://polyfork.dev/asset/aircraft-maintenance-engineer-8bd28d), CC BY 4.0 | 2026-12-18 |
+| [Aircrew Pilot](https://polyfork.dev/asset/aircrew-pilot-e6b732) | Polyfork | CC-BY 4.0 | Aircrew Pilot by Polyfork (https://polyfork.dev/asset/aircrew-pilot-e6b732), CC BY 4.0 | 2026-12-18 |
+| [Airfield Control Tower](https://polyfork.dev/asset/airfield-control-tower-ab8d3e) | Polyfork | CC-BY 4.0 | Airfield Control Tower by Polyfork (https://polyfork.dev/asset/airfield-control-tower-ab8d3e), CC BY 4.0 | 2026-12-18 |
+| [Airline Pilot](https://polyfork.dev/asset/airline-pilot-63226a) | Polyfork | CC-BY 4.0 | Airline Pilot by Polyfork (https://polyfork.dev/asset/airline-pilot-63226a), CC BY 4.0 | 2026-12-18 |
+| [Airlock End Cap](https://polyfork.dev/asset/airlock-end-cap-acee1d) | Polyfork | CC-BY 4.0 | Airlock End Cap by Polyfork (https://polyfork.dev/asset/airlock-end-cap-acee1d), CC BY 4.0 | 2026-12-18 |
+| [Airport Crash Tender](https://polyfork.dev/asset/airport-crash-tender-2422ba) | Polyfork | CC-BY 4.0 | Airport Crash Tender by Polyfork (https://polyfork.dev/asset/airport-crash-tender-2422ba), CC BY 4.0 | 2026-12-18 |
+| [Airport Fire Station](https://polyfork.dev/asset/airport-fire-station-92c6b7) | Polyfork | CC-BY 4.0 | Airport Fire Station by Polyfork (https://polyfork.dev/asset/airport-fire-station-92c6b7), CC BY 4.0 | 2026-12-18 |
+| [Airport Hotel](https://polyfork.dev/asset/airport-hotel-1a1e0a) | Polyfork | CC-BY 4.0 | Airport Hotel by Polyfork (https://polyfork.dev/asset/airport-hotel-1a1e0a), CC BY 4.0 | 2026-12-18 |
+| [Airport Security Officer](https://polyfork.dev/asset/airport-security-officer-8fd38a) | Polyfork | CC-BY 4.0 | Airport Security Officer by Polyfork (https://polyfork.dev/asset/airport-security-officer-8fd38a), CC BY 4.0 | 2026-12-18 |
+| [Airport Terrain](https://polyfork.dev/asset/airport-terrain-0871f3) | Polyfork | CC-BY 4.0 | Airport Terrain by Polyfork (https://polyfork.dev/asset/airport-terrain-0871f3), CC BY 4.0 | 2026-12-18 |
+| [Airside Service Road Tile](https://polyfork.dev/asset/airside-service-road-tile-f644dd) | Polyfork | CC-BY 4.0 | Airside Service Road Tile by Polyfork (https://polyfork.dev/asset/airside-service-road-tile-f644dd), CC BY 4.0 | 2026-12-18 |
+| [Airstairs Truck](https://polyfork.dev/asset/airstairs-truck-de0f4b) | Polyfork | CC-BY 4.0 | Airstairs Truck by Polyfork (https://polyfork.dev/asset/airstairs-truck-de0f4b), CC BY 4.0 | 2026-12-18 |
+| [Aisle Dome Safety Mirror](https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00) | Polyfork | CC-BY 4.0 | Aisle Dome Safety Mirror by Polyfork (https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00), CC BY 4.0 | 2026-12-18 |
+| [Akja Rescue Sledge](https://polyfork.dev/asset/akja-rescue-sledge-a3727f) | Polyfork | CC-BY 4.0 | Akja Rescue Sledge by Polyfork (https://polyfork.dev/asset/akja-rescue-sledge-a3727f), CC BY 4.0 | 2026-12-18 |
+| [Alchemy Flask](https://polyfork.dev/asset/alchemy-flask-b1b4fb) | Polyfork | CC-BY 4.0 | Alchemy Flask by Polyfork (https://polyfork.dev/asset/alchemy-flask-b1b4fb), CC BY 4.0 | 2026-12-18 |
+| [Alchemy Workbench](https://polyfork.dev/asset/alchemy-workbench-117b73) | Polyfork | CC-BY 4.0 | Alchemy Workbench by Polyfork (https://polyfork.dev/asset/alchemy-workbench-117b73), CC BY 4.0 | 2026-12-18 |
+| [Alcove Bookcase](https://polyfork.dev/asset/alcove-bookcase-83894d) | Polyfork | CC-BY 4.0 | Alcove Bookcase by Polyfork (https://polyfork.dev/asset/alcove-bookcase-83894d), CC BY 4.0 | 2026-12-18 |
+| [Alebrije](https://polyfork.dev/asset/alebrije-ea2ca0) | Polyfork | CC-BY 4.0 | Alebrije by Polyfork (https://polyfork.dev/asset/alebrije-ea2ca0), CC BY 4.0 | 2026-12-18 |
+| [Alien hive bug](https://polyfork.dev/asset/alien-hive-bug-base) | Polyfork | CC-BY 4.0 | Alien hive bug by Polyfork (https://polyfork.dev/asset/alien-hive-bug-base), CC BY 4.0 | 2026-12-18 |
+| [Alien Raider](https://polyfork.dev/asset/alien-raider-98249f) | Polyfork | CC-BY 4.0 | Alien Raider by Polyfork (https://polyfork.dev/asset/alien-raider-98249f), CC BY 4.0 | 2026-12-18 |
+| [Alley Bar Hut](https://polyfork.dev/asset/alley-bar-hut-3e41f8) | Polyfork | CC-BY 4.0 | Alley Bar Hut by Polyfork (https://polyfork.dev/asset/alley-bar-hut-3e41f8), CC BY 4.0 | 2026-12-18 |
+| [Alley Concrete Tile](https://polyfork.dev/asset/alley-concrete-tile-56117b) | Polyfork | CC-BY 4.0 | Alley Concrete Tile by Polyfork (https://polyfork.dev/asset/alley-concrete-tile-56117b), CC BY 4.0 | 2026-12-18 |
+| [Allotment Hut](https://polyfork.dev/asset/allotment-hut-831a0c) | Polyfork | CC-BY 4.0 | Allotment Hut by Polyfork (https://polyfork.dev/asset/allotment-hut-831a0c), CC BY 4.0 | 2026-12-18 |
+| [Alpine Bench](https://polyfork.dev/asset/alpine-bench-32fa62) | Polyfork | CC-BY 4.0 | Alpine Bench by Polyfork (https://polyfork.dev/asset/alpine-bench-32fa62), CC BY 4.0 | 2026-12-18 |
+| [Alpine Chalet](https://polyfork.dev/asset/alpine-chalet-47d59e) | Polyfork | CC-BY 4.0 | Alpine Chalet by Polyfork (https://polyfork.dev/asset/alpine-chalet-47d59e), CC BY 4.0 | 2026-12-18 |
+| [Alpine Fingerpost](https://polyfork.dev/asset/alpine-fingerpost-d47349) | Polyfork | CC-BY 4.0 | Alpine Fingerpost by Polyfork (https://polyfork.dev/asset/alpine-fingerpost-d47349), CC BY 4.0 | 2026-12-18 |
+| [Alpine Hay Barn](https://polyfork.dev/asset/alpine-hay-barn-3965e5) | Polyfork | CC-BY 4.0 | Alpine Hay Barn by Polyfork (https://polyfork.dev/asset/alpine-hay-barn-3965e5), CC BY 4.0 | 2026-12-18 |
+| [Alpine ibex](https://polyfork.dev/asset/alpine-ibex-base) | Polyfork | CC-BY 4.0 | Alpine ibex by Polyfork (https://polyfork.dev/asset/alpine-ibex-base), CC BY 4.0 | 2026-12-18 |
+| [Altar Figurine](https://polyfork.dev/asset/altar-figurine-908964) | Polyfork | CC-BY 4.0 | Altar Figurine by Polyfork (https://polyfork.dev/asset/altar-figurine-908964), CC BY 4.0 | 2026-12-18 |
 | [Aluminium Telephone Booth](https://polyfork.dev/asset/aluminium-telephone-booth-13d41c) | Polyfork | CC-BY 4.0 | Aluminium Telephone Booth by Polyfork (https://polyfork.dev/asset/aluminium-telephone-booth-13d41c), CC BY 4.0 | 2026-12-18 |
 | [Amber Lump](https://polyfork.dev/asset/amber-lump-f3a85d) | Polyfork | CC-BY 4.0 | Amber Lump by Polyfork (https://polyfork.dev/asset/amber-lump-f3a85d), CC BY 4.0 | 2026-12-18 |
 | [Amber-Eyed Root Colossus](https://polyfork.dev/asset/root-colossus-2b995e) | Polyfork | CC-BY 4.0 | Amber-Eyed Root Colossus by Polyfork (https://polyfork.dev/asset/root-colossus-2b995e), CC BY 4.0 | 2026-12-18 |
@@ -376,41 +414,3 @@
 | [Cyclops](https://polyfork.dev/asset/cyclops-base) | Polyfork | CC-BY 4.0 | Cyclops by Polyfork (https://polyfork.dev/asset/cyclops-base), CC BY 4.0 | 2026-11-23 |
 | [Elemental Sandbox 스킬 VFX 코드 모듈 (Three.js·GLSL)](https://github.com/achrefelouafi/LinearAbilityExtThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi) | 2026-11-23 |
 | [Fuel Technician](https://polyfork.dev/asset/fuel-technician-df4ce0) | Polyfork | CC-BY 4.0 | Fuel Technician by Polyfork (https://polyfork.dev/asset/fuel-technician-df4ce0), CC BY 4.0 | 2026-11-23 |
-| [Galmuri 비트맵 한글 폰트 (Galmuri11·Galmuri14)](https://github.com/quiple/galmuri) | Lee Minseo (quiple) | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-23 |
-| [Geometry Painter 표면 페인팅·절차적 3D 코드](https://github.com/achrefelouafi/GeometryPainterThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi) | 2026-11-23 |
-| [Ice Rink Tile](https://polyfork.dev/asset/ice-rink-tile-aceb6a) | Polyfork | CC-BY 4.0 | Ice Rink Tile by Polyfork (https://polyfork.dev/asset/ice-rink-tile-aceb6a), CC BY 4.0 | 2026-11-23 |
-| [Iron-Banded Chest](https://polyfork.dev/asset/iron-banded-chest-64731f) | Polyfork | CC-BY 4.0 | Iron-Banded Chest by Polyfork (https://polyfork.dev/asset/iron-banded-chest-64731f), CC BY 4.0 | 2026-11-23 |
-| [It's Watering Time](https://opengameart.org/content/its-watering-time) | Ategon | CC-BY 4.0 | 필수: Ategon (opengameart.org), CC-BY 4.0 | 2026-11-23 |
-| [Kevin MacLeod - Night Cave & Dark Times](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100446) | Kevin MacLeod | CC-BY 4.0 | required: Kevin MacLeod (incompetech.com), CC-BY 4.0 | 2026-11-23 |
-| [Lowpoly Tree Generator 절차적 나무 생성 코드](https://github.com/pajama-studio/lowpoly-tree-generator) | Rand Monster contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Rand Monster contributors) | 2026-11-23 |
-| [Lowpoly Tree 샘플 모델 6종 (GLB)](https://github.com/pajama-studio/lowpoly-tree-generator) | Rand Monster contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Rand Monster contributors) | 2026-11-23 |
-| [Main Street Pixelville (Looping)](https://opengameart.org/content/main-street-pixelville-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-23 |
-| [Municipal Snowplough Truck](https://polyfork.dev/asset/municipal-snowplough-truck-ab4ef7) | Polyfork | CC-BY 4.0 | Municipal Snowplough Truck by Polyfork (https://polyfork.dev/asset/municipal-snowplough-truck-ab4ef7), CC BY 4.0 | 2026-11-23 |
-| [Orc berserker](https://polyfork.dev/asset/orc-berserker-base) | Polyfork | CC-BY 4.0 | Orc berserker by Polyfork (https://polyfork.dev/asset/orc-berserker-base), CC BY 4.0 | 2026-11-23 |
-| [Ornament Shop](https://polyfork.dev/asset/ornament-shop-de2663) | Polyfork | CC-BY 4.0 | Ornament Shop by Polyfork (https://polyfork.dev/asset/ornament-shop-de2663), CC BY 4.0 | 2026-11-23 |
-| [outerim](https://opengameart.org/content/outerim) | tomcat | CC-BY 4.0 | 필수: tomcat (opengameart.org), CC-BY 4.0 | 2026-11-23 |
-| [Pack Donkey](https://polyfork.dev/asset/pack-donkey-c69029) | Polyfork | CC-BY 4.0 | Pack Donkey by Polyfork (https://polyfork.dev/asset/pack-donkey-c69029), CC BY 4.0 | 2026-11-23 |
-| [Ploughed Snowbank Run](https://polyfork.dev/asset/ploughed-snowbank-run-5d60bd) | Polyfork | CC-BY 4.0 | Ploughed Snowbank Run by Polyfork (https://polyfork.dev/asset/ploughed-snowbank-run-5d60bd), CC BY 4.0 | 2026-11-23 |
-| [Procedural Animals 베이크 샘플 6종 (.animal)](https://github.com/majidmanzarpour/threejs-procedural-animals) | Majid Manzarpour and procedural-animals contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Majid Manzarpour and procedural-animals contributors) | 2026-11-23 |
-| [Procedural Animals 절차적 동물 24종 코드 (three.js)](https://github.com/majidmanzarpour/threejs-procedural-animals) | Majid Manzarpour and procedural-animals contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Majid Manzarpour and procedural-animals contributors) | 2026-11-23 |
-| [Reindeer](https://polyfork.dev/asset/reindeer-base) | Polyfork | CC-BY 4.0 | Reindeer by Polyfork (https://polyfork.dev/asset/reindeer-base), CC BY 4.0 | 2026-11-23 |
-| [Reindeer Stable](https://polyfork.dev/asset/reindeer-stable-ea3fc0) | Polyfork | CC-BY 4.0 | Reindeer Stable by Polyfork (https://polyfork.dev/asset/reindeer-stable-ea3fc0), CC BY 4.0 | 2026-11-23 |
-| [Roof Snow Blanket Run](https://polyfork.dev/asset/roof-snow-blanket-run-9dd068) | Polyfork | CC-BY 4.0 | Roof Snow Blanket Run by Polyfork (https://polyfork.dev/asset/roof-snow-blanket-run-9dd068), CC BY 4.0 | 2026-11-23 |
-| [Runway Edge Light Run](https://polyfork.dev/asset/runway-edge-light-run-ebe7e1) | Polyfork | CC-BY 4.0 | Runway Edge Light Run by Polyfork (https://polyfork.dev/asset/runway-edge-light-run-ebe7e1), CC BY 4.0 | 2026-11-23 |
-| [Sigh](https://opengameart.org/content/sigh) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-23 |
-| [Snowball Pile](https://polyfork.dev/asset/snowball-pile-af4655) | Polyfork | CC-BY 4.0 | Snowball Pile by Polyfork (https://polyfork.dev/asset/snowball-pile-af4655), CC BY 4.0 | 2026-11-23 |
-| [Training Bench](https://polyfork.dev/asset/training-bench-34f148) | Polyfork | CC-BY 4.0 | Training Bench by Polyfork (https://polyfork.dev/asset/training-bench-34f148), CC BY 4.0 | 2026-11-23 |
-| [Traveller](https://polyfork.dev/asset/traveller-92f20c) | Polyfork | CC-BY 4.0 | Traveller by Polyfork (https://polyfork.dev/asset/traveller-92f20c), CC BY 4.0 | 2026-11-23 |
-| [Tree Lot Stand](https://polyfork.dev/asset/tree-lot-stand-89557d) | Polyfork | CC-BY 4.0 | Tree Lot Stand by Polyfork (https://polyfork.dev/asset/tree-lot-stand-89557d), CC BY 4.0 | 2026-11-23 |
-| [Tree Netting Baler](https://polyfork.dev/asset/tree-netting-baler-353d66) | Polyfork | CC-BY 4.0 | Tree Netting Baler by Polyfork (https://polyfork.dev/asset/tree-netting-baler-353d66), CC BY 4.0 | 2026-11-23 |
-| [Ultra Elements 원소 주문 VFX 코드 39종 (Three.js·WebGL2)](https://github.com/Humpalumps/ultra-elements) | Humpalumps (Ultra Elements), 데모 어댑트: Patch | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Humpalumps / Patch) | 2026-11-23 |
-| [Weapon Rack](https://polyfork.dev/asset/weapon-rack-962f74) | Polyfork | CC-BY 4.0 | Weapon Rack by Polyfork (https://polyfork.dev/asset/weapon-rack-962f74), CC BY 4.0 | 2026-11-23 |
-| [A Short Walk With You](https://opengameart.org/content/a-short-walk-with-you) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-22 |
-| [Baggage Tug](https://polyfork.dev/asset/baggage-tug-fb69f7) | Polyfork | CC-BY 4.0 | Baggage Tug by Polyfork (https://polyfork.dev/asset/baggage-tug-fb69f7), CC BY 4.0 | 2026-11-22 |
-| [Bronze Tripod Cauldron](https://polyfork.dev/asset/bronze-tripod-cauldron-7ee4ba) | Polyfork | CC-BY 4.0 | Bronze Tripod Cauldron by Polyfork (https://polyfork.dev/asset/bronze-tripod-cauldron-7ee4ba), CC BY 4.0 | 2026-11-22 |
-| [Cave](https://opengameart.org/content/cave-1) | maggie.beans3696 | CC-BY 4.0 | 필수: maggie.beans3696 (opengameart.org), CC-BY 4.0 | 2026-11-22 |
-| [Chinese Scholar Tree](https://polyfork.dev/asset/chinese-scholar-tree-059fce) | Polyfork | CC-BY 4.0 | Chinese Scholar Tree by Polyfork (https://polyfork.dev/asset/chinese-scholar-tree-059fce), CC BY 4.0 | 2026-11-22 |
-| [City Wall Run](https://polyfork.dev/asset/city-wall-run-1f4c31) | Polyfork | CC-BY 4.0 | City Wall Run by Polyfork (https://polyfork.dev/asset/city-wall-run-1f4c31), CC BY 4.0 | 2026-11-22 |
-| [Column Run](https://polyfork.dev/asset/column-run-018da3) | Polyfork | CC-BY 4.0 | Column Run by Polyfork (https://polyfork.dev/asset/column-run-018da3), CC BY 4.0 | 2026-11-22 |
-| [Container Loader](https://polyfork.dev/asset/container-loader-254a74) | Polyfork | CC-BY 4.0 | Container Loader by Polyfork (https://polyfork.dev/asset/container-loader-254a74), CC BY 4.0 | 2026-11-22 |
-| [Departures Kerb Canopy Run](https://polyfork.dev/asset/departures-kerb-canopy-run-d1ed9e) | Polyfork | CC-BY 4.0 | Departures Kerb Canopy Run by Polyfork (https://polyfork.dev/asset/departures-kerb-canopy-run-d1ed9e), CC BY 4.0 | 2026-11-22 |

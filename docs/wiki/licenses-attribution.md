@@ -1,22 +1,60 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4c3611a22eee3567c0820ccf3149eab5f7e9590f`
+> generated from `catalog.csv@9e3d7abc80d826a299dbf63e9da8cad1a4506a2e`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **1929개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **1967개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 5쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md)
 
-현재 쪽: 400행 (전체 1929개).
+현재 쪽: 400행 (전체 1967개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
 | [Berlin Currywurst Stand](https://polyfork.dev/asset/berlin-currywurst-stand-16963d) | Polyfork | CC-BY 4.0 | Berlin Currywurst Stand by Polyfork (https://polyfork.dev/asset/berlin-currywurst-stand-16963d), CC BY 4.0 | 2026-12-29 |
+| [Berlin New-Build Apartment House](https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9) | Polyfork | CC-BY 4.0 | Berlin New-Build Apartment House by Polyfork (https://polyfork.dev/asset/berlin-new-build-apartment-1e19e9), CC BY 4.0 | 2026-12-29 |
+| [Berlin WBS 70 Plattenbau Slab](https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271) | Polyfork | CC-BY 4.0 | Berlin WBS 70 Plattenbau Slab by Polyfork (https://polyfork.dev/asset/berlin-wbs-70-plattenbau-881271), CC BY 4.0 | 2026-12-29 |
+| [Copper Ore Chunk](https://polyfork.dev/asset/copper-ore-chunk-258509) | Polyfork | CC-BY 4.0 | Copper Ore Chunk by Polyfork (https://polyfork.dev/asset/copper-ore-chunk-258509), CC BY 4.0 | 2026-12-29 |
+| [Copper Ore Deposit](https://polyfork.dev/asset/copper-ore-deposit-d5e58b) | Polyfork | CC-BY 4.0 | Copper Ore Deposit by Polyfork (https://polyfork.dev/asset/copper-ore-deposit-d5e58b), CC BY 4.0 | 2026-12-29 |
+| [Coral Bommie](https://polyfork.dev/asset/coral-bommie-772b22) | Polyfork | CC-BY 4.0 | Coral Bommie by Polyfork (https://polyfork.dev/asset/coral-bommie-772b22), CC BY 4.0 | 2026-12-29 |
+| [Coral Frag Plug](https://polyfork.dev/asset/coral-frag-plug-700f7d) | Polyfork | CC-BY 4.0 | Coral Frag Plug by Polyfork (https://polyfork.dev/asset/coral-frag-plug-700f7d), CC BY 4.0 | 2026-12-29 |
+| [Coral Frag Rack](https://polyfork.dev/asset/coral-frag-rack-a0e7f9) | Polyfork | CC-BY 4.0 | Coral Frag Rack by Polyfork (https://polyfork.dev/asset/coral-frag-rack-a0e7f9), CC BY 4.0 | 2026-12-29 |
+| [Coral Pinnacle](https://polyfork.dev/asset/coral-pinnacle-0d9756) | Polyfork | CC-BY 4.0 | Coral Pinnacle by Polyfork (https://polyfork.dev/asset/coral-pinnacle-0d9756), CC BY 4.0 | 2026-12-29 |
+| [Coral Reef Terrain](https://polyfork.dev/asset/coral-reef-terrain-282969) | Polyfork | CC-BY 4.0 | Coral Reef Terrain by Polyfork (https://polyfork.dev/asset/coral-reef-terrain-282969), CC BY 4.0 | 2026-12-29 |
+| [Coral Rubble Seabed Tile](https://polyfork.dev/asset/coral-rubble-seabed-tile-772a1f) | Polyfork | CC-BY 4.0 | Coral Rubble Seabed Tile by Polyfork (https://polyfork.dev/asset/coral-rubble-seabed-tile-772a1f), CC BY 4.0 | 2026-12-29 |
 | [Coral Shell Throne](https://polyfork.dev/asset/coral-shell-throne-9fb227) | Polyfork | CC-BY 4.0 | Coral Shell Throne by Polyfork (https://polyfork.dev/asset/coral-shell-throne-9fb227), CC BY 4.0 | 2026-12-29 |
+| [Coralline Encrusting Patch](https://polyfork.dev/asset/coralline-encrusting-patch-9c403a) | Polyfork | CC-BY 4.0 | Coralline Encrusting Patch by Polyfork (https://polyfork.dev/asset/coralline-encrusting-patch-9c403a), CC BY 4.0 | 2026-12-29 |
+| [Cordwood Pile](https://polyfork.dev/asset/cordwood-pile-b5229b) | Polyfork | CC-BY 4.0 | Cordwood Pile by Polyfork (https://polyfork.dev/asset/cordwood-pile-b5229b), CC BY 4.0 | 2026-12-29 |
+| [Core Drill Rig](https://polyfork.dev/asset/core-drill-rig-3b355e) | Polyfork | CC-BY 4.0 | Core Drill Rig by Polyfork (https://polyfork.dev/asset/core-drill-rig-3b355e), CC BY 4.0 | 2026-12-29 |
+| [Core Rulebook](https://polyfork.dev/asset/core-rulebook-4aedc7) | Polyfork | CC-BY 4.0 | Core Rulebook by Polyfork (https://polyfork.dev/asset/core-rulebook-4aedc7), CC BY 4.0 | 2026-12-29 |
+| [Corked Potion Vial](https://polyfork.dev/asset/corked-potion-vial-a6e7e9) | Polyfork | CC-BY 4.0 | Corked Potion Vial by Polyfork (https://polyfork.dev/asset/corked-potion-vial-a6e7e9), CC BY 4.0 | 2026-12-29 |
+| [Corn Cob](https://polyfork.dev/asset/corn-cob-769fd8) | Polyfork | CC-BY 4.0 | Corn Cob by Polyfork (https://polyfork.dev/asset/corn-cob-769fd8), CC BY 4.0 | 2026-12-29 |
+| [Corn Crop](https://polyfork.dev/asset/corn-crop-b71f2f) | Polyfork | CC-BY 4.0 | Corn Crop by Polyfork (https://polyfork.dev/asset/corn-crop-b71f2f), CC BY 4.0 | 2026-12-29 |
+| [Corn Maze Wall Run](https://polyfork.dev/asset/corn-maze-wall-run-22b0da) | Polyfork | CC-BY 4.0 | Corn Maze Wall Run by Polyfork (https://polyfork.dev/asset/corn-maze-wall-run-22b0da), CC BY 4.0 | 2026-12-29 |
+| [Corner Botequim Building](https://polyfork.dev/asset/corner-botequim-building-d9b14f) | Polyfork | CC-BY 4.0 | Corner Botequim Building by Polyfork (https://polyfork.dev/asset/corner-botequim-building-d9b14f), CC BY 4.0 | 2026-12-29 |
+| [Corner Flag](https://polyfork.dev/asset/corner-flag-0b43b0) | Polyfork | CC-BY 4.0 | Corner Flag by Polyfork (https://polyfork.dev/asset/corner-flag-0b43b0), CC BY 4.0 | 2026-12-29 |
+| [Corner Restaurant Unit](https://polyfork.dev/asset/corner-restaurant-unit-d85304) | Polyfork | CC-BY 4.0 | Corner Restaurant Unit by Polyfork (https://polyfork.dev/asset/corner-restaurant-unit-d85304), CC BY 4.0 | 2026-12-29 |
+| [Corner Shop](https://polyfork.dev/asset/corner-shop-5aec8c) | Polyfork | CC-BY 4.0 | Corner Shop by Polyfork (https://polyfork.dev/asset/corner-shop-5aec8c), CC BY 4.0 | 2026-12-29 |
+| [Corner Shophouse](https://polyfork.dev/asset/corner-shophouse-ad15c2) | Polyfork | CC-BY 4.0 | Corner Shophouse by Polyfork (https://polyfork.dev/asset/corner-shophouse-ad15c2), CC BY 4.0 | 2026-12-29 |
+| [Corner Tenement](https://polyfork.dev/asset/corner-tenement-92fb62) | Polyfork | CC-BY 4.0 | Corner Tenement by Polyfork (https://polyfork.dev/asset/corner-tenement-92fb62), CC BY 4.0 | 2026-12-29 |
+| [Corner Yagura Turret](https://polyfork.dev/asset/corner-yagura-turret-950468) | Polyfork | CC-BY 4.0 | Corner Yagura Turret by Polyfork (https://polyfork.dev/asset/corner-yagura-turret-950468), CC BY 4.0 | 2026-12-29 |
+| [Corral Fence Run](https://polyfork.dev/asset/corral-fence-run-163ad7) | Polyfork | CC-BY 4.0 | Corral Fence Run by Polyfork (https://polyfork.dev/asset/corral-fence-run-163ad7), CC BY 4.0 | 2026-12-29 |
+| [Corralero Horse](https://polyfork.dev/asset/corralero-horse-313f1a) | Polyfork | CC-BY 4.0 | Corralero Horse by Polyfork (https://polyfork.dev/asset/corralero-horse-313f1a), CC BY 4.0 | 2026-12-29 |
+| [Correo Central, Santiago](https://polyfork.dev/asset/correo-central-santiago-68f172) | Polyfork | CC-BY 4.0 | Correo Central, Santiago by Polyfork (https://polyfork.dev/asset/correo-central-santiago-68f172), CC BY 4.0 | 2026-12-29 |
+| [Corridor Corner](https://polyfork.dev/asset/corridor-corner-8661f8) | Polyfork | CC-BY 4.0 | Corridor Corner by Polyfork (https://polyfork.dev/asset/corridor-corner-8661f8), CC BY 4.0 | 2026-12-29 |
+| [Corridor Handrail Run](https://polyfork.dev/asset/corridor-handrail-run-cc6555) | Polyfork | CC-BY 4.0 | Corridor Handrail Run by Polyfork (https://polyfork.dev/asset/corridor-handrail-run-cc6555), CC BY 4.0 | 2026-12-29 |
+| [Corridor Section](https://polyfork.dev/asset/corridor-section-ca3da4) | Polyfork | CC-BY 4.0 | Corridor Section by Polyfork (https://polyfork.dev/asset/corridor-section-ca3da4), CC BY 4.0 | 2026-12-29 |
+| [Corridor T Junction](https://polyfork.dev/asset/corridor-t-junction-237109) | Polyfork | CC-BY 4.0 | Corridor T Junction by Polyfork (https://polyfork.dev/asset/corridor-t-junction-237109), CC BY 4.0 | 2026-12-29 |
+| [Corroded Drum](https://polyfork.dev/asset/corroded-drum-fc75cf) | Polyfork | CC-BY 4.0 | Corroded Drum by Polyfork (https://polyfork.dev/asset/corroded-drum-fc75cf), CC BY 4.0 | 2026-12-29 |
+| [Corrugated awning](https://polyfork.dev/asset/corrugated-awning-e758eb) | Polyfork | CC-BY 4.0 | Corrugated awning by Polyfork (https://polyfork.dev/asset/corrugated-awning-e758eb), CC BY 4.0 | 2026-12-29 |
+| [Corrugated Grain Bin](https://polyfork.dev/asset/corrugated-grain-bin-5a86d5) | Polyfork | CC-BY 4.0 | Corrugated Grain Bin by Polyfork (https://polyfork.dev/asset/corrugated-grain-bin-5a86d5), CC BY 4.0 | 2026-12-29 |
+| [Costanera Center Retail Mall Podium](https://polyfork.dev/asset/costanera-center-retail-mall-26a1bb) | Polyfork | CC-BY 4.0 | Costanera Center Retail Mall Podium by Polyfork (https://polyfork.dev/asset/costanera-center-retail-mall-26a1bb), CC BY 4.0 | 2026-12-29 |
+| [Costume Rack](https://polyfork.dev/asset/costume-rack-fb89ad) | Polyfork | CC-BY 4.0 | Costume Rack by Polyfork (https://polyfork.dev/asset/costume-rack-fb89ad), CC BY 4.0 | 2026-12-29 |
 | [Osaka street food stroller](https://polyfork.dev/asset/osaka-street-food-stroller-base) | Polyfork | CC-BY 4.0 | Osaka street food stroller by Polyfork (https://polyfork.dev/asset/osaka-street-food-stroller-base), CC BY 4.0 | 2026-12-29 |
+| [Oude Kerk, Amsterdam](https://polyfork.dev/asset/oude-kerk-amsterdam-fc0772) | Polyfork | CC-BY 4.0 | Oude Kerk, Amsterdam by Polyfork (https://polyfork.dev/asset/oude-kerk-amsterdam-fc0772), CC BY 4.0 | 2026-12-29 |
 | [Anime Pilot 코드로 만든 아니메 캐릭터 (툰 셰이딩·눈·스프링)](https://github.com/andrewtdiz/anime-pilot) | Andrew DiZenzo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Andrew DiZenzo) | 2026-12-28 |
 | [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | Polyfork | CC-BY 4.0 | Arc de Triomphe, Paris by Polyfork (https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c), CC BY 4.0 | 2026-12-28 |
 | [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | Polyfork | CC-BY 4.0 | Avenida Paulista Office Tower by Polyfork (https://polyfork.dev/asset/avenida-paulista-office-tower-41edda), CC BY 4.0 | 2026-12-28 |
@@ -376,41 +414,3 @@
 | [Clownfish](https://polyfork.dev/asset/clownfish-base) | Polyfork | CC-BY 4.0 | Clownfish by Polyfork (https://polyfork.dev/asset/clownfish-base), CC BY 4.0 | 2026-12-26 |
 | [Club and Mace](https://polyfork.dev/asset/club-and-mace-34b88c) | Polyfork | CC-BY 4.0 | Club and Mace by Polyfork (https://polyfork.dev/asset/club-and-mace-34b88c), CC BY 4.0 | 2026-12-26 |
 | [Club-Moss Mat](https://polyfork.dev/asset/club-moss-mat-edcb1b) | Polyfork | CC-BY 4.0 | Club-Moss Mat by Polyfork (https://polyfork.dev/asset/club-moss-mat-edcb1b), CC BY 4.0 | 2026-12-26 |
-| [Crocodile Bone Statue](https://opengameart.org/content/crocodile-bone-statue) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/crocodile-bone-statue | 2026-12-26 |
-| [Dirt Bike](https://opengameart.org/content/dirt-bike) | KhanInvader | CC-BY 3.0 | required: KhanInvader (OpenGameArt) https://opengameart.org/content/dirt-bike | 2026-12-26 |
-| [Dirty couch](https://opengameart.org/content/dirty-couch) | AnthonyMyers | CC-BY 3.0 | required: AnthonyMyers (OpenGameArt) https://opengameart.org/content/dirty-couch | 2026-12-26 |
-| [Doors](https://opengameart.org/content/doors-1) | Ivan R. | CC-BY 3.0 | required: Ivan R. (OpenGameArt) https://opengameart.org/content/doors-1 | 2026-12-26 |
-| [Edgar Degas Painting 1](https://opengameart.org/content/edgar-degas-painting-1) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/edgar-degas-painting-1 | 2026-12-26 |
-| [Entangled Roots with Animations](https://opengameart.org/content/entangled-roots-with-animations) | mysterymagination | CC-BY 3.0 | required: mysterymagination (OpenGameArt) https://opengameart.org/content/entangled-roots-with-animations | 2026-12-26 |
-| [fidget spinner 3d](https://opengameart.org/content/fidget-spinner-3d) | JoshAS | CC-BY 3.0 | required: JoshAS (OpenGameArt) https://opengameart.org/content/fidget-spinner-3d | 2026-12-26 |
-| [Firebreather Matchbox](https://opengameart.org/content/firebreather-matchbox) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/firebreather-matchbox | 2026-12-26 |
-| [Floppy Disk](https://opengameart.org/content/floppy-disk-0) | Kutejnikov | CC-BY 3.0 | required: Kutejnikov (OpenGameArt) https://opengameart.org/content/floppy-disk-0 | 2026-12-26 |
-| [Generic low poly human](https://opengameart.org/content/generic-low-poly-human) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/generic-low-poly-human | 2026-12-26 |
-| [Godot low poly scene](https://opengameart.org/content/godot-low-poly-scene) | aztecsensei | CC-BY 3.0 | required: aztecsensei (OpenGameArt) https://opengameart.org/content/godot-low-poly-scene | 2026-12-26 |
-| [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | Polyfork | CC-BY 4.0 | Green Pesero Microbus by Polyfork (https://polyfork.dev/asset/green-pesero-microbus-7cf991), CC BY 4.0 | 2026-12-26 |
-| [Hand Painted Low Poly Weapon Pack](https://opengameart.org/content/hand-painted-low-poly-weapon-pack) | OivaK | CC-BY 3.0 | required: OivaK (OpenGameArt) https://opengameart.org/content/hand-painted-low-poly-weapon-pack | 2026-12-26 |
-| [Hardsuit explorer](https://polyfork.dev/asset/hardsuit-explorer-base) | Polyfork | CC-BY 4.0 | Hardsuit explorer by Polyfork (https://polyfork.dev/asset/hardsuit-explorer-base), CC BY 4.0 | 2026-12-26 |
-| [HCK Low Poly House #2](https://opengameart.org/content/hck-low-poly-house-2) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-2 | 2026-12-26 |
-| [HCK Low Poly House #3](https://opengameart.org/content/hck-low-poly-house-3) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-3 | 2026-12-26 |
-| [Horothyme Herb](https://opengameart.org/content/horothyme-herb) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/horothyme-herb | 2026-12-26 |
-| [Horse of Spring](https://opengameart.org/content/horse-of-spring-0) | lancelot\_gao | CC-BY 3.0 | required: lancelot\_gao (OpenGameArt) https://opengameart.org/content/horse-of-spring-0 | 2026-12-26 |
-| [House](https://opengameart.org/content/house-1) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/house-1 | 2026-12-26 |
-| [House broken lowpoly](https://opengameart.org/content/house-broken-lowpoly) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-broken-lowpoly | 2026-12-26 |
-| [House lowpoly fbx](https://opengameart.org/content/house-lowpoly-fbx) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-lowpoly-fbx | 2026-12-26 |
-| [hunting bow and arrow](https://opengameart.org/content/hunting-bow-and-arrow) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/hunting-bow-and-arrow | 2026-12-26 |
-| [Hutong Sightseeing Pedicab](https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763) | Polyfork | CC-BY 4.0 | Hutong Sightseeing Pedicab by Polyfork (https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763), CC BY 4.0 | 2026-12-26 |
-| [Jungle guide](https://polyfork.dev/asset/jungle-guide-base) | Polyfork | CC-BY 4.0 | Jungle guide by Polyfork (https://polyfork.dev/asset/jungle-guide-base), CC BY 4.0 | 2026-12-26 |
-| [kitchen](https://opengameart.org/content/kitchen) | PaoloBalog | CC-BY 3.0 | required: PaoloBalog (OpenGameArt) https://opengameart.org/content/kitchen | 2026-12-26 |
-| [Lionguard Shield](https://opengameart.org/content/lionguard-shield) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/lionguard-shield | 2026-12-26 |
-| [Little Brown Bird](https://opengameart.org/content/little-brown-bird) | Commander\_Corvus | CC-BY 3.0 | required: Commander\_Corvus (OpenGameArt) https://opengameart.org/content/little-brown-bird | 2026-12-26 |
-| [Little House](https://opengameart.org/content/little-house) | Diskette96 | CC-BY 3.0 | required: Diskette96 (OpenGameArt) https://opengameart.org/content/little-house | 2026-12-26 |
-| [Low Poly AKM](https://opengameart.org/content/low-poly-akm) | 8tibGames | CC-BY 3.0 | required: 8tibGames (OpenGameArt) https://opengameart.org/content/low-poly-akm | 2026-12-26 |
-| [Low Poly Cactus](https://opengameart.org/content/low-poly-cactus) | GoldenThumbs | CC-BY 3.0 | required: GoldenThumbs (OpenGameArt) https://opengameart.org/content/low-poly-cactus | 2026-12-26 |
-| [Low Poly House #1 Empty Inside](https://opengameart.org/content/low-poly-house-1-empty-inside) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/low-poly-house-1-empty-inside | 2026-12-26 |
-| [Low Poly Treasure Chest](https://opengameart.org/content/low-poly-treasure-chest) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/low-poly-treasure-chest | 2026-12-26 |
-| [Low Poly Trim Sheet Asset Collection](https://opengameart.org/content/low-poly-trim-sheet-asset-collection) | OivaK | CC-BY 3.0 | required: OivaK (OpenGameArt) https://opengameart.org/content/low-poly-trim-sheet-asset-collection | 2026-12-26 |
-| [Low Spec Buck + Frankie](https://opengameart.org/content/low-spec-buck-frankie) | pistachio | CC-BY 3.0 | required: pistachio (OpenGameArt) https://opengameart.org/content/low-spec-buck-frankie | 2026-12-26 |
-| [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | Polyfork | CC-BY 4.0 | Mapocho Pedestrian Footbridge by Polyfork (https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954), CC BY 4.0 | 2026-12-26 |
-| [Medieval Houses](https://opengameart.org/content/medieval-houses) | Glitch Squirrel | CC-BY 3.0 | required: Glitch Squirrel (OpenGameArt) https://opengameart.org/content/medieval-houses | 2026-12-26 |
-| [Mini Ninja 1](https://opengameart.org/content/mini-ninja-1) | TMPxyz | CC-BY 3.0 | required: TMPxyz (OpenGameArt) https://opengameart.org/content/mini-ninja-1 | 2026-12-26 |
-| [More Spaceships](https://opengameart.org/content/more-spaceships) | Unnamed | CC-BY 3.0 | required: Unnamed (OpenGameArt) https://opengameart.org/content/more-spaceships | 2026-12-26 |

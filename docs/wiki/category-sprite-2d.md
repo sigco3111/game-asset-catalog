@@ -1,20 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
+> generated from `catalog.csv@e6a8d488f91c3b724205510bf2698cb057db4613`
 
 # 2D 스프라이트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **235개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
+분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **236개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 235행 (전체 235개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 236행 (전체 236개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 네온 정비사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-neon-mechanic-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 소금 상인](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-salt-merchant-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 우편 분류원](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-letter-sorter-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 핫도그 수레꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-snack-cart-hand-128-64.zip) | 2026-12-30 |

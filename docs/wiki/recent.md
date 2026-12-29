@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
+> generated from `catalog.csv@e6a8d488f91c3b724205510bf2698cb057db4613`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -16,6 +16,7 @@
 | [Amsterdammertje Bollard](https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdammertje-bollard/amsterdammertje-bollard.zip) | 2026-12-30 |
 | [Hanging Pot](https://polyfork.dev/asset/hanging-pot-f73be4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hanging-pot/hanging-pot.zip) | 2026-12-30 |
 | [Hong Kong Bamboo Scaffolding Bay](https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-bamboo-scaffolding-bay/hong-kong-bamboo-scaffolding-bay.zip) | 2026-12-30 |
+| [일일 스프라이트 데모 · 네온 정비사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-neon-mechanic-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 소금 상인](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-salt-merchant-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 우편 분류원](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-letter-sorter-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 핫도그 수레꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-snack-cart-hand-128-64.zip) | 2026-12-30 |
@@ -112,4 +113,3 @@
 | [NVIDIA SimReady · appliance\_extractor\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/appliance-extractor-a01.zip) | 2026-12-29 |
 | [NVIDIA SimReady · appliance\_handDryer\_automatic\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/appliance-handdryer-automatic-a01.zip) | 2026-12-29 |
 | [NVIDIA SimReady · appliance\_handDryer\_automatic\_b01](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/appliance-handdryer-automatic-b01.zip) | 2026-12-29 |
-| [NVIDIA SimReady · appliance\_refrigerator\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/appliance-refrigerator-a01.zip) | 2026-12-29 |

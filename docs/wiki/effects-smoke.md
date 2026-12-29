@@ -1,21 +1,23 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e015289c1633a12ffc50e8f6bd29f8407cd9506c`
+> generated from `catalog.csv@1679ac8ef2fbb54477f5495de910319504542cae`
 
 # 연기 이펙트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-효과 종류 `smoke`(연기)에 해당하는 에셋 **19개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
+효과 종류 `smoke`(연기)에 해당하는 에셋 **21개**입니다. 에셋 하나가 여러 효과 종류를 가질 수 있어 다른 효과 쪽과 겹칠 수 있습니다.
 라이브러리에서 보기: [?fx=smoke](https://sigco3111.github.io/game-asset-catalog/?fx=smoke)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 19행 (전체 19개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 21행 (전체 21개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [NVIDIA SimReady · consumable\_additive\_oil\_smoke\_stop\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/consumable-additive-oil-smoke-stop-a01.zip) | 2026-12-29 |
+| [NVIDIA SimReady · detector\_smoke\_fire\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | `model-3d` | NVIDIA SimReady | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-simready/releases/download/simready-v1/detector-smoke-fire-a01.zip) | 2026-12-29 |
 | [Poly Haven Syferfontein 18d Clear (HDRI)](https://polyhaven.com/a/syferfontein_18d_clear) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-syferfontein_18d_clear-v1/polyhaven-syferfontein_18d_clear.zip) | 2026-12-18 |
 | [Poly Haven Harties (HDRI)](https://polyhaven.com/a/harties) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-harties-v1/polyhaven-harties.zip) | 2026-12-17 |
 | [Poly Haven Smoke Speckled Veneer (Texture)](https://polyhaven.com/a/smoke_speckled_veneer) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-smoke_speckled_veneer-v1/polyhaven-smoke_speckled_veneer.zip) | 2026-12-16 |

@@ -1,3 +1,19 @@
+### AUTO-20261230-04 자동 수집 등록 (3팩, 2026-12-30 04:57 KST)
+
+- 팩: Amsterdammertje Bollard (slug amsterdammertje-bollard), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2
+- 저장: assets-3d-polyfork amsterdammertje-bollard/amsterdammertje-bollard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10875→10878, 기존 행 불변 확인
+- 팩: Hanging Pot (slug hanging-pot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hanging-pot-f73be4
+- 저장: assets-3d-polyfork hanging-pot/hanging-pot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10875→10878, 기존 행 불변 확인
+- 팩: Hong Kong Bamboo Scaffolding Bay (slug hong-kong-bamboo-scaffolding-bay), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093
+- 저장: assets-3d-polyfork hong-kong-bamboo-scaffolding-bay/hong-kong-bamboo-scaffolding-bay.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10875→10878, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261229-20 자동 수집 등록 (38팩, 2026-12-29 20:44 KST)
 
 - 팩: 1960s leading lady (slug 1960s-leading-lady), 라이선스: CC-BY 4.0, 제작자: Polyfork

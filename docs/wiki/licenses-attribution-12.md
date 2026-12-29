@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a48ec9ed29b9cad4b84a0e3f2e7447b48d3d522`
+> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
 
 # 표기가 필요한 에셋 (12쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5665개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5668개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · **12쪽** · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5665개).
+현재 쪽: 400행 (전체 5668개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Cargo Loader](https://polyfork.dev/asset/cargo-loader-a3da44) | Polyfork | CC-BY 4.0 | Cargo Loader by Polyfork (https://polyfork.dev/asset/cargo-loader-a3da44), CC BY 4.0 | 2026-12-23 |
+| [Cargo Sack](https://polyfork.dev/asset/cargo-sack-3cd3ab) | Polyfork | CC-BY 4.0 | Cargo Sack by Polyfork (https://polyfork.dev/asset/cargo-sack-3cd3ab), CC BY 4.0 | 2026-12-23 |
+| [Cargo Shed](https://polyfork.dev/asset/cargo-shed-bcb2a8) | Polyfork | CC-BY 4.0 | Cargo Shed by Polyfork (https://polyfork.dev/asset/cargo-shed-bcb2a8), CC BY 4.0 | 2026-12-23 |
 | [Cargo Shuttle](https://polyfork.dev/asset/cargo-shuttle-7907d0) | Polyfork | CC-BY 4.0 | Cargo Shuttle by Polyfork (https://polyfork.dev/asset/cargo-shuttle-7907d0), CC BY 4.0 | 2026-12-23 |
 | [Cargo trailer](https://polyfork.dev/asset/cargo-trailer-213847) | Polyfork | CC-BY 4.0 | Cargo trailer by Polyfork (https://polyfork.dev/asset/cargo-trailer-213847), CC BY 4.0 | 2026-12-23 |
 | [Cargo Trailer (66ea3c)](https://polyfork.dev/asset/cargo-trailer-66ea3c) | Polyfork | CC-BY 4.0 | Cargo Trailer by Polyfork (https://polyfork.dev/asset/cargo-trailer-66ea3c), CC BY 4.0 | 2026-12-23 |
@@ -411,6 +414,3 @@
 | [Arrow Board](https://polyfork.dev/asset/arrow-board-2eea6b) | Polyfork | CC-BY 4.0 | Arrow Board by Polyfork (https://polyfork.dev/asset/arrow-board-2eea6b), CC BY 4.0 | 2026-12-19 |
 | [Arrow Cursor](https://polyfork.dev/asset/arrow-cursor-7d5415) | Polyfork | CC-BY 4.0 | Arrow Cursor by Polyfork (https://polyfork.dev/asset/arrow-cursor-7d5415), CC BY 4.0 | 2026-12-19 |
 | [Art Deco Administration Building](https://polyfork.dev/asset/art-deco-administration-building-7ccfb6) | Polyfork | CC-BY 4.0 | Art Deco Administration Building by Polyfork (https://polyfork.dev/asset/art-deco-administration-building-7ccfb6), CC BY 4.0 | 2026-12-19 |
-| [Art Deco Setback Tower](https://polyfork.dev/asset/art-deco-setback-tower-b3a788) | Polyfork | CC-BY 4.0 | Art Deco Setback Tower by Polyfork (https://polyfork.dev/asset/art-deco-setback-tower-b3a788), CC BY 4.0 | 2026-12-19 |
-| [Art Easel](https://polyfork.dev/asset/art-easel-078422) | Polyfork | CC-BY 4.0 | Art Easel by Polyfork (https://polyfork.dev/asset/art-easel-078422), CC BY 4.0 | 2026-12-19 |
-| [Articulated Claw Finger](https://polyfork.dev/asset/articulated-claw-finger-16f729) | Polyfork | CC-BY 4.0 | Articulated Claw Finger by Polyfork (https://polyfork.dev/asset/articulated-claw-finger-16f729), CC BY 4.0 | 2026-12-19 |

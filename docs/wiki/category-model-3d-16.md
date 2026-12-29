@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a48ec9ed29b9cad4b84a0e3f2e7447b48d3d522`
+> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
 
 # 3D 모델 모음 (16쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8720개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8723개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 22쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · **16쪽** · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md)
 
-현재 쪽: 400행 (전체 8720개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8723개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Balloons](https://opengameart.org/content/balloons-2) | `model-3d` | loafbrr\_1 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-balloons-2-v1/oga-balloons-2.zip) | 2026-12-16 |
+| [Base Rigged Stylized Humanoid Character (YW)](https://opengameart.org/content/base-rigged-stylized-humanoid-character-yw) | `model-3d` | Girush | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-base-rigged-stylized-humanoid-character-yw/oga-base-rigged-stylized-humanoid-character-yw.zip) | 2026-12-16 |
+| [Boi Boi](https://opengameart.org/content/boi-boi) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-boi-boi/oga-boi-boi.zip) | 2026-12-16 |
 | [Bowl with ravioli](https://opengameart.org/content/bowl-with-ravioli) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/raw/main/oga-bowl-with-ravioli/oga-bowl-with-ravioli.zip) | 2026-12-16 |
 | [britan\_pack](https://opengameart.org/content/britanpack) | `model-3d` | Fre\_167 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/oga-britanpack-v1/oga-britanpack.zip) | 2026-12-16 |
 | [Buffet Table](https://opengameart.org/content/buffet-table) | `model-3d` | oceancucumber | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-buffet-table/oga-buffet-table.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Clay Roof Tiles 03 (Texture)](https://polyhaven.com/a/clay_roof_tiles_03) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-clay_roof_tiles_03-v1/polyhaven-clay_roof_tiles_03.zip) | 2026-12-16 |
 | [Poly Haven Clean Asphalt (Texture)](https://polyhaven.com/a/clean_asphalt) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-clean_asphalt-v1/polyhaven-clean_asphalt.zip) | 2026-12-16 |
 | [Poly Haven Clean Pebbles (Texture)](https://polyhaven.com/a/clean_pebbles) | `model-3d` | Dario Barresi, Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-clean_pebbles-v1/polyhaven-clean_pebbles.zip) | 2026-12-16 |
-| [Poly Haven Cliff Side (Texture)](https://polyhaven.com/a/cliff_side) | `model-3d` | James Ray Cock, Jenelle van Heerden, Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-cliff_side-v1/polyhaven-cliff_side.zip) | 2026-12-16 |
-| [Poly Haven Cliffside (HDRI)](https://polyhaven.com/a/cliffside) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-cliffside-v1/polyhaven-cliffside.zip) | 2026-12-16 |
-| [Poly Haven Climbing Gym (HDRI)](https://polyhaven.com/a/climbing_gym) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-climbing_gym-v1/polyhaven-climbing_gym.zip) | 2026-12-16 |

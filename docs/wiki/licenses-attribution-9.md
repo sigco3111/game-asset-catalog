@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a48ec9ed29b9cad4b84a0e3f2e7447b48d3d522`
+> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
 
 # 표기가 필요한 에셋 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5665개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5668개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · **9쪽** · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5665개).
+현재 쪽: 400행 (전체 5668개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX 온담시 · 다과상과 청자 다기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N21.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N21) | 2026-12-29 |
+| [공공AX 온담시 · 다락 산막 별채](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P15.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P15) | 2026-12-29 |
+| [공공AX 온담시 · 다섯 구슬 뉴턴의 요람](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V21.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V21) | 2026-12-29 |
 | [공공AX 온담시 · 다섯 구역 우편 분류 선반](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z16) | 2026-12-29 |
 | [공공AX 온담시 · 다시 채움 음수대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q22.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q22) | 2026-12-29 |
 | [공공AX 온담시 · 다시입기 옷 나눔함](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R16) | 2026-12-29 |
@@ -411,6 +414,3 @@
 | [공공AX 온담시 · 이동형 환자 모니터](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D12) | 2026-12-29 |
 | [공공AX 온담시 · 이중 난간 경사로](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E16) | 2026-12-29 |
 | [공공AX 온담시 · 이중 링 조명](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B11) | 2026-12-29 |
-| [공공AX 온담시 · 인명구조 사다리차](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G12) | 2026-12-29 |
-| [공공AX 온담시 · 일곱 날개 현장용 송풍기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y18) | 2026-12-29 |
-| [공공AX 온담시 · 임시대피소 집결지 안내탑](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J11) | 2026-12-29 |

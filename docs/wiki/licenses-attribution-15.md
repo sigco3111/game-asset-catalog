@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a48ec9ed29b9cad4b84a0e3f2e7447b48d3d522`
+> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
 
 # 표기가 필요한 에셋 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5665개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5668개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · **15쪽**
 
-현재 쪽: 65행 (전체 5665개).
+현재 쪽: 68행 (전체 5668개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [AlotofImpacts - 4 Frame Impacts - 8 variations (4color x 2seeds each) 9of20](https://opengameart.org/content/alotofimpacts-4-frame-impacts-8-variations-4color-x-2seeds-each-9of20) | JoesAlotofthings | CC-BY 4.0 | required: JoesAlotofthings — "AlotofImpacts - 4 Frame Impacts - 8 variations (4color x 2seeds each) 9of20" (https://opengameart.org/content/alotofimpacts-4-frame-impacts-8-variations-4color-x-2seeds-each-9of20), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Page asks: "please credit: JoesAlotofthings" | 2026-11-08 |
+| [AlotofImpacts - 4 Quick Hit Impacts - Muzzle Flashs - Impacts005 - 008](https://opengameart.org/content/alotofimpacts-4-quick-hit-impacts-muzzle-flashs-impacts005-008) | JoesAlotofthings | CC-BY 4.0 | required: JoesAlotofthings — "AlotofImpacts - 4 Quick Hit Impacts - Muzzle Flashs - Impacts005 - 008" (https://opengameart.org/content/alotofimpacts-4-quick-hit-impacts-muzzle-flashs-impacts005-008), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Page asks: "please credit: JoesAlotofthings" | 2026-11-08 |
+| [AlotofImpacts - 4 Quick Hit Impacts - Muzzle Flashs - Impacts009 - 011](https://opengameart.org/content/alotofimpacts-4-quick-hit-impacts-muzzle-flashs-impacts009-011) | JoesAlotofthings | CC-BY 4.0 | required: JoesAlotofthings — "AlotofImpacts - 4 Quick Hit Impacts - Muzzle Flashs - Impacts009 - 011" (https://opengameart.org/content/alotofimpacts-4-quick-hit-impacts-muzzle-flashs-impacts009-011), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Page asks: "please credit: JoesAlotofthings" | 2026-11-08 |
 | [AlotofImpacts - 5 Frame Impacts - 4 variations blue (Impacts 14of20)](https://opengameart.org/content/alotofimpacts-5-frame-impacts-4-variations-blue-impacts-14of20) | JoesAlotofthings | CC-BY 4.0 | required: JoesAlotofthings — "AlotofImpacts - 5 Frame Impacts - 4 variations blue (Impacts 14of20)" (https://opengameart.org/content/alotofimpacts-5-frame-impacts-4-variations-blue-impacts-14of20), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Page asks: "please credit: JoesAlotofthings" | 2026-11-08 |
 | [AlotofImpacts - 5 Frame Impacts - 4 variations Brown-Orange (Impacts 17of20)](https://opengameart.org/content/alotofimpacts-5-frame-impacts-4-variations-brown-orange-impacts-17of20) | JoesAlotofthings | CC-BY 4.0 | required: JoesAlotofthings — "AlotofImpacts - 5 Frame Impacts - 4 variations Brown-Orange (Impacts 17of20)" (https://opengameart.org/content/alotofimpacts-5-frame-impacts-4-variations-brown-orange-impacts-17of20), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Page asks: "please credit: JoesAlotofthings" | 2026-11-08 |
 | [AlotofImpacts - 5 Frame Impacts - 4 variations green (Impacts 15of20)](https://opengameart.org/content/alotofimpacts-5-frame-impacts-4-variations-green-impacts-15of20) | JoesAlotofthings | CC-BY 4.0 | required: JoesAlotofthings — "AlotofImpacts - 5 Frame Impacts - 4 variations green (Impacts 15of20)" (https://opengameart.org/content/alotofimpacts-5-frame-impacts-4-variations-green-impacts-15of20), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Page asks: "please credit: JoesAlotofthings" | 2026-11-08 |

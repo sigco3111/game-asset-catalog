@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a48ec9ed29b9cad4b84a0e3f2e7447b48d3d522`
+> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
 
 # 표기가 필요한 에셋 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5665개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5668개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · **11쪽** · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5665개).
+현재 쪽: 400행 (전체 5668개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Wrought-Iron Park Fence Run](https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f) | Polyfork | CC-BY 4.0 | Wrought-Iron Park Fence Run by Polyfork (https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f), CC BY 4.0 | 2026-12-27 |
+| [1990s Blue-Glass Office Block](https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57) | Polyfork | CC-BY 4.0 | 1990s Blue-Glass Office Block by Polyfork (https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57), CC BY 4.0 | 2026-12-26 |
+| [3D Hexagonal tiles](https://opengameart.org/content/3d-hexagonal-tiles) | cicciobiliccio | CC-BY 3.0 | required: cicciobiliccio (OpenGameArt) https://opengameart.org/content/3d-hexagonal-tiles | 2026-12-26 |
 | [3d Pirate Coin](https://opengameart.org/content/3d-pirate-coin) | acasas | CC-BY 3.0 | required: acasas (OpenGameArt) https://opengameart.org/content/3d-pirate-coin | 2026-12-26 |
 | [3D Spooky Forest Set](https://opengameart.org/content/3d-spooky-forest-set) | recklessssss | CC-BY 3.0 | required: recklessssss (OpenGameArt) https://opengameart.org/content/3d-spooky-forest-set | 2026-12-26 |
 | [Acoustic\_Ceiling\_Lighted](https://opengameart.org/content/acousticceilinglighted) | matchaboy | CC-BY 3.0 | required: matchaboy (OpenGameArt) https://opengameart.org/content/acousticceilinglighted | 2026-12-26 |
@@ -411,6 +414,3 @@
 | [Cargo Forklift](https://polyfork.dev/asset/cargo-forklift-91f591) | Polyfork | CC-BY 4.0 | Cargo Forklift by Polyfork (https://polyfork.dev/asset/cargo-forklift-91f591), CC BY 4.0 | 2026-12-23 |
 | [Cargo Freighter](https://polyfork.dev/asset/cargo-freighter-b4377e) | Polyfork | CC-BY 4.0 | Cargo Freighter by Polyfork (https://polyfork.dev/asset/cargo-freighter-b4377e), CC BY 4.0 | 2026-12-23 |
 | [Cargo Freighter (d89fdc)](https://polyfork.dev/asset/cargo-freighter-d89fdc) | Polyfork | CC-BY 4.0 | Cargo Freighter by Polyfork (https://polyfork.dev/asset/cargo-freighter-d89fdc), CC BY 4.0 | 2026-12-23 |
-| [Cargo Loader](https://polyfork.dev/asset/cargo-loader-a3da44) | Polyfork | CC-BY 4.0 | Cargo Loader by Polyfork (https://polyfork.dev/asset/cargo-loader-a3da44), CC BY 4.0 | 2026-12-23 |
-| [Cargo Sack](https://polyfork.dev/asset/cargo-sack-3cd3ab) | Polyfork | CC-BY 4.0 | Cargo Sack by Polyfork (https://polyfork.dev/asset/cargo-sack-3cd3ab), CC BY 4.0 | 2026-12-23 |
-| [Cargo Shed](https://polyfork.dev/asset/cargo-shed-bcb2a8) | Polyfork | CC-BY 4.0 | Cargo Shed by Polyfork (https://polyfork.dev/asset/cargo-shed-bcb2a8), CC BY 4.0 | 2026-12-23 |

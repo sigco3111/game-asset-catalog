@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@9a48ec9ed29b9cad4b84a0e3f2e7447b48d3d522`
+> generated from `catalog.csv@21ab5b9cddc76c826705a56449a4d5dfd74b1405`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5665개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5668개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5665개).
+현재 쪽: 400행 (전체 5668개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Amsterdammertje Bollard](https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2) | Polyfork | CC-BY 4.0 | Amsterdammertje Bollard by Polyfork (https://polyfork.dev/asset/amsterdammertje-bollard-e4bbe2), CC BY 4.0 | 2026-12-30 |
+| [Hanging Pot](https://polyfork.dev/asset/hanging-pot-f73be4) | Polyfork | CC-BY 4.0 | Hanging Pot by Polyfork (https://polyfork.dev/asset/hanging-pot-f73be4), CC BY 4.0 | 2026-12-30 |
+| [Hong Kong Bamboo Scaffolding Bay](https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093) | Polyfork | CC-BY 4.0 | Hong Kong Bamboo Scaffolding Bay by Polyfork (https://polyfork.dev/asset/hong-kong-bamboo-scaffolding-91f093), CC BY 4.0 | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | Polyfork | CC-BY 4.0 | 1960s leading lady by Polyfork (https://polyfork.dev/asset/1960s-leading-lady-base), CC BY 4.0 | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | Polyfork | CC-BY 4.0 | 1990s Moscow-Style Business Centre by Polyfork (https://polyfork.dev/asset/1990s-moscow-style-business-84c70b), CC BY 4.0 | 2026-12-29 |
 | [20 Fenchurch Street, the Walkie-Talkie, London](https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01) | Polyfork | CC-BY 4.0 | 20 Fenchurch Street, the Walkie-Talkie, London by Polyfork (https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01), CC BY 4.0 | 2026-12-29 |
@@ -411,6 +414,3 @@
 | [NVIDIA SimReady · cannulae\_nasal\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · carFrame\_car\_frame\_assembled\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · cart\_computer\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · cart\_equipment\_diagnostic\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · cart\_luggage\_platform\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · cart\_medical\_utility\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |

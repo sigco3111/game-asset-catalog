@@ -1,3 +1,12 @@
+### 공공AX 모델링 시리즈 등록 (1,065팩, 2026-12-29 KST)
+
+- 팩: 공공AX 온담시 656 + Tripo Max 409 (assets-3d-publicax)
+- 라이선스: CC-BY 4.0 (원본 https://obundh.github.io/public-ax-assets, 제작 obundh)
+- 표기: 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 사이트·ID 표기)
+- 구성: 팩마다 meta.json·pack.md·CREDITS·LICENSE-SOURCE·CC BY 4.0 전문·preview.webp, ZIP은 릴리스 자산(ondam-v1 656, tripo-v1 409)
+- 포털 등록: catalog.csv 7,170→8,235 (기존 행 불변 확인)
+- 주의: Tripo Max 409종은 AI 생성물이며 배포자가 CC BY 4.0으로 공개한 것. 표기 필요.
+
 ### AUTO-20261229-12 자동 수집 등록 (38팩, 2026-12-29 12:42 KST)
 
 - 팩: Berlin New-Build Apartment House (slug berlin-new-build-apartment-house), 라이선스: CC-BY 4.0, 제작자: Polyfork

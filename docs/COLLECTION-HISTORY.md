@@ -1,3 +1,159 @@
+### AUTO-20261229-20 자동 수집 등록 (38팩, 2026-12-29 20:44 KST)
+
+- 팩: 1960s leading lady (slug 1960s-leading-lady), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/1960s-leading-lady-base
+- 저장: assets-3d-polyfork 1960s-leading-lady/1960s-leading-lady.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: 1990s Moscow-Style Business Centre (slug 1990s-moscow-style-business-centre), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/1990s-moscow-style-business-84c70b
+- 저장: assets-3d-polyfork 1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: 20 Fenchurch Street, the Walkie-Talkie, London (slug 20-fenchurch-street-the-walkie-talkie-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01
+- 저장: assets-3d-polyfork 20-fenchurch-street-the-walkie-talkie-london/20-fenchurch-street-the-walkie-talkie-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: 30 St Mary Axe, the Gherkin, London (slug 30-st-mary-axe-the-gherkin-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/30-st-mary-axe-8df9d0
+- 저장: assets-3d-polyfork 30-st-mary-axe-the-gherkin-london/30-st-mary-axe-the-gherkin-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Alameda Crown Hotel Tower (slug alameda-crown-hotel-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alameda-crown-hotel-tower-bc6874
+- 저장: assets-3d-polyfork alameda-crown-hotel-tower/alameda-crown-hotel-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Allmende Community Garden Raised Beds, Berlin (slug allmende-community-garden-raised-beds-berlin), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/allmende-community-garden-raised-55224d
+- 저장: assets-3d-polyfork allmende-community-garden-raised-beds-berlin/allmende-community-garden-raised-beds-berlin.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Altes Museum, Berlin Museum Island (slug altes-museum-berlin-museum-island), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/altes-museum-berlin-museum-ee64d1
+- 저장: assets-3d-polyfork altes-museum-berlin-museum-island/altes-museum-berlin-museum-island.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Amsterdam Centraal Station (slug amsterdam-centraal-station), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-centraal-station-38edd4
+- 저장: assets-3d-polyfork amsterdam-centraal-station/amsterdam-centraal-station.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Atlantean Archway (slug atlantean-archway), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-archway-2a3864
+- 저장: assets-3d-polyfork atlantean-archway/atlantean-archway.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Basilica of Saint Nicholas, Amsterdam (slug basilica-of-saint-nicholas-amsterdam), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/basilica-of-saint-nicholas-b90e83
+- 저장: assets-3d-polyfork basilica-of-saint-nicholas-amsterdam/basilica-of-saint-nicholas-amsterdam.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Battersea Power Station, London (slug battersea-power-station-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/battersea-power-station-london-93775f
+- 저장: assets-3d-polyfork battersea-power-station-london/battersea-power-station-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin 1920s Modernist Estate Row (slug berlin-1920s-modernist-estate-row), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-1920s-modernist-estate-b7bcfc
+- 저장: assets-3d-polyfork berlin-1920s-modernist-estate-row/berlin-1920s-modernist-estate-row.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Altbau Corner House (slug berlin-altbau-corner-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-altbau-corner-house-65f4a8
+- 저장: assets-3d-polyfork berlin-altbau-corner-house/berlin-altbau-corner-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Altbau Corner House with Pub (slug berlin-altbau-corner-house-with-pub), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-altbau-corner-house-343b18
+- 저장: assets-3d-polyfork berlin-altbau-corner-house-with-pub/berlin-altbau-corner-house-with-pub.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Altbau Tenement, Front House (slug berlin-altbau-tenement-front-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-altbau-tenement-front-e78646
+- 저장: assets-3d-polyfork berlin-altbau-tenement-front-house/berlin-altbau-tenement-front-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Altbau Tenement House (slug berlin-altbau-tenement-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-altbau-tenement-house-bf1045
+- 저장: assets-3d-polyfork berlin-altbau-tenement-house/berlin-altbau-tenement-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Altbau with Shops Below (slug berlin-altbau-with-shops-below), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-altbau-with-shops-f85863
+- 저장: assets-3d-polyfork berlin-altbau-with-shops-below/berlin-altbau-with-shops-below.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Ampelmännchen Crossing Signal (slug berlin-ampelm-nnchen-crossing-signal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-ampelm-nnchen-crossing-87fec3
+- 저장: assets-3d-polyfork berlin-ampelm-nnchen-crossing-signal/berlin-ampelm-nnchen-crossing-signal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Brandenburg Airport Terminal (slug berlin-brandenburg-airport-terminal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-brandenburg-airport-terminal-b99ac7
+- 저장: assets-3d-polyfork berlin-brandenburg-airport-terminal/berlin-brandenburg-airport-terminal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Brick Workshop Block (slug berlin-brick-workshop-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-brick-workshop-block-e5c770
+- 저장: assets-3d-polyfork berlin-brick-workshop-block/berlin-brick-workshop-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Gas Street Lamp (slug berlin-gas-street-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-gas-street-lamp-567651
+- 저장: assets-3d-polyfork berlin-gas-street-lamp/berlin-gas-street-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Hauptbahnhof, Central Station (slug berlin-hauptbahnhof-central-station), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-hauptbahnhof-central-station-4230e6
+- 저장: assets-3d-polyfork berlin-hauptbahnhof-central-station/berlin-hauptbahnhof-central-station.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Ivory Taxi (slug berlin-ivory-taxi), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-ivory-taxi-8b5577
+- 저장: assets-3d-polyfork berlin-ivory-taxi/berlin-ivory-taxi.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Litfaß Advertising Column (slug berlin-litfa-advertising-column), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-litfa-advertising-column-647193
+- 저장: assets-3d-polyfork berlin-litfa-advertising-column/berlin-litfa-advertising-column.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Pink Overground Water Pipe Run (slug berlin-pink-overground-water-pipe-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-pink-overground-water-3cabf0
+- 저장: assets-3d-polyfork berlin-pink-overground-water-pipe-run/berlin-pink-overground-water-pipe-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Plattenbau Row, eleven storeys (slug berlin-plattenbau-row-eleven-storeys), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-plattenbau-row-eleven-38e84d
+- 저장: assets-3d-polyfork berlin-plattenbau-row-eleven-storeys/berlin-plattenbau-row-eleven-storeys.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Postwar Flats over Shops (slug berlin-postwar-flats-over-shops), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-postwar-flats-over-f35e77
+- 저장: assets-3d-polyfork berlin-postwar-flats-over-shops/berlin-postwar-flats-over-shops.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin S-Bahn Train Car (slug berlin-s-bahn-train-car), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-s-bahn-train-4a453a
+- 저장: assets-3d-polyfork berlin-s-bahn-train-car/berlin-s-bahn-train-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Wall Segment Run (slug berlin-wall-segment-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-wall-segment-run-7c7c33
+- 저장: assets-3d-polyfork berlin-wall-segment-run/berlin-wall-segment-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berlin Yellow Double-Decker Bus (slug berlin-yellow-double-decker-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-yellow-double-decker-18a2f3
+- 저장: assets-3d-polyfork berlin-yellow-double-decker-bus/berlin-yellow-double-decker-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berliner Fernsehturm, Berlin TV Tower (slug berliner-fernsehturm-berlin-tv-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berliner-fernsehturm-berlin-tv-0045ab
+- 저장: assets-3d-polyfork berliner-fernsehturm-berlin-tv-tower/berliner-fernsehturm-berlin-tv-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Berliner Philharmonie Concert Hall (slug berliner-philharmonie-concert-hall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berliner-philharmonie-concert-hall-2fd989
+- 저장: assets-3d-polyfork berliner-philharmonie-concert-hall/berliner-philharmonie-concert-hall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Beurs van Berlage, Amsterdam (slug beurs-van-berlage-amsterdam), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beurs-van-berlage-amsterdam-db9a7a
+- 저장: assets-3d-polyfork beurs-van-berlage-amsterdam/beurs-van-berlage-amsterdam.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Black Rooftop Tinaco (slug black-rooftop-tinaco), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/black-rooftop-tinaco-a1ee03
+- 저장: assets-3d-polyfork black-rooftop-tinaco/black-rooftop-tinaco.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Bode Museum, Berlin Museum Island (slug bode-museum-berlin-museum-island), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bode-museum-berlin-museum-0f0dcf
+- 저장: assets-3d-polyfork bode-museum-berlin-museum-island/bode-museum-berlin-museum-island.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Boulevard Ring Cast-Iron Lantern (slug boulevard-ring-cast-iron-lantern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boulevard-ring-cast-iron-4eaa8d
+- 저장: assets-3d-polyfork boulevard-ring-cast-iron-lantern/boulevard-ring-cast-iron-lantern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: Branching Coral (slug branching-coral), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/branching-coral-f5089b
+- 저장: assets-3d-polyfork branching-coral/branching-coral.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 팩: St Pancras Station, London (slug st-pancras-station-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/st-pancras-station-london-594613
+- 저장: assets-3d-polyfork st-pancras-station-london/st-pancras-station-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10832→10870, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### NVIDIA SimReady 등록 (2,595팩, 2026-12-29 KST)
 
 - 팩: NVIDIA SimReady Assets 웹용 GLB 변환본 2,595종 (assets-3d-simready)

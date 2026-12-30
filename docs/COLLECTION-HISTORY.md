@@ -1,3 +1,159 @@
+### AUTO-20261230-17 자동 수집 등록 (38팩, 2026-12-30 17:40 KST)
+
+- 팩: Acai Palm (slug acai-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/acai-palm-1c62db
+- 저장: assets-3d-polyfork acai-palm/acai-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: African Violet (slug african-violet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/african-violet-a01c73
+- 저장: assets-3d-polyfork african-violet/african-violet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Aloe Vera (slug aloe-vera), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aloe-vera-b6b561
+- 저장: assets-3d-polyfork aloe-vera/aloe-vera.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam Bakfiets Cargo Bike (slug amsterdam-bakfiets-cargo-bike), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-bakfiets-cargo-bike-2e7a88
+- 저장: assets-3d-polyfork amsterdam-bakfiets-cargo-bike/amsterdam-bakfiets-cargo-bike.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam Canal Tour Boat (slug amsterdam-canal-tour-boat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-canal-tour-boat-96612d
+- 저장: assets-3d-polyfork amsterdam-canal-tour-boat/amsterdam-canal-tour-boat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam Crown Canal Lamp (slug amsterdam-crown-canal-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-crown-canal-lamp-ba4787
+- 저장: assets-3d-polyfork amsterdam-crown-canal-lamp/amsterdam-crown-canal-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam House-Front Bench (slug amsterdam-house-front-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-house-front-bench-fe0cbc
+- 저장: assets-3d-polyfork amsterdam-house-front-bench/amsterdam-house-front-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam man in a canvas jacket (slug amsterdam-man-in-a-canvas-jacket), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-man-in-a-canvas-jacket-base
+- 저장: assets-3d-polyfork amsterdam-man-in-a-canvas-jacket/amsterdam-man-in-a-canvas-jacket.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam New-Build Waterfront Flats (slug amsterdam-new-build-waterfront-flats), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-new-build-waterfront-1a1f7a
+- 저장: assets-3d-polyfork amsterdam-new-build-waterfront-flats/amsterdam-new-build-waterfront-flats.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam School Housing Block (slug amsterdam-school-housing-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-school-housing-block-035c83
+- 저장: assets-3d-polyfork amsterdam-school-housing-block/amsterdam-school-housing-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam Street Name Sign (slug amsterdam-street-name-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-street-name-sign-49ae49
+- 저장: assets-3d-polyfork amsterdam-street-name-sign/amsterdam-street-name-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam Tram and Bus Stop Shelter (slug amsterdam-tram-and-bus-stop-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-tram-and-bus-a84b9d
+- 저장: assets-3d-polyfork amsterdam-tram-and-bus-stop-shelter/amsterdam-tram-and-bus-stop-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Amsterdam woman in a raincoat (slug amsterdam-woman-in-a-raincoat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-woman-in-a-raincoat-base
+- 저장: assets-3d-polyfork amsterdam-woman-in-a-raincoat/amsterdam-woman-in-a-raincoat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Atlantean Dwelling (slug atlantean-dwelling), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-dwelling-28f0ad
+- 저장: assets-3d-polyfork atlantean-dwelling/atlantean-dwelling.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Atlantean Galley Wreck (slug atlantean-galley-wreck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-galley-wreck-126f07
+- 저장: assets-3d-polyfork atlantean-galley-wreck/atlantean-galley-wreck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Bamboo Lookout Tower (slug bamboo-lookout-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bamboo-lookout-tower-338596
+- 저장: assets-3d-polyfork bamboo-lookout-tower/bamboo-lookout-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Bamboo Raft (slug bamboo-raft), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bamboo-raft-d9b748
+- 저장: assets-3d-polyfork bamboo-raft/bamboo-raft.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Bank of China Tower, Hong Kong (slug bank-of-china-tower-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bank-of-china-tower-b581e9
+- 저장: assets-3d-polyfork bank-of-china-tower-hong-kong/bank-of-china-tower-hong-kong.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Berlin Bus and Tram Stop Sign (slug berlin-bus-and-tram-stop-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-bus-and-tram-aa261c
+- 저장: assets-3d-polyfork berlin-bus-and-tram-stop-sign/berlin-bus-and-tram-stop-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Berlin Norway Maple Street Tree (slug berlin-norway-maple-street-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-norway-maple-street-dccd72
+- 저장: assets-3d-polyfork berlin-norway-maple-street-tree/berlin-norway-maple-street-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Berlin Street Name Sign (slug berlin-street-name-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-street-name-sign-6da322
+- 저장: assets-3d-polyfork berlin-street-name-sign/berlin-street-name-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Berlin U-Bahn Stair Entrance (slug berlin-u-bahn-stair-entrance), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-u-bahn-stair-078311
+- 저장: assets-3d-polyfork berlin-u-bahn-stair-entrance/berlin-u-bahn-stair-entrance.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Berlin woman in black with tote bag (slug berlin-woman-in-black-with-tote-bag), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-woman-in-black-with-tote-bag-base
+- 저장: assets-3d-polyfork berlin-woman-in-black-with-tote-bag/berlin-woman-in-black-with-tote-bag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Berlin Yellow U-Bahn Train Car (slug berlin-yellow-u-bahn-train-car), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-yellow-u-bahn-d258c8
+- 저장: assets-3d-polyfork berlin-yellow-u-bahn-train-car/berlin-yellow-u-bahn-train-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Black Aeonium (slug black-aeonium), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/black-aeonium-266114
+- 저장: assets-3d-polyfork black-aeonium/black-aeonium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Bromeliad (slug bromeliad), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bromeliad-1779cb
+- 저장: assets-3d-polyfork bromeliad/bromeliad.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: BT Tower, London (slug bt-tower-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bt-tower-london-83d00b
+- 저장: assets-3d-polyfork bt-tower-london/bt-tower-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Buckingham Palace, London (slug buckingham-palace-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/buckingham-palace-london-970535
+- 저장: assets-3d-polyfork buckingham-palace-london/buckingham-palace-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Bunny Ear Cactus (slug bunny-ear-cactus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bunny-ear-cactus-1aa9cf
+- 저장: assets-3d-polyfork bunny-ear-cactus/bunny-ear-cactus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Cacao Tree (slug cacao-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cacao-tree-064401
+- 저장: assets-3d-polyfork cacao-tree/cacao-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Calabash Bailer (slug calabash-bailer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/calabash-bailer-893554
+- 저장: assets-3d-polyfork calabash-bailer/calabash-bailer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Calathea (slug calathea), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/calathea-73e615
+- 저장: assets-3d-polyfork calathea/calathea.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Canoe Boat Shelter (slug canoe-boat-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canoe-boat-shelter-0c6395
+- 저장: assets-3d-polyfork canoe-boat-shelter/canoe-boat-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Canoe Paddle (slug canoe-paddle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canoe-paddle-4c34c1
+- 저장: assets-3d-polyfork canoe-paddle/canoe-paddle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Canopy Rope Bridge (slug canopy-rope-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/canopy-rope-bridge-1c5144
+- 저장: assets-3d-polyfork canopy-rope-bridge/canopy-rope-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: Carved Log Stool (slug carved-log-stool), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/carved-log-stool-95f6dc
+- 저장: assets-3d-polyfork carved-log-stool/carved-log-stool.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: London White Stucco Portico Townhouse (slug london-white-stucco-portico-townhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/london-white-stucco-portico-a06a7a
+- 저장: assets-3d-polyfork london-white-stucco-portico-townhouse/london-white-stucco-portico-townhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 팩: San Francisco Muni Stop Shelter (slug san-francisco-muni-stop-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4
+- 저장: assets-3d-polyfork san-francisco-muni-stop-shelter/san-francisco-muni-stop-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10917→10955, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261230-10 자동 수집 등록 (38팩, 2026-12-30 10:20 KST)
 
 - 팩: Brandenburg Gate, Berlin (slug brandenburg-gate-berlin), 라이선스: CC-BY 4.0, 제작자: Polyfork

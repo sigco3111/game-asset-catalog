@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@275cb0f790a555a61d5b054c7d32ed42defc4e45`
+> generated from `catalog.csv@fa5a4cf1340071735d242bc1f371fe798e6f7a9e`
 
 # AI 생성 표시 에셋 (2쪽)
 

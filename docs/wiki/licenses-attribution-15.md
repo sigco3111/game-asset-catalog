@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@275cb0f790a555a61d5b054c7d32ed42defc4e45`
+> generated from `catalog.csv@fa5a4cf1340071735d242bc1f371fe798e6f7a9e`
 
 # 표기가 필요한 에셋 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5706개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5744개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · **15쪽**
 
-현재 쪽: 106행 (전체 5706개).
+현재 쪽: 144행 (전체 5744개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Animated Charged Bolt](https://opengameart.org/content/animated-charged-bolt) | Varkalandar | CC-BY 4.0 | For attribution, please state my name, Hansjörg Malthaner, and link here: http://opengameart.org/users/varkalandar | 2026-11-13 |
+| [Asian Girl](https://opengameart.org/content/asian-girl) | McPato | CC-BY 4.0 | Asian Girl by McPato licensed CC-BY 4.0: https://mcpato.itch.io/asian-girl-ps2-style-character | 2026-11-13 |
+| [Base Human Models (Low Poly)](https://opengameart.org/content/base-human-models-low-poly) | Clint Bellanger | CC-BY 3.0 | Clint Bellanger (OpenGameArt) | 2026-11-13 |
+| [Circular effect animations](https://opengameart.org/content/circular-effect-animations) | Vircon32 (Carra) | CC-BY 4.0 | required: Vircon32 (Carra) (CC-BY 4.0) | 2026-11-13 |
+| [Cozy Space SFX: 46 Retro Sound Effects](https://opengameart.org/content/cozy-space-sfx-46-retro-sound-effects) | roberto mellado | CC-BY 4.0 | roberto mellado (OpenGameArt.org) | 2026-11-13 |
+| [Elemental Golem](https://opengameart.org/content/elemental-golem) | Grefuntor | CC-BY 3.0 | 필수: Grefuntor (OpenGameArt) | 2026-11-13 |
+| [Ghost lady model (UNTEXTURED)](https://opengameart.org/content/ghost-lady-model-untextured) | Kabrolkin | CC-BY 4.0 | required: Kabrolkin (CC-BY 4.0) | 2026-11-13 |
+| [Low Poly Penguin (Rigged)](https://opengameart.org/content/low-poly-penguin-w-skeleton) | WarmHoneyBun | CC-BY 4.0 | required: WarmHoneyBun (CC-BY 4.0) | 2026-11-13 |
+| [Low-poly Retro PSX Skeleton](https://opengameart.org/content/low-poly-retro-psx-skeleton) | LonesomeDucky | CC-BY 4.0 | required: LonesomeDucky (CC-BY 4.0) | 2026-11-13 |
+| [Magic Flameblade - Pixel Art Animation](https://opengameart.org/content/%F0%9F%94%A5-magic-flameblade-pixel-art-animation) | VoyPix | CC-BY 4.0 | required: VoyPix (CC-BY 4.0) | 2026-11-13 |
+| [Oozey the Slime](https://opengameart.org/content/oozey-the-slime) | Mophs | CC-BY 3.0 | 필수: Mophs (OpenGameArt) | 2026-11-13 |
+| [Packsmithy SFX sampler: 30 synthesised sound effects](https://opengameart.org/content/packsmithy-sfx-sampler-30-synthesised-sound-effects-ui-retro-horror-sci-fi-glitch) | packsmithy | CC-BY 4.0 | required: packsmithy (CC-BY 4.0) | 2026-11-13 |
+| [Pocket Bleeps – 31 Retro 8-Bit SFX](https://opengameart.org/content/pocket-bleeps-%E2%80%93-31-retro-8-bit-sfx-free-sampler-cc-by) | Pocket Bleeps | CC-BY 4.0 | Pocket Bleeps (OpenGameArt.org) | 2026-11-13 |
+| [Shipping Containers](https://opengameart.org/content/shipping-containers) | miniforall | CC-BY 4.0 | required: miniforall (CC-BY 4.0) | 2026-11-13 |
+| [Space port kit](https://opengameart.org/content/space-port-kit) | Ludrol | CC-BY 4.0 | Made by Ludrol CC-BY-4.0 | 2026-11-13 |
+| [ZombiePackSFX 3](https://opengameart.org/content/zombiepacksfx-3) | Colodical | CC-BY 3.0 | required: Colodical (CC-BY 3.0) | 2026-11-13 |
+| [3rd version of Sparkle](https://opengameart.org/content/3rd-version-of-sparkle) | davididev | CC-BY 3.0 | required: davididev — "3rd version of Sparkle" (https://opengameart.org/content/3rd-version-of-sparkle), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지 Copyright/Attribution Notice: "Sparkle particle by DavidiDev.com" | 2026-11-12 |
+| [Bone Golem](https://opengameart.org/content/bone-golem) | Mophs | CC-BY 3.0 | required: Mophs — "Bone Golem" (https://opengameart.org/content/bone-golem), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Destroyed Walls - 3D models](https://opengameart.org/content/destroyed-walls-3d-models) | LFA | CC-BY 3.0 | required: LFA — "Destroyed Walls - 3D models" (https://opengameart.org/content/destroyed-walls-3d-models), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Elemental Charge Effects](https://opengameart.org/content/elemental-charge-effects) | Kelvin Shadewing | GPL 3.0 | required (GPL 3.0 copyleft): Kelvin Shadewing — Elemental Charge Effects (https://opengameart.org/content/elemental-charge-effects). 파생물 재배포 시 GPL 3.0 전문·고지 유지 및 소스 공개 필요(카피레프트) | 2026-11-12 |
+| [Explolsion V2](https://opengameart.org/content/explolsion-v2) | davididev | CC-BY 3.0 | required: davididev — "Explolsion V2" (https://opengameart.org/content/explolsion-v2), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지 Copyright/Attribution Notice: "Attribute davididev or davididev.com if you use this" | 2026-11-12 |
+| [GDQuest 3D Characters Repository](https://opengameart.org/content/gdquest-3d-characters-repository) | GDQuest (Thibaud Goiffon); OGA: hardboileduser | CC-BY 4.0 | required: GDQuest — "GDQuest 3D Characters Repository" (https://opengameart.org/content/gdquest-3d-characters-repository), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지 문구: "\[Asset's Name\] (image textures and 3D models) by GDQuest licensed CC-BY 4.0: https://github.com/gdquest-demos/godot-4-3D-Characters"; 캐릭터 제작 Thibaud Goiffon | 2026-11-12 |
+| [Low-Poly Mushrooms](https://opengameart.org/content/low-poly-mushrooms) | Clint Bellanger | CC-BY 3.0 | required: Clint Bellanger — "Low-Poly Mushrooms" (https://opengameart.org/content/low-poly-mushrooms), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Low-poly Swords](https://opengameart.org/content/low-poly-swords) | Lamoot | CC-BY 3.0 | required: Lamoot — "Low-poly Swords" (https://opengameart.org/content/low-poly-swords), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Medieval Dungeon – Modular Base Kit (Free)](https://opengameart.org/content/medieval-dungeon-%E2%80%93-modular-base-kit-free) | Nodex3D | CC-BY 4.0 | required: Nodex3D — "Medieval Dungeon – Modular Base Kit (Free)" (https://opengameart.org/content/medieval-dungeon-%E2%80%93-modular-base-kit-free), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지 문구: "Medieval Dungeon – Modular Base Kit by Nodex3D (nodex3d.itch.io)" | 2026-11-12 |
+| [Punch SFX](https://opengameart.org/content/punch-sfx) | DavidW | CC-BY 4.0 (페이지에 CC-BY 3.0 / OGA-BY 3.0 / OGA-BY 4.0 병기, CC-BY 4.0 선택) | required: DavidW — "Punch SFX" (https://opengameart.org/content/punch-sfx), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Sci-Fi Rotary Turret](https://opengameart.org/content/sci-fi-rotary-turret) | David W CG | CC-BY 4.0 | required: David W CG — "Sci-Fi Rotary Turret" (https://opengameart.org/content/sci-fi-rotary-turret), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Sci-Fi Shipping Crate](https://opengameart.org/content/sci-fi-shipping-crate) | David W CG | CC-BY 4.0 | required: David W CG — "Sci-Fi Shipping Crate" (https://opengameart.org/content/sci-fi-shipping-crate), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Shimmer glitter magic](https://opengameart.org/content/shimmer-glitter-magic) | The Berklee College of Music | CC-BY 3.0 | required: The Berklee College of Music — "Shimmer glitter magic" (https://opengameart.org/content/shimmer-glitter-magic), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Short impact](https://opengameart.org/content/short-impact) | Soundsnap | GPL 3.0 | required (GPL 3.0 copyleft): Soundsnap — "Short impact." (https://opengameart.org/content/short-impact), GPL 3.0 (https://www.gnu.org/licenses/gpl-3.0.html). 파생물 재배포 시 GPL 3.0 전문·고지 유지 및 소스 공개 필요(카피레프트) | 2026-11-12 |
+| [Spell 4 (fire)](https://opengameart.org/content/spell-4-fire) | Bart K. | CC-BY 3.0 | required: Bart K. — "Spell 4 (fire)" (https://opengameart.org/content/spell-4-fire), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Undead male](https://opengameart.org/content/undead-male) | TiZiana | CC-BY 3.0 | required: TiZiana — "Undead male" (https://opengameart.org/content/undead-male), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Wizard](https://opengameart.org/content/wizard-4) | AnthonyMyers | CC-BY 3.0 | required: AnthonyMyers — "Wizard" (https://opengameart.org/content/wizard-4), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-12 |
+| [Animated Fireball](https://opengameart.org/content/animated-fireball) | cemkalyoncu | CC-BY 3.0 | required: cemkalyoncu — "Animated Fireball" (https://opengameart.org/content/animated-fireball), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-11 |
+| [Big Explosion](https://opengameart.org/content/big-explosion) | Blender Foundation | CC-BY 3.0 | required: Blender Foundation — "Big Explosion" (https://opengameart.org/content/big-explosion), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-11 |
+| [Boom Pack 2](https://opengameart.org/content/boom-pack-2) | dklon | CC-BY 3.0 | required: dklon — "Boom Pack 2" (https://opengameart.org/content/boom-pack-2), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지 문구 "If you do use this, all I ask is that you credit me as dklon somewhere." | 2026-11-11 |
+| [Burst fx](https://opengameart.org/content/burst-fx) | ashishlko11 | CC-BY 4.0 | required: ashishlko11 — "Burst fx" (https://opengameart.org/content/burst-fx), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지 Copyright/Attribution Notice: "Credits required" | 2026-11-11 |
+| [Electricity Overlay Effect](https://opengameart.org/content/electricity-overlay-effect) | AntumDeluge (Jordan Irwin) | CC-BY 4.0 | required: AntumDeluge (Jordan Irwin) — "Electricity Overlay Effect" (https://opengameart.org/content/electricity-overlay-effect), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지 Copyright/Attribution Notice: "Jordan Irwin (AntumDeluge)" | 2026-11-11 |
 | [Elemental Spell](https://opengameart.org/content/elemental-spell) | qubodup | CC-BY 4.0 | required: qubodup — "Elemental Spell" (https://opengameart.org/content/elemental-spell), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지 Attribution Instructions: "qubodup"(선택: Department64도 표기) | 2026-11-11 |
 | [Energy Ball](https://opengameart.org/content/energy-ball) | yiannisd | CC-BY 3.0 | required: yiannisd — "Energy Ball" (https://opengameart.org/content/energy-ball), CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/); 페이지에 별도 귀속 문구 없음 | 2026-11-11 |
 | [Explosion (ashishlko11)](https://opengameart.org/content/explosion-4) | ashishlko11 | CC-BY 4.0 | required: ashishlko11 — "Explosion" (https://opengameart.org/content/explosion-4), CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/); 페이지 Copyright/Attribution Notice: "Please If U Like My work Don't hesitate and Give me Credit about that." | 2026-11-11 |

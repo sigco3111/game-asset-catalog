@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@53b106f78c3e70058ff12a2740ec3afa237b0ccc`
+> generated from `catalog.csv@874b1ebda793d90ade27bbd5049520858f0aa469`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -15,6 +15,7 @@
 |---|---|---|---|---|---|---|---|
 | [일일 스프라이트 데모 · 기타 악사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-string-busker-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 민달팽이 길잡이](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-slug-pathfinder-128-64.zip) | 2026-12-31 |
+| [일일 스프라이트 데모 · 바이킹 약탈자](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-viking-raider-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 방패 파수꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-sentinel-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 야전 취사병](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-camp-cook-128-64.zip) | 2026-12-31 |
 | [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acai-palm/acai-palm.zip) | 2026-12-30 |
@@ -112,4 +113,3 @@
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1960s-leading-lady/1960s-leading-lady.zip) | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1990s-moscow-style-business-centre/1990s-moscow-style-business-centre.zip) | 2026-12-29 |
 | [20 Fenchurch Street, the Walkie-Talkie, London](https://polyfork.dev/asset/20-fenchurch-street-the-4c1b01) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/20-fenchurch-street-the-walkie-talkie-london/20-fenchurch-street-the-walkie-talkie-london.zip) | 2026-12-29 |
-| [30 St Mary Axe, the Gherkin, London](https://polyfork.dev/asset/30-st-mary-axe-8df9d0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/30-st-mary-axe-the-gherkin-london/30-st-mary-axe-the-gherkin-london.zip) | 2026-12-29 |

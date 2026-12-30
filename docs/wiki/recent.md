@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4889bb5d4affe2b97ba388894212f9dafc85468b`
+> generated from `catalog.csv@afa51c1fef8d23456fcfd29a4e28a3eb17634941`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 방패 파수꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-sentinel-128-64.zip) | 2026-12-31 |
 | [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acai-palm/acai-palm.zip) | 2026-12-30 |
 | [African Violet](https://polyfork.dev/asset/african-violet-a01c73) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/african-violet/african-violet.zip) | 2026-12-30 |
 | [Aloe Vera](https://polyfork.dev/asset/aloe-vera-b6b561) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aloe-vera/aloe-vera.zip) | 2026-12-30 |
@@ -112,4 +113,3 @@
 | [Amsterdam Centraal Station](https://polyfork.dev/asset/amsterdam-centraal-station-38edd4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-centraal-station/amsterdam-centraal-station.zip) | 2026-12-29 |
 | [Atlantean Archway](https://polyfork.dev/asset/atlantean-archway-2a3864) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-archway/atlantean-archway.zip) | 2026-12-29 |
 | [Basilica of Saint Nicholas, Amsterdam](https://polyfork.dev/asset/basilica-of-saint-nicholas-b90e83) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/basilica-of-saint-nicholas-amsterdam/basilica-of-saint-nicholas-amsterdam.zip) | 2026-12-29 |
-| [Battersea Power Station, London](https://polyfork.dev/asset/battersea-power-station-london-93775f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/battersea-power-station-london/battersea-power-station-london.zip) | 2026-12-29 |

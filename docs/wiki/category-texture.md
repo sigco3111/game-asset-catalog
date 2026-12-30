@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4889bb5d4affe2b97ba388894212f9dafc85468b`
+> generated from `catalog.csv@afa51c1fef8d23456fcfd29a4e28a3eb17634941`
 
 # 텍스처 모음
 

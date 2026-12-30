@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1ca7c949cf907587884fba0de82a4fcdb510b41f`
+> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
 
 # 표기가 필요한 에셋 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5748개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5786개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · **15쪽**
 
-현재 쪽: 148행 (전체 5748개).
+현재 쪽: 186행 (전체 5786개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Pirate](https://opengameart.org/content/pirate) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Radio](https://opengameart.org/content/radio-1) | Radiance | CC-BY 4.0 | 필수: Radiance (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Rail Basic assets v1](https://opengameart.org/content/rail-basic-assets-v1) | eracoon | CC-BY 3.0 | 필수: eracoon (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Ring Set - Precious Metals](https://opengameart.org/content/ring-set-precious-metals) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Robo Welder](https://opengameart.org/content/robo-welder) | Bartheinz | CC-BY 3.0 | 필수: Bartheinz (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [space ship 3d&2d](https://opengameart.org/content/space-ship-3d2d) | killyoverdrive | CC-BY 3.0 | 필수: killyoverdrive (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Tetine Elfe](https://opengameart.org/content/tetine-elfe) | bart | CC-BY 3.0 | 필수: bart (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Thin Zombie \[ Awake Zombie Asset \]](https://opengameart.org/content/thin-zombie-awake-zombie-asset) | dogchicken | CC-BY 3.0 | 필수: dogchicken (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [USS Horne](https://opengameart.org/content/uss-horne) | Captain\_Ahab\_62 | CC-BY 3.0 | 필수: Captain\_Ahab\_62 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [USS Iowa](https://opengameart.org/content/uss-iowa) | Captain\_Ahab\_62 | CC-BY 3.0 | 필수: Captain\_Ahab\_62 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [USS Ticonderoga](https://opengameart.org/content/uss-ticonderoga) | Captain\_Ahab\_62 | CC-BY 3.0 | 필수: Captain\_Ahab\_62 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [zombie](https://opengameart.org/content/zombie) | pixelhouse | CC-BY 3.0 | 필수: pixelhouse (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [3D Delivery Spaceship](https://opengameart.org/content/3d-delivery-spaceship) | lucius39 | CC-BY 3.0 | 필수: lucius39 (opengameart.org), CC-BY 3.0 | 2026-11-18 |
+| [Carmilla Vampire](https://opengameart.org/content/carmilla-vampire) | JellyLion | CC-BY 4.0 | 필수: JellyLion (opengameart.org), CC-BY 4.0 | 2026-11-18 |
+| [Cypress Tree](https://opengameart.org/content/cypress-tree) | David W CG | CC-BY 4.0 | 필수: David W CG (opengameart.org), CC-BY 4.0 | 2026-11-18 |
+| [espada 3D low poly](https://opengameart.org/content/espada-3d-low-poly) | Tiago Berger | CC-BY 4.0 | 필수: Tiago Berger (opengameart.org), CC-BY 4.0 | 2026-11-18 |
+| [Goth female - Fleur du Mal](https://opengameart.org/content/goth-female-fleur-du-mal) | TiZeta | CC-BY 3.0 | Required: TiZeta (OpenGameArt.org), CC-BY 3.0 | 2026-11-18 |
+| [Mannequiny The Open 3D Mannequin](https://opengameart.org/content/mannequiny-the-open-3d-mannequin) | hardboileduser | CC-BY 4.0 | 필수: hardboileduser (opengameart.org), CC-BY 4.0 | 2026-11-18 |
+| [Objects](https://opengameart.org/content/objects-1) | ZigRain | CC-BY 3.0 | 필수: ZigRain (opengameart.org), CC-BY 3.0 | 2026-11-18 |
+| [Prehistoric car](https://opengameart.org/content/prehistoric-car) | lucius39 | CC-BY 3.0 | 필수: lucius39 (opengameart.org), CC-BY 3.0 | 2026-11-18 |
+| [rainbow cat](https://opengameart.org/content/rainbow-cat) | hacknorris | CC-BY 3.0 | 필수: hacknorris (opengameart.org), CC-BY 3.0 | 2026-11-18 |
+| [Rigged Low-Poly female character](https://opengameart.org/content/rigged-low-poly-female-character) | NullGarel | CC-BY 4.0 | 필수: NullGarel (opengameart.org), CC-BY 4.0 | 2026-11-18 |
+| [Sci-Fi Radio Dish Antenna](https://opengameart.org/content/sci-fi-radio-dish-antenna) | David W CG | CC-BY 4.0 | 필수: David W CG (opengameart.org), CC-BY 4.0 | 2026-11-18 |
+| [Shield Spell](https://opengameart.org/content/shield-spell) | Clint Bellanger | CC-BY 3.0 | 있음 (제작자 Clint Bellanger · 원본 출처 링크 표기) | 2026-11-16 |
+| [Wooden Overhang Modular Kit](https://opengameart.org/content/wooden-overhang-modular-kit) | Kenney | CC-BY 4.0 | 있음 (제작자 Kenney · 원본 출처 링크 표기) | 2026-11-16 |
+| [Fjordfall Props](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-15 |
+| [Fjordfall Sound Effects](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY+CC0 | required: Jonathan Maddison (병기 — CC BY 4.0 (1개), CC0 1.0 (1개)) | 2026-11-15 |
+| [Fjordfall Vegetation](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-15 |
+| [Fjordfall Wildlife](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-15 |
+| [Dinnerware](https://opengameart.org/content/dinnerware) | clint-bellanger | CC-BY | - | 2026-11-14 |
+| [Fjordfall Boats & Vehicles](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-14 |
+| [Fjordfall Buildings](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-14 |
+| [Fjordfall Characters](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-14 |
+| [Food Pack: Cooking](https://opengameart.org/content/food-pack-cooking) | Clint Bellanger | CC-BY 3.0 | - | 2026-11-14 |
+| [Knight](https://opengameart.org/content/knight-2) | piacenti | CC-BY | - | 2026-11-14 |
+| [Nature &amp; Seasonal Enemy Monsters — 2D Pixel Art Animation Pack](https://opengameart.org/content/monsters-of-nature-all-pack) | qwerty2723 | CC-BY | - | 2026-11-14 |
+| [Platformer Animations](https://opengameart.org/content/platformer-animations) | clint-bellanger | CC-BY | - | 2026-11-14 |
+| [Pocket Bleeps - 31 Retro 8-Bit SFX (Free Sampler, CC-BY)](https://opengameart.org/content/pocket-bleeps-%E2%80%93-31-retro-8-bit-sfx-free-sampler-cc-by) | Pocket Bleeps | CC-BY 4.0 | required: Pocket Bleeps | 2026-11-14 |
 | [RTS medieval props](https://opengameart.org/content/rts-medieval-props) | Lamoot | CC-BY 3.0 | - | 2026-11-14 |
 | [Skybound Six Synthesized SFX](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-14 |
 | [Stylised Fantasy Weapons](https://opengameart.org/content/stylised-fantasy-weapons) | mastahcez | CC-BY 3.0 | - | 2026-11-14 |

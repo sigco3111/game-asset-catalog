@@ -1,3 +1,159 @@
+### AUTO-20261231-07 자동 수집 등록 (38팩, 2026-12-31 07:30 KST)
+
+- 팩: Cassava Plant (slug cassava-plant), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cassava-plant-21f0b6
+- 저장: assets-3d-polyfork cassava-plant/cassava-plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Cassava Press (slug cassava-press), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cassava-press-b9b297
+- 저장: assets-3d-polyfork cassava-press/cassava-press.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Cassava Roasting Oven (slug cassava-roasting-oven), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cassava-roasting-oven-6787dc
+- 저장: assets-3d-polyfork cassava-roasting-oven/cassava-roasting-oven.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Cast Net (slug cast-net), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cast-net-97e865
+- 저장: assets-3d-polyfork cast-net/cast-net.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Central Plaza, Wan Chai, Hong Kong (slug central-plaza-wan-chai-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/central-plaza-wan-chai-d231ae
+- 저장: assets-3d-polyfork central-plaza-wan-chai-hong-kong/central-plaza-wan-chai-hong-kong.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Chambered nautilus (slug chambered-nautilus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chambered-nautilus-base
+- 저장: assets-3d-polyfork chambered-nautilus/chambered-nautilus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Chaparral Shrub (slug chaparral-shrub), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chaparral-shrub-bd48b0
+- 저장: assets-3d-polyfork chaparral-shrub/chaparral-shrub.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Christmas Cactus (slug christmas-cactus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/christmas-cactus-bb1752
+- 저장: assets-3d-polyfork christmas-cactus/christmas-cactus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Clay Cooking Pot (slug clay-cooking-pot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/clay-cooking-pot-8c20b2
+- 저장: assets-3d-polyfork clay-cooking-pot/clay-cooking-pot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Coconut (slug coconut), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coconut-658b1c
+- 저장: assets-3d-polyfork coconut/coconut.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Coconut Palm (slug coconut-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coconut-palm-e0c3fb
+- 저장: assets-3d-polyfork coconut-palm/coconut-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Coit Tower, San Francisco (slug coit-tower-san-francisco), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coit-tower-san-francisco-e6bcc5
+- 저장: assets-3d-polyfork coit-tower-san-francisco/coit-tower-san-francisco.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Colonnade Run (8e2293) (slug colonnade-run-8e2293), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/colonnade-run-8e2293
+- 저장: assets-3d-polyfork colonnade-run-8e2293/colonnade-run-8e2293.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Communal Longhouse (slug communal-longhouse), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/communal-longhouse-17f5e9
+- 저장: assets-3d-polyfork communal-longhouse/communal-longhouse.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Contemporary Amsterdam Terrain (slug contemporary-amsterdam-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-amsterdam-terrain-2b9d28
+- 저장: assets-3d-polyfork contemporary-amsterdam-terrain/contemporary-amsterdam-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Contemporary Hong Kong Terrain (slug contemporary-hong-kong-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-hong-kong-terrain-b1a883
+- 저장: assets-3d-polyfork contemporary-hong-kong-terrain/contemporary-hong-kong-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Contemporary Istanbul Terrain (slug contemporary-istanbul-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-istanbul-terrain-860b58
+- 저장: assets-3d-polyfork contemporary-istanbul-terrain/contemporary-istanbul-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Contemporary Santiago de Chile Terrain (slug contemporary-santiago-de-chile-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-santiago-de-chile-c79bab
+- 저장: assets-3d-polyfork contemporary-santiago-de-chile-terrain/contemporary-santiago-de-chile-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crater Terrain Blob (slug crater-terrain-blob), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crater-terrain-blob-bd6af6
+- 저장: assets-3d-polyfork crater-terrain-blob/crater-terrain-blob.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crawler Bulldozer (slug crawler-bulldozer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crawler-bulldozer-b851fb
+- 저장: assets-3d-polyfork crawler-bulldozer/crawler-bulldozer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Creek Footbridge (slug creek-footbridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/creek-footbridge-d35cf7
+- 저장: assets-3d-polyfork creek-footbridge/creek-footbridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Creosote Bush (slug creosote-bush), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/creosote-bush-5b17d5
+- 저장: assets-3d-polyfork creosote-bush/creosote-bush.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crescent Velvet Booth (slug crescent-velvet-booth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crescent-velvet-booth-c97ac6
+- 저장: assets-3d-polyfork crescent-velvet-booth/crescent-velvet-booth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crew Minivan (slug crew-minivan), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crew-minivan-2ed5f1
+- 저장: assets-3d-polyfork crew-minivan/crew-minivan.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crew Station Wagon (slug crew-station-wagon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crew-station-wagon-02961d
+- 저장: assets-3d-polyfork crew-station-wagon/crew-station-wagon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crimson Saddle Cloth (slug crimson-saddle-cloth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crimson-saddle-cloth-c1b48e
+- 저장: assets-3d-polyfork crimson-saddle-cloth/crimson-saddle-cloth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crockery Set (slug crockery-set), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crockery-set-43bd4b
+- 저장: assets-3d-polyfork crockery-set/crockery-set.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crocodile (slug crocodile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crocodile-base
+- 저장: assets-3d-polyfork crocodile/crocodile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Croissant (slug croissant), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/croissant-758d69
+- 저장: assets-3d-polyfork croissant/croissant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crossbow (slug crossbow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crossbow-59750a
+- 저장: assets-3d-polyfork crossbow/crossbow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crossbowman (slug crossbowman), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crossbowman-base
+- 저장: assets-3d-polyfork crossbowman/crossbowman.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crossing And Pad Decal (slug crossing-and-pad-decal), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crossing-and-pad-decal-0bab8c
+- 저장: assets-3d-polyfork crossing-and-pad-decal/crossing-and-pad-decal.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crossing Gate (slug crossing-gate), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crossing-gate-50bcee
+- 저장: assets-3d-polyfork crossing-gate/crossing-gate.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crossing Keeper (slug crossing-keeper), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crossing-keeper-e13207
+- 저장: assets-3d-polyfork crossing-keeper/crossing-keeper.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crossing Keeper's Cottage (slug crossing-keeper-s-cottage), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4
+- 저장: assets-3d-polyfork crossing-keeper-s-cottage/crossing-keeper-s-cottage.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Crossroads Herm Pillar (slug crossroads-herm-pillar), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6
+- 저장: assets-3d-polyfork crossroads-herm-pillar/crossroads-herm-pillar.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Sydney White City Taxi (slug sydney-white-city-taxi), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/sydney-white-city-taxi-aead8d
+- 저장: assets-3d-polyfork sydney-white-city-taxi/sydney-white-city-taxi.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 팩: Three-Toed Sloth (slug three-toed-sloth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/three-toed-sloth-875c9f
+- 저장: assets-3d-polyfork three-toed-sloth/three-toed-sloth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10971→11009, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### P-20261231 주차 게임(Parking-Game-v0) 수동 수집 (3팩, 2026-12-31 KST)
 
 - 팩: 주차 게임 도시 환경음·차량 소리 14종 (slug parking-game-city-sounds), 라이선스: CC0, 제작자: Daniel Vasiliev (Parking game)

@@ -1,21 +1,59 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1ca7c949cf907587884fba0de82a4fcdb510b41f`
+> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
 
 # 3D 모델 모음 (23쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8802개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8840개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · **23쪽**
 
-현재 쪽: 2행 (전체 8802개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 40행 (전체 8840개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [LowPoly Animated Monsters](https://opengameart.org/content/lowpoly-animated-monsters) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-animated-monsters.zip) | 2026-10-28 |
+| [LowPoly Crops Pack](https://opengameart.org/content/lowpoly-crops-pack) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-crops-pack.zip) | 2026-10-28 |
+| [LowPoly House Interior Pack](https://opengameart.org/content/lowpoly-house-interior-pack) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-house-interior-pack.zip) | 2026-10-28 |
+| [LowPoly Medieval Weapons](https://opengameart.org/content/lowpoly-medieval-weapons) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-medieval-weapons.zip) | 2026-10-28 |
+| [LowPoly Modular Dungeon Pack](https://opengameart.org/content/lowpoly-modular-dungeon-pack) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-modular-dungeon-pack.zip) | 2026-10-28 |
+| [LowPoly Modular Sci-Fi Environments](https://opengameart.org/content/lowpoly-modular-sci-fi-environments) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-modular-sci-fi-environments.zip) | 2026-10-28 |
+| [LowPoly Modular Street Pack](https://opengameart.org/content/lowpoly-modular-street-pack) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-modular-street-pack.zip) | 2026-10-28 |
+| [LowPoly Posed Humans](https://opengameart.org/content/lowpoly-posed-humans) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-posed-humans.zip) | 2026-10-28 |
+| [LowPoly Public Transport](https://opengameart.org/content/lowpoly-public-transport) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-public-transport.zip) | 2026-10-28 |
+| [LowPoly Ship Pack](https://opengameart.org/content/lowpoly-ship-pack) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-ship-pack.zip) | 2026-10-28 |
+| [LowPoly Steampunk Turrets](https://opengameart.org/content/lowpoly-steampunk-turrets) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-steampunk-turrets.zip) | 2026-10-28 |
+| [LowPoly Textured Trees](https://opengameart.org/content/lowpoly-textured-trees) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v5.0/lowpoly-textured-trees.zip) | 2026-10-28 |
+| [Marble Pack](https://opengameart.org/content/marble-pack) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.3/marble-pack.zip) | 2026-10-28 |
+| [Medieval Village](https://quaternius.com/packs/medievalvillage.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v4.0/quaternius-medieval-village.zip) | 2026-10-28 |
+| [Medieval Village MegaKit](https://opengameart.org/content/medieval-village-megakit) | `model-3d` | Quaternius | CC0 | X | X | 9개 분할 | 2026-10-28 |
+| [Minigolf Kit](https://kenney.nl/assets/minigolf-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v3.0/minigolf-kit.zip) | 2026-10-28 |
+| [modular fence pack](https://opengameart.org/content/modular-fence-pack) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.3/modular-fence-pack.zip) | 2026-10-28 |
+| [modular grassland 3D tileset](https://opengameart.org/content/modular-grassland-3d-tileset) | `model-3d` | rubberduck | CC0 | X | X | 3개 분할 | 2026-10-28 |
+| [Modular Sci-Fi MegaKit](https://opengameart.org/content/modular-sci-fi-megakit) | `model-3d` | Quaternius | CC0 | X | X | 5개 분할 | 2026-10-28 |
+| [more handpainted rocks](https://opengameart.org/content/more-handpainted-rocks) | `model-3d` | rubberduck | CC0 | X | X | 3개 분할 | 2026-10-28 |
+| [Mossy Rock Environment Pack](https://opengameart.org/content/mossy-rock-environment-pack) | `model-3d` | rubberduck | CC0 | X | X | 16개 분할 | 2026-10-28 |
+| [Nature Kit 2.1](https://kenney.nl/assets/nature-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v1.0/kenney_natureKit_2.1.zip) | 2026-10-28 |
+| [Pirate Kit](https://kenney.nl/assets/pirate-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v3.0/pirate-kit.zip) | 2026-10-28 |
+| [Platformer Kit](https://kenney.nl/assets/platformer-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v3.0/platformer-kit.zip) | 2026-10-28 |
+| [Rpg Characters](https://quaternius.com/packs/rpgcharacters.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v4.0/quaternius-rpg-characters.zip) | 2026-10-28 |
+| [rubberduck](https://opengameart.org/content/rubberduck) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.4/rubberduck.zip) | 2026-10-28 |
+| [Sci-Fi container](https://opengameart.org/content/sci-fi-container) | `model-3d` | rubberduck | CC0 | X | X | 9개 분할 | 2026-10-28 |
+| [Sci-Fi Essentials Kit](https://opengameart.org/content/sci-fi-essentials-kit) | `model-3d` | Quaternius | CC0 | X | X | 8개 분할 | 2026-10-28 |
+| [shadow twins asset pack](https://opengameart.org/content/shadow-twins-asset-pack) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.4/shadow-twins-asset-pack.zip) | 2026-10-28 |
+| [simple 3d crystals (unwrapped, simple texture)](https://opengameart.org/content/simple-3d-crystals-unwrapped-simple-texture) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.4/simple-3d-crystals-unwrapped-simple-texture.zip) | 2026-10-28 |
+| [Space Kit](https://kenney.nl/assets/space-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v3.0/space-kit.zip) | 2026-10-28 |
+| [Spaceships](https://quaternius.com/packs/spaceships.html) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v4.0/quaternius-spaceships.zip) | 2026-10-28 |
+| [Stylized Boxes](https://opengameart.org/content/stylized-boxes) | `model-3d` | rubberduck | CC0 | X | X | 5개 분할 | 2026-10-28 |
+| [Stylized Hand-Painted Stone Blocks](https://opengameart.org/content/stylized-hand-painted-stone-blocks) | `model-3d` | rubberduck | CC0 | X | X | 4개 분할 | 2026-10-28 |
+| [Stylized Nature MegaKit](https://opengameart.org/content/stylized-nature-megakit) | `model-3d` | Quaternius | CC0 | X | X | 10개 분할 | 2026-10-28 |
+| [Tower Defense Kit](https://kenney.nl/assets/tower-defense-kit) | `model-3d` | Kenney | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v3.0/tower-defense-kit.zip) | 2026-10-28 |
+| [Universal Animation Library](https://opengameart.org/content/universal-animation-library) | `model-3d` | Quaternius | CC0 | X | X | 2개 분할 | 2026-10-28 |
+| [Universal Animation Library 2](https://opengameart.org/content/universal-animation-library-2) | `model-3d` | Quaternius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v6.0/universal-animation-library-2.zip) | 2026-10-28 |
 | [Vegetation Asset Pack](https://opengameart.org/content/free-vegetation-asset-pack) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v7.0/free-vegetation-asset-pack.zip) | 2026-10-28 |
 | [Voxel Low Poly Hybrid Cave Pack](https://opengameart.org/content/voxel-low-poly-hybrid-cave-pack) | `model-3d` | rubberduck | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.5/voxel-low-poly-hybrid-cave-pack.zip) | 2026-10-28 |

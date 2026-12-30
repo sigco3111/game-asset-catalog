@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1ca7c949cf907587884fba0de82a4fcdb510b41f`
+> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
 
 # 표기가 필요한 에셋 (14쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5748개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5786개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · **14쪽** · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5748개).
+현재 쪽: 400행 (전체 5786개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Process Car Mock-up](https://polyfork.dev/asset/process-car-mock-up-066de7) | Polyfork | CC-BY 4.0 | Process Car Mock-up by Polyfork (https://polyfork.dev/asset/process-car-mock-up-066de7), CC BY 4.0 | 2026-12-07 |
+| [Scenery Flat Run](https://polyfork.dev/asset/scenery-flat-run-9f3731) | Polyfork | CC-BY 4.0 | Scenery Flat Run by Polyfork (https://polyfork.dev/asset/scenery-flat-run-9f3731), CC BY 4.0 | 2026-12-07 |
+| [Stake-Bed Truck](https://polyfork.dev/asset/stake-bed-truck-21adf3) | Polyfork | CC-BY 4.0 | Stake-Bed Truck by Polyfork (https://polyfork.dev/asset/stake-bed-truck-21adf3), CC BY 4.0 | 2026-12-07 |
+| [테라 드릴 안개형 구름 스프라이트 (MIT)](https://github.com/sigco3111/terra-drill) | sigco3111 (본인 프로젝트) | MIT | required (MIT): Copyright (c) 2026 sigco3111 — 저작권·허가 고지 유지 | 2026-12-07 |
+| [1960s Colour TV Studio Camera](https://polyfork.dev/asset/1960s-colour-tv-studio-d78513) | Polyfork | CC-BY 4.0 | 1960s Colour TV Studio Camera by Polyfork (https://polyfork.dev/asset/1960s-colour-tv-studio-d78513), CC BY 4.0 | 2026-12-06 |
+| [Chain Segment](https://polyfork.dev/asset/chain-segment-0ef5e7) | Polyfork | CC-BY 4.0 | Chain Segment by Polyfork (https://polyfork.dev/asset/chain-segment-0ef5e7), CC BY 4.0 | 2026-12-06 |
+| [Crescent Moon](https://polyfork.dev/asset/crescent-moon-460c02) | Polyfork | CC-BY 4.0 | Crescent Moon by Polyfork (https://polyfork.dev/asset/crescent-moon-460c02), CC BY 4.0 | 2026-12-06 |
+| [Female Horse Archer](https://polyfork.dev/asset/female-horse-archer-3bf6b8) | Polyfork | CC-BY 4.0 | Female Horse Archer by Polyfork (https://polyfork.dev/asset/female-horse-archer-3bf6b8), CC BY 4.0 | 2026-12-06 |
+| [Forklift mechanic](https://polyfork.dev/asset/forklift-mechanic-base) | Polyfork | CC-BY 4.0 | Forklift mechanic by Polyfork (https://polyfork.dev/asset/forklift-mechanic-base), CC BY 4.0 | 2026-12-06 |
+| [Makeup Table](https://polyfork.dev/asset/makeup-table-9d92a0) | Polyfork | CC-BY 4.0 | Makeup Table by Polyfork (https://polyfork.dev/asset/makeup-table-9d92a0), CC BY 4.0 | 2026-12-06 |
+| [Order picker](https://polyfork.dev/asset/order-picker-base) | Polyfork | CC-BY 4.0 | Order picker by Polyfork (https://polyfork.dev/asset/order-picker-base), CC BY 4.0 | 2026-12-06 |
+| [Shift supervisor](https://polyfork.dev/asset/shift-supervisor-base) | Polyfork | CC-BY 4.0 | Shift supervisor by Polyfork (https://polyfork.dev/asset/shift-supervisor-base), CC BY 4.0 | 2026-12-06 |
+| [Studio Main Gate](https://polyfork.dev/asset/studio-main-gate-58d7a2) | Polyfork | CC-BY 4.0 | Studio Main Gate by Polyfork (https://polyfork.dev/asset/studio-main-gate-58d7a2), CC BY 4.0 | 2026-12-06 |
+| [Chew Bone](https://polyfork.dev/asset/chew-bone-09082d) | Polyfork | CC-BY 4.0 | Chew Bone by Polyfork (https://polyfork.dev/asset/chew-bone-09082d), CC BY 4.0 | 2026-12-05 |
+| [Discotheque Dance Floor](https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b) | Polyfork | CC-BY 4.0 | Discotheque Dance Floor by Polyfork (https://polyfork.dev/asset/discotheque-dance-floor-8c1b5b), CC BY 4.0 | 2026-12-05 |
+| [Display Plinth](https://polyfork.dev/asset/display-plinth-7360f7) | Polyfork | CC-BY 4.0 | Display Plinth by Polyfork (https://polyfork.dev/asset/display-plinth-7360f7), CC BY 4.0 | 2026-12-05 |
+| [Dodecahedron](https://polyfork.dev/asset/dodecahedron-ce4dc1) | Polyfork | CC-BY 4.0 | Dodecahedron by Polyfork (https://polyfork.dev/asset/dodecahedron-ce4dc1), CC BY 4.0 | 2026-12-05 |
+| [Dodgem Rink](https://polyfork.dev/asset/dodgem-rink-59f641) | Polyfork | CC-BY 4.0 | Dodgem Rink by Polyfork (https://polyfork.dev/asset/dodgem-rink-59f641), CC BY 4.0 | 2026-12-05 |
+| [Papyrus Clump](https://polyfork.dev/asset/papyrus-clump-dbcb0b) | Polyfork | CC-BY 4.0 | Papyrus Clump by Polyfork (https://polyfork.dev/asset/papyrus-clump-dbcb0b), CC BY 4.0 | 2026-12-05 |
+| [Park Bench](https://polyfork.dev/asset/park-bench-3059dc) | Polyfork | CC-BY 4.0 | Park Bench by Polyfork (https://polyfork.dev/asset/park-bench-3059dc), CC BY 4.0 | 2026-12-05 |
+| [Potter's Wheel](https://polyfork.dev/asset/potter-s-wheel-5dde3a) | Polyfork | CC-BY 4.0 | Potter's Wheel by Polyfork (https://polyfork.dev/asset/potter-s-wheel-5dde3a), CC BY 4.0 | 2026-12-05 |
+| [Studio guard](https://polyfork.dev/asset/studio-guard-base) | Polyfork | CC-BY 4.0 | Studio guard by Polyfork (https://polyfork.dev/asset/studio-guard-base), CC BY 4.0 | 2026-12-05 |
+| [Stuntman](https://polyfork.dev/asset/stuntman-base) | Polyfork | CC-BY 4.0 | Stuntman by Polyfork (https://polyfork.dev/asset/stuntman-base), CC BY 4.0 | 2026-12-05 |
+| [Sycamore Fig Tree](https://polyfork.dev/asset/sycamore-fig-tree-f57765) | Polyfork | CC-BY 4.0 | Sycamore Fig Tree by Polyfork (https://polyfork.dev/asset/sycamore-fig-tree-f57765), CC BY 4.0 | 2026-12-05 |
+| [Toy Town Road](https://polyfork.dev/asset/toy-town-road-acf9d4) | Polyfork | CC-BY 4.0 | Toy Town Road by Polyfork (https://polyfork.dev/asset/toy-town-road-acf9d4), CC BY 4.0 | 2026-12-05 |
+| [Blimped Studio Camera](https://polyfork.dev/asset/blimped-studio-camera-88ac7e) | Polyfork | CC-BY 4.0 | Blimped Studio Camera by Polyfork (https://polyfork.dev/asset/blimped-studio-camera-88ac7e), CC BY 4.0 | 2026-12-04 |
+| [Elite Heavy Lancer](https://polyfork.dev/asset/elite-heavy-lancer-4295d5) | Polyfork | CC-BY 4.0 | Elite Heavy Lancer by Polyfork (https://polyfork.dev/asset/elite-heavy-lancer-4295d5), CC BY 4.0 | 2026-12-04 |
+| [European Village Front](https://polyfork.dev/asset/european-village-front-2b8509) | Polyfork | CC-BY 4.0 | European Village Front by Polyfork (https://polyfork.dev/asset/european-village-front-2b8509), CC BY 4.0 | 2026-12-04 |
+| [Marble Guardian Lion](https://polyfork.dev/asset/marble-guardian-lion-30db72) | Polyfork | CC-BY 4.0 | Marble Guardian Lion by Polyfork (https://polyfork.dev/asset/marble-guardian-lion-30db72), CC BY 4.0 | 2026-12-04 |
+| [Petalwake 섬 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 숨겨진 장소·식생 모델 팩 (GLB, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 지형 베이크·해안 소품·와류 FX 코드 (three.js, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 지형·바위 PBR 텍스처 팩 (webp, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Petalwake 타운 건물·소품 생성 키트 (Blender 스크립트, MIT)](https://github.com/king001gg/Windborne-Courier) | Jacob Miller | MIT | required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Red Carpet Run](https://polyfork.dev/asset/red-carpet-run-248f06) | Polyfork | CC-BY 4.0 | Red Carpet Run by Polyfork (https://polyfork.dev/asset/red-carpet-run-248f06), CC BY 4.0 | 2026-12-04 |
+| [Twin Rails WebAudio 합성 사운드 엔진 (MIT)](https://github.com/flatpanda/twin-rails) | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | required (MIT): Copyright (c) 2026 Twin Rails Park Tycoon contributors (일부 블록 Lift Hill Tycoon contributors, 동일 MIT) — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Twin Rails 공원 지형·맵 생성기 (MIT)](https://github.com/flatpanda/twin-rails) | Twin Rails Park Tycoon contributors | MIT | required (MIT): Copyright (c) 2026 Twin Rails Park Tycoon contributors — 저작권·허가 고지 유지 | 2026-12-04 |
+| [Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT)](https://github.com/flatpanda/twin-rails) | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | required (MIT): Copyright (c) 2026 Lift Hill Tycoon contributors 및 Twin Rails Park Tycoon contributors — 저작권·허가 고지 유지 | 2026-12-04 |
 | [Votive Relief Stele](https://polyfork.dev/asset/votive-relief-stele-bbe671) | Polyfork | CC-BY 4.0 | Votive Relief Stele by Polyfork (https://polyfork.dev/asset/votive-relief-stele-bbe671), CC BY 4.0 | 2026-12-04 |
 | [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | Polyfork | CC-BY 4.0 | Curtain-Sider Trailer by Polyfork (https://polyfork.dev/asset/curtain-sider-trailer-b990da), CC BY 4.0 | 2026-12-03 |
 | [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | Polyfork | CC-BY 4.0 | Loading Yard Apron Tile by Polyfork (https://polyfork.dev/asset/loading-yard-apron-tile-73c897), CC BY 4.0 | 2026-12-03 |
@@ -376,41 +414,3 @@
 | [Mine Cart Set](https://opengameart.org/content/mine-cart-set) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
 | [Objects in a house](https://opengameart.org/content/objects-in-a-house) | TiZeta | CC-BY 3.0 | 필수: TiZeta (opengameart.org), CC-BY 3.0 | 2026-11-19 |
 | [Old book](https://opengameart.org/content/old-book) | Aare | CC-BY 3.0 | 필수: Aare (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Pirate](https://opengameart.org/content/pirate) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Radio](https://opengameart.org/content/radio-1) | Radiance | CC-BY 4.0 | 필수: Radiance (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Rail Basic assets v1](https://opengameart.org/content/rail-basic-assets-v1) | eracoon | CC-BY 3.0 | 필수: eracoon (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Ring Set - Precious Metals](https://opengameart.org/content/ring-set-precious-metals) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Robo Welder](https://opengameart.org/content/robo-welder) | Bartheinz | CC-BY 3.0 | 필수: Bartheinz (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [space ship 3d&2d](https://opengameart.org/content/space-ship-3d2d) | killyoverdrive | CC-BY 3.0 | 필수: killyoverdrive (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Tetine Elfe](https://opengameart.org/content/tetine-elfe) | bart | CC-BY 3.0 | 필수: bart (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Thin Zombie \[ Awake Zombie Asset \]](https://opengameart.org/content/thin-zombie-awake-zombie-asset) | dogchicken | CC-BY 3.0 | 필수: dogchicken (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [USS Horne](https://opengameart.org/content/uss-horne) | Captain\_Ahab\_62 | CC-BY 3.0 | 필수: Captain\_Ahab\_62 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [USS Iowa](https://opengameart.org/content/uss-iowa) | Captain\_Ahab\_62 | CC-BY 3.0 | 필수: Captain\_Ahab\_62 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [USS Ticonderoga](https://opengameart.org/content/uss-ticonderoga) | Captain\_Ahab\_62 | CC-BY 3.0 | 필수: Captain\_Ahab\_62 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [zombie](https://opengameart.org/content/zombie) | pixelhouse | CC-BY 3.0 | 필수: pixelhouse (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [3D Delivery Spaceship](https://opengameart.org/content/3d-delivery-spaceship) | lucius39 | CC-BY 3.0 | 필수: lucius39 (opengameart.org), CC-BY 3.0 | 2026-11-18 |
-| [Carmilla Vampire](https://opengameart.org/content/carmilla-vampire) | JellyLion | CC-BY 4.0 | 필수: JellyLion (opengameart.org), CC-BY 4.0 | 2026-11-18 |
-| [Cypress Tree](https://opengameart.org/content/cypress-tree) | David W CG | CC-BY 4.0 | 필수: David W CG (opengameart.org), CC-BY 4.0 | 2026-11-18 |
-| [espada 3D low poly](https://opengameart.org/content/espada-3d-low-poly) | Tiago Berger | CC-BY 4.0 | 필수: Tiago Berger (opengameart.org), CC-BY 4.0 | 2026-11-18 |
-| [Goth female - Fleur du Mal](https://opengameart.org/content/goth-female-fleur-du-mal) | TiZeta | CC-BY 3.0 | Required: TiZeta (OpenGameArt.org), CC-BY 3.0 | 2026-11-18 |
-| [Mannequiny The Open 3D Mannequin](https://opengameart.org/content/mannequiny-the-open-3d-mannequin) | hardboileduser | CC-BY 4.0 | 필수: hardboileduser (opengameart.org), CC-BY 4.0 | 2026-11-18 |
-| [Objects](https://opengameart.org/content/objects-1) | ZigRain | CC-BY 3.0 | 필수: ZigRain (opengameart.org), CC-BY 3.0 | 2026-11-18 |
-| [Prehistoric car](https://opengameart.org/content/prehistoric-car) | lucius39 | CC-BY 3.0 | 필수: lucius39 (opengameart.org), CC-BY 3.0 | 2026-11-18 |
-| [rainbow cat](https://opengameart.org/content/rainbow-cat) | hacknorris | CC-BY 3.0 | 필수: hacknorris (opengameart.org), CC-BY 3.0 | 2026-11-18 |
-| [Rigged Low-Poly female character](https://opengameart.org/content/rigged-low-poly-female-character) | NullGarel | CC-BY 4.0 | 필수: NullGarel (opengameart.org), CC-BY 4.0 | 2026-11-18 |
-| [Sci-Fi Radio Dish Antenna](https://opengameart.org/content/sci-fi-radio-dish-antenna) | David W CG | CC-BY 4.0 | 필수: David W CG (opengameart.org), CC-BY 4.0 | 2026-11-18 |
-| [Shield Spell](https://opengameart.org/content/shield-spell) | Clint Bellanger | CC-BY 3.0 | 있음 (제작자 Clint Bellanger · 원본 출처 링크 표기) | 2026-11-16 |
-| [Wooden Overhang Modular Kit](https://opengameart.org/content/wooden-overhang-modular-kit) | Kenney | CC-BY 4.0 | 있음 (제작자 Kenney · 원본 출처 링크 표기) | 2026-11-16 |
-| [Fjordfall Props](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-15 |
-| [Fjordfall Sound Effects](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY+CC0 | required: Jonathan Maddison (병기 — CC BY 4.0 (1개), CC0 1.0 (1개)) | 2026-11-15 |
-| [Fjordfall Vegetation](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-15 |
-| [Fjordfall Wildlife](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-15 |
-| [Dinnerware](https://opengameart.org/content/dinnerware) | clint-bellanger | CC-BY | - | 2026-11-14 |
-| [Fjordfall Boats & Vehicles](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-14 |
-| [Fjordfall Buildings](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-14 |
-| [Fjordfall Characters](https://github.com/AgenticGameDevs/generated-assets) | Jonathan Maddison | CC-BY | required: Jonathan Maddison (CC BY 4.0) | 2026-11-14 |
-| [Food Pack: Cooking](https://opengameart.org/content/food-pack-cooking) | Clint Bellanger | CC-BY 3.0 | - | 2026-11-14 |
-| [Knight](https://opengameart.org/content/knight-2) | piacenti | CC-BY | - | 2026-11-14 |
-| [Nature &amp; Seasonal Enemy Monsters — 2D Pixel Art Animation Pack](https://opengameart.org/content/monsters-of-nature-all-pack) | qwerty2723 | CC-BY | - | 2026-11-14 |
-| [Platformer Animations](https://opengameart.org/content/platformer-animations) | clint-bellanger | CC-BY | - | 2026-11-14 |
-| [Pocket Bleeps - 31 Retro 8-Bit SFX (Free Sampler, CC-BY)](https://opengameart.org/content/pocket-bleeps-%E2%80%93-31-retro-8-bit-sfx-free-sampler-cc-by) | Pocket Bleeps | CC-BY 4.0 | required: Pocket Bleeps | 2026-11-14 |

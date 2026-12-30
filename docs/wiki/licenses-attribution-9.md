@@ -1,19 +1,20 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@874b1ebda793d90ade27bbd5049520858f0aa469`
+> generated from `catalog.csv@1ca7c949cf907587884fba0de82a4fcdb510b41f`
 
 # 표기가 필요한 에셋 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5747개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5748개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · **9쪽** · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5747개).
+현재 쪽: 400행 (전체 5748개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX 온담시 · 계절꽃 가로 화단](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I07.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I07) | 2026-12-29 |
 | [공공AX 온담시 · 고래 분수 〈푸른 도약〉](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O24.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O24) | 2026-12-29 |
 | [공공AX 온담시 · 고리 달의 첫 기차 야외 스크린](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/CIN05.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, CIN05) | 2026-12-29 |
 | [공공AX 온담시 · 곱슬 양과 뛰노는 새끼 양](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/S20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, S20) | 2026-12-29 |
@@ -413,4 +414,3 @@
 | [공공AX 온담시 · 여섯 풍경을 담은 기념엽서 회전대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z11) | 2026-12-29 |
 | [공공AX 온담시 · 여운 범종과 당목](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N12) | 2026-12-29 |
 | [공공AX 온담시 · 여울 공영주차장](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K12) | 2026-12-29 |
-| [공공AX 온담시 · 여울 문화예술회관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K09) | 2026-12-29 |

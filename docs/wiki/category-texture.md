@@ -1,20 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@874b1ebda793d90ade27bbd5049520858f0aa469`
+> generated from `catalog.csv@1ca7c949cf907587884fba0de82a4fcdb510b41f`
 
 # 텍스처 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `texture`(텍스처)에 해당하는 에셋 **81개**입니다. 라이브러리에서 보기: [?cat=texture](https://sigco3111.github.io/game-asset-catalog/?cat=texture)
+분류 `texture`(텍스처)에 해당하는 에셋 **82개**입니다. 라이브러리에서 보기: [?cat=texture](https://sigco3111.github.io/game-asset-catalog/?cat=texture)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 81행 (전체 81개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 82행 (전체 82개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [주차 게임 거리·건물 텍스처 8종 + 디테일 2종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `texture` | Poly Haven · Daniel Vasiliev (가공) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/parking-game-street-textures/parking-game-street-textures.zip) | 2026-12-31 |
 | [PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | Poly Haven | CC BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/releases/download/playcanvas-example-hdri/playcanvas-example-hdri.zip) | 2026-12-28 |
 | [PlayCanvas 엔진 한국어판 예제 텍스처·이펙트 (CC0 · MIT)](https://github.com/sigco3111/playcanvas-engine-ko) | `texture` | ambientCG·Poly Haven·Davis3D·PlayCanvas | CC0 1.0 / MIT | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/playcanvas-example-textures.zip) | 2026-12-28 |
 | [three.js 한국어판 자체 제작 2D 텍스처 (블록 지형·플레어)](https://github.com/sigco3111/three.js-ko) | `texture` | sigco3111 (생성: Instinct) | 자체 제작(소유자 보유) · 조건 없이 사용 가능 (own work) | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/threejs-ko-original-textures.zip) | 2026-12-28 |

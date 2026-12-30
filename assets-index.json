@@ -1,8 +1,49 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@e98ea6a4ee2783854048175144479814b695721c",
-  "count": 10966,
+  "generated_from": "catalog.csv@53b106f78c3e70058ff12a2740ec3afa237b0ccc",
+  "count": 10967,
   "assets": [
+    {
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-야전-취사병",
+      "name": "일일 스프라이트 데모 · 야전 취사병",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-camp-cook-128-64.zip",
+      "type": "2D 스프라이트",
+      "category": "sprite-2d",
+      "tags": [
+        "daily sprite demo",
+        "camp-cook",
+        "2d",
+        "sprite",
+        "8-direction",
+        "128px",
+        "64px",
+        "픽셀",
+        "캐릭터",
+        "8방향"
+      ],
+      "effect_kind": [],
+      "author": "Quaternius / 일일 스프라이트 데모",
+      "source_url": "https://opengameart.org/content/animated-characters-pack",
+      "license": "CC0",
+      "license_note": null,
+      "license_family": "cc0",
+      "attribution": "optional: Quaternius; 모델과 모션 출처는 팩 CREDITS.txt 참고",
+      "attribution_required": false,
+      "ai_generated": false,
+      "added": "2026-12-31",
+      "added_at": "2026-12-31T03:04:20+09:00",
+      "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
+      "preview": "daily-sprite-camp-cook-preview.png",
+      "download_path": "daily-sprite-camp-cook-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-camp-cook-128-64.zip",
+      "download_urls": [
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-camp-cook-128-64.zip"
+      ],
+      "sample": null,
+      "multipart": false,
+      "split_parts": []
+    },
     {
       "id": "assets-2d-daily-sprites/일일-스프라이트-데모-민달팽이-길잡이",
       "name": "일일 스프라이트 데모 · 민달팽이 길잡이",

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@afa51c1fef8d23456fcfd29a4e28a3eb17634941`
+> generated from `catalog.csv@cca88b44f23db329e718ded49ab51e572ec2fcc8`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -91,7 +91,10 @@
 | [Hong Kong New Territories Village House](https://polyfork.dev/asset/hong-kong-new-territories-007e72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-new-territories-village-house/hong-kong-new-territories-village-house.zip) | 2026-12-30 |
 | [Hong Kong Numbered Street Lamp](https://polyfork.dev/asset/hong-kong-numbered-street-37b479) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-numbered-street-lamp/hong-kong-numbered-street-lamp.zip) | 2026-12-30 |
 | [Hong Kong Pencil Tower](https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/hong-kong-pencil-tower/hong-kong-pencil-tower.zip) | 2026-12-30 |
+| [Istanbul tea carrier](https://polyfork.dev/asset/istanbul-tea-carrier-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/istanbul-tea-carrier/istanbul-tea-carrier.zip) | 2026-12-30 |
+| [Korean Red Pine Street Tree](https://polyfork.dev/asset/korean-red-pine-street-8644b1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/korean-red-pine-street-tree/korean-red-pine-street-tree.zip) | 2026-12-30 |
 | [London White Stucco Portico Townhouse](https://polyfork.dev/asset/london-white-stucco-portico-a06a7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/london-white-stucco-portico-townhouse/london-white-stucco-portico-townhouse.zip) | 2026-12-30 |
+| [N Seoul Tower, Seoul](https://polyfork.dev/asset/n-seoul-tower-seoul-0e6724) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/n-seoul-tower-seoul/n-seoul-tower-seoul.zip) | 2026-12-30 |
 | [San Francisco Muni Stop Shelter](https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/san-francisco-muni-stop-shelter/san-francisco-muni-stop-shelter.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 네온 정비사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-neon-mechanic-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 달팽이 우편배달부](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-snail-postman-128-64.zip) | 2026-12-30 |
@@ -110,6 +113,3 @@
 | [Alameda Crown Hotel Tower](https://polyfork.dev/asset/alameda-crown-hotel-tower-bc6874) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alameda-crown-hotel-tower/alameda-crown-hotel-tower.zip) | 2026-12-29 |
 | [Allmende Community Garden Raised Beds, Berlin](https://polyfork.dev/asset/allmende-community-garden-raised-55224d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allmende-community-garden-raised-beds-berlin/allmende-community-garden-raised-beds-berlin.zip) | 2026-12-29 |
 | [Altes Museum, Berlin Museum Island](https://polyfork.dev/asset/altes-museum-berlin-museum-ee64d1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/altes-museum-berlin-museum-island/altes-museum-berlin-museum-island.zip) | 2026-12-29 |
-| [Amsterdam Centraal Station](https://polyfork.dev/asset/amsterdam-centraal-station-38edd4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-centraal-station/amsterdam-centraal-station.zip) | 2026-12-29 |
-| [Atlantean Archway](https://polyfork.dev/asset/atlantean-archway-2a3864) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/atlantean-archway/atlantean-archway.zip) | 2026-12-29 |
-| [Basilica of Saint Nicholas, Amsterdam](https://polyfork.dev/asset/basilica-of-saint-nicholas-b90e83) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/basilica-of-saint-nicholas-amsterdam/basilica-of-saint-nicholas-amsterdam.zip) | 2026-12-29 |

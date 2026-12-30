@@ -1,16 +1,16 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@afa51c1fef8d23456fcfd29a4e28a3eb17634941`
+> generated from `catalog.csv@cca88b44f23db329e718ded49ab51e572ec2fcc8`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5744개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5747개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5744개).
+현재 쪽: 400행 (전체 5747개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -91,7 +91,10 @@
 | [Hong Kong New Territories Village House](https://polyfork.dev/asset/hong-kong-new-territories-007e72) | Polyfork | CC-BY 4.0 | Hong Kong New Territories Village House by Polyfork (https://polyfork.dev/asset/hong-kong-new-territories-007e72), CC BY 4.0 | 2026-12-30 |
 | [Hong Kong Numbered Street Lamp](https://polyfork.dev/asset/hong-kong-numbered-street-37b479) | Polyfork | CC-BY 4.0 | Hong Kong Numbered Street Lamp by Polyfork (https://polyfork.dev/asset/hong-kong-numbered-street-37b479), CC BY 4.0 | 2026-12-30 |
 | [Hong Kong Pencil Tower](https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a) | Polyfork | CC-BY 4.0 | Hong Kong Pencil Tower by Polyfork (https://polyfork.dev/asset/hong-kong-pencil-tower-479b5a), CC BY 4.0 | 2026-12-30 |
+| [Istanbul tea carrier](https://polyfork.dev/asset/istanbul-tea-carrier-base) | Polyfork | CC-BY 4.0 | Istanbul tea carrier by Polyfork (https://polyfork.dev/asset/istanbul-tea-carrier-base), CC BY 4.0 | 2026-12-30 |
+| [Korean Red Pine Street Tree](https://polyfork.dev/asset/korean-red-pine-street-8644b1) | Polyfork | CC-BY 4.0 | Korean Red Pine Street Tree by Polyfork (https://polyfork.dev/asset/korean-red-pine-street-8644b1), CC BY 4.0 | 2026-12-30 |
 | [London White Stucco Portico Townhouse](https://polyfork.dev/asset/london-white-stucco-portico-a06a7a) | Polyfork | CC-BY 4.0 | London White Stucco Portico Townhouse by Polyfork (https://polyfork.dev/asset/london-white-stucco-portico-a06a7a), CC BY 4.0 | 2026-12-30 |
+| [N Seoul Tower, Seoul](https://polyfork.dev/asset/n-seoul-tower-seoul-0e6724) | Polyfork | CC-BY 4.0 | N Seoul Tower, Seoul by Polyfork (https://polyfork.dev/asset/n-seoul-tower-seoul-0e6724), CC BY 4.0 | 2026-12-30 |
 | [San Francisco Muni Stop Shelter](https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4) | Polyfork | CC-BY 4.0 | San Francisco Muni Stop Shelter by Polyfork (https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4), CC BY 4.0 | 2026-12-30 |
 | [1960s leading lady](https://polyfork.dev/asset/1960s-leading-lady-base) | Polyfork | CC-BY 4.0 | 1960s leading lady by Polyfork (https://polyfork.dev/asset/1960s-leading-lady-base), CC BY 4.0 | 2026-12-29 |
 | [1990s Moscow-Style Business Centre](https://polyfork.dev/asset/1990s-moscow-style-business-84c70b) | Polyfork | CC-BY 4.0 | 1990s Moscow-Style Business Centre by Polyfork (https://polyfork.dev/asset/1990s-moscow-style-business-84c70b), CC BY 4.0 | 2026-12-29 |
@@ -411,6 +414,3 @@
 | [NVIDIA SimReady · box\_multiDepth\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · box\_multiDepth\_a03](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · box\_multiDepth\_a04](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_multiDepth\_a05](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_multiDepth\_a06](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_multiDepth\_a08](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |

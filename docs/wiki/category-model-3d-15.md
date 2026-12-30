@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@afa51c1fef8d23456fcfd29a4e28a3eb17634941`
+> generated from `catalog.csv@cca88b44f23db329e718ded49ab51e572ec2fcc8`
 
 # 3D 모델 모음 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8799개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8802개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-이 목록은 22쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · **15쪽** · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md)
+이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · **15쪽** · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8799개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8802개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Hotel Rooftop Balcony (HDRI)](https://polyhaven.com/a/hotel_rooftop_balcony) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hotel_rooftop_balcony-v1/polyhaven-hotel_rooftop_balcony.zip) | 2026-12-17 |
+| [Poly Haven Hotel Room (HDRI)](https://polyhaven.com/a/hotel_room) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-hotel_room-v1/polyhaven-hotel_room.zip) | 2026-12-17 |
+| [Poly Haven Illovo Beach Balcony (HDRI)](https://polyhaven.com/a/illovo_beach_balcony) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-illovo_beach_balcony-v1/polyhaven-illovo_beach_balcony.zip) | 2026-12-17 |
 | [Poly Haven Immenstädter Horn (HDRI)](https://polyhaven.com/a/immenstadter_horn) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-immenstadter_horn-v1/polyhaven-immenstadter_horn.zip) | 2026-12-17 |
 | [Poly Haven Indoor Pool (HDRI)](https://polyhaven.com/a/indoor_pool) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-indoor_pool-v1/polyhaven-indoor_pool.zip) | 2026-12-17 |
 | [Poly Haven Industrial Pipe & Valve 01 (HDRI)](https://polyhaven.com/a/industrial_pipe_and_valve_01) | `model-3d` | Philip Modin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-industrial_pipe_and_valve_01-v1/polyhaven-industrial_pipe_and_valve_01.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Snowy Cemetery (HDRI)](https://polyhaven.com/a/snowy_cemetery) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-snowy_cemetery-v1/polyhaven-snowy_cemetery.zip) | 2026-12-17 |
 | [Poly Haven Snowy Field (HDRI)](https://polyhaven.com/a/snowy_field) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-snowy_field-v1/polyhaven-snowy_field.zip) | 2026-12-17 |
 | [Poly Haven Snowy Forest (HDRI)](https://polyhaven.com/a/snowy_forest) | `model-3d` | Adrian Kubasa | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-snowy_forest-v1/polyhaven-snowy_forest.zip) | 2026-12-17 |
-| [Poly Haven Snowy Forest Path 01 (HDRI)](https://polyhaven.com/a/snowy_forest_path_01) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-snowy_forest_path_01-v1/polyhaven-snowy_forest_path_01.zip) | 2026-12-17 |
-| [Poly Haven Snowy Forest Path 02 (HDRI)](https://polyhaven.com/a/snowy_forest_path_02) | `model-3d` | Oliksiy Yakovlyev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-snowy_forest_path_02-v1/polyhaven-snowy_forest_path_02.zip) | 2026-12-17 |
-| [Poly Haven Snowy Hillside (HDRI)](https://polyhaven.com/a/snowy_hillside) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-snowy_hillside-v1/polyhaven-snowy_hillside.zip) | 2026-12-17 |

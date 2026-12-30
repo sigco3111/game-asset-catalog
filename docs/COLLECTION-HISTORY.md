@@ -1,3 +1,19 @@
+### AUTO-20261231-01 자동 수집 등록 (3팩, 2026-12-31 01:37 KST)
+
+- 팩: Istanbul tea carrier (slug istanbul-tea-carrier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/istanbul-tea-carrier-base
+- 저장: assets-3d-polyfork istanbul-tea-carrier/istanbul-tea-carrier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10961→10964, 기존 행 불변 확인
+- 팩: Korean Red Pine Street Tree (slug korean-red-pine-street-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/korean-red-pine-street-8644b1
+- 저장: assets-3d-polyfork korean-red-pine-street-tree/korean-red-pine-street-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10961→10964, 기존 행 불변 확인
+- 팩: N Seoul Tower, Seoul (slug n-seoul-tower-seoul), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/n-seoul-tower-seoul-0e6724
+- 저장: assets-3d-polyfork n-seoul-tower-seoul/n-seoul-tower-seoul.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 10961→10964, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261230-17 자동 수집 등록 (38팩, 2026-12-30 17:40 KST)
 
 - 팩: Acai Palm (slug acai-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork

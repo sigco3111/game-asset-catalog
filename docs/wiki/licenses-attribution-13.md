@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@afa51c1fef8d23456fcfd29a4e28a3eb17634941`
+> generated from `catalog.csv@cca88b44f23db329e718ded49ab51e572ec2fcc8`
 
 # 표기가 필요한 에셋 (13쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5744개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5747개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · **13쪽** · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5744개).
+현재 쪽: 400행 (전체 5747개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Blond Oak Sump Cabinet](https://polyfork.dev/asset/blond-oak-sump-cabinet-4d3d2f) | Polyfork | CC-BY 4.0 | Blond Oak Sump Cabinet by Polyfork (https://polyfork.dev/asset/blond-oak-sump-cabinet-4d3d2f), CC BY 4.0 | 2026-12-20 |
+| [Bloom elemental](https://polyfork.dev/asset/bloom-elemental-base) | Polyfork | CC-BY 4.0 | Bloom elemental by Polyfork (https://polyfork.dev/asset/bloom-elemental-base), CC BY 4.0 | 2026-12-20 |
+| [Blowgun](https://polyfork.dev/asset/blowgun-9bcd91) | Polyfork | CC-BY 4.0 | Blowgun by Polyfork (https://polyfork.dev/asset/blowgun-9bcd91), CC BY 4.0 | 2026-12-20 |
 | [Blue Linckia Starfish](https://polyfork.dev/asset/blue-linckia-starfish-e07dd3) | Polyfork | CC-BY 4.0 | Blue Linckia Starfish by Polyfork (https://polyfork.dev/asset/blue-linckia-starfish-e07dd3), CC BY 4.0 | 2026-12-20 |
 | [Blue Lotus Plant](https://polyfork.dev/asset/blue-lotus-plant-d1c92b) | Polyfork | CC-BY 4.0 | Blue Lotus Plant by Polyfork (https://polyfork.dev/asset/blue-lotus-plant-d1c92b), CC BY 4.0 | 2026-12-20 |
 | [Blue tang](https://polyfork.dev/asset/blue-tang-base) | Polyfork | CC-BY 4.0 | Blue tang by Polyfork (https://polyfork.dev/asset/blue-tang-base), CC BY 4.0 | 2026-12-20 |
@@ -411,6 +414,3 @@
 | [Twin Rails 공원 지형·맵 생성기 (MIT)](https://github.com/flatpanda/twin-rails) | Twin Rails Park Tycoon contributors | MIT | required (MIT): Copyright (c) 2026 Twin Rails Park Tycoon contributors — 저작권·허가 고지 유지 | 2026-12-04 |
 | [Twin Rails 클래식 아이소메트릭 놀이기구·풍경 픽셀아트 코드 (MIT)](https://github.com/flatpanda/twin-rails) | Twin Rails Park Tycoon contributors (일부 Lift Hill Tycoon contributors) | MIT | required (MIT): Copyright (c) 2026 Lift Hill Tycoon contributors 및 Twin Rails Park Tycoon contributors — 저작권·허가 고지 유지 | 2026-12-04 |
 | [Votive Relief Stele](https://polyfork.dev/asset/votive-relief-stele-bbe671) | Polyfork | CC-BY 4.0 | Votive Relief Stele by Polyfork (https://polyfork.dev/asset/votive-relief-stele-bbe671), CC BY 4.0 | 2026-12-04 |
-| [Curtain-Sider Trailer](https://polyfork.dev/asset/curtain-sider-trailer-b990da) | Polyfork | CC-BY 4.0 | Curtain-Sider Trailer by Polyfork (https://polyfork.dev/asset/curtain-sider-trailer-b990da), CC BY 4.0 | 2026-12-03 |
-| [Loading Yard Apron Tile](https://polyfork.dev/asset/loading-yard-apron-tile-73c897) | Polyfork | CC-BY 4.0 | Loading Yard Apron Tile by Polyfork (https://polyfork.dev/asset/loading-yard-apron-tile-73c897), CC BY 4.0 | 2026-12-03 |
-| [Warehouse Floor Tile](https://polyfork.dev/asset/warehouse-floor-tile-6cceb5) | Polyfork | CC-BY 4.0 | Warehouse Floor Tile by Polyfork (https://polyfork.dev/asset/warehouse-floor-tile-6cceb5), CC BY 4.0 | 2026-12-03 |

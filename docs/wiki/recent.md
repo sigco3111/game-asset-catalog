@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@cca88b44f23db329e718ded49ab51e572ec2fcc8`
+> generated from `catalog.csv@47737266a7af65cb01c945f8220242b315521b56`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 기타 악사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-string-busker-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 방패 파수꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-sentinel-128-64.zip) | 2026-12-31 |
 | [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acai-palm/acai-palm.zip) | 2026-12-30 |
 | [African Violet](https://polyfork.dev/asset/african-violet-a01c73) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/african-violet/african-violet.zip) | 2026-12-30 |
@@ -112,4 +113,3 @@
 | [30 St Mary Axe, the Gherkin, London](https://polyfork.dev/asset/30-st-mary-axe-8df9d0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/30-st-mary-axe-the-gherkin-london/30-st-mary-axe-the-gherkin-london.zip) | 2026-12-29 |
 | [Alameda Crown Hotel Tower](https://polyfork.dev/asset/alameda-crown-hotel-tower-bc6874) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alameda-crown-hotel-tower/alameda-crown-hotel-tower.zip) | 2026-12-29 |
 | [Allmende Community Garden Raised Beds, Berlin](https://polyfork.dev/asset/allmende-community-garden-raised-55224d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/allmende-community-garden-raised-beds-berlin/allmende-community-garden-raised-beds-berlin.zip) | 2026-12-29 |
-| [Altes Museum, Berlin Museum Island](https://polyfork.dev/asset/altes-museum-berlin-museum-ee64d1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/altes-museum-berlin-museum-island/altes-museum-berlin-museum-island.zip) | 2026-12-29 |

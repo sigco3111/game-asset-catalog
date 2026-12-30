@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@25f510660b4f9cc05e387bcd928702e50ae8fbb5`
+> generated from `catalog.csv@7f863256e80f4aa84a307e256734a2ee5a758edd`
 
 # 3D 모델 모음 (10쪽)
 

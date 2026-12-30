@@ -1,3 +1,18 @@
+### P-20261231 주차 게임(Parking-Game-v0) 수동 수집 (3팩, 2026-12-31 KST)
+
+- 팩: 주차 게임 도시 환경음·차량 소리 14종 (slug parking-game-city-sounds), 라이선스: CC0, 제작자: Daniel Vasiliev (Parking game)
+- 출처: https://github.com/DanielVasiliev/Parking-Game-v0 (sounds/)
+- 저장: assets-audio parking-game-city-sounds/parking-game-city-sounds.zip (MP3 14 + 구간 JSON 4, 2.4MB)
+- 팩: 주차 게임 이탈리아어 인물 음성·비명 (slug parking-game-italian-voices), 라이선스: CC-BY 4.0 (일부 Apache 2.0), 제작자: Daniel Vasiliev (Parking game)
+- 출처: https://github.com/DanielVasiliev/Parking-Game-v0 (sounds/)
+- 저장: assets-audio parking-game-italian-voices/parking-game-italian-voices.zip (MP3 3 + 구간 JSON 3, 1.5MB)
+- 팩: 주차 게임 거리·건물 텍스처 8종 + 디테일 2종 (slug parking-game-street-textures), 라이선스: CC0 (Poly Haven 원본 CC0), 제작자: Poly Haven · Daniel Vasiliev (가공)
+- 출처: https://github.com/DanielVasiliev/Parking-Game-v0 (textures/)
+- 저장: assets-2d-pixel parking-game-street-textures/parking-game-street-textures.zip (webp 8 + relief jpg 8 + detail 2, 4.0MB)
+- 포털 등록: catalog.csv 10968→10971, 기존 행 불변 확인. README 저장소 표 팩 수·합계를 catalog.csv 기준으로 재계산(누락된 assets-2d-daily-sprites 행 추가)
+- 제외: 저작자 자체 모델 3종(saloon·truck·scooter, PolyForm Noncommercial), 메뉴 그림 2장(menu-city65·menu-truck64, 자체 저작), 모델 fiat500.json(CC BY 4.0)·people.json(CC0) — 커스텀 packed JSON이라 게임 로더 없이 사용 불가, 파일 미수록. 게임 코드 전체 PolyForm Noncommercial
+- 규칙 메모: 원본 저장소 LICENSE.md가 제3자 항목의 라이선스를 파일별로 나눠 표기(models·sounds·textures의 SOURCES.md) → 그 표기를 근거로 수집. CC BY 4.0 팩은 표기 필수 문구를 attribution 열에 기록
+
 ### AUTO-20261231-01 자동 수집 등록 (3팩, 2026-12-31 01:37 KST)
 
 - 팩: Istanbul tea carrier (slug istanbul-tea-carrier), 라이선스: CC-BY 4.0, 제작자: Polyfork

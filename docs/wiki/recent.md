@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d022aab411dbb96c42e6c7e3e4e1aa4263f255f5`
+> generated from `catalog.csv@25f510660b4f9cc05e387bcd928702e50ae8fbb5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -94,6 +94,7 @@
 | [San Francisco Muni Stop Shelter](https://polyfork.dev/asset/san-francisco-muni-stop-87c4c4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/san-francisco-muni-stop-shelter/san-francisco-muni-stop-shelter.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 네온 정비사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-neon-mechanic-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 바나나 저글러](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-banana-juggler-128-64.zip) | 2026-12-30 |
+| [일일 스프라이트 데모 · 사슴 약초꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-fawn-herbalist-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 소금 상인](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-salt-merchant-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 우편 분류원](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-letter-sorter-128-64.zip) | 2026-12-30 |
 | [일일 스프라이트 데모 · 핫도그 수레꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-snack-cart-hand-128-64.zip) | 2026-12-30 |
@@ -112,4 +113,3 @@
 | [Berlin 1920s Modernist Estate Row](https://polyfork.dev/asset/berlin-1920s-modernist-estate-b7bcfc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-1920s-modernist-estate-row/berlin-1920s-modernist-estate-row.zip) | 2026-12-29 |
 | [Berlin Altbau Corner House](https://polyfork.dev/asset/berlin-altbau-corner-house-65f4a8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-corner-house/berlin-altbau-corner-house.zip) | 2026-12-29 |
 | [Berlin Altbau Corner House with Pub](https://polyfork.dev/asset/berlin-altbau-corner-house-343b18) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-corner-house-with-pub/berlin-altbau-corner-house-with-pub.zip) | 2026-12-29 |
-| [Berlin Altbau Tenement House](https://polyfork.dev/asset/berlin-altbau-tenement-house-bf1045) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/berlin-altbau-tenement-house/berlin-altbau-tenement-house.zip) | 2026-12-29 |

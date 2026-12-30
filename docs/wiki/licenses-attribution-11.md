@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e6a8d488f91c3b724205510bf2698cb057db4613`
+> generated from `catalog.csv@0df818561e7610623c7979cb0e26a13548bae064`
 
 # 표기가 필요한 에셋 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5668개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5706개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · **11쪽** · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5668개).
+현재 쪽: 400행 (전체 5706개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Free Low Poly Game Asset - 3D Hex Blocks](https://opengameart.org/content/free-low-poly-game-asset-3d-hex-blocks) | devilsworkshop | CC-BY 3.0 | required: devilsworkshop (OpenGameArt) https://opengameart.org/content/free-low-poly-game-asset-3d-hex-blocks | 2026-12-27 |
+| [GameTemplate\_fps](https://opengameart.org/content/gametemplatefps) | KainEden | CC-BY 3.0 | required: KainEden (OpenGameArt) https://opengameart.org/content/gametemplatefps | 2026-12-27 |
+| [Hotel Ukraina, Moscow](https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160) | Polyfork | CC-BY 4.0 | Hotel Ukraina, Moscow by Polyfork (https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160), CC BY 4.0 | 2026-12-27 |
+| [Ice Golem](https://opengameart.org/content/ice-golem) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/ice-golem | 2026-12-27 |
+| [Iron Double Door](https://opengameart.org/content/iron-double-door) | lucaslm | CC-BY 3.0 | required: lucaslm (OpenGameArt) https://opengameart.org/content/iron-double-door | 2026-12-27 |
+| [Karambit Knife](https://opengameart.org/content/karambit-knife) | JoshAS | CC-BY 3.0 | required: JoshAS (OpenGameArt) https://opengameart.org/content/karambit-knife | 2026-12-27 |
+| [Key Changer Wheel Cross](https://opengameart.org/content/key-changer-wheel-cross) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/key-changer-wheel-cross | 2026-12-27 |
+| [low poly modern weapons](https://opengameart.org/content/low-poly-modern-weapons) | Casti\_131 | CC-BY 3.0 | required: Casti\_131 (OpenGameArt) https://opengameart.org/content/low-poly-modern-weapons | 2026-12-27 |
+| [Low Poly Sword](https://opengameart.org/content/low-poly-sword-1) | gfx0 | CC-BY 3.0 | required: gfx0 (OpenGameArt) https://opengameart.org/content/low-poly-sword-1 | 2026-12-27 |
+| [Low-Poly animatable Plant](https://opengameart.org/content/low-poly-animatable-plant) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-animatable-plant | 2026-12-27 |
+| [Low-Poly Palm Tree](https://opengameart.org/content/low-poly-palm-tree) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-palm-tree | 2026-12-27 |
+| [Low-Poly Tribal Hut](https://opengameart.org/content/low-poly-tribal-hut) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-tribal-hut | 2026-12-27 |
+| [lowpoly car](https://opengameart.org/content/lowpoly-car) | gnuwebdesigner | CC-BY 3.0 | required: gnuwebdesigner (OpenGameArt) https://opengameart.org/content/lowpoly-car | 2026-12-27 |
+| [Manila Two-Storey Apartment Row](https://polyfork.dev/asset/manila-two-storey-apartment-06af5d) | Polyfork | CC-BY 4.0 | Manila Two-Storey Apartment Row by Polyfork (https://polyfork.dev/asset/manila-two-storey-apartment-06af5d), CC BY 4.0 | 2026-12-27 |
+| [Metal Workbench](https://opengameart.org/content/metal-workbench) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/metal-workbench | 2026-12-27 |
+| [Motor Oil Container](https://opengameart.org/content/motor-oil-container) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/motor-oil-container | 2026-12-27 |
+| [Mumbai Bazaar Shops with Flats Above](https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94) | Polyfork | CC-BY 4.0 | Mumbai Bazaar Shops with Flats Above by Polyfork (https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94), CC BY 4.0 | 2026-12-27 |
+| [Mumbai Irani Café Corner Building](https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67) | Polyfork | CC-BY 4.0 | Mumbai Irani Café Corner Building by Polyfork (https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67), CC BY 4.0 | 2026-12-27 |
+| [Neighbourhood auntie with shopping trolley](https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base) | Polyfork | CC-BY 4.0 | Neighbourhood auntie with shopping trolley by Polyfork (https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base), CC BY 4.0 | 2026-12-27 |
+| [Old Street Lamp](https://opengameart.org/content/old-street-lamp) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/old-street-lamp | 2026-12-27 |
+| [Plastic Container](https://opengameart.org/content/plastic-container) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/plastic-container | 2026-12-27 |
+| [Realistic Tree 12](https://opengameart.org/content/realistic-tree-12) | Rakshi Games | CC-BY 3.0 | required: Rakshi Games (OpenGameArt) https://opengameart.org/content/realistic-tree-12 | 2026-12-27 |
+| [Realistic Tree 16 \[Dracaena\]](https://opengameart.org/content/realistic-tree-16-dracaena) | Rakshi Games | CC-BY 3.0 | required: Rakshi Games (OpenGameArt) https://opengameart.org/content/realistic-tree-16-dracaena | 2026-12-27 |
+| [Roller Tank](https://opengameart.org/content/roller-tank) | Danimal | CC-BY 3.0 | required: Danimal (OpenGameArt) https://opengameart.org/content/roller-tank | 2026-12-27 |
+| [Salt & Pepper Mill](https://opengameart.org/content/salt-pepper-mill) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/salt-pepper-mill | 2026-12-27 |
+| [Sara 3d model](https://opengameart.org/content/sara-3d-model-1) | NewDLC | CC-BY 3.0 | required: NewDLC (OpenGameArt) https://opengameart.org/content/sara-3d-model-1 | 2026-12-27 |
+| [Speakers (Low & High Poly)](https://opengameart.org/content/speakers-low-high-poly) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/speakers-low-high-poly | 2026-12-27 |
+| [Star](https://opengameart.org/content/star-4) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/star-4 | 2026-12-27 |
+| [Steamengine](https://opengameart.org/content/steamengine) | Crossmeadow | CC-BY 3.0 | required: Crossmeadow (OpenGameArt) https://opengameart.org/content/steamengine | 2026-12-27 |
+| [Table and Bench](https://opengameart.org/content/table-and-bench) | PagDev | CC-BY 3.0 | required: PagDev (OpenGameArt) https://opengameart.org/content/table-and-bench | 2026-12-27 |
+| [Tlatelolco Housing Slab](https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7) | Polyfork | CC-BY 4.0 | Tlatelolco Housing Slab by Polyfork (https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7), CC BY 4.0 | 2026-12-27 |
+| [Traffic Cone](https://opengameart.org/content/traffic-cone-2) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/traffic-cone-2 | 2026-12-27 |
+| [Utility Pole](https://opengameart.org/content/utility-pole) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/utility-pole | 2026-12-27 |
+| [Voxel Character Starter Pack](https://opengameart.org/content/voxel-character-starter-pack) | JohnM25 | CC-BY 3.0 | required: JohnM25 (OpenGameArt) https://opengameart.org/content/voxel-character-starter-pack | 2026-12-27 |
+| [Voxel Vehicle Starter Pack](https://opengameart.org/content/voxel-vehicle-starter-pack) | JohnM25 | CC-BY 3.0 | required: JohnM25 (OpenGameArt) https://opengameart.org/content/voxel-vehicle-starter-pack | 2026-12-27 |
+| [Water Kettle](https://opengameart.org/content/water-kettle) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/water-kettle | 2026-12-27 |
+| [Wheels Cabinet](https://opengameart.org/content/wheels-cabinet) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/wheels-cabinet | 2026-12-27 |
+| [Wrench](https://opengameart.org/content/wrench) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/wrench | 2026-12-27 |
 | [Wrought-Iron Park Fence Run](https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f) | Polyfork | CC-BY 4.0 | Wrought-Iron Park Fence Run by Polyfork (https://polyfork.dev/asset/wrought-iron-park-fence-2aff8f), CC BY 4.0 | 2026-12-27 |
 | [1990s Blue-Glass Office Block](https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57) | Polyfork | CC-BY 4.0 | 1990s Blue-Glass Office Block by Polyfork (https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57), CC BY 4.0 | 2026-12-26 |
 | [3D Hexagonal tiles](https://opengameart.org/content/3d-hexagonal-tiles) | cicciobiliccio | CC-BY 3.0 | required: cicciobiliccio (OpenGameArt) https://opengameart.org/content/3d-hexagonal-tiles | 2026-12-26 |
@@ -376,41 +414,3 @@
 | [Campus Banner Pole](https://polyfork.dev/asset/campus-banner-pole-5fdf90) | Polyfork | CC-BY 4.0 | Campus Banner Pole by Polyfork (https://polyfork.dev/asset/campus-banner-pole-5fdf90), CC BY 4.0 | 2026-12-23 |
 | [Campus Bench](https://polyfork.dev/asset/campus-bench-0d6036) | Polyfork | CC-BY 4.0 | Campus Bench by Polyfork (https://polyfork.dev/asset/campus-bench-0d6036), CC BY 4.0 | 2026-12-23 |
 | [Campus Bike Rack](https://polyfork.dev/asset/campus-bike-rack-386d4d) | Polyfork | CC-BY 4.0 | Campus Bike Rack by Polyfork (https://polyfork.dev/asset/campus-bike-rack-386d4d), CC BY 4.0 | 2026-12-23 |
-| [Campus Coffee Kiosk](https://polyfork.dev/asset/campus-coffee-kiosk-ec2395) | Polyfork | CC-BY 4.0 | Campus Coffee Kiosk by Polyfork (https://polyfork.dev/asset/campus-coffee-kiosk-ec2395), CC BY 4.0 | 2026-12-23 |
-| [Campus Lamp Post](https://polyfork.dev/asset/campus-lamp-post-579291) | Polyfork | CC-BY 4.0 | Campus Lamp Post by Polyfork (https://polyfork.dev/asset/campus-lamp-post-579291), CC BY 4.0 | 2026-12-23 |
-| [Campus Map Board](https://polyfork.dev/asset/campus-map-board-90e067) | Polyfork | CC-BY 4.0 | Campus Map Board by Polyfork (https://polyfork.dev/asset/campus-map-board-90e067), CC BY 4.0 | 2026-12-23 |
-| [Campus Planter Box](https://polyfork.dev/asset/campus-planter-box-10970a) | Polyfork | CC-BY 4.0 | Campus Planter Box by Polyfork (https://polyfork.dev/asset/campus-planter-box-10970a), CC BY 4.0 | 2026-12-23 |
-| [Campus Plaza Fountain](https://polyfork.dev/asset/campus-plaza-fountain-a0cab1) | Polyfork | CC-BY 4.0 | Campus Plaza Fountain by Polyfork (https://polyfork.dev/asset/campus-plaza-fountain-a0cab1), CC BY 4.0 | 2026-12-23 |
-| [Campus Railing Run](https://polyfork.dev/asset/campus-railing-run-2ceb3e) | Polyfork | CC-BY 4.0 | Campus Railing Run by Polyfork (https://polyfork.dev/asset/campus-railing-run-2ceb3e), CC BY 4.0 | 2026-12-23 |
-| [Campus Shuttle Bus](https://polyfork.dev/asset/campus-shuttle-bus-27dcaa) | Polyfork | CC-BY 4.0 | Campus Shuttle Bus by Polyfork (https://polyfork.dev/asset/campus-shuttle-bus-27dcaa), CC BY 4.0 | 2026-12-23 |
-| [Campus Wall Run](https://polyfork.dev/asset/campus-wall-run-6a35e0) | Polyfork | CC-BY 4.0 | Campus Wall Run by Polyfork (https://polyfork.dev/asset/campus-wall-run-6a35e0), CC BY 4.0 | 2026-12-23 |
-| [Candied Peanut Cart](https://polyfork.dev/asset/candied-peanut-cart-234ebe) | Polyfork | CC-BY 4.0 | Candied Peanut Cart by Polyfork (https://polyfork.dev/asset/candied-peanut-cart-234ebe), CC BY 4.0 | 2026-12-23 |
-| [Candle Spike Cluster](https://polyfork.dev/asset/candle-spike-cluster-d7c566) | Polyfork | CC-BY 4.0 | Candle Spike Cluster by Polyfork (https://polyfork.dev/asset/candle-spike-cluster-d7c566), CC BY 4.0 | 2026-12-23 |
-| [Candy Cane](https://polyfork.dev/asset/candy-cane-eb113b) | Polyfork | CC-BY 4.0 | Candy Cane by Polyfork (https://polyfork.dev/asset/candy-cane-eb113b), CC BY 4.0 | 2026-12-23 |
-| [Candy Cane Path Markers](https://polyfork.dev/asset/candy-cane-path-markers-2310e4) | Polyfork | CC-BY 4.0 | Candy Cane Path Markers by Polyfork (https://polyfork.dev/asset/candy-cane-path-markers-2310e4), CC BY 4.0 | 2026-12-23 |
-| [Candy Shop](https://polyfork.dev/asset/candy-shop-39a917) | Polyfork | CC-BY 4.0 | Candy Shop by Polyfork (https://polyfork.dev/asset/candy-shop-39a917), CC BY 4.0 | 2026-12-23 |
-| [Cannonball](https://polyfork.dev/asset/cannonball-f87cdc) | Polyfork | CC-BY 4.0 | Cannonball by Polyfork (https://polyfork.dev/asset/cannonball-f87cdc), CC BY 4.0 | 2026-12-23 |
-| [Canoe Rack](https://polyfork.dev/asset/canoe-rack-c8126e) | Polyfork | CC-BY 4.0 | Canoe Rack by Polyfork (https://polyfork.dev/asset/canoe-rack-c8126e), CC BY 4.0 | 2026-12-23 |
-| [Canopic Chest](https://polyfork.dev/asset/canopic-chest-f2b3fb) | Polyfork | CC-BY 4.0 | Canopic Chest by Polyfork (https://polyfork.dev/asset/canopic-chest-f2b3fb), CC BY 4.0 | 2026-12-23 |
-| [Canopic Jars](https://polyfork.dev/asset/canopic-jars-fed990) | Polyfork | CC-BY 4.0 | Canopic Jars by Polyfork (https://polyfork.dev/asset/canopic-jars-fed990), CC BY 4.0 | 2026-12-23 |
-| [Cantina Table](https://polyfork.dev/asset/cantina-table-ef03e3) | Polyfork | CC-BY 4.0 | Cantina Table by Polyfork (https://polyfork.dev/asset/cantina-table-ef03e3), CC BY 4.0 | 2026-12-23 |
-| [Canvas Ridge Tent](https://polyfork.dev/asset/canvas-ridge-tent-f0df0d) | Polyfork | CC-BY 4.0 | Canvas Ridge Tent by Polyfork (https://polyfork.dev/asset/canvas-ridge-tent-f0df0d), CC BY 4.0 | 2026-12-23 |
-| [Canvas Wall Tent](https://polyfork.dev/asset/canvas-wall-tent-de8a04) | Polyfork | CC-BY 4.0 | Canvas Wall Tent by Polyfork (https://polyfork.dev/asset/canvas-wall-tent-de8a04), CC BY 4.0 | 2026-12-23 |
-| [Capital Cruiser](https://polyfork.dev/asset/capital-cruiser-482162) | Polyfork | CC-BY 4.0 | Capital Cruiser by Polyfork (https://polyfork.dev/asset/capital-cruiser-482162), CC BY 4.0 | 2026-12-23 |
-| [Capstan](https://polyfork.dev/asset/capstan-fa3917) | Polyfork | CC-BY 4.0 | Capstan by Polyfork (https://polyfork.dev/asset/capstan-fa3917), CC BY 4.0 | 2026-12-23 |
-| [Capsule Residential Tower](https://polyfork.dev/asset/capsule-residential-tower-80300b) | Polyfork | CC-BY 4.0 | Capsule Residential Tower by Polyfork (https://polyfork.dev/asset/capsule-residential-tower-80300b), CC BY 4.0 | 2026-12-23 |
-| [Capture Trap](https://polyfork.dev/asset/capture-trap-7b2ca6) | Polyfork | CC-BY 4.0 | Capture Trap by Polyfork (https://polyfork.dev/asset/capture-trap-7b2ca6), CC BY 4.0 | 2026-12-23 |
-| [Car Park Ticket Machine](https://polyfork.dev/asset/car-park-ticket-machine-da280e) | Polyfork | CC-BY 4.0 | Car Park Ticket Machine by Polyfork (https://polyfork.dev/asset/car-park-ticket-machine-da280e), CC BY 4.0 | 2026-12-23 |
-| [Car Park Tile](https://polyfork.dev/asset/car-park-tile-0fddaa) | Polyfork | CC-BY 4.0 | Car Park Tile by Polyfork (https://polyfork.dev/asset/car-park-tile-0fddaa), CC BY 4.0 | 2026-12-23 |
-| [Car Park Tile (c14e8c)](https://polyfork.dev/asset/car-park-tile-c14e8c) | Polyfork | CC-BY 4.0 | Car Park Tile by Polyfork (https://polyfork.dev/asset/car-park-tile-c14e8c), CC BY 4.0 | 2026-12-23 |
-| [Carbon-Arc Spotlight](https://polyfork.dev/asset/carbon-arc-spotlight-3902e8) | Polyfork | CC-BY 4.0 | Carbon-Arc Spotlight by Polyfork (https://polyfork.dev/asset/carbon-arc-spotlight-3902e8), CC BY 4.0 | 2026-12-23 |
-| [Card Dealing Shoe](https://polyfork.dev/asset/card-dealing-shoe-faba37) | Polyfork | CC-BY 4.0 | Card Dealing Shoe by Polyfork (https://polyfork.dev/asset/card-dealing-shoe-faba37), CC BY 4.0 | 2026-12-23 |
-| [Card Deck Box](https://polyfork.dev/asset/card-deck-box-531a03) | Polyfork | CC-BY 4.0 | Card Deck Box by Polyfork (https://polyfork.dev/asset/card-deck-box-531a03), CC BY 4.0 | 2026-12-23 |
-| [Cardboard Delivery Box](https://polyfork.dev/asset/cardboard-delivery-box-59cc68) | Polyfork | CC-BY 4.0 | Cardboard Delivery Box by Polyfork (https://polyfork.dev/asset/cardboard-delivery-box-59cc68), CC BY 4.0 | 2026-12-23 |
-| [Cardinalfish](https://polyfork.dev/asset/cardinalfish-base) | Polyfork | CC-BY 4.0 | Cardinalfish by Polyfork (https://polyfork.dev/asset/cardinalfish-base), CC BY 4.0 | 2026-12-23 |
-| [Cargo Container](https://polyfork.dev/asset/cargo-container-fd73bc) | Polyfork | CC-BY 4.0 | Cargo Container by Polyfork (https://polyfork.dev/asset/cargo-container-fd73bc), CC BY 4.0 | 2026-12-23 |
-| [Cargo Crate](https://polyfork.dev/asset/cargo-crate-696892) | Polyfork | CC-BY 4.0 | Cargo Crate by Polyfork (https://polyfork.dev/asset/cargo-crate-696892), CC BY 4.0 | 2026-12-23 |
-| [Cargo Crate (9afc44)](https://polyfork.dev/asset/cargo-crate-9afc44) | Polyfork | CC-BY 4.0 | Cargo Crate by Polyfork (https://polyfork.dev/asset/cargo-crate-9afc44), CC BY 4.0 | 2026-12-23 |
-| [Cargo Forklift](https://polyfork.dev/asset/cargo-forklift-91f591) | Polyfork | CC-BY 4.0 | Cargo Forklift by Polyfork (https://polyfork.dev/asset/cargo-forklift-91f591), CC BY 4.0 | 2026-12-23 |
-| [Cargo Freighter](https://polyfork.dev/asset/cargo-freighter-b4377e) | Polyfork | CC-BY 4.0 | Cargo Freighter by Polyfork (https://polyfork.dev/asset/cargo-freighter-b4377e), CC BY 4.0 | 2026-12-23 |
-| [Cargo Freighter (d89fdc)](https://polyfork.dev/asset/cargo-freighter-d89fdc) | Polyfork | CC-BY 4.0 | Cargo Freighter by Polyfork (https://polyfork.dev/asset/cargo-freighter-d89fdc), CC BY 4.0 | 2026-12-23 |

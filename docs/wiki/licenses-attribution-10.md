@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e6a8d488f91c3b724205510bf2698cb057db4613`
+> generated from `catalog.csv@0df818561e7610623c7979cb0e26a13548bae064`
 
 # 표기가 필요한 에셋 (10쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5668개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5706개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · **10쪽** · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5668개).
+현재 쪽: 400행 (전체 5706개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX 온담시 · 온담천 수난구조정](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J09) | 2026-12-29 |
+| [공공AX 온담시 · 온담천 수로와 강변길](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I18) | 2026-12-29 |
+| [공공AX 온담시 · 온담항 연안여객터미널](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O03) | 2026-12-29 |
+| [공공AX 온담시 · 왕복 2차로 직선 구간](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H01) | 2026-12-29 |
+| [공공AX 온담시 · 우리동네 농부 좌판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/M06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, M06) | 2026-12-29 |
+| [공공AX 온담시 · 우승컵과 시상식 메달 탁자](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U13.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U13) | 2026-12-29 |
+| [공공AX 온담시 · 우편물을 싣는 삼륜 집배 자전거](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z23.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z23) | 2026-12-29 |
+| [공공AX 온담시 · 운동공 보관 카트](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L12) | 2026-12-29 |
+| [공공AX 온담시 · 운동장 수동 라인기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U20) | 2026-12-29 |
+| [공공AX 온담시 · 운동장 출입문과 방구망](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L16) | 2026-12-29 |
+| [공공AX 온담시 · 웃는 장승 한 쌍](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N03) | 2026-12-29 |
+| [공공AX 온담시 · 원목 펜던트 조명](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B10) | 2026-12-29 |
+| [공공AX 온담시 · 원형 그림책 동굴](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C18) | 2026-12-29 |
+| [공공AX 온담시 · 원형 덮개 검침실](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q15.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q15) | 2026-12-29 |
+| [공공AX 온담시 · 원형 수목 벤치](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B18) | 2026-12-29 |
+| [공공AX 온담시 · 원형 지하 점검구](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H23.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H23) | 2026-12-29 |
+| [공공AX 온담시 · 원형 커튼을 여는 간이 탈의실](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y07.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y07) | 2026-12-29 |
+| [공공AX 온담시 · 원형 회전 놀이대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I24.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I24) | 2026-12-29 |
+| [공공AX 온담시 · 유리문 공지 게시판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A16) | 2026-12-29 |
+| [공공AX 온담시 · 유리문 보냉 캐비닛](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D10) | 2026-12-29 |
+| [공공AX 온담시 · 유아용 벽걸이 의자](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E11) | 2026-12-29 |
+| [공공AX 온담시 · 육상 스타팅 블록](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L09) | 2026-12-29 |
+| [공공AX 온담시 · 은파 전파관측소](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T08) | 2026-12-29 |
+| [공공AX 온담시 · 은하 달 기지](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T19.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T19) | 2026-12-29 |
+| [공공AX 온담시 · 은하수 천체투영관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T03) | 2026-12-29 |
+| [공공AX 온담시 · 음수대와 물병 충전대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E20) | 2026-12-29 |
+| [공공AX 온담시 · 의견 수렴함](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A11) | 2026-12-29 |
+| [공공AX 온담시 · 의사봉과 원목 울림판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X06) | 2026-12-29 |
+| [공공AX 온담시 · 이끼 낀 조경석 군집](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I09) | 2026-12-29 |
+| [공공AX 온담시 · 이동식 구급 들것](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J10) | 2026-12-29 |
+| [공공AX 온담시 · 이동식 국 배식 솥](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W08) | 2026-12-29 |
+| [공공AX 온담시 · 이동식 배드민턴 네트](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L05.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L05) | 2026-12-29 |
+| [공공AX 온담시 · 이동식 상담 칸막이](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A19.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A19) | 2026-12-29 |
+| [공공AX 온담시 · 이동식 우회 유도 전광판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J15.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J15) | 2026-12-29 |
+| [공공AX 온담시 · 이동식 운석 표본함](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/NUR04.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, NUR04) | 2026-12-29 |
+| [공공AX 온담시 · 이동형 환자 모니터](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D12) | 2026-12-29 |
+| [공공AX 온담시 · 이중 난간 경사로](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E16) | 2026-12-29 |
+| [공공AX 온담시 · 이중 링 조명](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B11) | 2026-12-29 |
 | [공공AX 온담시 · 인명구조 사다리차](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G12) | 2026-12-29 |
 | [공공AX 온담시 · 일곱 날개 현장용 송풍기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Y18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Y18) | 2026-12-29 |
 | [공공AX 온담시 · 임시대피소 집결지 안내탑](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J11) | 2026-12-29 |
@@ -376,41 +414,3 @@
 | [Drink](https://opengameart.org/content/drink-0) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/drink-0 | 2026-12-27 |
 | [Facing Castle level](https://opengameart.org/content/facing-castle-level) | RiotDX | CC-BY 3.0 | required: RiotDX (OpenGameArt) https://opengameart.org/content/facing-castle-level | 2026-12-27 |
 | [Free Low Poly Game Asset - 3D Blocks](https://opengameart.org/content/free-low-poly-game-asset-3d-blocks) | devilsworkshop | CC-BY 3.0 | required: devilsworkshop (OpenGameArt) https://opengameart.org/content/free-low-poly-game-asset-3d-blocks | 2026-12-27 |
-| [Free Low Poly Game Asset - 3D Hex Blocks](https://opengameart.org/content/free-low-poly-game-asset-3d-hex-blocks) | devilsworkshop | CC-BY 3.0 | required: devilsworkshop (OpenGameArt) https://opengameart.org/content/free-low-poly-game-asset-3d-hex-blocks | 2026-12-27 |
-| [GameTemplate\_fps](https://opengameart.org/content/gametemplatefps) | KainEden | CC-BY 3.0 | required: KainEden (OpenGameArt) https://opengameart.org/content/gametemplatefps | 2026-12-27 |
-| [Hotel Ukraina, Moscow](https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160) | Polyfork | CC-BY 4.0 | Hotel Ukraina, Moscow by Polyfork (https://polyfork.dev/asset/hotel-ukraina-moscow-ddc160), CC BY 4.0 | 2026-12-27 |
-| [Ice Golem](https://opengameart.org/content/ice-golem) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/ice-golem | 2026-12-27 |
-| [Iron Double Door](https://opengameart.org/content/iron-double-door) | lucaslm | CC-BY 3.0 | required: lucaslm (OpenGameArt) https://opengameart.org/content/iron-double-door | 2026-12-27 |
-| [Karambit Knife](https://opengameart.org/content/karambit-knife) | JoshAS | CC-BY 3.0 | required: JoshAS (OpenGameArt) https://opengameart.org/content/karambit-knife | 2026-12-27 |
-| [Key Changer Wheel Cross](https://opengameart.org/content/key-changer-wheel-cross) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/key-changer-wheel-cross | 2026-12-27 |
-| [low poly modern weapons](https://opengameart.org/content/low-poly-modern-weapons) | Casti\_131 | CC-BY 3.0 | required: Casti\_131 (OpenGameArt) https://opengameart.org/content/low-poly-modern-weapons | 2026-12-27 |
-| [Low Poly Sword](https://opengameart.org/content/low-poly-sword-1) | gfx0 | CC-BY 3.0 | required: gfx0 (OpenGameArt) https://opengameart.org/content/low-poly-sword-1 | 2026-12-27 |
-| [Low-Poly animatable Plant](https://opengameart.org/content/low-poly-animatable-plant) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-animatable-plant | 2026-12-27 |
-| [Low-Poly Palm Tree](https://opengameart.org/content/low-poly-palm-tree) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-palm-tree | 2026-12-27 |
-| [Low-Poly Tribal Hut](https://opengameart.org/content/low-poly-tribal-hut) | NoLogoGames | CC-BY 3.0 | required: NoLogoGames (OpenGameArt) https://opengameart.org/content/low-poly-tribal-hut | 2026-12-27 |
-| [lowpoly car](https://opengameart.org/content/lowpoly-car) | gnuwebdesigner | CC-BY 3.0 | required: gnuwebdesigner (OpenGameArt) https://opengameart.org/content/lowpoly-car | 2026-12-27 |
-| [Manila Two-Storey Apartment Row](https://polyfork.dev/asset/manila-two-storey-apartment-06af5d) | Polyfork | CC-BY 4.0 | Manila Two-Storey Apartment Row by Polyfork (https://polyfork.dev/asset/manila-two-storey-apartment-06af5d), CC BY 4.0 | 2026-12-27 |
-| [Metal Workbench](https://opengameart.org/content/metal-workbench) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/metal-workbench | 2026-12-27 |
-| [Motor Oil Container](https://opengameart.org/content/motor-oil-container) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/motor-oil-container | 2026-12-27 |
-| [Mumbai Bazaar Shops with Flats Above](https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94) | Polyfork | CC-BY 4.0 | Mumbai Bazaar Shops with Flats Above by Polyfork (https://polyfork.dev/asset/mumbai-bazaar-shops-with-e15c94), CC BY 4.0 | 2026-12-27 |
-| [Mumbai Irani Café Corner Building](https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67) | Polyfork | CC-BY 4.0 | Mumbai Irani Café Corner Building by Polyfork (https://polyfork.dev/asset/mumbai-irani-caf-corner-f00b67), CC BY 4.0 | 2026-12-27 |
-| [Neighbourhood auntie with shopping trolley](https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base) | Polyfork | CC-BY 4.0 | Neighbourhood auntie with shopping trolley by Polyfork (https://polyfork.dev/asset/neighbourhood-auntie-with-shopping-trolley-base), CC BY 4.0 | 2026-12-27 |
-| [Old Street Lamp](https://opengameart.org/content/old-street-lamp) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/old-street-lamp | 2026-12-27 |
-| [Plastic Container](https://opengameart.org/content/plastic-container) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/plastic-container | 2026-12-27 |
-| [Realistic Tree 12](https://opengameart.org/content/realistic-tree-12) | Rakshi Games | CC-BY 3.0 | required: Rakshi Games (OpenGameArt) https://opengameart.org/content/realistic-tree-12 | 2026-12-27 |
-| [Realistic Tree 16 \[Dracaena\]](https://opengameart.org/content/realistic-tree-16-dracaena) | Rakshi Games | CC-BY 3.0 | required: Rakshi Games (OpenGameArt) https://opengameart.org/content/realistic-tree-16-dracaena | 2026-12-27 |
-| [Roller Tank](https://opengameart.org/content/roller-tank) | Danimal | CC-BY 3.0 | required: Danimal (OpenGameArt) https://opengameart.org/content/roller-tank | 2026-12-27 |
-| [Salt & Pepper Mill](https://opengameart.org/content/salt-pepper-mill) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/salt-pepper-mill | 2026-12-27 |
-| [Sara 3d model](https://opengameart.org/content/sara-3d-model-1) | NewDLC | CC-BY 3.0 | required: NewDLC (OpenGameArt) https://opengameart.org/content/sara-3d-model-1 | 2026-12-27 |
-| [Speakers (Low & High Poly)](https://opengameart.org/content/speakers-low-high-poly) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/speakers-low-high-poly | 2026-12-27 |
-| [Star](https://opengameart.org/content/star-4) | JeremyWoods | CC-BY 3.0 | required: JeremyWoods (OpenGameArt) https://opengameart.org/content/star-4 | 2026-12-27 |
-| [Steamengine](https://opengameart.org/content/steamengine) | Crossmeadow | CC-BY 3.0 | required: Crossmeadow (OpenGameArt) https://opengameart.org/content/steamengine | 2026-12-27 |
-| [Table and Bench](https://opengameart.org/content/table-and-bench) | PagDev | CC-BY 3.0 | required: PagDev (OpenGameArt) https://opengameart.org/content/table-and-bench | 2026-12-27 |
-| [Tlatelolco Housing Slab](https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7) | Polyfork | CC-BY 4.0 | Tlatelolco Housing Slab by Polyfork (https://polyfork.dev/asset/tlatelolco-housing-slab-00d4b7), CC BY 4.0 | 2026-12-27 |
-| [Traffic Cone](https://opengameart.org/content/traffic-cone-2) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/traffic-cone-2 | 2026-12-27 |
-| [Utility Pole](https://opengameart.org/content/utility-pole) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/utility-pole | 2026-12-27 |
-| [Voxel Character Starter Pack](https://opengameart.org/content/voxel-character-starter-pack) | JohnM25 | CC-BY 3.0 | required: JohnM25 (OpenGameArt) https://opengameart.org/content/voxel-character-starter-pack | 2026-12-27 |
-| [Voxel Vehicle Starter Pack](https://opengameart.org/content/voxel-vehicle-starter-pack) | JohnM25 | CC-BY 3.0 | required: JohnM25 (OpenGameArt) https://opengameart.org/content/voxel-vehicle-starter-pack | 2026-12-27 |
-| [Water Kettle](https://opengameart.org/content/water-kettle) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/water-kettle | 2026-12-27 |
-| [Wheels Cabinet](https://opengameart.org/content/wheels-cabinet) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/wheels-cabinet | 2026-12-27 |
-| [Wrench](https://opengameart.org/content/wrench) | RDT | CC-BY 3.0 | required: RDT (OpenGameArt) https://opengameart.org/content/wrench | 2026-12-27 |

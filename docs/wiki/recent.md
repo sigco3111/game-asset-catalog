@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@4c32a98470471f60abf91126df4811106ec922bb`
+> generated from `catalog.csv@b5cce091922f309fb3a4d2251e8ecce5cb1ec3c5`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -17,6 +17,7 @@
 | [Barcelona Romantic Slatted Bench](https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-romantic-slatted-bench/barcelona-romantic-slatted-bench.zip) | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 고블린 여성](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-goblin-forager-128-64.zip) | 2027-01-01 |
+| [일일 스프라이트 데모 · 방패 처녀](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-maiden-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 숲 엘프](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wood-elf-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 여성 해적](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-deck-navigator-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 젊은 의사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-field-doctor-128-64.zip) | 2027-01-01 |
@@ -112,4 +113,3 @@
 | [일일 스프라이트 데모 · 원로 신사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-elder-gentleman-128-64.zip) | 2026-12-31 |
 | [주차 게임 거리·건물 텍스처 8종 + 디테일 2종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `texture` | Poly Haven · Daniel Vasiliev (가공) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/parking-game-street-textures/parking-game-street-textures.zip) | 2026-12-31 |
 | [주차 게임 도시 환경음·차량 소리 14종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `sfx` | Daniel Vasiliev (Parking game) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-city-sounds/parking-game-city-sounds.zip) | 2026-12-31 |
-| [주차 게임 이탈리아어 인물 음성·비명 (CC BY 4.0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `voice` | Daniel Vasiliev (Parking game) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-italian-voices/parking-game-italian-voices.zip) | 2026-12-31 |

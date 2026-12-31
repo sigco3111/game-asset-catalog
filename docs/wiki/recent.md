@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@edf91924bcbcfc1bb9c79b8b5510afe9a354d733`
+> generated from `catalog.csv@6b75724aeb9d6b2a01f208d0cea76f3c1a4ed08e`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -101,6 +101,7 @@
 | [일일 스프라이트 데모 · 방패 파수꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-sentinel-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 소총병](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-line-soldier-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 야전 취사병](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-camp-cook-128-64.zip) | 2026-12-31 |
+| [일일 스프라이트 데모 · 원로 신사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-elder-gentleman-128-64.zip) | 2026-12-31 |
 | [주차 게임 거리·건물 텍스처 8종 + 디테일 2종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `texture` | Poly Haven · Daniel Vasiliev (가공) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/parking-game-street-textures/parking-game-street-textures.zip) | 2026-12-31 |
 | [주차 게임 도시 환경음·차량 소리 14종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `sfx` | Daniel Vasiliev (Parking game) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-city-sounds/parking-game-city-sounds.zip) | 2026-12-31 |
 | [주차 게임 이탈리아어 인물 음성·비명 (CC BY 4.0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `voice` | Daniel Vasiliev (Parking game) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-italian-voices/parking-game-italian-voices.zip) | 2026-12-31 |
@@ -112,4 +113,3 @@
 | [Amsterdam Crown Canal Lamp](https://polyfork.dev/asset/amsterdam-crown-canal-lamp-ba4787) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-crown-canal-lamp/amsterdam-crown-canal-lamp.zip) | 2026-12-30 |
 | [Amsterdam House-Front Bench](https://polyfork.dev/asset/amsterdam-house-front-bench-fe0cbc) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-house-front-bench/amsterdam-house-front-bench.zip) | 2026-12-30 |
 | [Amsterdam man in a canvas jacket](https://polyfork.dev/asset/amsterdam-man-in-a-canvas-jacket-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-man-in-a-canvas-jacket/amsterdam-man-in-a-canvas-jacket.zip) | 2026-12-30 |
-| [Amsterdam New-Build Waterfront Flats](https://polyfork.dev/asset/amsterdam-new-build-waterfront-1a1f7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-new-build-waterfront-flats/amsterdam-new-build-waterfront-flats.zip) | 2026-12-30 |

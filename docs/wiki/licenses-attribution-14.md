@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
+> generated from `catalog.csv@9ec3c8a81e05765090ca8d7ffda5e8b41025e680`
 
 # 표기가 필요한 에셋 (14쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5786개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5789개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · **14쪽** · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5786개).
+현재 쪽: 400행 (전체 5789개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | Polyfork | CC-BY 4.0 | Location Sound Recorder Cart by Polyfork (https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b), CC BY 4.0 | 2026-12-07 |
+| [Lounging Cat](https://polyfork.dev/asset/lounging-cat-a35803) | Polyfork | CC-BY 4.0 | Lounging Cat by Polyfork (https://polyfork.dev/asset/lounging-cat-a35803), CC BY 4.0 | 2026-12-07 |
+| [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | Polyfork | CC-BY 4.0 | Mended Heart by Polyfork (https://polyfork.dev/asset/mended-heart-0eeacc), CC BY 4.0 | 2026-12-07 |
 | [Process Car Mock-up](https://polyfork.dev/asset/process-car-mock-up-066de7) | Polyfork | CC-BY 4.0 | Process Car Mock-up by Polyfork (https://polyfork.dev/asset/process-car-mock-up-066de7), CC BY 4.0 | 2026-12-07 |
 | [Scenery Flat Run](https://polyfork.dev/asset/scenery-flat-run-9f3731) | Polyfork | CC-BY 4.0 | Scenery Flat Run by Polyfork (https://polyfork.dev/asset/scenery-flat-run-9f3731), CC BY 4.0 | 2026-12-07 |
 | [Stake-Bed Truck](https://polyfork.dev/asset/stake-bed-truck-21adf3) | Polyfork | CC-BY 4.0 | Stake-Bed Truck by Polyfork (https://polyfork.dev/asset/stake-bed-truck-21adf3), CC BY 4.0 | 2026-12-07 |
@@ -411,6 +414,3 @@
 | [Low-res pistol](https://opengameart.org/content/low-res-pistol) | arcade\_b | CC-BY 4.0 | 필수: arcade\_b (opengameart.org), CC-BY 4.0 | 2026-11-19 |
 | [Lowpoly pixelart Gatling Gun, Tank and Grass Terrain](https://opengameart.org/content/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain) | soyGus | CC-BY 3.0 | 필수: soyGus (opengameart.org), CC-BY 3.0 | 2026-11-19 |
 | [Medieval Props textured](https://opengameart.org/content/medieval-props-textured) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Mine Cart Set](https://opengameart.org/content/mine-cart-set) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Objects in a house](https://opengameart.org/content/objects-in-a-house) | TiZeta | CC-BY 3.0 | 필수: TiZeta (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Old book](https://opengameart.org/content/old-book) | Aare | CC-BY 3.0 | 필수: Aare (opengameart.org), CC-BY 3.0 | 2026-11-19 |

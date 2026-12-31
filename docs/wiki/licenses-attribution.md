@@ -1,16 +1,16 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
+> generated from `catalog.csv@9ec3c8a81e05765090ca8d7ffda5e8b41025e680`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5786개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5789개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5786개).
+현재 쪽: 400행 (전체 5789개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -50,6 +50,9 @@
 | [Crossing Keeper](https://polyfork.dev/asset/crossing-keeper-e13207) | Polyfork | CC-BY 4.0 | Crossing Keeper by Polyfork (https://polyfork.dev/asset/crossing-keeper-e13207), CC BY 4.0 | 2026-12-31 |
 | [Crossing Keeper's Cottage](https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4) | Polyfork | CC-BY 4.0 | Crossing Keeper's Cottage by Polyfork (https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4), CC BY 4.0 | 2026-12-31 |
 | [Crossroads Herm Pillar](https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6) | Polyfork | CC-BY 4.0 | Crossroads Herm Pillar by Polyfork (https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6), CC BY 4.0 | 2026-12-31 |
+| [International Commerce Centre, Hong Kong](https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0) | Polyfork | CC-BY 4.0 | International Commerce Centre, Hong Kong by Polyfork (https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0), CC BY 4.0 | 2026-12-31 |
+| [Istanbul Yellow Taxi](https://polyfork.dev/asset/istanbul-yellow-taxi-775152) | Polyfork | CC-BY 4.0 | Istanbul Yellow Taxi by Polyfork (https://polyfork.dev/asset/istanbul-yellow-taxi-775152), CC BY 4.0 | 2026-12-31 |
+| [One Canada Square, Canary Wharf, London](https://polyfork.dev/asset/one-canada-square-canary-49b75f) | Polyfork | CC-BY 4.0 | One Canada Square, Canary Wharf, London by Polyfork (https://polyfork.dev/asset/one-canada-square-canary-49b75f), CC BY 4.0 | 2026-12-31 |
 | [Sydney White City Taxi](https://polyfork.dev/asset/sydney-white-city-taxi-aead8d) | Polyfork | CC-BY 4.0 | Sydney White City Taxi by Polyfork (https://polyfork.dev/asset/sydney-white-city-taxi-aead8d), CC BY 4.0 | 2026-12-31 |
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | Polyfork | CC-BY 4.0 | Three-Toed Sloth by Polyfork (https://polyfork.dev/asset/three-toed-sloth-875c9f), CC BY 4.0 | 2026-12-31 |
 | [주차 게임 이탈리아어 인물 음성·비명 (CC BY 4.0)](https://github.com/DanielVasiliev/Parking-Game-v0) | Daniel Vasiliev (Parking game) | CC-BY 4.0 | 필수: Emozionalmente by Fabio Catania (zenodo.org/records/12616095, CC BY 4.0), Multilingual Spoken Words Corpus (MLCommons 2021, CC BY 4.0), EmoGator by Fred Buhl (Apache 2.0), klankbeeld·AderuMoro (freesound, CC BY 4.0); 원본 저장소 github.com/DanielVasiliev/Parking-Game-v0 | 2026-12-31 |
@@ -411,6 +414,3 @@
 | [NVIDIA SimReady · box\_cube\_a06](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · box\_cube\_a07](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · box\_cube\_a08](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_cube\_a09](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_cube\_a10](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_cube\_brown\_b04](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |

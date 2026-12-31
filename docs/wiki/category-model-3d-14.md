@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
+> generated from `catalog.csv@9ec3c8a81e05765090ca8d7ffda5e8b41025e680`
 
 # 3D 모델 모음 (14쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8840개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8843개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · **14쪽** · [15쪽](category-model-3d-15.md) · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8840개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8843개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Suburban Field 01 (HDRI)](https://polyhaven.com/a/suburban_field_01) | `model-3d` | Jacopo Voltolina | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-suburban_field_01-v1/polyhaven-suburban_field_01.zip) | 2026-12-18 |
+| [Poly Haven Suburban Field 02 (HDRI)](https://polyhaven.com/a/suburban_field_02) | `model-3d` | Jacopo Voltolina | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-suburban_field_02-v1/polyhaven-suburban_field_02.zip) | 2026-12-18 |
+| [Poly Haven Suburban Football Field (HDRI)](https://polyhaven.com/a/suburban_football_field) | `model-3d` | Grzegorz Wronkowski | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-suburban_football_field-v1/polyhaven-suburban_football_field.zip) | 2026-12-18 |
 | [Poly Haven Suburban Garden (HDRI)](https://polyhaven.com/a/suburban_garden) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-suburban_garden-v1/polyhaven-suburban_garden.zip) | 2026-12-18 |
 | [Poly Haven Suburban Parking Area (HDRI)](https://polyhaven.com/a/suburban_parking_area) | `model-3d` | Jacopo Voltolina | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-suburban_parking_area-v1/polyhaven-suburban_parking_area.zip) | 2026-12-18 |
 | [Poly Haven Suburban Soccer Park (HDRI)](https://polyhaven.com/a/suburban_soccer_park) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-suburban_soccer_park-v1/polyhaven-suburban_soccer_park.zip) | 2026-12-18 |
@@ -414,6 +417,3 @@
 | [Poly Haven Golf Course Sunrise (HDRI)](https://polyhaven.com/a/golf_course_sunrise) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-golf_course_sunrise-v1/polyhaven-golf_course_sunrise.zip) | 2026-12-17 |
 | [Poly Haven Gothic Manor 01 (HDRI)](https://polyhaven.com/a/gothic_manor_01) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-gothic_manor_01-v1/polyhaven-gothic_manor_01.zip) | 2026-12-17 |
 | [Poly Haven Gothic Manor 02 (HDRI)](https://polyhaven.com/a/gothic_manor_02) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-gothic_manor_02-v1/polyhaven-gothic_manor_02.zip) | 2026-12-17 |
-| [Poly Haven Graaff Reinet Groote Kerk (HDRI)](https://polyhaven.com/a/graaff_reinet_groote_kerk) | `model-3d` | Dario Barresi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-graaff_reinet_groote_kerk-v1/polyhaven-graaff_reinet_groote_kerk.zip) | 2026-12-17 |
-| [Poly Haven Graffiti Shelter (HDRI)](https://polyhaven.com/a/graffiti_shelter) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-graffiti_shelter-v1/polyhaven-graffiti_shelter.zip) | 2026-12-17 |
-| [Poly Haven Grasslands Sunset (HDRI)](https://polyhaven.com/a/grasslands_sunset) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-grasslands_sunset-v1/polyhaven-grasslands_sunset.zip) | 2026-12-17 |

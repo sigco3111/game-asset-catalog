@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
+> generated from `catalog.csv@9ec3c8a81e05765090ca8d7ffda5e8b41025e680`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -49,6 +49,9 @@
 | [Crossing Keeper](https://polyfork.dev/asset/crossing-keeper-e13207) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crossing-keeper/crossing-keeper.zip) | 2026-12-31 |
 | [Crossing Keeper's Cottage](https://polyfork.dev/asset/crossing-keeper-s-cottage-de49a4) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crossing-keeper-s-cottage/crossing-keeper-s-cottage.zip) | 2026-12-31 |
 | [Crossroads Herm Pillar](https://polyfork.dev/asset/crossroads-herm-pillar-38f0e6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crossroads-herm-pillar/crossroads-herm-pillar.zip) | 2026-12-31 |
+| [International Commerce Centre, Hong Kong](https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/international-commerce-centre-hong-kong/international-commerce-centre-hong-kong.zip) | 2026-12-31 |
+| [Istanbul Yellow Taxi](https://polyfork.dev/asset/istanbul-yellow-taxi-775152) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/istanbul-yellow-taxi/istanbul-yellow-taxi.zip) | 2026-12-31 |
+| [One Canada Square, Canary Wharf, London](https://polyfork.dev/asset/one-canada-square-canary-49b75f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/one-canada-square-canary-wharf-london/one-canada-square-canary-wharf-london.zip) | 2026-12-31 |
 | [Sydney White City Taxi](https://polyfork.dev/asset/sydney-white-city-taxi-aead8d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sydney-white-city-taxi/sydney-white-city-taxi.zip) | 2026-12-31 |
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/three-toed-sloth/three-toed-sloth.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 기타 악사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-string-busker-128-64.zip) | 2026-12-31 |
@@ -110,6 +113,3 @@
 | [Concertgebouw, Amsterdam](https://polyfork.dev/asset/concertgebouw-amsterdam-7395c8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concertgebouw-amsterdam/concertgebouw-amsterdam.zip) | 2026-12-30 |
 | [Contemporary Berlin Terrain](https://polyfork.dev/asset/contemporary-berlin-terrain-bb5518) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-berlin-terrain/contemporary-berlin-terrain.zip) | 2026-12-30 |
 | [Contemporary Shanghai Terrain](https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-shanghai-terrain/contemporary-shanghai-terrain.zip) | 2026-12-30 |
-| [Copacabana Beachfront Apartment Block](https://polyfork.dev/asset/copacabana-beachfront-apartment-block-222f5e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/copacabana-beachfront-apartment-block/copacabana-beachfront-apartment-block.zip) | 2026-12-30 |
-| [Counter Stool](https://polyfork.dev/asset/counter-stool-73553a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/counter-stool/counter-stool.zip) | 2026-12-30 |
-| [Counterweighted Bay Gate](https://polyfork.dev/asset/counterweighted-bay-gate-dcca8f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/counterweighted-bay-gate/counterweighted-bay-gate.zip) | 2026-12-30 |

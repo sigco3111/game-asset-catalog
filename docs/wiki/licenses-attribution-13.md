@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
+> generated from `catalog.csv@9ec3c8a81e05765090ca8d7ffda5e8b41025e680`
 
 # 표기가 필요한 에셋 (13쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5786개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5789개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · **13쪽** · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5786개).
+현재 쪽: 400행 (전체 5789개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Bedside Table (740c6b)](https://polyfork.dev/asset/bedside-table-740c6b) | Polyfork | CC-BY 4.0 | Bedside Table by Polyfork (https://polyfork.dev/asset/bedside-table-740c6b), CC BY 4.0 | 2026-12-20 |
+| [Beehive](https://polyfork.dev/asset/beehive-2e70bf) | Polyfork | CC-BY 4.0 | Beehive by Polyfork (https://polyfork.dev/asset/beehive-2e70bf), CC BY 4.0 | 2026-12-20 |
+| [Beehive Granary Silos](https://polyfork.dev/asset/beehive-granary-silos-6eba52) | Polyfork | CC-BY 4.0 | Beehive Granary Silos by Polyfork (https://polyfork.dev/asset/beehive-granary-silos-6eba52), CC BY 4.0 | 2026-12-20 |
 | [Beelzebufo](https://polyfork.dev/asset/beelzebufo-base) | Polyfork | CC-BY 4.0 | Beelzebufo by Polyfork (https://polyfork.dev/asset/beelzebufo-base), CC BY 4.0 | 2026-12-20 |
 | [Beelzebufo Giant Frog](https://polyfork.dev/asset/beelzebufo-giant-frog-29beae) | Polyfork | CC-BY 4.0 | Beelzebufo Giant Frog by Polyfork (https://polyfork.dev/asset/beelzebufo-giant-frog-29beae), CC BY 4.0 | 2026-12-20 |
 | [Beginner Kid Skater](https://polyfork.dev/asset/beginner-kid-skater-1ad8ab) | Polyfork | CC-BY 4.0 | Beginner Kid Skater by Polyfork (https://polyfork.dev/asset/beginner-kid-skater-1ad8ab), CC BY 4.0 | 2026-12-20 |
@@ -411,6 +414,3 @@
 | [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | Polyfork | CC-BY 4.0 | Empty Picture Frame by Polyfork (https://polyfork.dev/asset/empty-picture-frame-513a3d), CC BY 4.0 | 2026-12-07 |
 | [Leading man](https://polyfork.dev/asset/leading-man-base) | Polyfork | CC-BY 4.0 | Leading man by Polyfork (https://polyfork.dev/asset/leading-man-base), CC BY 4.0 | 2026-12-07 |
 | [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | Polyfork | CC-BY 4.0 | Leading Man, 1930s Costume by Polyfork (https://polyfork.dev/asset/leading-man-d3366a), CC BY 4.0 | 2026-12-07 |
-| [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | Polyfork | CC-BY 4.0 | Location Sound Recorder Cart by Polyfork (https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b), CC BY 4.0 | 2026-12-07 |
-| [Lounging Cat](https://polyfork.dev/asset/lounging-cat-a35803) | Polyfork | CC-BY 4.0 | Lounging Cat by Polyfork (https://polyfork.dev/asset/lounging-cat-a35803), CC BY 4.0 | 2026-12-07 |
-| [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | Polyfork | CC-BY 4.0 | Mended Heart by Polyfork (https://polyfork.dev/asset/mended-heart-0eeacc), CC BY 4.0 | 2026-12-07 |

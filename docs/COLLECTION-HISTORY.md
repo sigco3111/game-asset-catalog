@@ -1,3 +1,19 @@
+### AUTO-20261231-12 자동 수집 등록 (3팩, 2026-12-31 12:06 KST)
+
+- 팩: International Commerce Centre, Hong Kong (slug international-commerce-centre-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/international-commerce-centre-hong-b4efd0
+- 저장: assets-3d-polyfork international-commerce-centre-hong-kong/international-commerce-centre-hong-kong.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11009→11012, 기존 행 불변 확인
+- 팩: Istanbul Yellow Taxi (slug istanbul-yellow-taxi), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/istanbul-yellow-taxi-775152
+- 저장: assets-3d-polyfork istanbul-yellow-taxi/istanbul-yellow-taxi.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11009→11012, 기존 행 불변 확인
+- 팩: One Canada Square, Canary Wharf, London (slug one-canada-square-canary-wharf-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/one-canada-square-canary-49b75f
+- 저장: assets-3d-polyfork one-canada-square-canary-wharf-london/one-canada-square-canary-wharf-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11009→11012, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261231-07 자동 수집 등록 (38팩, 2026-12-31 07:30 KST)
 
 - 팩: Cassava Plant (slug cassava-plant), 라이선스: CC-BY 4.0, 제작자: Polyfork

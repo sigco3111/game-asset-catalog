@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@43233acc07af39e8145baa5c6ba383a1ea019a7f`
+> generated from `catalog.csv@9ec3c8a81e05765090ca8d7ffda5e8b41025e680`
 
 # 3D 모델 모음 (16쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8840개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8843개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · **16쪽** · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8840개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8843개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Shady Patch (HDRI)](https://polyhaven.com/a/shady_patch) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-shady_patch-v1/polyhaven-shady_patch.zip) | 2026-12-17 |
+| [Poly Haven Shanghai Bund (HDRI)](https://polyhaven.com/a/shanghai_bund) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-shanghai_bund-v1/polyhaven-shanghai_bund.zip) | 2026-12-17 |
+| [Poly Haven Shanghai Riverside (HDRI)](https://polyhaven.com/a/shanghai_riverside) | `model-3d` | Alex Radosnov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-shanghai_riverside-v1/polyhaven-shanghai_riverside.zip) | 2026-12-17 |
 | [Poly Haven Short Tunnel (HDRI)](https://polyhaven.com/a/short_tunnel) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-short_tunnel-v1/polyhaven-short_tunnel.zip) | 2026-12-17 |
 | [Poly Haven Shudu Lake (HDRI)](https://polyhaven.com/a/shudu_lake) | `model-3d` | Alex Radosnov | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-shudu_lake-v1/polyhaven-shudu_lake.zip) | 2026-12-17 |
 | [Poly Haven Signal Hill Dawn (HDRI)](https://polyhaven.com/a/signal_hill_dawn) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-signal_hill_dawn-v1/polyhaven-signal_hill_dawn.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Brick Gravel (Texture)](https://polyhaven.com/a/brick_gravel) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_gravel-v1/polyhaven-brick_gravel.zip) | 2026-12-16 |
 | [Poly Haven Brick Moss 001 (Texture)](https://polyhaven.com/a/brick_moss_001) | `model-3d` | Dimitrios Savva, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_moss_001-v1/polyhaven-brick_moss_001.zip) | 2026-12-16 |
 | [Poly Haven Brick Pavement (Texture)](https://polyhaven.com/a/brick_pavement) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_pavement-v1/polyhaven-brick_pavement.zip) | 2026-12-16 |
-| [Poly Haven Brick Pavement 02 (Texture)](https://polyhaven.com/a/brick_pavement_02) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_pavement_02-v1/polyhaven-brick_pavement_02.zip) | 2026-12-16 |
-| [Poly Haven Brick Pavement 03 (Texture)](https://polyhaven.com/a/brick_pavement_03) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_pavement_03-v1/polyhaven-brick_pavement_03.zip) | 2026-12-16 |
-| [Poly Haven Brick Pavement 04 (Texture)](https://polyhaven.com/a/brick_pavement_04) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-brick_pavement_04-v1/polyhaven-brick_pavement_04.zip) | 2026-12-16 |

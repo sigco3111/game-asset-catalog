@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@baf59a1763c3edc18f0a245088b5b28fc0e481f1`
+> generated from `catalog.csv@b6672709ef0fca3f5972dd18f26b72c1724d09f2`
 
 # 표기가 필요한 에셋 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5789개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · **15쪽**
 
-현재 쪽: 189행 (전체 5789개).
+현재 쪽: 227행 (전체 5827개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [The Lost Storm CC-BY 4.0 Models](https://github.com/sigco3111/the-lost-storm-ko) | 다수(Sketchfab·PolyOne·martinjario·100STYLE) | CC BY 4.0 | 항목별 귀속 필수(팩 폴더 CREDITS.txt / CC-BY-4.0.txt) | 2026-11-20 |
+| [Three "western desert" like tracks](https://opengameart.org/content/three-western-desert-like-tracks) | Bockanator | CC-BY 3.0 | 필수: Bockanator (opengameart.org), CC-BY 3.0 | 2026-11-20 |
+| [Tiny Misc UI](https://opengameart.org/content/tiny-misc-ui) | EmoPreben | OGA-BY 3.0 | 필수: EmoPreben (opengameart.org), OGA-BY 3.0 | 2026-11-20 |
+| [Traction Trebuchet](https://polyfork.dev/asset/traction-trebuchet-1e5d18) | Polyfork | CC-BY 4.0 | Traction Trebuchet by Polyfork (https://polyfork.dev/asset/traction-trebuchet-1e5d18), CC BY 4.0 | 2026-11-20 |
+| [Tree Stump](https://polyfork.dev/asset/tree-stump-00f3bf) | Polyfork | CC-BY 4.0 | Tree Stump by Polyfork (https://polyfork.dev/asset/tree-stump-00f3bf), CC BY 4.0 | 2026-11-20 |
+| [War Drum on a Frame](https://polyfork.dev/asset/war-drum-on-a-5fdf9d) | Polyfork | CC-BY 4.0 | War Drum on a Frame by Polyfork (https://polyfork.dev/asset/war-drum-on-a-5fdf9d), CC BY 4.0 | 2026-11-20 |
+| [Waybill Clipboard](https://polyfork.dev/asset/waybill-clipboard-05bd4a) | Polyfork | CC-BY 4.0 | Waybill Clipboard by Polyfork (https://polyfork.dev/asset/waybill-clipboard-05bd4a), CC BY 4.0 | 2026-11-20 |
+| [When i'm feeling a bit snowed-in](https://opengameart.org/content/when-im-feeling-a-bit-snowed-in) | Bonky | OGA-BY 4.0 | 필수: Bonky (opengameart.org), OGA-BY 4.0 | 2026-11-20 |
+| [물결 소탕 스프라이트 26 (everyday-game)](https://github.com/zhgarylu/everyday-game) | zhgarylu | 알 수 없음 | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) | 2026-11-20 |
+| [배달 라이더·광저우 드리프트 절차적 3D 코드 (everyday-game)](https://github.com/zhgarylu/everyday-game) | zhgarylu | 알 수 없음 | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) | 2026-11-20 |
+| [3d donut](https://opengameart.org/content/3d-donut) | moath alkhawtani | CC-BY 4.0 | 필수: moath alkhawtani (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [9 Fantasy Pixel Potions + 4 Animated](https://opengameart.org/content/9-fantasy-pixel-potions-4-animated) | Veric Silix | CC-BY 3.0 | 필수: Veric Silix (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [A 3D signal effect for Unity + Satellite 3D Model](https://opengameart.org/content/a-3d-signal-effect-for-unity-satellite-3d-model) | FlexUnit | CC-BY 4.0 | 필수: FlexUnit (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [A-104 Cold Fusion Assault Rifle](https://opengameart.org/content/a-104-cold-fusion-assault-rifle) | qubodup | CC-BY 3.0 | 필수: qubodup (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Acient ruins](https://opengameart.org/content/acient-ruins) | killyoverdrive | CC-BY 3.0 | 필수: killyoverdrive (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Brigand](https://opengameart.org/content/brigand) | AnthonyMyers | CC-BY 3.0 | 필수: AnthonyMyers (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Chair](https://opengameart.org/content/chair-8) | pikachufan25 | CC-BY 4.0 | 필수: pikachufan25 (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Colt lowpoly revolver](https://opengameart.org/content/colt-lowpoly-revolver) | TimDev | CC-BY 4.0 | 필수: TimDev (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Cottage](https://opengameart.org/content/cottage) | WeaponGuy | CC-BY 3.0 | 필수: WeaponGuy (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Cup](https://opengameart.org/content/cup-2) | pikachufan25 | CC-BY 4.0 | 필수: pikachufan25 (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Dim's arboretum](https://opengameart.org/content/dims-arboretum) | WeaponGuy | CC-BY 3.0 | 필수: WeaponGuy (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Dim's arboretum for Blender 4.3.1+](https://opengameart.org/content/dims-arboretum-for-blender-431) | velocirection | CC-BY 3.0 | 필수: velocirection (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Free Fantasy Medieval Town Props Unity Assets low-poly 3D model](https://opengameart.org/content/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model) | EmacEArt | CC-BY 4.0 | 필수: EmacEArt (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Game console](https://opengameart.org/content/game-console) | Radiance | CC-BY 4.0 | 필수: Radiance (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Gems](https://opengameart.org/content/gems) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Gnarly Tools](https://opengameart.org/content/gnarly-tools) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Health and Mana Potion](https://opengameart.org/content/health-and-mana-potion) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [High Poly Trash Can (Stylise)](https://opengameart.org/content/high-poly-trash-can-stylise) | pikachufan25 | CC-BY 3.0 | 필수: pikachufan25 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [High-rise building model](https://opengameart.org/content/high-rise-building-model) | Radiance | CC-BY 4.0 | 필수: Radiance (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Human basaemeshes](https://opengameart.org/content/human-basaemeshes) | thehumbug | CC-BY 3.0 | 필수: thehumbug (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Low Poly Chess Set v2](https://opengameart.org/content/low-poly-chess-set-v2) | gubbins | CC-BY 4.0 | 필수: gubbins (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Low Poly Honey Bun 3D](https://opengameart.org/content/low-poly-honey-bun-3d) | WarmHoneyBun | CC-BY 4.0 | 필수: WarmHoneyBun (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Low-poly Crossbow](https://opengameart.org/content/low-poly-crossbow) | Lamoot | CC-BY 3.0 | 필수: Lamoot (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Low-poly plants](https://opengameart.org/content/low-poly-plants) | Lamoot | CC-BY 3.0 | 필수: Lamoot (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Low-poly trees, stumps, branches](https://opengameart.org/content/low-poly-trees-stumps-branches) | Lamoot | CC-BY 3.0 | 필수: Lamoot (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Low-res pistol](https://opengameart.org/content/low-res-pistol) | arcade\_b | CC-BY 4.0 | 필수: arcade\_b (opengameart.org), CC-BY 4.0 | 2026-11-19 |
+| [Lowpoly pixelart Gatling Gun, Tank and Grass Terrain](https://opengameart.org/content/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain) | soyGus | CC-BY 3.0 | 필수: soyGus (opengameart.org), CC-BY 3.0 | 2026-11-19 |
+| [Medieval Props textured](https://opengameart.org/content/medieval-props-textured) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
 | [Mine Cart Set](https://opengameart.org/content/mine-cart-set) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
 | [Objects in a house](https://opengameart.org/content/objects-in-a-house) | TiZeta | CC-BY 3.0 | 필수: TiZeta (opengameart.org), CC-BY 3.0 | 2026-11-19 |
 | [Old book](https://opengameart.org/content/old-book) | Aare | CC-BY 3.0 | 필수: Aare (opengameart.org), CC-BY 3.0 | 2026-11-19 |

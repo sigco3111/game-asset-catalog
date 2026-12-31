@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@baf59a1763c3edc18f0a245088b5b28fc0e481f1`
+> generated from `catalog.csv@b6672709ef0fca3f5972dd18f26b72c1724d09f2`
 
 # 표기가 필요한 에셋 (10쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5789개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · **10쪽** · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5789개).
+현재 쪽: 400행 (전체 5827개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX 온담시 · 솔여울 등산 준비물](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P20) | 2026-12-29 |
+| [공공AX 온담시 · 솔여울 숲 안내소](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P01) | 2026-12-29 |
+| [공공AX 온담시 · 솔여울 탐방로 들머리](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P03) | 2026-12-29 |
+| [공공AX 온담시 · 솔여울 하늘곤돌라 07호](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P09) | 2026-12-29 |
+| [공공AX 온담시 · 송어가 오르는 어도](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q06) | 2026-12-29 |
+| [공공AX 온담시 · 송장 인쇄 무인 접수기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z15.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z15) | 2026-12-29 |
+| [공공AX 온담시 · 송장과 편지를 쓰는 포장대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z13.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z13) | 2026-12-29 |
+| [공공AX 온담시 · 송학도 여섯 폭 병풍](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N11) | 2026-12-29 |
+| [공공AX 온담시 · 수납식 필기판이 달린 방청석](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X13.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X13) | 2026-12-29 |
+| [공공AX 온담시 · 수동 휠체어](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D21.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D21) | 2026-12-29 |
+| [공공AX 온담시 · 수련 연못과 비단잉어](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I20) | 2026-12-29 |
+| [공공AX 온담시 · 수령 쟁반이 나오는 무인 소포 보관함](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z04.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z04) | 2026-12-29 |
+| [공공AX 온담시 · 수상 구조대 부력 조끼](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J08) | 2026-12-29 |
+| [공공AX 온담시 · 수유실 휴게 부스](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E12) | 2026-12-29 |
+| [공공AX 온담시 · 수저와 냅킨 배식대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W07.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W07) | 2026-12-29 |
+| [공공AX 온담시 · 순번표 발급기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A02.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A02) | 2026-12-29 |
+| [공공AX 온담시 · 숲 복원 묘목 트레일러](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P12) | 2026-12-29 |
+| [공공AX 온담시 · 숲길 관리 전동차 12호](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P11) | 2026-12-29 |
+| [공공AX 온담시 · 숲길 입체 탐방대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P02.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P02) | 2026-12-29 |
+| [공공AX 온담시 · 숲길 전망 쌍안경](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL14.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL14) | 2026-12-29 |
+| [공공AX 온담시 · 숲속 아침 식탁](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P17.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P17) | 2026-12-29 |
+| [공공AX 온담시 · 숲지기 다래와 여울나비](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P24.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P24) | 2026-12-29 |
+| [공공AX 온담시 · 쉬어가는 별빛 벤치](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL10) | 2026-12-29 |
+| [공공AX 온담시 · 스마트 예약도서함](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C22.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C22) | 2026-12-29 |
+| [공공AX 온담시 · 승강 화면이 달린 부채꼴 의원석](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X01) | 2026-12-29 |
+| [공공AX 온담시 · 승강장 가장자리 모듈](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F16) | 2026-12-29 |
+| [공공AX 온담시 · 시내와 시외를 나눈 물빛 우체통](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z01) | 2026-12-29 |
+| [공공AX 온담시 · 시립 새봄어린이집](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K07.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K07) | 2026-12-29 |
+| [공공AX 온담시 · 시민 풋살장 바닥](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L04.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L04) | 2026-12-29 |
+| [공공AX 온담시 · 시설 점검용 드론](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G24.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G24) | 2026-12-29 |
+| [공공AX 온담시 · 시정 소식지 거치대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A15.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A15) | 2026-12-29 |
+| [공공AX 온담시 · 시청 공용 전기차](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/G06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, G06) | 2026-12-29 |
+| [공공AX 온담시 · 식권 발급과 급식 확인대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W12) | 2026-12-29 |
+| [공공AX 온담시 · 식재형 공간 분리대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B17.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B17) | 2026-12-29 |
+| [공공AX 온담시 · 식판 회수 롤러 이송대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W14.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W14) | 2026-12-29 |
+| [공공AX 온담시 · 실물화상기 전자 교탁](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V04.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V04) | 2026-12-29 |
+| [공공AX 온담시 · 쌍그네와 탄성 바닥](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I21.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I21) | 2026-12-29 |
+| [공공AX 온담시 · 쌍기둥 계선주와 굵은 밧줄](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O07.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O07) | 2026-12-29 |
 | [공공AX 온담시 · 쌍마이크 의장석과 회의 제어반](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X07.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X07) | 2026-12-29 |
 | [공공AX 온담시 · 쌍안 관찰 현미경](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V17.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V17) | 2026-12-29 |
 | [공공AX 온담시 · 아치형 채광창](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B04.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B04) | 2026-12-29 |
@@ -376,41 +414,3 @@
 | [Control Tower](https://polyfork.dev/asset/control-tower-c95a65) | Polyfork | CC-BY 4.0 | Control Tower by Polyfork (https://polyfork.dev/asset/control-tower-c95a65), CC BY 4.0 | 2026-12-28 |
 | [Controllable Food Smoker](https://polyfork.dev/asset/controllable-food-smoker-aac206) | Polyfork | CC-BY 4.0 | Controllable Food Smoker by Polyfork (https://polyfork.dev/asset/controllable-food-smoker-aac206), CC BY 4.0 | 2026-12-28 |
 | [Convenience Store](https://polyfork.dev/asset/convenience-store-c30e1d) | Polyfork | CC-BY 4.0 | Convenience Store by Polyfork (https://polyfork.dev/asset/convenience-store-c30e1d), CC BY 4.0 | 2026-12-28 |
-| [Convertible-60s](https://polyfork.dev/asset/convertible-60s-b76f89) | Polyfork | CC-BY 4.0 | Convertible-60s by Polyfork (https://polyfork.dev/asset/convertible-60s-b76f89), CC BY 4.0 | 2026-12-28 |
-| [Convex Traffic Mirror](https://polyfork.dev/asset/convex-traffic-mirror-a64d15) | Polyfork | CC-BY 4.0 | Convex Traffic Mirror by Polyfork (https://polyfork.dev/asset/convex-traffic-mirror-a64d15), CC BY 4.0 | 2026-12-28 |
-| [Cookie](https://polyfork.dev/asset/cookie-2016bb) | Polyfork | CC-BY 4.0 | Cookie by Polyfork (https://polyfork.dev/asset/cookie-2016bb), CC BY 4.0 | 2026-12-28 |
-| [Coolant Cell Canister](https://polyfork.dev/asset/coolant-cell-canister-0ee57e) | Polyfork | CC-BY 4.0 | Coolant Cell Canister by Polyfork (https://polyfork.dev/asset/coolant-cell-canister-0ee57e), CC BY 4.0 | 2026-12-28 |
-| [Copal Burner](https://polyfork.dev/asset/copal-burner-0b0774) | Polyfork | CC-BY 4.0 | Copal Burner by Polyfork (https://polyfork.dev/asset/copal-burner-0b0774), CC BY 4.0 | 2026-12-28 |
-| [Copihue Bunch](https://polyfork.dev/asset/copihue-bunch-de8436) | Polyfork | CC-BY 4.0 | Copihue Bunch by Polyfork (https://polyfork.dev/asset/copihue-bunch-de8436), CC BY 4.0 | 2026-12-28 |
-| [Copper Coin](https://polyfork.dev/asset/copper-coin-b4ebbb) | Polyfork | CC-BY 4.0 | Copper Coin by Polyfork (https://polyfork.dev/asset/copper-coin-b4ebbb), CC BY 4.0 | 2026-12-28 |
-| [Copper dome dwelling](https://polyfork.dev/asset/copper-dome-dwelling-dc8848) | Polyfork | CC-BY 4.0 | Copper dome dwelling by Polyfork (https://polyfork.dev/asset/copper-dome-dwelling-dc8848), CC BY 4.0 | 2026-12-28 |
-| [Copper Ingot](https://polyfork.dev/asset/copper-ingot-7f0a20) | Polyfork | CC-BY 4.0 | Copper Ingot by Polyfork (https://polyfork.dev/asset/copper-ingot-7f0a20), CC BY 4.0 | 2026-12-28 |
-| [Kyoto Corner Flats over Shops](https://polyfork.dev/asset/kyoto-corner-flats-over-47e3f4) | Polyfork | CC-BY 4.0 | Kyoto Corner Flats over Shops by Polyfork (https://polyfork.dev/asset/kyoto-corner-flats-over-47e3f4), CC BY 4.0 | 2026-12-28 |
-| [Kyoto Lantern Street Lamp](https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b) | Polyfork | CC-BY 4.0 | Kyoto Lantern Street Lamp by Polyfork (https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b), CC BY 4.0 | 2026-12-28 |
-| [Los angeles man in a blue ball cap](https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base) | Polyfork | CC-BY 4.0 | Los angeles man in a blue ball cap by Polyfork (https://polyfork.dev/asset/los-angeles-man-in-a-blue-ball-cap-base), CC BY 4.0 | 2026-12-28 |
-| [Manila Condominium Tower](https://polyfork.dev/asset/manila-condominium-tower-ec7806) | Polyfork | CC-BY 4.0 | Manila Condominium Tower by Polyfork (https://polyfork.dev/asset/manila-condominium-tower-ec7806), CC BY 4.0 | 2026-12-28 |
-| [Mumbai Vada Pav Cart](https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef) | Polyfork | CC-BY 4.0 | Mumbai Vada Pav Cart by Polyfork (https://polyfork.dev/asset/mumbai-vada-pav-cart-df37ef), CC BY 4.0 | 2026-12-28 |
-| [Osaka Giant Sculpted Shop Sign](https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163) | Polyfork | CC-BY 4.0 | Osaka Giant Sculpted Shop Sign by Polyfork (https://polyfork.dev/asset/osaka-giant-sculpted-shop-1fd163), CC BY 4.0 | 2026-12-28 |
-| [PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | PlayCanvas 예제 원작자들 (모델별 .txt) | CC BY 4.0 | 필수: 모델별 저작자·원본·변경 내역(zip 안 &lt;모델&gt;.txt) | 2026-12-28 |
-| [PlayCanvas 엔진 한국어판 예제 HDRI 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | Poly Haven | CC BY 4.0 | 필수: Poly Haven 원본 링크·저작자(zip 안 .txt) | 2026-12-28 |
-| [PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)](https://github.com/sigco3111/playcanvas-engine-ko) | Stephane Agullo, scbenoit | CC BY 4.0 | 필수: 저작자 + superspl.at 원본 링크(zip 안 .txt) | 2026-12-28 |
-| [Siegessäule, Berlin Victory Column](https://polyfork.dev/asset/siegess-ule-berlin-victory-cbc5d4) | Polyfork | CC-BY 4.0 | Siegessäule, Berlin Victory Column by Polyfork (https://polyfork.dev/asset/siegess-ule-berlin-victory-cbc5d4), CC BY 4.0 | 2026-12-28 |
-| [Spasskaya Tower, Moscow Kremlin](https://polyfork.dev/asset/spasskaya-tower-moscow-kremlin-e9059c) | Polyfork | CC-BY 4.0 | Spasskaya Tower, Moscow Kremlin by Polyfork (https://polyfork.dev/asset/spasskaya-tower-moscow-kremlin-e9059c), CC BY 4.0 | 2026-12-28 |
-| [São Paulo Metro Commuter](https://polyfork.dev/asset/s-o-paulo-metro-732959) | Polyfork | CC-BY 4.0 | São Paulo Metro Commuter by Polyfork (https://polyfork.dev/asset/s-o-paulo-metro-732959), CC BY 4.0 | 2026-12-28 |
-| [São Paulo Shops with Flats Above](https://polyfork.dev/asset/s-o-paulo-shops-e9f597) | Polyfork | CC-BY 4.0 | São Paulo Shops with Flats Above by Polyfork (https://polyfork.dev/asset/s-o-paulo-shops-e9f597), CC BY 4.0 | 2026-12-28 |
-| [「구름 위의 성」 궁정 인물 6종](https://github.com/KiaraMarku/castle-above-the-clouds) | 6 (Atahan3D) / Prozone / 각색 Kiara Marku | CC-BY 4.0 | 필수: 6 (Atahan3D), Prozone, 각색 Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 모델별 원본 링크·변경 사항) | 2026-12-28 |
-| [「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함)](https://github.com/KiaraMarku/castle-above-the-clouds) | by\_\_Rx / Leonardo Carvalho / 각색 Kiara Marku | CC-BY 4.0 | 필수: by\_\_Rx, Leonardo Carvalho, 각색 Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 모델별 원본 링크·변경 사항) | 2026-12-28 |
-| [「구름 위의 성」 왕실 캐릭터 5종](https://github.com/KiaraMarku/castle-above-the-clouds) | Kiara Marku | CC-BY 4.0 | 필수: Kiara Marku, CC BY 4.0 (ZIP의 CREDITS.md에 원본 링크·변경 사항) | 2026-12-28 |
-| [「구름 위의 성」 효과음 16종](https://github.com/KiaraMarku/castle-above-the-clouds) | Kiara Marku | 퍼블릭 도메인 | 표기 불필요 (퍼블릭 도메인, 원작 README 표기) | 2026-12-28 |
-| [모션 랩 야수 리깅·보행 모션 코드 (거미·용·식물형)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
-| [모션 랩 영상→리깅 포즈 피팅 파이프라인 (Python)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
-| [모션 랩 웹폰트 2족 (Instrument Sans·IBM Plex Mono)](https://patch.gg/blendi/motion-lab) | The Instrument Sans Project Authors / IBM Corp. | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-12-28 |
-| [모션 랩 절차적 오디오 엔진 (용 울음·수호자·서식지 환경음)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
-| [모션 랩 화산·납골당·설원 월드 코드 (Three.js 지형·불·조명)](https://patch.gg/blendi/motion-lab) | Patch (@blendi) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 blendi) | 2026-12-28 |
-| [물 위의 모든 색 마블링 도시 코드 (Three.js·물·대리석 셰이더)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 nearbycoder) | 2026-12-28 |
-| [물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | CC-BY 4.0 | 필수: Every Color Overboard by nearbycoder, CC BY 4.0 (https://github.com/nearbycoder/every-color-overboard) | 2026-12-28 |
-| [물 위의 모든 색 웹폰트 4족 (Young Serif·Alegreya Sans·Noto Sans/Serif KR)](https://github.com/nearbycoder/every-color-overboard) | Bastien Sozeau / Juan Pablo del Peral (Huerta Tipográfica) / Google | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-12-28 |
-| [물 위의 모든 색 캐릭터 9종 (GLB·뼈대 포함·AI 생성)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | CC-BY 4.0 | 필수: Every Color Overboard by nearbycoder, CC BY 4.0 (https://github.com/nearbycoder/every-color-overboard) | 2026-12-28 |
-| [물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0)](https://github.com/nearbycoder/every-color-overboard) | nearbycoder | CC-BY 4.0 | 필수: Every Color Overboard by nearbycoder, CC BY 4.0 (https://github.com/nearbycoder/every-color-overboard) | 2026-12-28 |
-| [1970s leading man](https://polyfork.dev/asset/1970s-leading-man-base) | Polyfork | CC-BY 4.0 | 1970s leading man by Polyfork (https://polyfork.dev/asset/1970s-leading-man-base), CC BY 4.0 | 2026-12-27 |
-| [512 by 512 terrain elevation map with layers.](https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers) | Blindman67 | CC-BY 3.0 | required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers | 2026-12-27 |

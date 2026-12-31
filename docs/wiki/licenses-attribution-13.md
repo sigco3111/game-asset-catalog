@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@baf59a1763c3edc18f0a245088b5b28fc0e481f1`
+> generated from `catalog.csv@b6672709ef0fca3f5972dd18f26b72c1724d09f2`
 
 # 표기가 필요한 에셋 (13쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5789개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · **13쪽** · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5789개).
+현재 쪽: 400행 (전체 5827개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Base Cabinet Run](https://polyfork.dev/asset/base-cabinet-run-71d050) | Polyfork | CC-BY 4.0 | Base Cabinet Run by Polyfork (https://polyfork.dev/asset/base-cabinet-run-71d050), CC BY 4.0 | 2026-12-20 |
+| [Base Commander](https://polyfork.dev/asset/base-commander-0ec028) | Polyfork | CC-BY 4.0 | Base Commander by Polyfork (https://polyfork.dev/asset/base-commander-0ec028), CC BY 4.0 | 2026-12-20 |
+| [Base Hand](https://polyfork.dev/asset/base-hand-e3398a) | Polyfork | CC-BY 4.0 | Base Hand by Polyfork (https://polyfork.dev/asset/base-hand-e3398a), CC BY 4.0 | 2026-12-20 |
+| [Basil Pot](https://polyfork.dev/asset/basil-pot-125949) | Polyfork | CC-BY 4.0 | Basil Pot by Polyfork (https://polyfork.dev/asset/basil-pot-125949), CC BY 4.0 | 2026-12-20 |
+| [Basilica of Our Lady of Guadalupe, Mexico City](https://polyfork.dev/asset/circular-tent-roofed-modern-9ff0c8) | Polyfork | CC-BY 4.0 | Basilica of Our Lady of Guadalupe, Mexico City by Polyfork (https://polyfork.dev/asset/circular-tent-roofed-modern-9ff0c8), CC BY 4.0 | 2026-12-20 |
+| [Basket of Humitas](https://polyfork.dev/asset/basket-of-humitas-3cb716) | Polyfork | CC-BY 4.0 | Basket of Humitas by Polyfork (https://polyfork.dev/asset/basket-of-humitas-3cb716), CC BY 4.0 | 2026-12-20 |
+| [Basket of Produce](https://polyfork.dev/asset/basket-of-produce-7420cf) | Polyfork | CC-BY 4.0 | Basket of Produce by Polyfork (https://polyfork.dev/asset/basket-of-produce-7420cf), CC BY 4.0 | 2026-12-20 |
+| [Basketball Backboard](https://polyfork.dev/asset/basketball-backboard-2624e9) | Polyfork | CC-BY 4.0 | Basketball Backboard by Polyfork (https://polyfork.dev/asset/basketball-backboard-2624e9), CC BY 4.0 | 2026-12-20 |
+| [Baskets of Grain and Fruit](https://polyfork.dev/asset/baskets-of-grain-and-25ba90) | Polyfork | CC-BY 4.0 | Baskets of Grain and Fruit by Polyfork (https://polyfork.dev/asset/baskets-of-grain-and-25ba90), CC BY 4.0 | 2026-12-20 |
+| [Bass Clarinet](https://polyfork.dev/asset/bass-clarinet-244d78) | Polyfork | CC-BY 4.0 | Bass Clarinet by Polyfork (https://polyfork.dev/asset/bass-clarinet-244d78), CC BY 4.0 | 2026-12-20 |
+| [Bassoon](https://polyfork.dev/asset/bassoon-224d4a) | Polyfork | CC-BY 4.0 | Bassoon by Polyfork (https://polyfork.dev/asset/bassoon-224d4a), CC BY 4.0 | 2026-12-20 |
+| [Batch Brew Urn](https://polyfork.dev/asset/batch-brew-urn-f54a3b) | Polyfork | CC-BY 4.0 | Batch Brew Urn by Polyfork (https://polyfork.dev/asset/batch-brew-urn-f54a3b), CC BY 4.0 | 2026-12-20 |
+| [Bath](https://polyfork.dev/asset/bath-fad968) | Polyfork | CC-BY 4.0 | Bath by Polyfork (https://polyfork.dev/asset/bath-fad968), CC BY 4.0 | 2026-12-20 |
+| [Bathhouse](https://polyfork.dev/asset/bathhouse-4ac41a) | Polyfork | CC-BY 4.0 | Bathhouse by Polyfork (https://polyfork.dev/asset/bathhouse-4ac41a), CC BY 4.0 | 2026-12-20 |
+| [Battery Bank](https://polyfork.dev/asset/battery-bank-b4d362) | Polyfork | CC-BY 4.0 | Battery Bank by Polyfork (https://polyfork.dev/asset/battery-bank-b4d362), CC BY 4.0 | 2026-12-20 |
+| [Battery Wall Section](https://polyfork.dev/asset/battery-wall-section-51b723) | Polyfork | CC-BY 4.0 | Battery Wall Section by Polyfork (https://polyfork.dev/asset/battery-wall-section-51b723), CC BY 4.0 | 2026-12-20 |
+| [Battle Map Tile](https://polyfork.dev/asset/battle-map-tile-69e0b1) | Polyfork | CC-BY 4.0 | Battle Map Tile by Polyfork (https://polyfork.dev/asset/battle-map-tile-69e0b1), CC BY 4.0 | 2026-12-20 |
+| [Battle-Damaged Wall Module](https://polyfork.dev/asset/battle-damaged-wall-module-021883) | Polyfork | CC-BY 4.0 | Battle-Damaged Wall Module by Polyfork (https://polyfork.dev/asset/battle-damaged-wall-module-021883), CC BY 4.0 | 2026-12-20 |
+| [Bay Fishing Boat](https://polyfork.dev/asset/bay-fishing-boat-16e9df) | Polyfork | CC-BY 4.0 | Bay Fishing Boat by Polyfork (https://polyfork.dev/asset/bay-fishing-boat-16e9df), CC BY 4.0 | 2026-12-20 |
+| [Bay-Fitting Survival Stair](https://polyfork.dev/asset/bay-fitting-survival-stair-b08e0d) | Polyfork | CC-BY 4.0 | Bay-Fitting Survival Stair by Polyfork (https://polyfork.dev/asset/bay-fitting-survival-stair-b08e0d), CC BY 4.0 | 2026-12-20 |
+| [Beach Ball](https://polyfork.dev/asset/beach-ball-4b2a9b) | Polyfork | CC-BY 4.0 | Beach Ball by Polyfork (https://polyfork.dev/asset/beach-ball-4b2a9b), CC BY 4.0 | 2026-12-20 |
+| [Beach Bucket](https://polyfork.dev/asset/beach-bucket-dc52dd) | Polyfork | CC-BY 4.0 | Beach Bucket by Polyfork (https://polyfork.dev/asset/beach-bucket-dc52dd), CC BY 4.0 | 2026-12-20 |
+| [Beach Cafe Kiosk](https://polyfork.dev/asset/beach-cafe-kiosk-9e8f6d) | Polyfork | CC-BY 4.0 | Beach Cafe Kiosk by Polyfork (https://polyfork.dev/asset/beach-cafe-kiosk-9e8f6d), CC BY 4.0 | 2026-12-20 |
+| [Beach Flag Pole](https://polyfork.dev/asset/beach-flag-pole-2bf334) | Polyfork | CC-BY 4.0 | Beach Flag Pole by Polyfork (https://polyfork.dev/asset/beach-flag-pole-2bf334), CC BY 4.0 | 2026-12-20 |
+| [Beach Grass Tuft](https://polyfork.dev/asset/beach-grass-tuft-0e699f) | Polyfork | CC-BY 4.0 | Beach Grass Tuft by Polyfork (https://polyfork.dev/asset/beach-grass-tuft-0e699f), CC BY 4.0 | 2026-12-20 |
+| [Beach Hut](https://polyfork.dev/asset/beach-hut-fc7649) | Polyfork | CC-BY 4.0 | Beach Hut by Polyfork (https://polyfork.dev/asset/beach-hut-fc7649), CC BY 4.0 | 2026-12-20 |
+| [Beach Parasol](https://polyfork.dev/asset/beach-parasol-fd4530) | Polyfork | CC-BY 4.0 | Beach Parasol by Polyfork (https://polyfork.dev/asset/beach-parasol-fd4530), CC BY 4.0 | 2026-12-20 |
+| [Beach Shower Post](https://polyfork.dev/asset/beach-shower-post-719ac6) | Polyfork | CC-BY 4.0 | Beach Shower Post by Polyfork (https://polyfork.dev/asset/beach-shower-post-719ac6), CC BY 4.0 | 2026-12-20 |
+| [Beach Towel](https://polyfork.dev/asset/beach-towel-adb6c0) | Polyfork | CC-BY 4.0 | Beach Towel by Polyfork (https://polyfork.dev/asset/beach-towel-adb6c0), CC BY 4.0 | 2026-12-20 |
+| [Beach Windbreak](https://polyfork.dev/asset/beach-windbreak-090d8c) | Polyfork | CC-BY 4.0 | Beach Windbreak by Polyfork (https://polyfork.dev/asset/beach-windbreak-090d8c), CC BY 4.0 | 2026-12-20 |
+| [Beam Lashing Assembly Jig](https://polyfork.dev/asset/beam-lashing-assembly-jig-813178) | Polyfork | CC-BY 4.0 | Beam Lashing Assembly Jig by Polyfork (https://polyfork.dev/asset/beam-lashing-assembly-jig-813178), CC BY 4.0 | 2026-12-20 |
+| [Beam Prism](https://polyfork.dev/asset/beam-prism-8a841c) | Polyfork | CC-BY 4.0 | Beam Prism by Polyfork (https://polyfork.dev/asset/beam-prism-8a841c), CC BY 4.0 | 2026-12-20 |
+| [Bear](https://polyfork.dev/asset/bear-base) | Polyfork | CC-BY 4.0 | Bear by Polyfork (https://polyfork.dev/asset/bear-base), CC BY 4.0 | 2026-12-20 |
+| [Bear-Proof Food Locker](https://polyfork.dev/asset/bear-proof-food-locker-9144bb) | Polyfork | CC-BY 4.0 | Bear-Proof Food Locker by Polyfork (https://polyfork.dev/asset/bear-proof-food-locker-9144bb), CC BY 4.0 | 2026-12-20 |
+| [Bed](https://polyfork.dev/asset/bed-6e10e8) | Polyfork | CC-BY 4.0 | Bed by Polyfork (https://polyfork.dev/asset/bed-6e10e8), CC BY 4.0 | 2026-12-20 |
+| [Bed crop plant](https://polyfork.dev/asset/bed-crop-plant-1d5ab7) | Polyfork | CC-BY 4.0 | Bed crop plant by Polyfork (https://polyfork.dev/asset/bed-crop-plant-1d5ab7), CC BY 4.0 | 2026-12-20 |
+| [Bed Head Service Panel](https://polyfork.dev/asset/bed-head-service-panel-67f6f6) | Polyfork | CC-BY 4.0 | Bed Head Service Panel by Polyfork (https://polyfork.dev/asset/bed-head-service-panel-67f6f6), CC BY 4.0 | 2026-12-20 |
+| [Bedside Locker](https://polyfork.dev/asset/bedside-locker-0e1723) | Polyfork | CC-BY 4.0 | Bedside Locker by Polyfork (https://polyfork.dev/asset/bedside-locker-0e1723), CC BY 4.0 | 2026-12-20 |
 | [Bedside Table (740c6b)](https://polyfork.dev/asset/bedside-table-740c6b) | Polyfork | CC-BY 4.0 | Bedside Table by Polyfork (https://polyfork.dev/asset/bedside-table-740c6b), CC BY 4.0 | 2026-12-20 |
 | [Beehive](https://polyfork.dev/asset/beehive-2e70bf) | Polyfork | CC-BY 4.0 | Beehive by Polyfork (https://polyfork.dev/asset/beehive-2e70bf), CC BY 4.0 | 2026-12-20 |
 | [Beehive Granary Silos](https://polyfork.dev/asset/beehive-granary-silos-6eba52) | Polyfork | CC-BY 4.0 | Beehive Granary Silos by Polyfork (https://polyfork.dev/asset/beehive-granary-silos-6eba52), CC BY 4.0 | 2026-12-20 |
@@ -376,41 +414,3 @@
 | [Triangular-to-Round Lattice Broadcast Tower](https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc) | Polyfork | CC-BY 4.0 | Triangular-to-Round Lattice Broadcast Tower by Polyfork (https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc), CC BY 4.0 | 2026-12-12 |
 | [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | Polyfork | CC-BY 4.0 | Delivery Van by Polyfork (https://polyfork.dev/asset/delivery-van-84f155), CC BY 4.0 | 2026-12-11 |
 | [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | Polyfork | CC-BY 4.0 | Farm Tractor by Polyfork (https://polyfork.dev/asset/farm-tractor-45750f), CC BY 4.0 | 2026-12-11 |
-| [Road Sign Post](https://polyfork.dev/asset/road-sign-post-e35b18) | Polyfork | CC-BY 4.0 | Road Sign Post by Polyfork (https://polyfork.dev/asset/road-sign-post-e35b18), CC BY 4.0 | 2026-12-11 |
-| [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | Polyfork | CC-BY 4.0 | Allotment Plot Tile by Polyfork (https://polyfork.dev/asset/allotment-plot-tile-2dc160), CC BY 4.0 | 2026-12-10 |
-| [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | Polyfork | CC-BY 4.0 | Box Truck by Polyfork (https://polyfork.dev/asset/box-truck-7ac56a), CC BY 4.0 | 2026-12-10 |
-| [Colossal Copper Statue on a Star-Fort Pedestal](https://polyfork.dev/asset/colossal-copper-statue-on-cc6995) | Polyfork | CC-BY 4.0 | Colossal Copper Statue on a Star-Fort Pedestal by Polyfork (https://polyfork.dev/asset/colossal-copper-statue-on-cc6995), CC BY 4.0 | 2026-12-10 |
-| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | Copper Cat Creations | CC-BY 4.0 | 필수: Copper Cat Creations (Godot Asset Store), CC-BY 4.0 | 2026-12-10 |
-| [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | Lulle Music | CC-BY 4.0 | 필수: Lulle Music (Godot Asset Store / lullemusic.itch.io), CC-BY 4.0 | 2026-12-10 |
-| [King cobra](https://polyfork.dev/asset/king-cobra-base) | Polyfork | CC-BY 4.0 | King cobra by Polyfork (https://polyfork.dev/asset/king-cobra-base), CC BY 4.0 | 2026-12-10 |
-| [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | Anokolisa | Apache-2.0 | 필수: 라이선스 사본 포함 (Apache-2.0); 제작자 표기 권장: Anokolisa | 2026-12-10 |
-| [OpenMMO 3D 소품·탈것 (CC BY 4.0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/props.md) | MAXDESIGN-3D · Alex Gimson · effiebop · Kyan0s · DJMaesen · Nicholas-3D · Xillute \| Dev | CC-BY 4.0 | 필수: 제작자·작품명·원본 링크·CC BY 4.0·수정 내역, assets-3d-lowpoly-2/openmmo-cc-by-props/CREDITS.md | 2026-12-10 |
-| [Pixel RPG 무기·아이템 아이콘 64종](https://store.godotengine.org/asset/morbidember/pixel-rpg-starter-pack/) | MorbidEmber | MIT | 필수: MorbidEmber (Godot Asset Store), MIT | 2026-12-10 |
-| [RPG Animations GLB FREE (비무장 64종)](https://store.godotengine.org/asset/explosive-llc/rpg-character-animations-pack-free/) | Explosive LLC | MIT | 필수: Explosive LLC (Godot Asset Store), MIT | 2026-12-10 |
-| [Rubber Bone Chew Toy](https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c) | Polyfork | CC-BY 4.0 | Rubber Bone Chew Toy by Polyfork (https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c), CC BY 4.0 | 2026-12-10 |
-| [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | Polyfork | CC-BY 4.0 | Trophy by Polyfork (https://polyfork.dev/asset/trophy-8b9bd5), CC BY 4.0 | 2026-12-10 |
-| [Arched-Roof Kennel](https://polyfork.dev/asset/arched-roof-kennel-7acf82) | Polyfork | CC-BY 4.0 | Arched-Roof Kennel by Polyfork (https://polyfork.dev/asset/arched-roof-kennel-7acf82), CC BY 4.0 | 2026-12-09 |
-| [Cat Grass Planter](https://polyfork.dev/asset/cat-grass-planter-dbe3aa) | Polyfork | CC-BY 4.0 | Cat Grass Planter by Polyfork (https://polyfork.dev/asset/cat-grass-planter-dbe3aa), CC BY 4.0 | 2026-12-09 |
-| [Cowboy extra](https://polyfork.dev/asset/cowboy-extra-base) | Polyfork | CC-BY 4.0 | Cowboy extra by Polyfork (https://polyfork.dev/asset/cowboy-extra-base), CC BY 4.0 | 2026-12-09 |
-| [Leading lady](https://polyfork.dev/asset/leading-lady-base) | Polyfork | CC-BY 4.0 | Leading lady by Polyfork (https://polyfork.dev/asset/leading-lady-base), CC BY 4.0 | 2026-12-09 |
-| [Pet Carrier](https://polyfork.dev/asset/pet-carrier-eefe23) | Polyfork | CC-BY 4.0 | Pet Carrier by Polyfork (https://polyfork.dev/asset/pet-carrier-eefe23), CC BY 4.0 | 2026-12-09 |
-| [Pet Food Bag](https://polyfork.dev/asset/pet-food-bag-54d3a4) | Polyfork | CC-BY 4.0 | Pet Food Bag by Polyfork (https://polyfork.dev/asset/pet-food-bag-54d3a4), CC BY 4.0 | 2026-12-09 |
-| [VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)](https://github.com/makerjackie/vibeville-remake) | MakerJackie | MIT | required (MIT): Copyright (c) 2026 MakerJackie — 저작권·허가 고지 유지 | 2026-12-09 |
-| [던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)](https://github.com/edmorais/DungeonForge) | Eduardo Morais | MIT | required (MIT): Copyright (c) 2026 Eduardo Morais — 저작권·허가 고지 유지 | 2026-12-09 |
-| [던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)](https://github.com/edmorais/DungeonForge) | Eduardo Morais | MIT | required (MIT): Copyright (c) 2026 Eduardo Morais — 저작권·허가 고지 유지 | 2026-12-09 |
-| [던전 포지 풍경·하늘·지형 코드 (MIT)](https://github.com/edmorais/DungeonForge) | Eduardo Morais | MIT | required (MIT): Copyright (c) 2026 Eduardo Morais — 저작권·허가 고지 유지 | 2026-12-09 |
-| [Cork Bark Hide](https://polyfork.dev/asset/cork-bark-hide-3d0d3f) | Polyfork | CC-BY 4.0 | Cork Bark Hide by Polyfork (https://polyfork.dev/asset/cork-bark-hide-3d0d3f), CC BY 4.0 | 2026-12-08 |
-| [Crinkle Cat Tunnel](https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e) | Polyfork | CC-BY 4.0 | Crinkle Cat Tunnel by Polyfork (https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e), CC BY 4.0 | 2026-12-08 |
-| [Date Palm](https://polyfork.dev/asset/date-palm-657fdb) | Polyfork | CC-BY 4.0 | Date Palm by Polyfork (https://polyfork.dev/asset/date-palm-657fdb), CC BY 4.0 | 2026-12-08 |
-| [Felucca](https://polyfork.dev/asset/felucca-2c30f8) | Polyfork | CC-BY 4.0 | Felucca by Polyfork (https://polyfork.dev/asset/felucca-2c30f8), CC BY 4.0 | 2026-12-08 |
-| [Lighting Catwalk Run](https://polyfork.dev/asset/lighting-catwalk-run-847269) | Polyfork | CC-BY 4.0 | Lighting Catwalk Run by Polyfork (https://polyfork.dev/asset/lighting-catwalk-run-847269), CC BY 4.0 | 2026-12-08 |
-| [Maple Run 열차 칸 3D 모델 (GLB)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
-| [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
-| [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
-| [Shaduf Well-Sweep](https://polyfork.dev/asset/shaduf-well-sweep-ff1813) | Polyfork | CC-BY 4.0 | Shaduf Well-Sweep by Polyfork (https://polyfork.dev/asset/shaduf-well-sweep-ff1813), CC BY 4.0 | 2026-12-08 |
-| [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | Polyfork | CC-BY 4.0 | Balance Scale by Polyfork (https://polyfork.dev/asset/balance-scale-61163b), CC BY 4.0 | 2026-12-07 |
-| [Camera operator](https://polyfork.dev/asset/camera-operator-base) | Polyfork | CC-BY 4.0 | Camera operator by Polyfork (https://polyfork.dev/asset/camera-operator-base), CC BY 4.0 | 2026-12-07 |
-| [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | Polyfork | CC-BY 4.0 | Desert scorpion by Polyfork (https://polyfork.dev/asset/desert-scorpion-base), CC BY 4.0 | 2026-12-07 |
-| [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | Polyfork | CC-BY 4.0 | Empty Picture Frame by Polyfork (https://polyfork.dev/asset/empty-picture-frame-513a3d), CC BY 4.0 | 2026-12-07 |
-| [Leading man](https://polyfork.dev/asset/leading-man-base) | Polyfork | CC-BY 4.0 | Leading man by Polyfork (https://polyfork.dev/asset/leading-man-base), CC BY 4.0 | 2026-12-07 |
-| [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | Polyfork | CC-BY 4.0 | Leading Man, 1930s Costume by Polyfork (https://polyfork.dev/asset/leading-man-d3366a), CC BY 4.0 | 2026-12-07 |

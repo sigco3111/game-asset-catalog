@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@baf59a1763c3edc18f0a245088b5b28fc0e481f1`
+> generated from `catalog.csv@b6672709ef0fca3f5972dd18f26b72c1724d09f2`
 
 # 표기가 필요한 에셋 (14쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5789개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · **14쪽** · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5789개).
+현재 쪽: 400행 (전체 5827개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Road Sign Post](https://polyfork.dev/asset/road-sign-post-e35b18) | Polyfork | CC-BY 4.0 | Road Sign Post by Polyfork (https://polyfork.dev/asset/road-sign-post-e35b18), CC BY 4.0 | 2026-12-11 |
+| [Allotment Plot Tile](https://polyfork.dev/asset/allotment-plot-tile-2dc160) | Polyfork | CC-BY 4.0 | Allotment Plot Tile by Polyfork (https://polyfork.dev/asset/allotment-plot-tile-2dc160), CC BY 4.0 | 2026-12-10 |
+| [Box Truck](https://polyfork.dev/asset/box-truck-7ac56a) | Polyfork | CC-BY 4.0 | Box Truck by Polyfork (https://polyfork.dev/asset/box-truck-7ac56a), CC BY 4.0 | 2026-12-10 |
+| [Colossal Copper Statue on a Star-Fort Pedestal](https://polyfork.dev/asset/colossal-copper-statue-on-cc6995) | Polyfork | CC-BY 4.0 | Colossal Copper Statue on a Star-Fort Pedestal by Polyfork (https://polyfork.dev/asset/colossal-copper-statue-on-cc6995), CC BY 4.0 | 2026-12-10 |
+| [Dark Furniture Set (가구 GLB 11종)](https://store.godotengine.org/asset/copper-cat-creations/dark-furniture-set/) | Copper Cat Creations | CC-BY 4.0 | 필수: Copper Cat Creations (Godot Asset Store), CC-BY 4.0 | 2026-12-10 |
+| [Free Music Pack (루프 BGM 38곡)](https://store.godotengine.org/asset/lulle-music/free-music-pack/) | Lulle Music | CC-BY 4.0 | 필수: Lulle Music (Godot Asset Store / lullemusic.itch.io), CC-BY 4.0 | 2026-12-10 |
+| [King cobra](https://polyfork.dev/asset/king-cobra-base) | Polyfork | CC-BY 4.0 | King cobra by Polyfork (https://polyfork.dev/asset/king-cobra-base), CC BY 4.0 | 2026-12-10 |
+| [Legacy Fantasy 무료 숲 사이드스크롤러 팩](https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/) | Anokolisa | Apache-2.0 | 필수: 라이선스 사본 포함 (Apache-2.0); 제작자 표기 권장: Anokolisa | 2026-12-10 |
+| [OpenMMO 3D 소품·탈것 (CC BY 4.0)](https://github.com/Julian-adv/OpenMMO/blob/ab07210ab50918893228c9f4099db72aaba02e6a/doc/assets/props.md) | MAXDESIGN-3D · Alex Gimson · effiebop · Kyan0s · DJMaesen · Nicholas-3D · Xillute \| Dev | CC-BY 4.0 | 필수: 제작자·작품명·원본 링크·CC BY 4.0·수정 내역, assets-3d-lowpoly-2/openmmo-cc-by-props/CREDITS.md | 2026-12-10 |
+| [Pixel RPG 무기·아이템 아이콘 64종](https://store.godotengine.org/asset/morbidember/pixel-rpg-starter-pack/) | MorbidEmber | MIT | 필수: MorbidEmber (Godot Asset Store), MIT | 2026-12-10 |
+| [RPG Animations GLB FREE (비무장 64종)](https://store.godotengine.org/asset/explosive-llc/rpg-character-animations-pack-free/) | Explosive LLC | MIT | 필수: Explosive LLC (Godot Asset Store), MIT | 2026-12-10 |
+| [Rubber Bone Chew Toy](https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c) | Polyfork | CC-BY 4.0 | Rubber Bone Chew Toy by Polyfork (https://polyfork.dev/asset/rubber-bone-chew-toy-f44b9c), CC BY 4.0 | 2026-12-10 |
+| [Trophy](https://polyfork.dev/asset/trophy-8b9bd5) | Polyfork | CC-BY 4.0 | Trophy by Polyfork (https://polyfork.dev/asset/trophy-8b9bd5), CC BY 4.0 | 2026-12-10 |
+| [Arched-Roof Kennel](https://polyfork.dev/asset/arched-roof-kennel-7acf82) | Polyfork | CC-BY 4.0 | Arched-Roof Kennel by Polyfork (https://polyfork.dev/asset/arched-roof-kennel-7acf82), CC BY 4.0 | 2026-12-09 |
+| [Cat Grass Planter](https://polyfork.dev/asset/cat-grass-planter-dbe3aa) | Polyfork | CC-BY 4.0 | Cat Grass Planter by Polyfork (https://polyfork.dev/asset/cat-grass-planter-dbe3aa), CC BY 4.0 | 2026-12-09 |
+| [Cowboy extra](https://polyfork.dev/asset/cowboy-extra-base) | Polyfork | CC-BY 4.0 | Cowboy extra by Polyfork (https://polyfork.dev/asset/cowboy-extra-base), CC BY 4.0 | 2026-12-09 |
+| [Leading lady](https://polyfork.dev/asset/leading-lady-base) | Polyfork | CC-BY 4.0 | Leading lady by Polyfork (https://polyfork.dev/asset/leading-lady-base), CC BY 4.0 | 2026-12-09 |
+| [Pet Carrier](https://polyfork.dev/asset/pet-carrier-eefe23) | Polyfork | CC-BY 4.0 | Pet Carrier by Polyfork (https://polyfork.dev/asset/pet-carrier-eefe23), CC BY 4.0 | 2026-12-09 |
+| [Pet Food Bag](https://polyfork.dev/asset/pet-food-bag-54d3a4) | Polyfork | CC-BY 4.0 | Pet Food Bag by Polyfork (https://polyfork.dev/asset/pet-food-bag-54d3a4), CC BY 4.0 | 2026-12-09 |
+| [VIBEVILLE 해안 마을 절차적 3D 코드 (MIT)](https://github.com/makerjackie/vibeville-remake) | MakerJackie | MIT | required (MIT): Copyright (c) 2026 MakerJackie — 저작권·허가 고지 유지 | 2026-12-09 |
+| [던전 포지 WebAudio 환경음·효과음 합성 코드 (MIT)](https://github.com/edmorais/DungeonForge) | Eduardo Morais | MIT | required (MIT): Copyright (c) 2026 Eduardo Morais — 저작권·허가 고지 유지 | 2026-12-09 |
+| [던전 포지 절차 생성 던전 3D 모델·텍스처 코드 (MIT)](https://github.com/edmorais/DungeonForge) | Eduardo Morais | MIT | required (MIT): Copyright (c) 2026 Eduardo Morais — 저작권·허가 고지 유지 | 2026-12-09 |
+| [던전 포지 풍경·하늘·지형 코드 (MIT)](https://github.com/edmorais/DungeonForge) | Eduardo Morais | MIT | required (MIT): Copyright (c) 2026 Eduardo Morais — 저작권·허가 고지 유지 | 2026-12-09 |
+| [Cork Bark Hide](https://polyfork.dev/asset/cork-bark-hide-3d0d3f) | Polyfork | CC-BY 4.0 | Cork Bark Hide by Polyfork (https://polyfork.dev/asset/cork-bark-hide-3d0d3f), CC BY 4.0 | 2026-12-08 |
+| [Crinkle Cat Tunnel](https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e) | Polyfork | CC-BY 4.0 | Crinkle Cat Tunnel by Polyfork (https://polyfork.dev/asset/crinkle-cat-tunnel-e60b2e), CC BY 4.0 | 2026-12-08 |
+| [Date Palm](https://polyfork.dev/asset/date-palm-657fdb) | Polyfork | CC-BY 4.0 | Date Palm by Polyfork (https://polyfork.dev/asset/date-palm-657fdb), CC BY 4.0 | 2026-12-08 |
+| [Felucca](https://polyfork.dev/asset/felucca-2c30f8) | Polyfork | CC-BY 4.0 | Felucca by Polyfork (https://polyfork.dev/asset/felucca-2c30f8), CC BY 4.0 | 2026-12-08 |
+| [Lighting Catwalk Run](https://polyfork.dev/asset/lighting-catwalk-run-847269) | Polyfork | CC-BY 4.0 | Lighting Catwalk Run by Polyfork (https://polyfork.dev/asset/lighting-catwalk-run-847269), CC BY 4.0 | 2026-12-08 |
+| [Maple Run 열차 칸 3D 모델 (GLB)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
+| [Maple Run 절차적 텍스처·하늘 코드 (PlayCanvas)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
+| [Maple Run 합성 음악·효과음 코드 (WebAudio)](https://github.com/nanha0130/maple-run-fable) | Maple Run authors (nanha0130) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Maple Run authors) | 2026-12-08 |
+| [Shaduf Well-Sweep](https://polyfork.dev/asset/shaduf-well-sweep-ff1813) | Polyfork | CC-BY 4.0 | Shaduf Well-Sweep by Polyfork (https://polyfork.dev/asset/shaduf-well-sweep-ff1813), CC BY 4.0 | 2026-12-08 |
+| [Balance Scale](https://polyfork.dev/asset/balance-scale-61163b) | Polyfork | CC-BY 4.0 | Balance Scale by Polyfork (https://polyfork.dev/asset/balance-scale-61163b), CC BY 4.0 | 2026-12-07 |
+| [Camera operator](https://polyfork.dev/asset/camera-operator-base) | Polyfork | CC-BY 4.0 | Camera operator by Polyfork (https://polyfork.dev/asset/camera-operator-base), CC BY 4.0 | 2026-12-07 |
+| [Desert scorpion](https://polyfork.dev/asset/desert-scorpion-base) | Polyfork | CC-BY 4.0 | Desert scorpion by Polyfork (https://polyfork.dev/asset/desert-scorpion-base), CC BY 4.0 | 2026-12-07 |
+| [Empty Picture Frame](https://polyfork.dev/asset/empty-picture-frame-513a3d) | Polyfork | CC-BY 4.0 | Empty Picture Frame by Polyfork (https://polyfork.dev/asset/empty-picture-frame-513a3d), CC BY 4.0 | 2026-12-07 |
+| [Leading man](https://polyfork.dev/asset/leading-man-base) | Polyfork | CC-BY 4.0 | Leading man by Polyfork (https://polyfork.dev/asset/leading-man-base), CC BY 4.0 | 2026-12-07 |
+| [Leading Man, 1930s Costume](https://polyfork.dev/asset/leading-man-d3366a) | Polyfork | CC-BY 4.0 | Leading Man, 1930s Costume by Polyfork (https://polyfork.dev/asset/leading-man-d3366a), CC BY 4.0 | 2026-12-07 |
 | [Location Sound Recorder Cart](https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b) | Polyfork | CC-BY 4.0 | Location Sound Recorder Cart by Polyfork (https://polyfork.dev/asset/location-sound-recorder-cart-a1f17b), CC BY 4.0 | 2026-12-07 |
 | [Lounging Cat](https://polyfork.dev/asset/lounging-cat-a35803) | Polyfork | CC-BY 4.0 | Lounging Cat by Polyfork (https://polyfork.dev/asset/lounging-cat-a35803), CC BY 4.0 | 2026-12-07 |
 | [Mended Heart](https://polyfork.dev/asset/mended-heart-0eeacc) | Polyfork | CC-BY 4.0 | Mended Heart by Polyfork (https://polyfork.dev/asset/mended-heart-0eeacc), CC BY 4.0 | 2026-12-07 |
@@ -376,41 +414,3 @@
 | [Starember Field Synthesized SFX](https://github.com/weit0529/gamedemo_by_Fable5.2) | weit0529 | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 weit0529) | 2026-11-20 |
 | [Stone-Flagged Courtyard Tile](https://polyfork.dev/asset/stone-flagged-courtyard-tile-529c20) | Polyfork | CC-BY 4.0 | Stone-Flagged Courtyard Tile by Polyfork (https://polyfork.dev/asset/stone-flagged-courtyard-tile-529c20), CC BY 4.0 | 2026-11-20 |
 | [Technology and Machinery Icons](https://opengameart.org/content/technology-and-machinery-icons) | Moku | CC-BY 3.0 | 필수: Moku (opengameart.org), CC-BY 3.0 | 2026-11-20 |
-| [The Lost Storm CC-BY 4.0 Models](https://github.com/sigco3111/the-lost-storm-ko) | 다수(Sketchfab·PolyOne·martinjario·100STYLE) | CC BY 4.0 | 항목별 귀속 필수(팩 폴더 CREDITS.txt / CC-BY-4.0.txt) | 2026-11-20 |
-| [Three "western desert" like tracks](https://opengameart.org/content/three-western-desert-like-tracks) | Bockanator | CC-BY 3.0 | 필수: Bockanator (opengameart.org), CC-BY 3.0 | 2026-11-20 |
-| [Tiny Misc UI](https://opengameart.org/content/tiny-misc-ui) | EmoPreben | OGA-BY 3.0 | 필수: EmoPreben (opengameart.org), OGA-BY 3.0 | 2026-11-20 |
-| [Traction Trebuchet](https://polyfork.dev/asset/traction-trebuchet-1e5d18) | Polyfork | CC-BY 4.0 | Traction Trebuchet by Polyfork (https://polyfork.dev/asset/traction-trebuchet-1e5d18), CC BY 4.0 | 2026-11-20 |
-| [Tree Stump](https://polyfork.dev/asset/tree-stump-00f3bf) | Polyfork | CC-BY 4.0 | Tree Stump by Polyfork (https://polyfork.dev/asset/tree-stump-00f3bf), CC BY 4.0 | 2026-11-20 |
-| [War Drum on a Frame](https://polyfork.dev/asset/war-drum-on-a-5fdf9d) | Polyfork | CC-BY 4.0 | War Drum on a Frame by Polyfork (https://polyfork.dev/asset/war-drum-on-a-5fdf9d), CC BY 4.0 | 2026-11-20 |
-| [Waybill Clipboard](https://polyfork.dev/asset/waybill-clipboard-05bd4a) | Polyfork | CC-BY 4.0 | Waybill Clipboard by Polyfork (https://polyfork.dev/asset/waybill-clipboard-05bd4a), CC BY 4.0 | 2026-11-20 |
-| [When i'm feeling a bit snowed-in](https://opengameart.org/content/when-im-feeling-a-bit-snowed-in) | Bonky | OGA-BY 4.0 | 필수: Bonky (opengameart.org), OGA-BY 4.0 | 2026-11-20 |
-| [물결 소탕 스프라이트 26 (everyday-game)](https://github.com/zhgarylu/everyday-game) | zhgarylu | 알 수 없음 | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) | 2026-11-20 |
-| [배달 라이더·광저우 드리프트 절차적 3D 코드 (everyday-game)](https://github.com/zhgarylu/everyday-game) | zhgarylu | 알 수 없음 | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) | 2026-11-20 |
-| [3d donut](https://opengameart.org/content/3d-donut) | moath alkhawtani | CC-BY 4.0 | 필수: moath alkhawtani (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [9 Fantasy Pixel Potions + 4 Animated](https://opengameart.org/content/9-fantasy-pixel-potions-4-animated) | Veric Silix | CC-BY 3.0 | 필수: Veric Silix (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [A 3D signal effect for Unity + Satellite 3D Model](https://opengameart.org/content/a-3d-signal-effect-for-unity-satellite-3d-model) | FlexUnit | CC-BY 4.0 | 필수: FlexUnit (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [A-104 Cold Fusion Assault Rifle](https://opengameart.org/content/a-104-cold-fusion-assault-rifle) | qubodup | CC-BY 3.0 | 필수: qubodup (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Acient ruins](https://opengameart.org/content/acient-ruins) | killyoverdrive | CC-BY 3.0 | 필수: killyoverdrive (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Brigand](https://opengameart.org/content/brigand) | AnthonyMyers | CC-BY 3.0 | 필수: AnthonyMyers (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Chair](https://opengameart.org/content/chair-8) | pikachufan25 | CC-BY 4.0 | 필수: pikachufan25 (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Colt lowpoly revolver](https://opengameart.org/content/colt-lowpoly-revolver) | TimDev | CC-BY 4.0 | 필수: TimDev (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Cottage](https://opengameart.org/content/cottage) | WeaponGuy | CC-BY 3.0 | 필수: WeaponGuy (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Cup](https://opengameart.org/content/cup-2) | pikachufan25 | CC-BY 4.0 | 필수: pikachufan25 (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Dim's arboretum](https://opengameart.org/content/dims-arboretum) | WeaponGuy | CC-BY 3.0 | 필수: WeaponGuy (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Dim's arboretum for Blender 4.3.1+](https://opengameart.org/content/dims-arboretum-for-blender-431) | velocirection | CC-BY 3.0 | 필수: velocirection (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Free Fantasy Medieval Town Props Unity Assets low-poly 3D model](https://opengameart.org/content/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model) | EmacEArt | CC-BY 4.0 | 필수: EmacEArt (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Game console](https://opengameart.org/content/game-console) | Radiance | CC-BY 4.0 | 필수: Radiance (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Gems](https://opengameart.org/content/gems) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Gnarly Tools](https://opengameart.org/content/gnarly-tools) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Health and Mana Potion](https://opengameart.org/content/health-and-mana-potion) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [High Poly Trash Can (Stylise)](https://opengameart.org/content/high-poly-trash-can-stylise) | pikachufan25 | CC-BY 3.0 | 필수: pikachufan25 (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [High-rise building model](https://opengameart.org/content/high-rise-building-model) | Radiance | CC-BY 4.0 | 필수: Radiance (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Human basaemeshes](https://opengameart.org/content/human-basaemeshes) | thehumbug | CC-BY 3.0 | 필수: thehumbug (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Low Poly Chess Set v2](https://opengameart.org/content/low-poly-chess-set-v2) | gubbins | CC-BY 4.0 | 필수: gubbins (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Low Poly Honey Bun 3D](https://opengameart.org/content/low-poly-honey-bun-3d) | WarmHoneyBun | CC-BY 4.0 | 필수: WarmHoneyBun (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Low-poly Crossbow](https://opengameart.org/content/low-poly-crossbow) | Lamoot | CC-BY 3.0 | 필수: Lamoot (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Low-poly plants](https://opengameart.org/content/low-poly-plants) | Lamoot | CC-BY 3.0 | 필수: Lamoot (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Low-poly trees, stumps, branches](https://opengameart.org/content/low-poly-trees-stumps-branches) | Lamoot | CC-BY 3.0 | 필수: Lamoot (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Low-res pistol](https://opengameart.org/content/low-res-pistol) | arcade\_b | CC-BY 4.0 | 필수: arcade\_b (opengameart.org), CC-BY 4.0 | 2026-11-19 |
-| [Lowpoly pixelart Gatling Gun, Tank and Grass Terrain](https://opengameart.org/content/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain) | soyGus | CC-BY 3.0 | 필수: soyGus (opengameart.org), CC-BY 3.0 | 2026-11-19 |
-| [Medieval Props textured](https://opengameart.org/content/medieval-props-textured) | Clint Bellanger | CC-BY 3.0 | 필수: Clint Bellanger (opengameart.org), CC-BY 3.0 | 2026-11-19 |

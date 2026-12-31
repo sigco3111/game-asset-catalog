@@ -1,3 +1,159 @@
+### AUTO-20261231-19 자동 수집 등록 (38팩, 2026-12-31 19:54 KST)
+
+- 팩: Alcatraz Prison and Lighthouse, San Francisco (slug alcatraz-prison-and-lighthouse-san-francisco), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5
+- 저장: assets-3d-polyfork alcatraz-prison-and-lighthouse-san-francisco/alcatraz-prison-and-lighthouse-san-francisco.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Alocasia Polly (slug alocasia-polly), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/alocasia-polly-98dfec
+- 저장: assets-3d-polyfork alocasia-polly/alocasia-polly.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Amaryllis (slug amaryllis), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amaryllis-ef3934
+- 저장: assets-3d-polyfork amaryllis/amaryllis.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Amsterdam Black Taxi (slug amsterdam-black-taxi), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-black-taxi-4483ef
+- 저장: assets-3d-polyfork amsterdam-black-taxi/amsterdam-black-taxi.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Amsterdam Blue-and-White City Tram (slug amsterdam-blue-and-white-city-tram), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-blue-and-white-009659
+- 저장: assets-3d-polyfork amsterdam-blue-and-white-city-tram/amsterdam-blue-and-white-city-tram.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Amsterdam Brown Café Corner House (slug amsterdam-brown-caf-corner-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-brown-caf-corner-5ee5c3
+- 저장: assets-3d-polyfork amsterdam-brown-caf-corner-house/amsterdam-brown-caf-corner-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Amsterdam Canal Elm (slug amsterdam-canal-elm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-canal-elm-1f8405
+- 저장: assets-3d-polyfork amsterdam-canal-elm/amsterdam-canal-elm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Amsterdam Electric City Bus (slug amsterdam-electric-city-bus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-electric-city-bus-d3fa94
+- 저장: assets-3d-polyfork amsterdam-electric-city-bus/amsterdam-electric-city-bus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Amsterdam Herring Stand (slug amsterdam-herring-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-herring-stand-854abe
+- 저장: assets-3d-polyfork amsterdam-herring-stand/amsterdam-herring-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Areca Palm (slug areca-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/areca-palm-f863da
+- 저장: assets-3d-polyfork areca-palm/areca-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Atlantean Wall (slug atlantean-wall), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/atlantean-wall-8adab3
+- 저장: assets-3d-polyfork atlantean-wall/atlantean-wall.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Berlin Stone-Grid Office Block (slug berlin-stone-grid-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-stone-grid-office-bd8331
+- 저장: assets-3d-polyfork berlin-stone-grid-office-block/berlin-stone-grid-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Berlin Yellow Low-Floor Tram (slug berlin-yellow-low-floor-tram), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/berlin-yellow-low-floor-128363
+- 저장: assets-3d-polyfork berlin-yellow-low-floor-tram/berlin-yellow-low-floor-tram.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Bird of Paradise (slug bird-of-paradise), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bird-of-paradise-76fccd
+- 저장: assets-3d-polyfork bird-of-paradise/bird-of-paradise.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Bird's Nest Fern (slug bird-s-nest-fern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bird-s-nest-fern-43044e
+- 저장: assets-3d-polyfork bird-s-nest-fern/bird-s-nest-fern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Blue Mosque, Istanbul (slug blue-mosque-istanbul), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/blue-mosque-istanbul-e886af
+- 저장: assets-3d-polyfork blue-mosque-istanbul/blue-mosque-istanbul.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Braided Money Tree (slug braided-money-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/braided-money-tree-4708e2
+- 저장: assets-3d-polyfork braided-money-tree/braided-money-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: British Museum, London (slug british-museum-london), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/british-museum-london-3c690c
+- 저장: assets-3d-polyfork british-museum-london/british-museum-london.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Bromeliad (37a1ef) (slug bromeliad-37a1ef), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bromeliad-37a1ef
+- 저장: assets-3d-polyfork bromeliad-37a1ef/bromeliad-37a1ef.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Calamondin Orange Tree (slug calamondin-orange-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/calamondin-orange-tree-43b8cc
+- 저장: assets-3d-polyfork calamondin-orange-tree/calamondin-orange-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Chinese Fan Palm (slug chinese-fan-palm), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chinese-fan-palm-3a5c9b
+- 저장: assets-3d-polyfork chinese-fan-palm/chinese-fan-palm.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Chinese Money Plant (slug chinese-money-plant), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chinese-money-plant-88cc69
+- 저장: assets-3d-polyfork chinese-money-plant/chinese-money-plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: City Hall at More London, Southwark (slug city-hall-at-more-london-southwark), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-hall-at-more-f61090
+- 저장: assets-3d-polyfork city-hall-at-more-london-southwark/city-hall-at-more-london-southwark.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: City of London Stone and Glass Office Block (slug city-of-london-stone-and-glass-office-block), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/city-of-london-stone-1af3d3
+- 저장: assets-3d-polyfork city-of-london-stone-and-glass-office-block/city-of-london-stone-and-glass-office-block.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Coleus (slug coleus), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/coleus-85b825
+- 저장: assets-3d-polyfork coleus/coleus.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Compact Agave Houseplant (slug compact-agave-houseplant), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/compact-agave-houseplant-af5f74
+- 저장: assets-3d-polyfork compact-agave-houseplant/compact-agave-houseplant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Concrete Pot (slug concrete-pot), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/concrete-pot-842a9a
+- 저장: assets-3d-polyfork concrete-pot/concrete-pot.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Contemporary Kyoto Terrain (slug contemporary-kyoto-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-kyoto-terrain-6ce8b1
+- 저장: assets-3d-polyfork contemporary-kyoto-terrain/contemporary-kyoto-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Contemporary San Francisco Terrain (slug contemporary-san-francisco-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-san-francisco-terrain-e74e82
+- 저장: assets-3d-polyfork contemporary-san-francisco-terrain/contemporary-san-francisco-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Contemporary Seoul Terrain (slug contemporary-seoul-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-seoul-terrain-bc8de7
+- 저장: assets-3d-polyfork contemporary-seoul-terrain/contemporary-seoul-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Contemporary Sydney Terrain (slug contemporary-sydney-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-sydney-terrain-07e411
+- 저장: assets-3d-polyfork contemporary-sydney-terrain/contemporary-sydney-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Croton (slug croton), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/croton-31b7de
+- 저장: assets-3d-polyfork croton/croton.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Crow (slug crow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crow-base
+- 저장: assets-3d-polyfork crow/crow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Crow-Skull Priest (slug crow-skull-priest), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/beak-priest-base
+- 저장: assets-3d-polyfork crow-skull-priest/crow-skull-priest.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Crown (slug crown), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crown-a294ce
+- 저장: assets-3d-polyfork crown/crown.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Geunjeongjeon, Gyeongbokgung Palace, Seoul (slug geunjeongjeon-gyeongbokgung-palace-seoul), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/geunjeongjeon-gyeongbokgung-palace-seoul-227101
+- 저장: assets-3d-polyfork geunjeongjeon-gyeongbokgung-palace-seoul/geunjeongjeon-gyeongbokgung-palace-seoul.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: Seoul Urban Hanok House (slug seoul-urban-hanok-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/seoul-urban-hanok-house-f0be09
+- 저장: assets-3d-polyfork seoul-urban-hanok-house/seoul-urban-hanok-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 팩: The Big Buddha of Lantau, Hong Kong (slug the-big-buddha-of-lantau-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/the-big-buddha-of-dc049e
+- 저장: assets-3d-polyfork the-big-buddha-of-lantau-hong-kong/the-big-buddha-of-lantau-hong-kong.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11013→11051, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261231-12 자동 수집 등록 (3팩, 2026-12-31 12:06 KST)
 
 - 팩: International Commerce Centre, Hong Kong (slug international-commerce-centre-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork

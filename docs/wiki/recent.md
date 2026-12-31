@@ -1,12 +1,12 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
+> generated from `catalog.csv@4c32a98470471f60abf91126df4811106ec922bb`
 
 # 최근 추가된 에셋 (최신 100개)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-30.
+추가일이 가장 최근인 에셋 100개입니다(추가일 내림차순, 같으면 이름순). 가장 이른 추가일: 2026-12-31.
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
@@ -20,6 +20,7 @@
 | [일일 스프라이트 데모 · 숲 엘프](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wood-elf-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 여성 해적](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-deck-navigator-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 젊은 의사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-field-doctor-128-64.zip) | 2027-01-01 |
+| [일일 스프라이트 데모 · 황금 기사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-gold-knight-128-64.zip) | 2027-01-01 |
 | [Alcatraz Prison and Lighthouse, San Francisco](https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alcatraz-prison-and-lighthouse-san-francisco/alcatraz-prison-and-lighthouse-san-francisco.zip) | 2026-12-31 |
 | [Alocasia Polly](https://polyfork.dev/asset/alocasia-polly-98dfec) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alocasia-polly/alocasia-polly.zip) | 2026-12-31 |
 | [Amaryllis](https://polyfork.dev/asset/amaryllis-ef3934) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amaryllis/amaryllis.zip) | 2026-12-31 |
@@ -112,4 +113,3 @@
 | [주차 게임 거리·건물 텍스처 8종 + 디테일 2종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `texture` | Poly Haven · Daniel Vasiliev (가공) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-pixel/raw/main/parking-game-street-textures/parking-game-street-textures.zip) | 2026-12-31 |
 | [주차 게임 도시 환경음·차량 소리 14종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `sfx` | Daniel Vasiliev (Parking game) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-city-sounds/parking-game-city-sounds.zip) | 2026-12-31 |
 | [주차 게임 이탈리아어 인물 음성·비명 (CC BY 4.0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `voice` | Daniel Vasiliev (Parking game) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-italian-voices/parking-game-italian-voices.zip) | 2026-12-31 |
-| [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acai-palm/acai-palm.zip) | 2026-12-30 |

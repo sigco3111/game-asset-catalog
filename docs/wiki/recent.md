@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b6672709ef0fca3f5972dd18f26b72c1724d09f2`
+> generated from `catalog.csv@87ded150efe0ddcfa73e5f29da16eab5c1d8b992`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -94,6 +94,7 @@
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/three-toed-sloth/three-toed-sloth.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 갑주 기사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-plate-knight-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 기타 악사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-string-busker-128-64.zip) | 2026-12-31 |
+| [일일 스프라이트 데모 · 늪지 마녀](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-bog-witch-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 민달팽이 길잡이](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-slug-pathfinder-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 바이킹 약탈자](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-viking-raider-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 방패 파수꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-sentinel-128-64.zip) | 2026-12-31 |
@@ -112,4 +113,3 @@
 | [Amsterdam New-Build Waterfront Flats](https://polyfork.dev/asset/amsterdam-new-build-waterfront-1a1f7a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-new-build-waterfront-flats/amsterdam-new-build-waterfront-flats.zip) | 2026-12-30 |
 | [Amsterdam School Housing Block](https://polyfork.dev/asset/amsterdam-school-housing-block-035c83) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-school-housing-block/amsterdam-school-housing-block.zip) | 2026-12-30 |
 | [Amsterdam Street Name Sign](https://polyfork.dev/asset/amsterdam-street-name-sign-49ae49) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-street-name-sign/amsterdam-street-name-sign.zip) | 2026-12-30 |
-| [Amsterdam Tram and Bus Stop Shelter](https://polyfork.dev/asset/amsterdam-tram-and-bus-a84b9d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-tram-and-bus-stop-shelter/amsterdam-tram-and-bus-stop-shelter.zip) | 2026-12-30 |

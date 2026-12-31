@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@dcecf053da2394618a5481dcc4706652f8da1623`
+> generated from `catalog.csv@c082a886fa0b4fcb5325c51975f88dfe1d111ed9`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -15,6 +15,7 @@
 |---|---|---|---|---|---|---|---|
 | [일일 스프라이트 데모 · 고블린 여성](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-goblin-forager-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 숲 엘프](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wood-elf-128-64.zip) | 2027-01-01 |
+| [일일 스프라이트 데모 · 여성 해적](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-deck-navigator-128-64.zip) | 2027-01-01 |
 | [Alcatraz Prison and Lighthouse, San Francisco](https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alcatraz-prison-and-lighthouse-san-francisco/alcatraz-prison-and-lighthouse-san-francisco.zip) | 2026-12-31 |
 | [Alocasia Polly](https://polyfork.dev/asset/alocasia-polly-98dfec) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alocasia-polly/alocasia-polly.zip) | 2026-12-31 |
 | [Amaryllis](https://polyfork.dev/asset/amaryllis-ef3934) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amaryllis/amaryllis.zip) | 2026-12-31 |
@@ -112,4 +113,3 @@
 | [Aloe Vera](https://polyfork.dev/asset/aloe-vera-b6b561) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aloe-vera/aloe-vera.zip) | 2026-12-30 |
 | [Amsterdam Bakfiets Cargo Bike](https://polyfork.dev/asset/amsterdam-bakfiets-cargo-bike-2e7a88) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-bakfiets-cargo-bike/amsterdam-bakfiets-cargo-bike.zip) | 2026-12-30 |
 | [Amsterdam Canal Tour Boat](https://polyfork.dev/asset/amsterdam-canal-tour-boat-96612d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-canal-tour-boat/amsterdam-canal-tour-boat.zip) | 2026-12-30 |
-| [Amsterdam Crown Canal Lamp](https://polyfork.dev/asset/amsterdam-crown-canal-lamp-ba4787) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-crown-canal-lamp/amsterdam-crown-canal-lamp.zip) | 2026-12-30 |

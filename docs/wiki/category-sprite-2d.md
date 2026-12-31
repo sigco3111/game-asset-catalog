@@ -1,23 +1,24 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b92eeb72143b7640c0da42d2756a795691ac0b60`
+> generated from `catalog.csv@edf91924bcbcfc1bb9c79b8b5510afe9a354d733`
 
 # 2D 스프라이트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **249개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
+분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **250개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 249행 (전체 249개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 250행 (전체 250개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
 | [일일 스프라이트 데모 · 갑주 기사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-plate-knight-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 기타 악사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-string-busker-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 늪지 마녀](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-bog-witch-128-64.zip) | 2026-12-31 |
+| [일일 스프라이트 데모 · 도시 행정관](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-city-clerk-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 민달팽이 길잡이](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-slug-pathfinder-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 바이킹 약탈자](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-viking-raider-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 방패 파수꾼](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-sentinel-128-64.zip) | 2026-12-31 |

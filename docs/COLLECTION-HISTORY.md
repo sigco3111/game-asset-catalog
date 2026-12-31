@@ -1,3 +1,11 @@
+### A116 자체 제작 등록 (1팩, 2027-01-01 KST)
+
+- 팩: Live2D 관절 인형 3종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객 (slug live2d-rigs), 라이선스: MIT, 제작자: sigco3111 (자체 제작)
+- 출처: https://github.com/sigco3111/live2d-demo (데모 https://sigco3111.github.io/live2d-demo/)
+- 저장: assets-2d-portraits live2d-rigs/live2d-rigs-v2.zip (live2d-demo e2445a1 기준)
+- 포털 등록: catalog.csv 11064→11065, 기존 행 불변 확인
+- 규칙 메모: 자체 제작(MIT) 팩. 미리보기 열 비움(별도 미리보기 이미지 미업로드), 샘플 없음
+
 ### AUTO-20270101-03 자동 수집 등록 (3팩, 2027-01-01 03:45 KST)
 
 - 팩: Barcelona man with a market bag (slug barcelona-man-with-a-market-bag), 라이선스: CC-BY 4.0, 제작자: Polyfork

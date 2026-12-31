@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a327f3e829e131e2b875e0b618968a5aaa9f3bef`
+> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
 
 # 표기가 필요한 에셋 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5830개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · **15쪽**
 
-현재 쪽: 227행 (전체 5827개).
+현재 쪽: 230행 (전체 5830개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Starember Field Synthesized SFX](https://github.com/weit0529/gamedemo_by_Fable5.2) | weit0529 | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 weit0529) | 2026-11-20 |
+| [Stone-Flagged Courtyard Tile](https://polyfork.dev/asset/stone-flagged-courtyard-tile-529c20) | Polyfork | CC-BY 4.0 | Stone-Flagged Courtyard Tile by Polyfork (https://polyfork.dev/asset/stone-flagged-courtyard-tile-529c20), CC BY 4.0 | 2026-11-20 |
+| [Technology and Machinery Icons](https://opengameart.org/content/technology-and-machinery-icons) | Moku | CC-BY 3.0 | 필수: Moku (opengameart.org), CC-BY 3.0 | 2026-11-20 |
 | [The Lost Storm CC-BY 4.0 Models](https://github.com/sigco3111/the-lost-storm-ko) | 다수(Sketchfab·PolyOne·martinjario·100STYLE) | CC BY 4.0 | 항목별 귀속 필수(팩 폴더 CREDITS.txt / CC-BY-4.0.txt) | 2026-11-20 |
 | [Three "western desert" like tracks](https://opengameart.org/content/three-western-desert-like-tracks) | Bockanator | CC-BY 3.0 | 필수: Bockanator (opengameart.org), CC-BY 3.0 | 2026-11-20 |
 | [Tiny Misc UI](https://opengameart.org/content/tiny-misc-ui) | EmoPreben | OGA-BY 3.0 | 필수: EmoPreben (opengameart.org), OGA-BY 3.0 | 2026-11-20 |

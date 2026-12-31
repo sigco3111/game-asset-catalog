@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a327f3e829e131e2b875e0b618968a5aaa9f3bef`
+> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
 
 # 표기가 필요한 에셋 (13쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5830개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · **13쪽** · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5827개).
+현재 쪽: 400행 (전체 5830개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Basalt Boulder](https://polyfork.dev/asset/basalt-boulder-a1929c) | Polyfork | CC-BY 4.0 | Basalt Boulder by Polyfork (https://polyfork.dev/asset/basalt-boulder-a1929c), CC BY 4.0 | 2026-12-20 |
+| [Basalt Column Outcrop](https://polyfork.dev/asset/basalt-column-outcrop-f1339d) | Polyfork | CC-BY 4.0 | Basalt Column Outcrop by Polyfork (https://polyfork.dev/asset/basalt-column-outcrop-f1339d), CC BY 4.0 | 2026-12-20 |
+| [Basalt Field Wall Run](https://polyfork.dev/asset/basalt-field-wall-run-d0917e) | Polyfork | CC-BY 4.0 | Basalt Field Wall Run by Polyfork (https://polyfork.dev/asset/basalt-field-wall-run-d0917e), CC BY 4.0 | 2026-12-20 |
 | [Base Cabinet Run](https://polyfork.dev/asset/base-cabinet-run-71d050) | Polyfork | CC-BY 4.0 | Base Cabinet Run by Polyfork (https://polyfork.dev/asset/base-cabinet-run-71d050), CC BY 4.0 | 2026-12-20 |
 | [Base Commander](https://polyfork.dev/asset/base-commander-0ec028) | Polyfork | CC-BY 4.0 | Base Commander by Polyfork (https://polyfork.dev/asset/base-commander-0ec028), CC BY 4.0 | 2026-12-20 |
 | [Base Hand](https://polyfork.dev/asset/base-hand-e3398a) | Polyfork | CC-BY 4.0 | Base Hand by Polyfork (https://polyfork.dev/asset/base-hand-e3398a), CC BY 4.0 | 2026-12-20 |
@@ -411,6 +414,3 @@
 | [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | Polyfork | CC-BY 4.0 | Lattice-Tower Steel Suspension Bridge with Trussed Side Spans by Polyfork (https://polyfork.dev/asset/lattice-tower-steel-suspension-973645), CC BY 4.0 | 2026-12-12 |
 | [Low-Floor City Bus](https://polyfork.dev/asset/low-floor-city-bus-c64301) | Polyfork | CC-BY 4.0 | Low-Floor City Bus by Polyfork (https://polyfork.dev/asset/low-floor-city-bus-c64301), CC BY 4.0 | 2026-12-12 |
 | [Stone-Towered Suspension Bridge](https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f) | Polyfork | CC-BY 4.0 | Stone-Towered Suspension Bridge by Polyfork (https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f), CC BY 4.0 | 2026-12-12 |
-| [Triangular-to-Round Lattice Broadcast Tower](https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc) | Polyfork | CC-BY 4.0 | Triangular-to-Round Lattice Broadcast Tower by Polyfork (https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc), CC BY 4.0 | 2026-12-12 |
-| [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | Polyfork | CC-BY 4.0 | Delivery Van by Polyfork (https://polyfork.dev/asset/delivery-van-84f155), CC BY 4.0 | 2026-12-11 |
-| [Farm Tractor](https://polyfork.dev/asset/farm-tractor-45750f) | Polyfork | CC-BY 4.0 | Farm Tractor by Polyfork (https://polyfork.dev/asset/farm-tractor-45750f), CC BY 4.0 | 2026-12-11 |

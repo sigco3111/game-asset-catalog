@@ -1,3 +1,19 @@
+### AUTO-20270101-03 자동 수집 등록 (3팩, 2027-01-01 03:45 KST)
+
+- 팩: Barcelona man with a market bag (slug barcelona-man-with-a-market-bag), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base
+- 저장: assets-3d-polyfork barcelona-man-with-a-market-bag/barcelona-man-with-a-market-bag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11059→11062, 기존 행 불변 확인
+- 팩: Barcelona Romantic Slatted Bench (slug barcelona-romantic-slatted-bench), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe
+- 저장: assets-3d-polyfork barcelona-romantic-slatted-bench/barcelona-romantic-slatted-bench.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11059→11062, 기존 행 불변 확인
+- 팩: Postwar Intensivo Flats over Shops, Rome (slug postwar-intensivo-flats-over-shops-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60
+- 저장: assets-3d-polyfork postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11059→11062, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20261231-19 자동 수집 등록 (38팩, 2026-12-31 19:54 KST)
 
 - 팩: Alcatraz Prison and Lighthouse, San Francisco (slug alcatraz-prison-and-lighthouse-san-francisco), 라이선스: CC-BY 4.0, 제작자: Polyfork

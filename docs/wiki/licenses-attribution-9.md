@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a327f3e829e131e2b875e0b618968a5aaa9f3bef`
+> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
 
 # 표기가 필요한 에셋 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5830개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · **9쪽** · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5827개).
+현재 쪽: 400행 (전체 5830개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX Tripo · 조합 F01-B05 얼굴 01 · 체형 05](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-108.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-108) | 2026-12-29 |
+| [공공AX Tripo · 조합 F01-B06 얼굴 01 · 체형 06](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-107.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-107) | 2026-12-29 |
+| [공공AX Tripo · 조합 F02-B01 얼굴 02 · 체형 01](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-106.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-106) | 2026-12-29 |
 | [공공AX Tripo · 조합 F02-B02 얼굴 02 · 체형 02](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-105.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-105) | 2026-12-29 |
 | [공공AX Tripo · 조합 F02-B03 얼굴 02 · 체형 03](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-104.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-104) | 2026-12-29 |
 | [공공AX Tripo · 조합 F02-B04 얼굴 02 · 체형 04](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-103.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-103) | 2026-12-29 |
@@ -411,6 +414,3 @@
 | [공공AX 온담시 · 솔빛초 교실 미닫이문](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V14.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V14) | 2026-12-29 |
 | [공공AX 온담시 · 솔빛초 교실 한 칸](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V16) | 2026-12-29 |
 | [공공AX 온담시 · 솔빛초 열두 칸 신발장](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V13.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V13) | 2026-12-29 |
-| [공공AX 온담시 · 솔빛초등학교 본관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K08) | 2026-12-29 |
-| [공공AX 온담시 · 솔빛초등학교 접이식 교문](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K20) | 2026-12-29 |
-| [공공AX 온담시 · 솔여울 등부표](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O08) | 2026-12-29 |

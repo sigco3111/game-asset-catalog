@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a327f3e829e131e2b875e0b618968a5aaa9f3bef`
+> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
 
 # 3D 모델 모음 (16쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8881개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8884개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · **16쪽** · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8881개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8884개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Roof Garden (HDRI)](https://polyhaven.com/a/roof_garden) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-roof_garden-v1/polyhaven-roof_garden.zip) | 2026-12-17 |
+| [Poly Haven Roofless Ruins (HDRI)](https://polyhaven.com/a/roofless_ruins) | `model-3d` | Greg Zaal, Rico Cilliers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-roofless_ruins-v1/polyhaven-roofless_ruins.zip) | 2026-12-17 |
+| [Poly Haven Rooftop Day (HDRI)](https://polyhaven.com/a/rooftop_day) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rooftop_day-v1/polyhaven-rooftop_day.zip) | 2026-12-17 |
 | [Poly Haven Rooftop Night (HDRI)](https://polyhaven.com/a/rooftop_night) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rooftop_night-v1/polyhaven-rooftop_night.zip) | 2026-12-17 |
 | [Poly Haven Rooitou Park (HDRI)](https://polyhaven.com/a/rooitou_park) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rooitou_park-v1/polyhaven-rooitou_park.zip) | 2026-12-17 |
 | [Poly Haven Rosendal Mountain Midmorning (HDRI)](https://polyhaven.com/a/rosendal_mountain_midmorning) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-rosendal_mountain_midmorning-v1/polyhaven-rosendal_mountain_midmorning.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Blau River (HDRI)](https://polyhaven.com/a/blau_river) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blau_river-v1/polyhaven-blau_river.zip) | 2026-12-16 |
 | [Poly Haven Blaubeuren Church Square (HDRI)](https://polyhaven.com/a/blaubeuren_church_square) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blaubeuren_church_square-v1/polyhaven-blaubeuren_church_square.zip) | 2026-12-16 |
 | [Poly Haven Blaubeuren Hillside (HDRI)](https://polyhaven.com/a/blaubeuren_hillside) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blaubeuren_hillside-v1/polyhaven-blaubeuren_hillside.zip) | 2026-12-16 |
-| [Poly Haven Blaubeuren Night (HDRI)](https://polyhaven.com/a/blaubeuren_night) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blaubeuren_night-v1/polyhaven-blaubeuren_night.zip) | 2026-12-16 |
-| [Poly Haven Blaubeuren Outskirts (HDRI)](https://polyhaven.com/a/blaubeuren_outskirts) | `model-3d` | Andreas Mischok | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blaubeuren_outskirts-v1/polyhaven-blaubeuren_outskirts.zip) | 2026-12-16 |
-| [Poly Haven Blender Institute (HDRI)](https://polyhaven.com/a/blender_institute) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-blender_institute-v1/polyhaven-blender_institute.zip) | 2026-12-16 |

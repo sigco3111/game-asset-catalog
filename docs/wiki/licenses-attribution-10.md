@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a327f3e829e131e2b875e0b618968a5aaa9f3bef`
+> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
 
 # 표기가 필요한 에셋 (10쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5830개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · **10쪽** · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5827개).
+현재 쪽: 400행 (전체 5830개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX 온담시 · 솔빛초등학교 본관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K08) | 2026-12-29 |
+| [공공AX 온담시 · 솔빛초등학교 접이식 교문](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K20) | 2026-12-29 |
+| [공공AX 온담시 · 솔여울 등부표](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O08) | 2026-12-29 |
 | [공공AX 온담시 · 솔여울 등산 준비물](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P20.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P20) | 2026-12-29 |
 | [공공AX 온담시 · 솔여울 숲 안내소](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P01) | 2026-12-29 |
 | [공공AX 온담시 · 솔여울 탐방로 들머리](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P03) | 2026-12-29 |
@@ -411,6 +414,3 @@
 | [Content Card](https://polyfork.dev/asset/content-card-1e37ea) | Polyfork | CC-BY 4.0 | Content Card by Polyfork (https://polyfork.dev/asset/content-card-1e37ea), CC BY 4.0 | 2026-12-28 |
 | [Context Menu List](https://polyfork.dev/asset/context-menu-list-551201) | Polyfork | CC-BY 4.0 | Context Menu List by Polyfork (https://polyfork.dev/asset/context-menu-list-551201), CC BY 4.0 | 2026-12-28 |
 | [Contrabassoon](https://polyfork.dev/asset/contrabassoon-d65a7e) | Polyfork | CC-BY 4.0 | Contrabassoon by Polyfork (https://polyfork.dev/asset/contrabassoon-d65a7e), CC BY 4.0 | 2026-12-28 |
-| [Control Tower](https://polyfork.dev/asset/control-tower-c95a65) | Polyfork | CC-BY 4.0 | Control Tower by Polyfork (https://polyfork.dev/asset/control-tower-c95a65), CC BY 4.0 | 2026-12-28 |
-| [Controllable Food Smoker](https://polyfork.dev/asset/controllable-food-smoker-aac206) | Polyfork | CC-BY 4.0 | Controllable Food Smoker by Polyfork (https://polyfork.dev/asset/controllable-food-smoker-aac206), CC BY 4.0 | 2026-12-28 |
-| [Convenience Store](https://polyfork.dev/asset/convenience-store-c30e1d) | Polyfork | CC-BY 4.0 | Convenience Store by Polyfork (https://polyfork.dev/asset/convenience-store-c30e1d), CC BY 4.0 | 2026-12-28 |

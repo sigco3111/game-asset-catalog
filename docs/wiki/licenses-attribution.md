@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a327f3e829e131e2b875e0b618968a5aaa9f3bef`
+> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5827개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5830개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5827개).
+현재 쪽: 400행 (전체 5830개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Barcelona man with a market bag](https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base) | Polyfork | CC-BY 4.0 | Barcelona man with a market bag by Polyfork (https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base), CC BY 4.0 | 2027-01-01 |
+| [Barcelona Romantic Slatted Bench](https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe) | Polyfork | CC-BY 4.0 | Barcelona Romantic Slatted Bench by Polyfork (https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe), CC BY 4.0 | 2027-01-01 |
+| [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | Polyfork | CC-BY 4.0 | Postwar Intensivo Flats over Shops, Rome by Polyfork (https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60), CC BY 4.0 | 2027-01-01 |
 | [Alcatraz Prison and Lighthouse, San Francisco](https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5) | Polyfork | CC-BY 4.0 | Alcatraz Prison and Lighthouse, San Francisco by Polyfork (https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5), CC BY 4.0 | 2026-12-31 |
 | [Alocasia Polly](https://polyfork.dev/asset/alocasia-polly-98dfec) | Polyfork | CC-BY 4.0 | Alocasia Polly by Polyfork (https://polyfork.dev/asset/alocasia-polly-98dfec), CC BY 4.0 | 2026-12-31 |
 | [Amaryllis](https://polyfork.dev/asset/amaryllis-ef3934) | Polyfork | CC-BY 4.0 | Amaryllis by Polyfork (https://polyfork.dev/asset/amaryllis-ef3934), CC BY 4.0 | 2026-12-31 |
@@ -411,6 +414,3 @@
 | [NVIDIA SimReady · box\_corrugated\_brown\_b04](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · box\_corrugated\_brown\_b07](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · box\_corrugated\_brown\_b08](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_corrugated\_brown\_b09](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_corrugated\_brown\_b10](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · box\_corrugated\_brown\_b12](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |

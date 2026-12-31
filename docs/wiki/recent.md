@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a327f3e829e131e2b875e0b618968a5aaa9f3bef`
+> generated from `catalog.csv@e839baef5479dc228c30a28941d864fb3f49285b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Barcelona man with a market bag](https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-man-with-a-market-bag/barcelona-man-with-a-market-bag.zip) | 2027-01-01 |
+| [Barcelona Romantic Slatted Bench](https://polyfork.dev/asset/barcelona-romantic-slatted-bench-b82fbe) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-romantic-slatted-bench/barcelona-romantic-slatted-bench.zip) | 2027-01-01 |
+| [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 고블린 여성](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-goblin-forager-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 숲 엘프](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wood-elf-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 여성 해적](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-deck-navigator-128-64.zip) | 2027-01-01 |
@@ -110,6 +113,3 @@
 | [주차 게임 도시 환경음·차량 소리 14종 (CC0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `sfx` | Daniel Vasiliev (Parking game) | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-city-sounds/parking-game-city-sounds.zip) | 2026-12-31 |
 | [주차 게임 이탈리아어 인물 음성·비명 (CC BY 4.0)](https://github.com/DanielVasiliev/Parking-Game-v0) | `voice` | Daniel Vasiliev (Parking game) | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-audio/raw/main/parking-game-italian-voices/parking-game-italian-voices.zip) | 2026-12-31 |
 | [Acai Palm](https://polyfork.dev/asset/acai-palm-1c62db) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acai-palm/acai-palm.zip) | 2026-12-30 |
-| [African Violet](https://polyfork.dev/asset/african-violet-a01c73) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/african-violet/african-violet.zip) | 2026-12-30 |
-| [Aloe Vera](https://polyfork.dev/asset/aloe-vera-b6b561) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aloe-vera/aloe-vera.zip) | 2026-12-30 |
-| [Amsterdam Bakfiets Cargo Bike](https://polyfork.dev/asset/amsterdam-bakfiets-cargo-bike-2e7a88) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/amsterdam-bakfiets-cargo-bike/amsterdam-bakfiets-cargo-bike.zip) | 2026-12-30 |

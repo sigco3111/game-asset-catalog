@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@eabf2f793b01a1cc08cd154769c26b9c61f01a8e`
+> generated from `catalog.csv@baf59a1763c3edc18f0a245088b5b28fc0e481f1`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -54,6 +54,7 @@
 | [One Canada Square, Canary Wharf, London](https://polyfork.dev/asset/one-canada-square-canary-49b75f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/one-canada-square-canary-wharf-london/one-canada-square-canary-wharf-london.zip) | 2026-12-31 |
 | [Sydney White City Taxi](https://polyfork.dev/asset/sydney-white-city-taxi-aead8d) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/sydney-white-city-taxi/sydney-white-city-taxi.zip) | 2026-12-31 |
 | [Three-Toed Sloth](https://polyfork.dev/asset/three-toed-sloth-875c9f) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/three-toed-sloth/three-toed-sloth.zip) | 2026-12-31 |
+| [일일 스프라이트 데모 · 갑주 기사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-plate-knight-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 기타 악사](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-string-busker-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 민달팽이 길잡이](https://github.com/PolygonalMind/initiative-opensource-release) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-slug-pathfinder-128-64.zip) | 2026-12-31 |
 | [일일 스프라이트 데모 · 바이킹 약탈자](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-viking-raider-128-64.zip) | 2026-12-31 |
@@ -112,4 +113,3 @@
 | [Christ the Redeemer, Rio de Janeiro](https://polyfork.dev/asset/christ-the-redeemer-rio-3f4cec) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/christ-the-redeemer-rio-de-janeiro/christ-the-redeemer-rio-de-janeiro.zip) | 2026-12-30 |
 | [Concertgebouw, Amsterdam](https://polyfork.dev/asset/concertgebouw-amsterdam-7395c8) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concertgebouw-amsterdam/concertgebouw-amsterdam.zip) | 2026-12-30 |
 | [Contemporary Berlin Terrain](https://polyfork.dev/asset/contemporary-berlin-terrain-bb5518) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-berlin-terrain/contemporary-berlin-terrain.zip) | 2026-12-30 |
-| [Contemporary Shanghai Terrain](https://polyfork.dev/asset/contemporary-shanghai-terrain-3d6a72) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-shanghai-terrain/contemporary-shanghai-terrain.zip) | 2026-12-30 |

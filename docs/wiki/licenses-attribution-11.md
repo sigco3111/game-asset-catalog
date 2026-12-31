@@ -1,19 +1,20 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@b5cce091922f309fb3a4d2251e8ecce5cb1ec3c5`
+> generated from `catalog.csv@895f62abc2ffa6253200295531ec9155c6a5a94b`
 
 # 표기가 필요한 에셋 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5830개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5831개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · **11쪽** · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5830개).
+현재 쪽: 400행 (전체 5831개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Contrabassoon](https://polyfork.dev/asset/contrabassoon-d65a7e) | Polyfork | CC-BY 4.0 | Contrabassoon by Polyfork (https://polyfork.dev/asset/contrabassoon-d65a7e), CC BY 4.0 | 2026-12-28 |
 | [Control Tower](https://polyfork.dev/asset/control-tower-c95a65) | Polyfork | CC-BY 4.0 | Control Tower by Polyfork (https://polyfork.dev/asset/control-tower-c95a65), CC BY 4.0 | 2026-12-28 |
 | [Controllable Food Smoker](https://polyfork.dev/asset/controllable-food-smoker-aac206) | Polyfork | CC-BY 4.0 | Controllable Food Smoker by Polyfork (https://polyfork.dev/asset/controllable-food-smoker-aac206), CC BY 4.0 | 2026-12-28 |
 | [Convenience Store](https://polyfork.dev/asset/convenience-store-c30e1d) | Polyfork | CC-BY 4.0 | Convenience Store by Polyfork (https://polyfork.dev/asset/convenience-store-c30e1d), CC BY 4.0 | 2026-12-28 |
@@ -413,4 +414,3 @@
 | [Christmas Village Terrain](https://polyfork.dev/asset/christmas-village-terrain-662c58) | Polyfork | CC-BY 4.0 | Christmas Village Terrain by Polyfork (https://polyfork.dev/asset/christmas-village-terrain-662c58), CC BY 4.0 | 2026-12-25 |
 | [Christmas Yard Inflatable](https://polyfork.dev/asset/christmas-yard-inflatable-0a0c4e) | Polyfork | CC-BY 4.0 | Christmas Yard Inflatable by Polyfork (https://polyfork.dev/asset/christmas-yard-inflatable-0a0c4e), CC BY 4.0 | 2026-12-25 |
 | [Chrome Arcology Transit Terrain](https://polyfork.dev/asset/chrome-arcology-transit-terrain-6425be) | Polyfork | CC-BY 4.0 | Chrome Arcology Transit Terrain by Polyfork (https://polyfork.dev/asset/chrome-arcology-transit-terrain-6425be), CC BY 4.0 | 2026-12-25 |
-| [Chromis](https://polyfork.dev/asset/chromis-base) | Polyfork | CC-BY 4.0 | Chromis by Polyfork (https://polyfork.dev/asset/chromis-base), CC BY 4.0 | 2026-12-25 |

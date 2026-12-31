@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@b5cce091922f309fb3a4d2251e8ecce5cb1ec3c5`
-- 데이터 행 수: **11064**
+- 원본: `catalog.csv@895f62abc2ffa6253200295531ec9155c6a5a94b`
+- 데이터 행 수: **11065**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 18,139,910 bytes, `assets-index.min.json` 14,722,144 bytes
+- 파일 크기: `assets-index.json` 18,141,657 bytes, `assets-index.min.json` 14,723,569 bytes
 
 ## 2. 집계
 
@@ -29,7 +29,7 @@
 | assets-ui-icons | 271 |
 | assets-2d-daily-sprites | 76 |
 | assets-code | 71 |
-| assets-2d-portraits | 3 |
+| assets-2d-portraits | 4 |
 | assets-3d-quaternius | 1 |
 
 ### 카테고리(category)별
@@ -39,7 +39,7 @@
 | model-3d | 8884 |
 | music | 326 |
 | sfx | 275 |
-| sprite-2d | 257 |
+| sprite-2d | 258 |
 | ui | 239 |
 | other | 213 |
 | character-3d | 162 |
@@ -85,7 +85,7 @@
 | 배경음악 | music | 24 |
 | 2D 배경 | background-2d | 22 |
 | 2D | effect | 20 |
-| 2D 캐릭터 | sprite-2d | 15 |
+| 2D 캐릭터 | sprite-2d | 16 |
 | 2D UI | ui | 13 |
 | 2D | background-2d | 10 |
 | 코드 모듈 (오디오) | other | 9 |
@@ -155,7 +155,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 |---|---|
 | cc-by | 5669 |
 | cc0 | 5227 |
-| mit | 104 |
+| mit | 105 |
 | other | 52 |
 | gpl | 12 |
 
@@ -166,7 +166,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | CC-BY 4.0 | 5379 |
 | CC0 | 5213 |
 | CC-BY 3.0 | 271 |
-| MIT | 103 |
+| MIT | 104 |
 | 알 수 없음 | 15 |
 | CC-BY | 11 |
 | GPL 3.0 | 11 |
@@ -260,7 +260,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 2026-12-29 | 3745 |
 | 2026-12-30 | 92 |
 | 2026-12-31 | 92 |
-| 2027-01-01 | 9 |
+| 2027-01-01 | 10 |
 
 ### 상위 태그 30
 
@@ -292,7 +292,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | max | 409 |
 | tripo | 409 |
 | model | 379 |
-| 2d | 360 |
+| 2d | 361 |
 | man made | 355 |
 | rough | 340 |
 | indoor | 322 |
@@ -317,9 +317,9 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | projectile | 31 |
 | slash | 11 |
 
-- effect_kind가 하나 이상인 에셋: 384 / 11064
+- effect_kind가 하나 이상인 에셋: 384 / 11065
 
-- attribution_required=true: 5830, ai_generated=true: 472, preview 있음: 10479, 분할(split) 행: 155
+- attribution_required=true: 5831, ai_generated=true: 472, preview 있음: 10479, 분할(split) 행: 155
 
 ## 3. 품질 점검 (catalog.csv는 수정하지 않음)
 
@@ -368,7 +368,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 
 ### 3.4 허용 목록(CC0, CC-BY, MIT, GPL 2.0/3.0) 밖의 라이선스 표기 — 값은 수정하지 않음
 
-- 허용 목록과 정확히 일치: 10988행
+- 허용 목록과 정확히 일치: 10989행
 - 허용 라이선스로 시작하지만 부가 설명이 붙은 표기: 24행 (14종)
 - 허용 목록에 해당하지 않음: **52행** (12종)
 
@@ -420,7 +420,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
   - assets-audio/the-lost-storm-replacement-sfx, assets-2d-pixel/미코노스-아일랜드-아이소메트릭-스프라이트-111종-mykonos-island-voxels
 - 참고: license_family=cc0인데 attribution이 `optional`로 시작하지 않는 행: 336건
 - 참고: attribution이 `불요`로 시작하거나 `없음`/`none`/`n/a`인 행: 16건 — attribution_required=false 처리 (정제 2차 변경; 이전에는 `불요` 2행이 true였음: assets-2d-portraits/삼국지-초상화-660, assets-2d-pixel/천하삼분-게임-에셋-56, assets-2d-pixel/픽셀-무기-상점-오리지널-무기-스프라이트-3종-p-9-smg-12-rpg-x, assets-3d-lowpoly-2/three-js-한국어판-자체-제작-3d-자산-동물-4-조각-2-풍차, assets-2d-pixel/three-js-한국어판-자체-제작-2d-텍스처-블록-지형-플레어)
-- 참고: attribution_required=true인 행 5830건 (cc0인데 true: 0건)
+- 참고: attribution_required=true인 행 5831건 (cc0인데 true: 0건)
 
 ### 3.6 file 열 경로 형식 이상: 17건
 
@@ -444,10 +444,10 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 6473 | oga-containers-contenedores-de-l%c3%adquidos/oga-containers-contenedores-de-l%c3%adquidos.zip | URL 예약문자(?#%) |
 | 6781 | oga-b%c3%b6%c3%bcing-777/oga-b%c3%b6%c3%bcing-777.zip | URL 예약문자(?#%) |
 - file 열이 저장소 상대경로가 아니라 전체 URL인 행 8건: 색인의 download_path는 같은 저장소의 상대경로로 환산(cheonha-sambun/cheonha-sambun-assets.zip, releases/download/a105-sewer-tunnels/sewer-tunnels.zip, releases/download/a105-office-campus-buildings-and-restaurant/office-campus-buildings-and-restaurant.zip), 원본 file 값은 `file`에 그대로 유지.
-- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 7455행, 저장소 트리 경로 3609행
+- file 열 구성: 릴리스 자산 경로(`releases/download/<태그>/<파일>`) 7455행, 저장소 트리 경로 3610행
 - split 열 값이 `Y`(파트 파일명 미나열, 폴더 내 part1~N zip)인 행: 11건 — `multipart=true`, download_url은 file 열(part1) 기준.
 - 파트 파일명이 나열된 분할 업로드(split 열) 155행: file 열의 단일 파일명은 릴리스에 존재하지 않을 수 있고 실제 파일은 `split_parts`임 (예: `assets-3d-lowpoly/kaykit-skeletons-1-0`). 이 행들의 `download_url`은 null, 대신 `download_urls`에 분할 파일 URL 목록을 둠.
-- file 확장자 분포: .zip 10958, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
+- file 확장자 분포: .zip 10959, .part01 47, .hdr 17, .png 16, .ogg 7, .mp3 6, .blend 4, .wav 3, .svg 2, .gif 1, .gz 1, .jpg 1, .part1 1
 
 ### 3.7 기타 관찰
 
@@ -931,7 +931,7 @@ name/tags/notes(수집 boilerplate 제외)의 키워드가 한 범주에만 명�
 | 8265 | 공공AX Tripo · 청색 상의 인물 · T 포즈 | assets-3d-publicax | notes `AI 생성` |
 
 - notes에 `AI`가 있으나 `AI 생성` 문구가 없어 false로 둔 행: 18건 (assets-ui-icons/game-icons, assets-ui-icons/game-icons-expansion, assets-3d-lowpoly/modular-dungeon-2-3d-models-2, assets-3d-lowpoly/base-human-models-low-poly, assets-2d-pixel/weapon-slash-effect-2)
-- preview가 없는 행: 585건
+- preview가 없는 행: 586건
 
 ## 4. 샘플 링크 점검 (전수 점검 아님, 표본)
 

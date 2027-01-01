@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
+> generated from `catalog.csv@09e1208e12ccf8489c7346cae50d55e7b40fc77b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -58,6 +58,7 @@
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip) | 2027-01-01 |
 | [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/singapore-hdb-shops-with-flats-above/singapore-hdb-shops-with-flats-above.zip) | 2027-01-01 |
 | [Trastevere House with Trattoria, Rome](https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trastevere-house-with-trattoria-rome/trastevere-house-with-trattoria-rome.zip) | 2027-01-01 |
+| [일일 스프라이트 데모 · 거리 시민](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-street-citizen-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 고블린 여성](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-goblin-forager-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 방패 처녀](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-maiden-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 숲 엘프](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-wood-elf-128-64.zip) | 2027-01-01 |
@@ -112,4 +113,3 @@
 | [Contemporary San Francisco Terrain](https://polyfork.dev/asset/contemporary-san-francisco-terrain-e74e82) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-san-francisco-terrain/contemporary-san-francisco-terrain.zip) | 2026-12-31 |
 | [Contemporary Santiago de Chile Terrain](https://polyfork.dev/asset/contemporary-santiago-de-chile-c79bab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-santiago-de-chile-terrain/contemporary-santiago-de-chile-terrain.zip) | 2026-12-31 |
 | [Contemporary Seoul Terrain](https://polyfork.dev/asset/contemporary-seoul-terrain-bc8de7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-seoul-terrain/contemporary-seoul-terrain.zip) | 2026-12-31 |
-| [Contemporary Sydney Terrain](https://polyfork.dev/asset/contemporary-sydney-terrain-07e411) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-sydney-terrain/contemporary-sydney-terrain.zip) | 2026-12-31 |

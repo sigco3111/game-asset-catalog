@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@a0613ee6125aaf7099af27447393bee9a57ae10b`
+> generated from `catalog.csv@f64d0fe732dfb7dd2398d62234eb78279f9e3842`
 
 # 초상화 모음
 

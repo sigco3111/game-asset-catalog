@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e0dd8aa258714e2fd9f8c92123d92952e851648b`
+> generated from `catalog.csv@74722255b4d6d477b3b43fca4a7bd2ca5181afa0`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -16,6 +16,7 @@
 | [일일 스프라이트 데모 · 가면 중개인](https://shapeweld.com/free-vrm-models/crowley) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-masked-broker-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 눈 성직자](https://shapeweld.com/free-vrm-models/eye-cleric) | `sprite-2d` | PolygonalMind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-eye-cleric-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 두꼬리 상인](https://shapeweld.com/free-vrm-models/two-tails) | `sprite-2d` | 0xded150f6c599b08950919cfb0b97516b6235a36b / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-two-tail-trader-128-64.zip) | 2027-01-02 |
+| [일일 스프라이트 데모 · 야행 백작](https://shapeweld.com/free-vrm-models/vladi) | `sprite-2d` | 0xded150f6c599b08950919cfb0b97516b6235a36b / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-night-count-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 화염 술사](https://shapeweld.com/free-vrm-models/pyer-sorcerer) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-flame-sorcerer-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 황야 늑대인간](https://shapeweld.com/free-vrm-models/buffedwolf) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-moor-wolf-128-64.zip) | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip) | 2027-01-01 |
@@ -112,4 +113,3 @@
 | [일일 스프라이트 데모 · 초원 목동](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-prairie-herder-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 축제 진행자](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-festival-host-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 푸른 제복 파수병](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-blue-sentinel-128-64.zip) | 2027-01-01 |
-| [일일 스프라이트 데모 · 황금 기사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-gold-knight-128-64.zip) | 2027-01-01 |

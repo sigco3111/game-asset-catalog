@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e0dd8aa258714e2fd9f8c92123d92952e851648b`
+> generated from `catalog.csv@74722255b4d6d477b3b43fca4a7bd2ca5181afa0`
 
 # 표기가 필요한 에셋
 

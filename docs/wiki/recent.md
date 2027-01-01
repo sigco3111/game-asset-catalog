@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@988febb0d3575287b2dfadfa07a800e88d52d577`
+> generated from `catalog.csv@a195ab1b930b322b705f5d036fb0aac9a71b8660`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -65,6 +65,7 @@
 | [일일 스프라이트 데모 · 시장 심부름꾼](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-market-runner-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 여성 해적](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-deck-navigator-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 젊은 의사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-field-doctor-128-64.zip) | 2027-01-01 |
+| [일일 스프라이트 데모 · 초원 목동](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-prairie-herder-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 푸른 제복 파수병](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-blue-sentinel-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 황금 기사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-gold-knight-128-64.zip) | 2027-01-01 |
 | [Alcatraz Prison and Lighthouse, San Francisco](https://polyfork.dev/asset/alcatraz-prison-and-lighthouse-cfd4f5) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/alcatraz-prison-and-lighthouse-san-francisco/alcatraz-prison-and-lighthouse-san-francisco.zip) | 2026-12-31 |
@@ -112,4 +113,3 @@
 | [Contemporary Hong Kong Terrain](https://polyfork.dev/asset/contemporary-hong-kong-terrain-b1a883) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-hong-kong-terrain/contemporary-hong-kong-terrain.zip) | 2026-12-31 |
 | [Contemporary Istanbul Terrain](https://polyfork.dev/asset/contemporary-istanbul-terrain-860b58) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-istanbul-terrain/contemporary-istanbul-terrain.zip) | 2026-12-31 |
 | [Contemporary Kyoto Terrain](https://polyfork.dev/asset/contemporary-kyoto-terrain-6ce8b1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-kyoto-terrain/contemporary-kyoto-terrain.zip) | 2026-12-31 |
-| [Contemporary San Francisco Terrain](https://polyfork.dev/asset/contemporary-san-francisco-terrain-e74e82) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-san-francisco-terrain/contemporary-san-francisco-terrain.zip) | 2026-12-31 |

@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 표기가 필요한 에셋 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5869개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5872개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · **11쪽** · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5869개).
+현재 쪽: 400행 (전체 5872개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Concierge Guard Booth](https://polyfork.dev/asset/concierge-guard-booth-8f0cc7) | Polyfork | CC-BY 4.0 | Concierge Guard Booth by Polyfork (https://polyfork.dev/asset/concierge-guard-booth-8f0cc7), CC BY 4.0 | 2026-12-28 |
+| [Concourse Paving Tile](https://polyfork.dev/asset/concourse-paving-tile-93ce9c) | Polyfork | CC-BY 4.0 | Concourse Paving Tile by Polyfork (https://polyfork.dev/asset/concourse-paving-tile-93ce9c), CC BY 4.0 | 2026-12-28 |
+| [Concrete Apartment Block](https://polyfork.dev/asset/concrete-apartment-block-141d28) | Polyfork | CC-BY 4.0 | Concrete Apartment Block by Polyfork (https://polyfork.dev/asset/concrete-apartment-block-141d28), CC BY 4.0 | 2026-12-28 |
 | [Concrete Block Wall](https://polyfork.dev/asset/concrete-block-wall-02c715) | Polyfork | CC-BY 4.0 | Concrete Block Wall by Polyfork (https://polyfork.dev/asset/concrete-block-wall-02c715), CC BY 4.0 | 2026-12-28 |
 | [Concrete Core Section](https://polyfork.dev/asset/concrete-core-section-39af7c) | Polyfork | CC-BY 4.0 | Concrete Core Section by Polyfork (https://polyfork.dev/asset/concrete-core-section-39af7c), CC BY 4.0 | 2026-12-28 |
 | [Concrete Full Pipe Section](https://polyfork.dev/asset/concrete-full-pipe-section-00e1b6) | Polyfork | CC-BY 4.0 | Concrete Full Pipe Section by Polyfork (https://polyfork.dev/asset/concrete-full-pipe-section-00e1b6), CC BY 4.0 | 2026-12-28 |
@@ -411,6 +414,3 @@
 | [Charcoal Production Kiln](https://polyfork.dev/asset/charcoal-production-kiln-853efe) | Polyfork | CC-BY 4.0 | Charcoal Production Kiln by Polyfork (https://polyfork.dev/asset/charcoal-production-kiln-853efe), CC BY 4.0 | 2026-12-25 |
 | [Charcoal-Skinned Fire Cultist](https://polyfork.dev/asset/fire-cultist-05e52e) | Polyfork | CC-BY 4.0 | Charcoal-Skinned Fire Cultist by Polyfork (https://polyfork.dev/asset/fire-cultist-05e52e), CC BY 4.0 | 2026-12-25 |
 | [Charred Meat Haunch](https://polyfork.dev/asset/charred-meat-haunch-be1ea2) | Polyfork | CC-BY 4.0 | Charred Meat Haunch by Polyfork (https://polyfork.dev/asset/charred-meat-haunch-be1ea2), CC BY 4.0 | 2026-12-25 |
-| [Chaser Bulb Arrow](https://polyfork.dev/asset/chaser-bulb-arrow-7122c6) | Polyfork | CC-BY 4.0 | Chaser Bulb Arrow by Polyfork (https://polyfork.dev/asset/chaser-bulb-arrow-7122c6), CC BY 4.0 | 2026-12-25 |
-| [Check-In Desk Run](https://polyfork.dev/asset/check-in-desk-run-b96c12) | Polyfork | CC-BY 4.0 | Check-In Desk Run by Polyfork (https://polyfork.dev/asset/check-in-desk-run-b96c12), CC BY 4.0 | 2026-12-25 |
-| [Checkbox](https://polyfork.dev/asset/checkbox-094277) | Polyfork | CC-BY 4.0 | Checkbox by Polyfork (https://polyfork.dev/asset/checkbox-094277), CC BY 4.0 | 2026-12-25 |

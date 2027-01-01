@@ -1,3 +1,19 @@
+### AUTO-20270101-16 자동 수집 등록 (3팩, 2027-01-01 16:40 KST)
+
+- 팩: Dubai Ghaf Tree (slug dubai-ghaf-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dubai-ghaf-tree-9b1582
+- 저장: assets-3d-polyfork dubai-ghaf-tree/dubai-ghaf-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11103→11106, 기존 행 불변 확인
+- 팩: Dubai Jumeirah Villa (slug dubai-jumeirah-villa), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59
+- 저장: assets-3d-polyfork dubai-jumeirah-villa/dubai-jumeirah-villa.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11103→11106, 기존 행 불변 확인
+- 팩: Dubai Karama Low-Rise Flats with Shops (slug dubai-karama-low-rise-flats-with-shops), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dubai-karama-low-rise-6325ce
+- 저장: assets-3d-polyfork dubai-karama-low-rise-flats-with-shops/dubai-karama-low-rise-flats-with-shops.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11103→11106, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270101-09 자동 수집 등록 (38팩, 2027-01-01 09:34 KST)
 
 - 팩: Barcelona Old Town Narrow House with Shop (slug barcelona-old-town-narrow-house-with-shop), 라이선스: CC-BY 4.0, 제작자: Polyfork

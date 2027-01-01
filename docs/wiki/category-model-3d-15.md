@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 3D 모델 모음 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8922개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8925개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · **15쪽** · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8922개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8925개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Driving School (HDRI)](https://polyhaven.com/a/driving_school) | `model-3d` | Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-driving_school-v1/polyhaven-driving_school.zip) | 2026-12-17 |
+| [Poly Haven Dry Cracked Lake (HDRI)](https://polyhaven.com/a/dry_cracked_lake) | `model-3d` | Dimitrios Savva, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dry_cracked_lake-v1/polyhaven-dry_cracked_lake.zip) | 2026-12-17 |
+| [Poly Haven Dry Field (HDRI)](https://polyhaven.com/a/dry_field) | `model-3d` | Greg Zaal | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dry_field-v1/polyhaven-dry_field.zip) | 2026-12-17 |
 | [Poly Haven Dry Hay Field (HDRI)](https://polyhaven.com/a/dry_hay_field) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dry_hay_field-v1/polyhaven-dry_hay_field.zip) | 2026-12-17 |
 | [Poly Haven Dry Meadow (HDRI)](https://polyhaven.com/a/dry_meadow) | `model-3d` | Greg Zaal, Sergej Majboroda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dry_meadow-v1/polyhaven-dry_meadow.zip) | 2026-12-17 |
 | [Poly Haven Dry Orchard Meadow (HDRI)](https://polyhaven.com/a/dry_orchard_meadow) | `model-3d` | Alexander Scholten | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-dry_orchard_meadow-v1/polyhaven-dry_orchard_meadow.zip) | 2026-12-17 |
@@ -414,6 +417,3 @@
 | [Poly Haven Qwantani Moon Noon (Pure Sky) (HDRI)](https://polyhaven.com/a/qwantani_moon_noon_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-qwantani_moon_noon_puresky-v1/polyhaven-qwantani_moon_noon_puresky.zip) | 2026-12-17 |
 | [Poly Haven Qwantani Moonrise (HDRI)](https://polyhaven.com/a/qwantani_moonrise) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-qwantani_moonrise-v1/polyhaven-qwantani_moonrise.zip) | 2026-12-17 |
 | [Poly Haven Qwantani Moonrise (Pure Sky) (HDRI)](https://polyhaven.com/a/qwantani_moonrise_puresky) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-qwantani_moonrise_puresky-v1/polyhaven-qwantani_moonrise_puresky.zip) | 2026-12-17 |
-| [Poly Haven Qwantani Morning (HDRI)](https://polyhaven.com/a/qwantani_morning) | `model-3d` | Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-qwantani_morning-v1/polyhaven-qwantani_morning.zip) | 2026-12-17 |
-| [Poly Haven Qwantani Morning (Pure Sky) (HDRI)](https://polyhaven.com/a/qwantani_morning_puresky) | `model-3d` | Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-qwantani_morning_puresky-v1/polyhaven-qwantani_morning_puresky.zip) | 2026-12-17 |
-| [Poly Haven Qwantani Night (HDRI)](https://polyhaven.com/a/qwantani_night) | `model-3d` | Greg Zaal, Jarod Guest | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/polyhaven-qwantani_night-v1/polyhaven-qwantani_night.zip) | 2026-12-17 |

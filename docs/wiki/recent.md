@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -51,6 +51,9 @@
 | [Cut Amethyst](https://polyfork.dev/asset/cut-amethyst-494337) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-amethyst/cut-amethyst.zip) | 2027-01-01 |
 | [Cut Diamond](https://polyfork.dev/asset/cut-diamond-1fd38b) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-diamond/cut-diamond.zip) | 2027-01-01 |
 | [Cut Emerald](https://polyfork.dev/asset/cut-emerald-74d180) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cut-emerald/cut-emerald.zip) | 2027-01-01 |
+| [Dubai Ghaf Tree](https://polyfork.dev/asset/dubai-ghaf-tree-9b1582) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-ghaf-tree/dubai-ghaf-tree.zip) | 2027-01-01 |
+| [Dubai Jumeirah Villa](https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-jumeirah-villa/dubai-jumeirah-villa.zip) | 2027-01-01 |
+| [Dubai Karama Low-Rise Flats with Shops](https://polyfork.dev/asset/dubai-karama-low-rise-6325ce) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/dubai-karama-low-rise-flats-with-shops/dubai-karama-low-rise-flats-with-shops.zip) | 2027-01-01 |
 | [Live2D 관절 인형 3종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객](https://github.com/sigco3111/live2d-demo) | `sprite-2d` | sigco3111 (자체 제작) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-portraits/raw/main/live2d-rigs/live2d-rigs-v2.zip) | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/postwar-intensivo-flats-over-shops-rome/postwar-intensivo-flats-over-shops-rome.zip) | 2027-01-01 |
 | [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/singapore-hdb-shops-with-flats-above/singapore-hdb-shops-with-flats-above.zip) | 2027-01-01 |
@@ -110,6 +113,3 @@
 | [Contemporary Santiago de Chile Terrain](https://polyfork.dev/asset/contemporary-santiago-de-chile-c79bab) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-santiago-de-chile-terrain/contemporary-santiago-de-chile-terrain.zip) | 2026-12-31 |
 | [Contemporary Seoul Terrain](https://polyfork.dev/asset/contemporary-seoul-terrain-bc8de7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-seoul-terrain/contemporary-seoul-terrain.zip) | 2026-12-31 |
 | [Contemporary Sydney Terrain](https://polyfork.dev/asset/contemporary-sydney-terrain-07e411) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-sydney-terrain/contemporary-sydney-terrain.zip) | 2026-12-31 |
-| [Crater Terrain Blob](https://polyfork.dev/asset/crater-terrain-blob-bd6af6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crater-terrain-blob/crater-terrain-blob.zip) | 2026-12-31 |
-| [Crawler Bulldozer](https://polyfork.dev/asset/crawler-bulldozer-b851fb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crawler-bulldozer/crawler-bulldozer.zip) | 2026-12-31 |
-| [Creek Footbridge](https://polyfork.dev/asset/creek-footbridge-d35cf7) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/creek-footbridge/creek-footbridge.zip) | 2026-12-31 |

@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 표기가 필요한 에셋 (13쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5869개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5872개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · **13쪽** · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5869개).
+현재 쪽: 400행 (전체 5872개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Pedestrian Deck Module](https://polyfork.dev/asset/pedestrian-deck-module-6f7d81) | Polyfork | CC-BY 4.0 | Pedestrian Deck Module by Polyfork (https://polyfork.dev/asset/pedestrian-deck-module-6f7d81), CC BY 4.0 | 2026-12-21 |
+| [Plaza de Armas Glorieta](https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a) | Polyfork | CC-BY 4.0 | Plaza de Armas Glorieta by Polyfork (https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a), CC BY 4.0 | 2026-12-21 |
+| [Providencia Mid-Rise Office Block](https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9) | Polyfork | CC-BY 4.0 | Providencia Mid-Rise Office Block by Polyfork (https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9), CC BY 4.0 | 2026-12-21 |
 | [Sanhattan Glass Office Tower](https://polyfork.dev/asset/sanhattan-glass-office-tower-4e8743) | Polyfork | CC-BY 4.0 | Sanhattan Glass Office Tower by Polyfork (https://polyfork.dev/asset/sanhattan-glass-office-tower-4e8743), CC BY 4.0 | 2026-12-21 |
 | [Santiago City Bus](https://polyfork.dev/asset/santiago-city-bus-719ebe) | Polyfork | CC-BY 4.0 | Santiago City Bus by Polyfork (https://polyfork.dev/asset/santiago-city-bus-719ebe), CC BY 4.0 | 2026-12-21 |
 | [Seafood Market Stall](https://polyfork.dev/asset/seafood-market-stall-de1fa1) | Polyfork | CC-BY 4.0 | Seafood Market Stall by Polyfork (https://polyfork.dev/asset/seafood-market-stall-de1fa1), CC BY 4.0 | 2026-12-21 |
@@ -411,6 +414,3 @@
 | [Calm Light Cluster](https://polyfork.dev/asset/calm-light-cluster-fc8db2) | Polyfork | CC-BY 4.0 | Calm Light Cluster by Polyfork (https://polyfork.dev/asset/calm-light-cluster-fc8db2), CC BY 4.0 | 2026-12-17 |
 | [Cast-Iron Domed Neoclassical Central Market Hall](https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191) | Polyfork | CC-BY 4.0 | Cast-Iron Domed Neoclassical Central Market Hall by Polyfork (https://polyfork.dev/asset/cast-iron-domed-neoclassical-708191), CC BY 4.0 | 2026-12-17 |
 | [Entertainment Building](https://polyfork.dev/asset/entertainment-building-bd3eff) | Polyfork | CC-BY 4.0 | Entertainment Building by Polyfork (https://polyfork.dev/asset/entertainment-building-bd3eff), CC BY 4.0 | 2026-12-17 |
-| [Harbour Lighthouse](https://polyfork.dev/asset/harbour-lighthouse-b80263) | Polyfork | CC-BY 4.0 | Harbour Lighthouse by Polyfork (https://polyfork.dev/asset/harbour-lighthouse-b80263), CC BY 4.0 | 2026-12-17 |
-| [Harbour Tug](https://polyfork.dev/asset/harbour-tug-f3931d) | Polyfork | CC-BY 4.0 | Harbour Tug by Polyfork (https://polyfork.dev/asset/harbour-tug-f3931d), CC BY 4.0 | 2026-12-17 |
-| [hifipushie 리깅 여우 (걷기·달리기)](https://github.com/sigco3111/hifipushie-skill) | Joe Leaver (원본) / sigco3111 (파생 모델) | MIT | Joe Leaver 저작권 및 MIT 전문 보존 (ZIP 동봉) | 2026-12-17 |

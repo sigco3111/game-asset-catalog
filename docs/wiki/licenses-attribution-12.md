@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 표기가 필요한 에셋 (12쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5869개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5872개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · **12쪽** · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5869개).
+현재 쪽: 400행 (전체 5872개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Chaser Bulb Arrow](https://polyfork.dev/asset/chaser-bulb-arrow-7122c6) | Polyfork | CC-BY 4.0 | Chaser Bulb Arrow by Polyfork (https://polyfork.dev/asset/chaser-bulb-arrow-7122c6), CC BY 4.0 | 2026-12-25 |
+| [Check-In Desk Run](https://polyfork.dev/asset/check-in-desk-run-b96c12) | Polyfork | CC-BY 4.0 | Check-In Desk Run by Polyfork (https://polyfork.dev/asset/check-in-desk-run-b96c12), CC BY 4.0 | 2026-12-25 |
+| [Checkbox](https://polyfork.dev/asset/checkbox-094277) | Polyfork | CC-BY 4.0 | Checkbox by Polyfork (https://polyfork.dev/asset/checkbox-094277), CC BY 4.0 | 2026-12-25 |
 | [Checkered-flag](https://polyfork.dev/asset/checkered-flag-81784a) | Polyfork | CC-BY 4.0 | Checkered-flag by Polyfork (https://polyfork.dev/asset/checkered-flag-81784a), CC BY 4.0 | 2026-12-25 |
 | [Checkpoint Barrier Pole](https://polyfork.dev/asset/checkpoint-barrier-pole-59c197) | Polyfork | CC-BY 4.0 | Checkpoint Barrier Pole by Polyfork (https://polyfork.dev/asset/checkpoint-barrier-pole-59c197), CC BY 4.0 | 2026-12-25 |
 | [Cheerleader](https://polyfork.dev/asset/cheerleader-90875e) | Polyfork | CC-BY 4.0 | Cheerleader by Polyfork (https://polyfork.dev/asset/cheerleader-90875e), CC BY 4.0 | 2026-12-25 |
@@ -411,6 +414,3 @@
 | [Gran Torre Santiago](https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a) | Polyfork | CC-BY 4.0 | Gran Torre Santiago by Polyfork (https://polyfork.dev/asset/tapered-faceted-glass-megatall-f4db0a), CC BY 4.0 | 2026-12-21 |
 | [Hanging Lantern String](https://polyfork.dev/asset/hanging-lantern-string-00e560) | Polyfork | CC-BY 4.0 | Hanging Lantern String by Polyfork (https://polyfork.dev/asset/hanging-lantern-string-00e560), CC BY 4.0 | 2026-12-21 |
 | [Japanese Black Pine](https://polyfork.dev/asset/japanese-black-pine-153c54) | Polyfork | CC-BY 4.0 | Japanese Black Pine by Polyfork (https://polyfork.dev/asset/japanese-black-pine-153c54), CC BY 4.0 | 2026-12-21 |
-| [Pedestrian Deck Module](https://polyfork.dev/asset/pedestrian-deck-module-6f7d81) | Polyfork | CC-BY 4.0 | Pedestrian Deck Module by Polyfork (https://polyfork.dev/asset/pedestrian-deck-module-6f7d81), CC BY 4.0 | 2026-12-21 |
-| [Plaza de Armas Glorieta](https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a) | Polyfork | CC-BY 4.0 | Plaza de Armas Glorieta by Polyfork (https://polyfork.dev/asset/plaza-de-armas-glorieta-81e95a), CC BY 4.0 | 2026-12-21 |
-| [Providencia Mid-Rise Office Block](https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9) | Polyfork | CC-BY 4.0 | Providencia Mid-Rise Office Block by Polyfork (https://polyfork.dev/asset/providencia-mid-rise-office-fd2fd9), CC BY 4.0 | 2026-12-21 |

@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 3D 모델 모음 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8922개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8925개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · **11쪽** · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8922개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8925개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Lionguard Shield](https://opengameart.org/content/lionguard-shield) | `model-3d` | Dmitry.Porotnikov | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lionguard-shield/oga-lionguard-shield.zip) | 2026-12-26 |
+| [Little Brown Bird](https://opengameart.org/content/little-brown-bird) | `model-3d` | Commander\_Corvus | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-little-brown-bird/oga-little-brown-bird.zip) | 2026-12-26 |
+| [Little House](https://opengameart.org/content/little-house) | `model-3d` | Diskette96 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-little-house-v1/oga-little-house.zip) | 2026-12-26 |
 | [Low Poly AKM](https://opengameart.org/content/low-poly-akm) | `model-3d` | 8tibGames | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-akm/oga-low-poly-akm.zip) | 2026-12-26 |
 | [Low Poly Animated Character](https://opengameart.org/content/low-poly-animated-character) | `model-3d` | Anunciatta | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-low-poly-animated-character-v1/oga-low-poly-animated-character.zip) | 2026-12-26 |
 | [Low Poly Cactus](https://opengameart.org/content/low-poly-cactus) | `model-3d` | GoldenThumbs | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-cactus/oga-low-poly-cactus.zip) | 2026-12-26 |
@@ -414,6 +417,3 @@
 | [LOW POLY GUNS](https://opengameart.org/content/low-poly-guns-0) | `model-3d` | byzmod3d | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-guns-0/oga-low-poly-guns-0.zip) | 2026-12-24 |
 | [Low Poly Manatee with Hand Painted Textures](https://opengameart.org/content/low-poly-manatee-with-hand-painted-textures) | `model-3d` | DevMops | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-manatee-with-hand-painted-textures/oga-low-poly-manatee-with-hand-painted-textures.zip) | 2026-12-24 |
 | [Low Poly Robot (Golem) with Hand Painted Texture](https://opengameart.org/content/low-poly-robot-golem-with-hand-painted-texture) | `model-3d` | DevMops | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-robot-golem-with-hand-painted-texture/oga-low-poly-robot-golem-with-hand-painted-texture.zip) | 2026-12-24 |
-| [low poly trumpet](https://opengameart.org/content/low-poly-trumpet) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-trumpet/oga-low-poly-trumpet.zip) | 2026-12-24 |
-| [Lowpoly art, (for Unreal)](https://opengameart.org/content/lowpoly-art-for-unreal) | `model-3d` | Derpysphere | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-art-for-unreal/oga-lowpoly-art-for-unreal.zip) | 2026-12-24 |
-| [lowpoly gun](https://opengameart.org/content/lowpoly-gun) | `model-3d` | pritishor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-lowpoly-gun/oga-lowpoly-gun.zip) | 2026-12-24 |

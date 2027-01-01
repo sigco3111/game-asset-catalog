@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 3D 모델 모음 (18쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8922개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **8925개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · **18쪽** · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8922개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 8925개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Poly Haven Granite Tile 02 (Texture)](https://polyhaven.com/a/granite_tile_02) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-granite_tile_02-v1/polyhaven-granite_tile_02.zip) | 2026-12-16 |
+| [Poly Haven Granite Tile 03 (Texture)](https://polyhaven.com/a/granite_tile_03) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-granite_tile_03-v1/polyhaven-granite_tile_03.zip) | 2026-12-16 |
+| [Poly Haven Granite Tile 04 (Texture)](https://polyhaven.com/a/granite_tile_04) | `model-3d` | Amal Kumar | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-granite_tile_04-v1/polyhaven-granite_tile_04.zip) | 2026-12-16 |
 | [Poly Haven Granite Wall (Texture)](https://polyhaven.com/a/granite_wall) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-granite_wall-v1/polyhaven-granite_wall.zip) | 2026-12-16 |
 | [Poly Haven Granular Concrete (Texture)](https://polyhaven.com/a/granular_concrete) | `model-3d` | Dario Barresi, Michael Jenkins | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-granular_concrete-v1/polyhaven-granular_concrete.zip) | 2026-12-16 |
 | [Poly Haven Grass Concrete Pavement (Texture)](https://polyhaven.com/a/grass_concrete_pavement) | `model-3d` | Charlotte Baglioni | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-grass_concrete_pavement-v1/polyhaven-grass_concrete_pavement.zip) | 2026-12-16 |
@@ -414,6 +417,3 @@
 | [Poly Haven Short Bricks Floor (Texture)](https://polyhaven.com/a/short_bricks_floor) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-short_bricks_floor-v1/polyhaven-short_bricks_floor.zip) | 2026-12-16 |
 | [Poly Haven Silver Oak Veneer 01 (Texture)](https://polyhaven.com/a/silver_oak_veneer_01) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-silver_oak_veneer_01-v1/polyhaven-silver_oak_veneer_01.zip) | 2026-12-16 |
 | [Poly Haven Silver Oak Veneer 02 (Texture)](https://polyhaven.com/a/silver_oak_veneer_02) | `model-3d` | Jenelle van Heerden | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-silver_oak_veneer_02-v1/polyhaven-silver_oak_veneer_02.zip) | 2026-12-16 |
-| [Poly Haven Slab Tiles (Texture)](https://polyhaven.com/a/slab_tiles) | `model-3d` | Dario Barresi, Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-slab_tiles-v1/polyhaven-slab_tiles.zip) | 2026-12-16 |
-| [Poly Haven Slate Driveway (Texture)](https://polyhaven.com/a/slate_driveway) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-slate_driveway-v1/polyhaven-slate_driveway.zip) | 2026-12-16 |
-| [Poly Haven Slate Floor (Texture)](https://polyhaven.com/a/slate_floor) | `model-3d` | Dimitrios Savva | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-4/releases/download/polyhaven-slate_floor-v1/polyhaven-slate_floor.zip) | 2026-12-16 |

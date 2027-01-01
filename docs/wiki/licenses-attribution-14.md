@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 표기가 필요한 에셋 (14쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5869개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5872개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · **14쪽** · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5869개).
+현재 쪽: 400행 (전체 5872개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Harbour Lighthouse](https://polyfork.dev/asset/harbour-lighthouse-b80263) | Polyfork | CC-BY 4.0 | Harbour Lighthouse by Polyfork (https://polyfork.dev/asset/harbour-lighthouse-b80263), CC BY 4.0 | 2026-12-17 |
+| [Harbour Tug](https://polyfork.dev/asset/harbour-tug-f3931d) | Polyfork | CC-BY 4.0 | Harbour Tug by Polyfork (https://polyfork.dev/asset/harbour-tug-f3931d), CC BY 4.0 | 2026-12-17 |
+| [hifipushie 리깅 여우 (걷기·달리기)](https://github.com/sigco3111/hifipushie-skill) | Joe Leaver (원본) / sigco3111 (파생 모델) | MIT | Joe Leaver 저작권 및 MIT 전문 보존 (ZIP 동봉) | 2026-12-17 |
 | [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | Polyfork | CC-BY 4.0 | Hillside White Corrugated Block-Letter Sign by Polyfork (https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24), CC BY 4.0 | 2026-12-17 |
 | [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | Polyfork | CC-BY 4.0 | Joy Light Cluster by Polyfork (https://polyfork.dev/asset/joy-light-cluster-3de7eb), CC BY 4.0 | 2026-12-17 |
 | [Little City 가이드 일러스트](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/guide) | Derek Yao and contributors | MIT | 저작권 및 MIT 허가 고지 유지: Derek Yao and contributors | 2026-12-17 |
@@ -411,6 +414,3 @@
 | [Water Trip-Hammer Mill](https://polyfork.dev/asset/water-trip-hammer-mill-c301d5) | Polyfork | CC-BY 4.0 | Water Trip-Hammer Mill by Polyfork (https://polyfork.dev/asset/water-trip-hammer-mill-c301d5), CC BY 4.0 | 2026-11-21 |
 | [Weeping Willow](https://polyfork.dev/asset/weeping-willow-55e38c) | Polyfork | CC-BY 4.0 | Weeping Willow by Polyfork (https://polyfork.dev/asset/weeping-willow-55e38c), CC BY 4.0 | 2026-11-21 |
 | [Wine Inn](https://polyfork.dev/asset/wine-inn-a41b12) | Polyfork | CC-BY 4.0 | Wine Inn by Polyfork (https://polyfork.dev/asset/wine-inn-a41b12), CC BY 4.0 | 2026-11-21 |
-| [Wooden Runner Sled](https://polyfork.dev/asset/wooden-runner-sled-30bcc1) | Polyfork | CC-BY 4.0 | Wooden Runner Sled by Polyfork (https://polyfork.dev/asset/wooden-runner-sled-30bcc1), CC BY 4.0 | 2026-11-21 |
-| [2D Pixel Art Retro OS & Horror Icon Pack \| Pixo](https://opengameart.org/content/2d-pixel-art-retro-os-horror-icon-pack-pixo) | Hyperwebster | CC-BY 4.0 | 필수: Hyperwebster (opengameart.org), CC-BY 4.0 | 2026-11-20 |
-| [Activity Icons](https://opengameart.org/content/activity-icons) | StendhalGame | GPL 3.0 | 필수: StendhalGame (opengameart.org), GPL 3.0 | 2026-11-20 |

@@ -1,16 +1,16 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@d7d9ad25f06300c5e2b78eb9038e4514222994d0`
+> generated from `catalog.csv@d112cc71e04f21ab79b7881f64c33709479a4d88`
 
 # 표기가 필요한 에셋
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5869개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5872개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): **1쪽** · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5869개).
+현재 쪽: 400행 (전체 5872개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
@@ -52,6 +52,9 @@
 | [Cut Amethyst](https://polyfork.dev/asset/cut-amethyst-494337) | Polyfork | CC-BY 4.0 | Cut Amethyst by Polyfork (https://polyfork.dev/asset/cut-amethyst-494337), CC BY 4.0 | 2027-01-01 |
 | [Cut Diamond](https://polyfork.dev/asset/cut-diamond-1fd38b) | Polyfork | CC-BY 4.0 | Cut Diamond by Polyfork (https://polyfork.dev/asset/cut-diamond-1fd38b), CC BY 4.0 | 2027-01-01 |
 | [Cut Emerald](https://polyfork.dev/asset/cut-emerald-74d180) | Polyfork | CC-BY 4.0 | Cut Emerald by Polyfork (https://polyfork.dev/asset/cut-emerald-74d180), CC BY 4.0 | 2027-01-01 |
+| [Dubai Ghaf Tree](https://polyfork.dev/asset/dubai-ghaf-tree-9b1582) | Polyfork | CC-BY 4.0 | Dubai Ghaf Tree by Polyfork (https://polyfork.dev/asset/dubai-ghaf-tree-9b1582), CC BY 4.0 | 2027-01-01 |
+| [Dubai Jumeirah Villa](https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59) | Polyfork | CC-BY 4.0 | Dubai Jumeirah Villa by Polyfork (https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59), CC BY 4.0 | 2027-01-01 |
+| [Dubai Karama Low-Rise Flats with Shops](https://polyfork.dev/asset/dubai-karama-low-rise-6325ce) | Polyfork | CC-BY 4.0 | Dubai Karama Low-Rise Flats with Shops by Polyfork (https://polyfork.dev/asset/dubai-karama-low-rise-6325ce), CC BY 4.0 | 2027-01-01 |
 | [Live2D 관절 인형 3종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객](https://github.com/sigco3111/live2d-demo) | sigco3111 (자체 제작) | MIT | 불필요 (MIT). 원본 스킬 mbuild-live2d MIT 고지 유지, 아트·리깅 자체 생성 | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | Polyfork | CC-BY 4.0 | Postwar Intensivo Flats over Shops, Rome by Polyfork (https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60), CC BY 4.0 | 2027-01-01 |
 | [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | Polyfork | CC-BY 4.0 | Singapore HDB Shops with Flats Above by Polyfork (https://polyfork.dev/asset/singapore-hdb-shops-with-018d07), CC BY 4.0 | 2027-01-01 |
@@ -411,6 +414,3 @@
 | [NVIDIA SimReady · bodyPart\_wiper\_blades\_b01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · bodyPart\_wiper\_blades\_c01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · book\_open\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · bottle\_laboratory\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · bottle\_laboratory\_a02](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
-| [NVIDIA SimReady · bottle\_laboratory\_a03](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |

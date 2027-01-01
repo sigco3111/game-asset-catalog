@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e1f1f9f5346a62d0c6655117a0009ab4491d9aae`
+> generated from `catalog.csv@a0613ee6125aaf7099af27447393bee9a57ae10b`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -65,6 +65,7 @@
 | [일일 스프라이트 데모 · 시장 심부름꾼](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-market-runner-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 여성 해적](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-deck-navigator-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 젊은 의사](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-field-doctor-128-64.zip) | 2027-01-01 |
+| [일일 스프라이트 데모 · 초록 기사](https://shapeweld.com/free-vrm-models/good-knight) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-verdant-knight-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 초원 목동](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-prairie-herder-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 축제 진행자](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-festival-host-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 푸른 제복 파수병](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-blue-sentinel-128-64.zip) | 2027-01-01 |
@@ -112,4 +113,3 @@
 | [Concrete Pot](https://polyfork.dev/asset/concrete-pot-842a9a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-pot/concrete-pot.zip) | 2026-12-31 |
 | [Contemporary Amsterdam Terrain](https://polyfork.dev/asset/contemporary-amsterdam-terrain-2b9d28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-amsterdam-terrain/contemporary-amsterdam-terrain.zip) | 2026-12-31 |
 | [Contemporary Hong Kong Terrain](https://polyfork.dev/asset/contemporary-hong-kong-terrain-b1a883) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-hong-kong-terrain/contemporary-hong-kong-terrain.zip) | 2026-12-31 |
-| [Contemporary Istanbul Terrain](https://polyfork.dev/asset/contemporary-istanbul-terrain-860b58) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-istanbul-terrain/contemporary-istanbul-terrain.zip) | 2026-12-31 |

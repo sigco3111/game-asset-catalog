@@ -1,8 +1,49 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@e1f1f9f5346a62d0c6655117a0009ab4491d9aae",
-  "count": 11111,
+  "generated_from": "catalog.csv@a0613ee6125aaf7099af27447393bee9a57ae10b",
+  "count": 11112,
   "assets": [
+    {
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-초록-기사",
+      "name": "일일 스프라이트 데모 · 초록 기사",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-verdant-knight-128-64.zip",
+      "type": "2D 스프라이트",
+      "category": "sprite-2d",
+      "tags": [
+        "daily sprite demo",
+        "verdant-knight",
+        "2d",
+        "sprite",
+        "8-direction",
+        "128px",
+        "64px",
+        "픽셀",
+        "캐릭터",
+        "8방향"
+      ],
+      "effect_kind": [],
+      "author": "[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b] / 일일 스프라이트 데모",
+      "source_url": "https://shapeweld.com/free-vrm-models/good-knight",
+      "license": "CC0",
+      "license_note": null,
+      "license_family": "cc0",
+      "attribution": "optional: [VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b]; 모델과 모션 출처는 팩 CREDITS.txt 참고",
+      "attribution_required": false,
+      "ai_generated": false,
+      "added": "2027-01-01",
+      "added_at": "2027-01-01T23:08:38+09:00",
+      "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
+      "preview": "daily-sprite-verdant-knight-preview.png",
+      "download_path": "daily-sprite-verdant-knight-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-verdant-knight-128-64.zip",
+      "download_urls": [
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-verdant-knight-128-64.zip"
+      ],
+      "sample": null,
+      "multipart": false,
+      "split_parts": []
+    },
     {
       "id": "assets-2d-daily-sprites/일일-스프라이트-데모-축제-진행자",
       "name": "일일 스프라이트 데모 · 축제 진행자",

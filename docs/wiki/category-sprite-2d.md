@@ -1,20 +1,21 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@82a4f1d8beea848b595a689a7acf528694b286f5`
+> generated from `catalog.csv@e0dd8aa258714e2fd9f8c92123d92952e851648b`
 
 # 2D 스프라이트 모음
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **268개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
+분류 `sprite-2d`(2D 스프라이트)에 해당하는 에셋 **269개**입니다. 라이브러리에서 보기: [?cat=sprite-2d](https://sigco3111.github.io/game-asset-catalog/?cat=sprite-2d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
-현재 쪽: 268행 (전체 268개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 269행 (전체 269개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 가면 중개인](https://shapeweld.com/free-vrm-models/crowley) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-masked-broker-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 눈 성직자](https://shapeweld.com/free-vrm-models/eye-cleric) | `sprite-2d` | PolygonalMind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-eye-cleric-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 두꼬리 상인](https://shapeweld.com/free-vrm-models/two-tails) | `sprite-2d` | 0xded150f6c599b08950919cfb0b97516b6235a36b / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-two-tail-trader-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 화염 술사](https://shapeweld.com/free-vrm-models/pyer-sorcerer) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-flame-sorcerer-128-64.zip) | 2027-01-02 |

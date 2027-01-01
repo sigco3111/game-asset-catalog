@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@f64d0fe732dfb7dd2398d62234eb78279f9e3842`
+> generated from `catalog.csv@056c2727f54149e427bf578908ba5eab4b254c0d`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,7 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [일일 스프라이트 데모 · 눈 성직자](https://shapeweld.com/free-vrm-models/eye-cleric) | `sprite-2d` | PolygonalMind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-eye-cleric-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 화염 술사](https://shapeweld.com/free-vrm-models/pyer-sorcerer) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-flame-sorcerer-128-64.zip) | 2027-01-02 |
 | [Barcelona man with a market bag](https://polyfork.dev/asset/barcelona-man-with-a-market-bag-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-man-with-a-market-bag/barcelona-man-with-a-market-bag.zip) | 2027-01-01 |
 | [Barcelona Old Town Narrow House with Shop](https://polyfork.dev/asset/barcelona-old-town-narrow-176f84) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-old-town-narrow-house-with-shop/barcelona-old-town-narrow-house-with-shop.zip) | 2027-01-01 |
@@ -112,4 +113,3 @@
 | [Communal Longhouse](https://polyfork.dev/asset/communal-longhouse-17f5e9) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/communal-longhouse/communal-longhouse.zip) | 2026-12-31 |
 | [Compact Agave Houseplant](https://polyfork.dev/asset/compact-agave-houseplant-af5f74) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/compact-agave-houseplant/compact-agave-houseplant.zip) | 2026-12-31 |
 | [Concrete Pot](https://polyfork.dev/asset/concrete-pot-842a9a) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/concrete-pot/concrete-pot.zip) | 2026-12-31 |
-| [Contemporary Amsterdam Terrain](https://polyfork.dev/asset/contemporary-amsterdam-terrain-2b9d28) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-amsterdam-terrain/contemporary-amsterdam-terrain.zip) | 2026-12-31 |

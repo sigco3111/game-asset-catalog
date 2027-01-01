@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@895f62abc2ffa6253200295531ec9155c6a5a94b`
+> generated from `catalog.csv@da940922ac28f60c471899bddd5578774c6dd45b`
 
 # 표기가 필요한 에셋 (14쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5831개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5869개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · **14쪽** · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5831개).
+현재 쪽: 400행 (전체 5869개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Hillside White Corrugated Block-Letter Sign](https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24) | Polyfork | CC-BY 4.0 | Hillside White Corrugated Block-Letter Sign by Polyfork (https://polyfork.dev/asset/hillside-white-corrugated-block-c76f24), CC BY 4.0 | 2026-12-17 |
+| [Joy Light Cluster](https://polyfork.dev/asset/joy-light-cluster-3de7eb) | Polyfork | CC-BY 4.0 | Joy Light Cluster by Polyfork (https://polyfork.dev/asset/joy-light-cluster-3de7eb), CC BY 4.0 | 2026-12-17 |
+| [Little City 가이드 일러스트](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/guide) | Derek Yao and contributors | MIT | 저작권 및 MIT 허가 고지 유지: Derek Yao and contributors | 2026-12-17 |
+| [Little City 피아노 OST](https://github.com/sigco3111/littlecity.io/tree/1f4d591ebc1a86f7d9efc63ebe30b4cac388476d/public/music) | Derek Yao and contributors | MIT | 저작권 및 MIT 허가 고지 유지: Derek Yao and contributors | 2026-12-17 |
+| [Neoclassical Stepped Stone Plinth with Bronze Equestrian Monument](https://polyfork.dev/asset/neoclassical-stepped-stone-plinth-64eb97) | Polyfork | CC-BY 4.0 | Neoclassical Stepped Stone Plinth with Bronze Equestrian Monument by Polyfork (https://polyfork.dev/asset/neoclassical-stepped-stone-plinth-64eb97), CC BY 4.0 | 2026-12-17 |
+| [White Hemispherical Modernist Exhibition Dome](https://polyfork.dev/asset/white-hemispherical-modernist-exhibition-5bc217) | Polyfork | CC-BY 4.0 | White Hemispherical Modernist Exhibition Dome by Polyfork (https://polyfork.dev/asset/white-hemispherical-modernist-exhibition-5bc217), CC BY 4.0 | 2026-12-17 |
+| [White Wedge Modernist Auditorium with Red Canopy](https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44) | Polyfork | CC-BY 4.0 | White Wedge Modernist Auditorium with Red Canopy by Polyfork (https://polyfork.dev/asset/white-wedge-modernist-auditorium-16ad44), CC BY 4.0 | 2026-12-17 |
+| [구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces)](https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/licenses/ATTRIBUTION.md) | Adobe (Noto Serif KR) / The Fraunces Project Authors | OFL 1.1 | 각 폰트 저작권 및 OFL 1.1 고지 보존. 글꼴 단독 판매 금지. 수정본은 동일 라이선스. | 2026-12-17 |
+| [구름 어딘가 항구 철물 장식 5종](https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/docs/ASSET_PIPELINE.md#licensing) | georgevibing and contributors | MIT | georgevibing and contributors 저작권 및 MIT 전문 보존 (ZIP 동봉) | 2026-12-17 |
+| [로우 선 클래식 쿠페 (GLB)](https://github.com/lovisdotio/low-sun/blob/c990a08d44588e50762b73651fd08497a9c27fd8/car/coupe.glb) | Lovis Odin | MIT | Copyright (c) 2026 Lovis Odin 및 MIT 전문 보존 | 2026-12-17 |
+| [수목원 로우폴리 다람쥐 (GLB)](https://poly.pizza/m/dQdmcEiCXU3) | Simon Graff | CC-BY 3.0 | Simon Graff, Lowpoly Squirrel, CC BY 3.0 (출처 및 저작자 표시 필수) | 2026-12-17 |
+| [클라우드 랩 볼류메트릭 구름 렌더러](https://github.com/lovisdotio/cloud-lab/tree/ca81df11147cdfc32b9a65cac83fc8c7dc6e5ba3/engine) | Lovis Odin | MIT | Copyright (c) 2026 Lovis Odin 및 MIT 전문 보존 | 2026-12-17 |
+| [Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal](https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e) | Polyfork | CC-BY 4.0 | Hilltop White Robed Sanctuary Statue on Cylindrical Chapel Pedestal by Polyfork (https://polyfork.dev/asset/hilltop-white-robed-sanctuary-93708e), CC BY 4.0 | 2026-12-16 |
+| [Monumental Arched Cast-Iron-and-Glass Railway Terminus](https://polyfork.dev/asset/monumental-arched-cast-iron-7aee74) | Polyfork | CC-BY 4.0 | Monumental Arched Cast-Iron-and-Glass Railway Terminus by Polyfork (https://polyfork.dev/asset/monumental-arched-cast-iron-7aee74), CC BY 4.0 | 2026-12-16 |
+| [Sculptural Multi-Arch White Concrete River Viaduct](https://polyfork.dev/asset/sculptural-multi-arch-white-641710) | Polyfork | CC-BY 4.0 | Sculptural Multi-Arch White Concrete River Viaduct by Polyfork (https://polyfork.dev/asset/sculptural-multi-arch-white-641710), CC BY 4.0 | 2026-12-16 |
+| [Space-Age Crossed Parabolic-Arch Airport Pavilion](https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9) | Polyfork | CC-BY 4.0 | Space-Age Crossed Parabolic-Arch Airport Pavilion by Polyfork (https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9), CC BY 4.0 | 2026-12-16 |
+| [Triple-Domed White Art Deco Hilltop Observatory](https://polyfork.dev/asset/triple-domed-white-art-dfcf04) | Polyfork | CC-BY 4.0 | Triple-Domed White Art Deco Hilltop Observatory by Polyfork (https://polyfork.dev/asset/triple-domed-white-art-dfcf04), CC BY 4.0 | 2026-12-16 |
+| [White Neoclassical Two-Storey Courtyard Civic Palace](https://polyfork.dev/asset/white-neoclassical-two-storey-4ae35b) | Polyfork | CC-BY 4.0 | White Neoclassical Two-Storey Courtyard Civic Palace by Polyfork (https://polyfork.dev/asset/white-neoclassical-two-storey-4ae35b), CC BY 4.0 | 2026-12-16 |
+| [미코노스 아이소메트릭 아일랜드 빌더 엔진 코드 (MIT)](https://github.com/boona13/mykonos-island-voxels) | boona13 | MIT | required (MIT): Copyright (c) 2026 boona13 — 저작권·허가 고지 유지 | 2026-12-16 |
+| [Cinderwatch WebAudio 합성 효과음 31종·환경음·생성형 음악 코드](https://github.com/kevintngo/cinderwatch) | kevintngo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo) | 2026-12-15 |
+| [Cinderwatch 절차적 몬스터 27종·보스 6종·타워 4종 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | kevintngo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo) | 2026-12-15 |
+| [Cinderwatch 절차적 지형·텍스처·바이옴·날씨·이펙트 생성 코드 (three.js)](https://github.com/kevintngo/cinderwatch) | kevintngo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 kevintngo) | 2026-12-15 |
+| [Iron Trail Signpost](https://polyfork.dev/asset/iron-trail-signpost-f85f4f) | Polyfork | CC-BY 4.0 | Iron Trail Signpost by Polyfork (https://polyfork.dev/asset/iron-trail-signpost-f85f4f), CC BY 4.0 | 2026-12-15 |
+| [Overgrown Ruin Wall Run](https://polyfork.dev/asset/overgrown-ruin-wall-run-2a7254) | Polyfork | CC-BY 4.0 | Overgrown Ruin Wall Run by Polyfork (https://polyfork.dev/asset/overgrown-ruin-wall-run-2a7254), CC BY 4.0 | 2026-12-15 |
+| [Round Pet Bed](https://polyfork.dev/asset/round-pet-bed-08831e) | Polyfork | CC-BY 4.0 | Round Pet Bed by Polyfork (https://polyfork.dev/asset/round-pet-bed-08831e), CC BY 4.0 | 2026-12-15 |
+| [Leading Lady, 1930s Costume](https://polyfork.dev/asset/leading-lady-196f04) | Polyfork | CC-BY 4.0 | Leading Lady, 1930s Costume by Polyfork (https://polyfork.dev/asset/leading-lady-196f04), CC BY 4.0 | 2026-12-14 |
+| [Serpentine S-Curved Brise-Soleil Modernist Slab](https://polyfork.dev/asset/serpentine-s-curved-brise-1b2282) | Polyfork | CC-BY 4.0 | Serpentine S-Curved Brise-Soleil Modernist Slab by Polyfork (https://polyfork.dev/asset/serpentine-s-curved-brise-1b2282), CC BY 4.0 | 2026-12-14 |
+| [X-Pylon Twin-Deck Cable-Stayed River Bridge](https://polyfork.dev/asset/x-pylon-twin-deck-504b9d) | Polyfork | CC-BY 4.0 | X-Pylon Twin-Deck Cable-Stayed River Bridge by Polyfork (https://polyfork.dev/asset/x-pylon-twin-deck-504b9d), CC BY 4.0 | 2026-12-14 |
+| [Child](https://polyfork.dev/asset/child-base) | Polyfork | CC-BY 4.0 | Child by Polyfork (https://polyfork.dev/asset/child-base), CC BY 4.0 | 2026-12-13 |
+| [Leafy Branch](https://polyfork.dev/asset/leafy-branch-627a55) | Polyfork | CC-BY 4.0 | Leafy Branch by Polyfork (https://polyfork.dev/asset/leafy-branch-627a55), CC BY 4.0 | 2026-12-13 |
+| [Low Wooden Fence Run](https://polyfork.dev/asset/low-wooden-fence-run-33d96a) | Polyfork | CC-BY 4.0 | Low Wooden Fence Run by Polyfork (https://polyfork.dev/asset/low-wooden-fence-run-33d96a), CC BY 4.0 | 2026-12-13 |
+| [Pet Playpen Run](https://polyfork.dev/asset/pet-playpen-run-638f80) | Polyfork | CC-BY 4.0 | Pet Playpen Run by Polyfork (https://polyfork.dev/asset/pet-playpen-run-638f80), CC BY 4.0 | 2026-12-13 |
+| [Pet Steps](https://polyfork.dev/asset/pet-steps-bcaf7a) | Polyfork | CC-BY 4.0 | Pet Steps by Polyfork (https://polyfork.dev/asset/pet-steps-bcaf7a), CC BY 4.0 | 2026-12-13 |
+| [Standing Rune Stone](https://polyfork.dev/asset/standing-rune-stone-fe9c7e) | Polyfork | CC-BY 4.0 | Standing Rune Stone by Polyfork (https://polyfork.dev/asset/standing-rune-stone-fe9c7e), CC BY 4.0 | 2026-12-13 |
+| [Farm worker with spade](https://polyfork.dev/asset/farm-worker-with-spade-base) | Polyfork | CC-BY 4.0 | Farm worker with spade by Polyfork (https://polyfork.dev/asset/farm-worker-with-spade-base), CC BY 4.0 | 2026-12-12 |
+| [Field Tile](https://polyfork.dev/asset/field-tile-b50daa) | Polyfork | CC-BY 4.0 | Field Tile by Polyfork (https://polyfork.dev/asset/field-tile-b50daa), CC BY 4.0 | 2026-12-12 |
+| [Lattice-Tower Steel Suspension Bridge with Trussed Side Spans](https://polyfork.dev/asset/lattice-tower-steel-suspension-973645) | Polyfork | CC-BY 4.0 | Lattice-Tower Steel Suspension Bridge with Trussed Side Spans by Polyfork (https://polyfork.dev/asset/lattice-tower-steel-suspension-973645), CC BY 4.0 | 2026-12-12 |
+| [Low-Floor City Bus](https://polyfork.dev/asset/low-floor-city-bus-c64301) | Polyfork | CC-BY 4.0 | Low-Floor City Bus by Polyfork (https://polyfork.dev/asset/low-floor-city-bus-c64301), CC BY 4.0 | 2026-12-12 |
 | [Stone-Towered Suspension Bridge](https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f) | Polyfork | CC-BY 4.0 | Stone-Towered Suspension Bridge by Polyfork (https://polyfork.dev/asset/stone-towered-suspension-bridge-cc356f), CC BY 4.0 | 2026-12-12 |
 | [Triangular-to-Round Lattice Broadcast Tower](https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc) | Polyfork | CC-BY 4.0 | Triangular-to-Round Lattice Broadcast Tower by Polyfork (https://polyfork.dev/asset/triangular-to-round-lattice-6d0dcc), CC BY 4.0 | 2026-12-12 |
 | [Delivery Van](https://polyfork.dev/asset/delivery-van-84f155) | Polyfork | CC-BY 4.0 | Delivery Van by Polyfork (https://polyfork.dev/asset/delivery-van-84f155), CC BY 4.0 | 2026-12-11 |
@@ -376,41 +414,3 @@
 | [Wooden Runner Sled](https://polyfork.dev/asset/wooden-runner-sled-30bcc1) | Polyfork | CC-BY 4.0 | Wooden Runner Sled by Polyfork (https://polyfork.dev/asset/wooden-runner-sled-30bcc1), CC BY 4.0 | 2026-11-21 |
 | [2D Pixel Art Retro OS & Horror Icon Pack \| Pixo](https://opengameart.org/content/2d-pixel-art-retro-os-horror-icon-pack-pixo) | Hyperwebster | CC-BY 4.0 | 필수: Hyperwebster (opengameart.org), CC-BY 4.0 | 2026-11-20 |
 | [Activity Icons](https://opengameart.org/content/activity-icons) | StendhalGame | GPL 3.0 | 필수: StendhalGame (opengameart.org), GPL 3.0 | 2026-11-20 |
-| [Afterlight 세리프 웹폰트 3족 (Alegreya·Cinzel)](https://github.com/FriendlyUser/afterlight) | Alegreya Project Authors / Natanael Gama | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-20 |
-| [Ambient Solo Guitar Interludes](https://opengameart.org/content/ambient-solo-guitar-interludes) | SpringySpringo | CC-BY 4.0 | 필수: SpringySpringo (opengameart.org), CC-BY 4.0 | 2026-11-20 |
-| [Battle Drones 바위 타일 텍스처 5종 (심리스 512²)](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
-| [Battle Drones 유닛·건물 아이콘 28종+변형](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
-| [Battle Drones 키아트 (가로·세로 2종)](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
-| [Battle Drones 페인티드 지형 맵 7종 (알베도 타일)](https://github.com/simonw/battledrones) | Battle Drones authors (simonw) | Apache-2.0 | required (Apache-2.0): 저작권·라이선스 고지와 변경 표기 유지 (Battle Drones authors, simonw/battledrones) | 2026-11-20 |
-| [Cadle WebAudio 합성 음향 엔진](https://github.com/Humpalumps/Cadle) | Ian Cadle (Humpalumps) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Ian Cadle) | 2026-11-20 |
-| [Clay Wine Jar](https://polyfork.dev/asset/clay-wine-jar-8eea26) | Polyfork | CC-BY 4.0 | Clay Wine Jar by Polyfork (https://polyfork.dev/asset/clay-wine-jar-8eea26), CC BY 4.0 | 2026-11-20 |
-| [Cold Boot 인하우스 생성 음성 484파일](https://github.com/rossinek/cold-boot) | rossinek (Cold Boot) | 알 수 없음 | 권장(미확인): rossinek (github.com/rossinek/cold-boot) | 2026-11-20 |
-| [Cold Boot 토마스 3D 머리 (Lee Perry-Smith 스캔)](https://github.com/rossinek/cold-boot) | Lee Perry-Smith (Infinite Realities) | CC-BY 3.0 | 필수: Tomas's head is based on "Infinite, 3D Head Scan" by Lee Perry-Smith (www.ir-ltd.net), licensed CC BY 3.0, modified | 2026-11-20 |
-| [Concrete Echo FPS 프롭 3D 모델 24종+Soldier](https://github.com/Rikinshah787/Game-Fable-5.2) | Rikinshah787 | 알 수 없음 | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) | 2026-11-20 |
-| [Concrete Echo 콘크리트·플라스터 PBR 텍스처 6쌍](https://github.com/Rikinshah787/Game-Fable-5.2) | Rikinshah787 | 알 수 없음 | 권장(미확인): Rikinshah787 (github.com/Rikinshah787/Game-Fable-5.2) | 2026-11-20 |
-| [Dark ARPG UI](https://opengameart.org/content/dark-arpg-ui) | vault13dweller | CC-BY 4.0 | 필수: vault13dweller (opengameart.org), CC-BY 4.0 | 2026-11-20 |
-| [everyday-game 절차적 3D 코드 11종 (Three.js)](https://github.com/zhgarylu/everyday-game) | zhgarylu | 알 수 없음 | 권장(미확인): zhgarylu (github.com/zhgarylu/everyday-game) | 2026-11-20 |
-| [Fire Arena](https://polyfork.dev/asset/fire-arena-e2e3ef) | Polyfork | CC-BY 4.0 | Fire Arena by Polyfork (https://polyfork.dev/asset/fire-arena-e2e3ef), CC BY 4.0 | 2026-11-20 |
-| [Fruit Icon Pack](https://opengameart.org/content/fruit-icon-pack) | Moku | CC-BY 3.0 | 필수: Moku (opengameart.org), CC-BY 3.0 | 2026-11-20 |
-| [Graveyard Shift 키아트 (밤비 내리는 주유소 좀비)](https://github.com/ethanplusai/zombies) | ethanplusai | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 ethanplusai) | 2026-11-20 |
-| [Han Weapon Rack](https://polyfork.dev/asset/han-weapon-rack-b51a33) | Polyfork | CC-BY 4.0 | Han Weapon Rack by Polyfork (https://polyfork.dev/asset/han-weapon-rack-b51a33), CC BY 4.0 | 2026-11-20 |
-| [Iron Standing Brazier](https://polyfork.dev/asset/iron-standing-brazier-89d117) | Polyfork | CC-BY 4.0 | Iron Standing Brazier by Polyfork (https://polyfork.dev/asset/iron-standing-brazier-89d117), CC BY 4.0 | 2026-11-20 |
-| [Klarbase 절차적 섬 월드 생성 코드](https://github.com/TanmoyP/klarbase) | TanmoyP and Klarbase contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 TanmoyP and Klarbase contributors) | 2026-11-20 |
-| [LANTERNFALL 절차적 3D RPG 코드 17종](https://github.com/loktar00/lanternfall) | loktar00 | 알 수 없음 | 권장(미확인): loktar00 (github.com/loktar00/lanternfall) | 2026-11-20 |
-| [Opening the Window for Some Fresh Air](https://opengameart.org/content/opening-the-window-for-some-fresh-air) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-20 |
-| [Ox Cart](https://polyfork.dev/asset/ox-cart-c12bca) | Polyfork | CC-BY 4.0 | Ox Cart by Polyfork (https://polyfork.dev/asset/ox-cart-c12bca), CC BY 4.0 | 2026-11-20 |
-| [Papertrails 종이 질감 텍스처 9종](https://github.com/xikhar/papertrails) | xikhar (Shikhar) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Shikhar) | 2026-11-20 |
-| [Papertrails 종이오리기 아트 아틀라스 3종](https://github.com/xikhar/papertrails) | xikhar (Shikhar) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Shikhar) | 2026-11-20 |
-| [Papertrails 팝업북 3D 모델 (타일·여행자)](https://github.com/xikhar/papertrails) | xikhar (Shikhar) | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Shikhar) | 2026-11-20 |
-| [pixelfx](https://github.com/patch-gg/pixelfx) | Patch | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Patch, Hugo Duprez) | 2026-11-20 |
-| [Pocket Soccer 3D 경기 효과음·해설 음성 14종](https://github.com/ShaunPrice/soccer-3d) | ShaunPrice | 알 수 없음 | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) | 2026-11-20 |
-| [Pocket Soccer 3D 타이틀 아트워크·앱 아이콘](https://github.com/ShaunPrice/soccer-3d) | ShaunPrice | 알 수 없음 | 권장(미확인): ShaunPrice (github.com/ShaunPrice/soccer-3d) | 2026-11-20 |
-| [Pushback Tug](https://polyfork.dev/asset/pushback-tug-8eab46) | Polyfork | CC-BY 4.0 | Pushback Tug by Polyfork (https://polyfork.dev/asset/pushback-tug-8eab46), CC BY 4.0 | 2026-11-20 |
-| [Runway Tile](https://polyfork.dev/asset/runway-tile-9a2808) | Polyfork | CC-BY 4.0 | Runway Tile by Polyfork (https://polyfork.dev/asset/runway-tile-9a2808), CC BY 4.0 | 2026-11-20 |
-| [Sci-Fi Icons Collection](https://opengameart.org/content/sci-fi-icons-collection) | FlexUnit | CC-BY 4.0 | 필수: FlexUnit (opengameart.org), CC-BY 4.0 | 2026-11-20 |
-| [Shipping Label Printer](https://polyfork.dev/asset/shipping-label-printer-ba8a6a) | Polyfork | CC-BY 4.0 | Shipping Label Printer by Polyfork (https://polyfork.dev/asset/shipping-label-printer-ba8a6a), CC BY 4.0 | 2026-11-20 |
-| [Silkworm Tray Rack](https://polyfork.dev/asset/silkworm-tray-rack-bf6067) | Polyfork | CC-BY 4.0 | Silkworm Tray Rack by Polyfork (https://polyfork.dev/asset/silkworm-tray-rack-bf6067), CC BY 4.0 | 2026-11-20 |
-| [Silly Song 1](https://opengameart.org/content/silly-song-1) | mla | CC-BY 4.0 | 필수: mla (opengameart.org), CC-BY 4.0 | 2026-11-20 |
-| [Sometimes I Feel Like I'm Stuck in Limbo](https://opengameart.org/content/sometimes-i-feel-like-im-stuck-in-limbo) | purrplecat | CC-BY 4.0 | 필수: purrplecat (opengameart.org), CC-BY 4.0 | 2026-11-20 |
-| [Stake Palisade Run](https://polyfork.dev/asset/stake-palisade-run-548617) | Polyfork | CC-BY 4.0 | Stake Palisade Run by Polyfork (https://polyfork.dev/asset/stake-palisade-run-548617), CC BY 4.0 | 2026-11-20 |
-| [Starember Field Procedural Character Toolkit](https://github.com/weit0529/gamedemo_by_Fable5.2) | weit0529 | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 weit0529) | 2026-11-20 |

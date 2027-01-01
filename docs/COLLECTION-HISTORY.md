@@ -1,3 +1,159 @@
+### AUTO-20270101-09 자동 수집 등록 (38팩, 2027-01-01 09:34 KST)
+
+- 팩: Barcelona Old Town Narrow House with Shop (slug barcelona-old-town-narrow-house-with-shop), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-old-town-narrow-176f84
+- 저장: assets-3d-polyfork barcelona-old-town-narrow-house-with-shop/barcelona-old-town-narrow-house-with-shop.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crown (a4a427) (slug crown-a4a427), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crown-a4a427
+- 저장: assets-3d-polyfork crown-a4a427/crown-a4a427.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cruiser and Longboard (slug cruiser-and-longboard), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cruiser-and-longboard-b3d081
+- 저장: assets-3d-polyfork cruiser-and-longboard/cruiser-and-longboard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crying Mask (slug crying-mask), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crying-mask-a47fcb
+- 저장: assets-3d-polyfork crying-mask/crying-mask.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crypt Flagstone Floor (slug crypt-flagstone-floor), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crypt-flagstone-floor-b86b1a
+- 저장: assets-3d-polyfork crypt-flagstone-floor/crypt-flagstone-floor.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crypt Grave Markers (slug crypt-grave-markers), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crypt-grave-markers-8fd1ef
+- 저장: assets-3d-polyfork crypt-grave-markers/crypt-grave-markers.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crypt Well Head (slug crypt-well-head), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crypt-well-head-d368f3
+- 저장: assets-3d-polyfork crypt-well-head/crypt-well-head.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal-Antlered Spectral Stag (slug crystal-antlered-spectral-stag), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/spectral-stag-d19dc1
+- 저장: assets-3d-polyfork crystal-antlered-spectral-stag/crystal-antlered-spectral-stag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal Chandelier (slug crystal-chandelier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-chandelier-55d279
+- 저장: assets-3d-polyfork crystal-chandelier/crystal-chandelier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal Cluster (slug crystal-cluster), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-cluster-624138
+- 저장: assets-3d-polyfork crystal-cluster/crystal-cluster.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal Cluster (78f2d7) (slug crystal-cluster-78f2d7), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-cluster-78f2d7
+- 저장: assets-3d-polyfork crystal-cluster-78f2d7/crystal-cluster-78f2d7.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal dragon (slug crystal-dragon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-dragon-base
+- 저장: assets-3d-polyfork crystal-dragon/crystal-dragon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal dragonling (slug crystal-dragonling), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-dragonling-base
+- 저장: assets-3d-polyfork crystal-dragonling/crystal-dragonling.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal Sceptre (slug crystal-sceptre), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-sceptre-3cd2c1
+- 저장: assets-3d-polyfork crystal-sceptre/crystal-sceptre.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal Shard (slug crystal-shard), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-shard-9e0a83
+- 저장: assets-3d-polyfork crystal-shard/crystal-shard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal Spire Tower (slug crystal-spire-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-spire-tower-5da467
+- 저장: assets-3d-polyfork crystal-spire-tower/crystal-spire-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal-Veined Slab (slug crystal-veined-slab), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-veined-slab-375a56
+- 저장: assets-3d-polyfork crystal-veined-slab/crystal-veined-slab.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Crystal Wall Sconce (slug crystal-wall-sconce), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/crystal-wall-sconce-f2e5d1
+- 저장: assets-3d-polyfork crystal-wall-sconce/crystal-wall-sconce.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: CT Scanner Gantry (slug ct-scanner-gantry), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ct-scanner-gantry-2032b8
+- 저장: assets-3d-polyfork ct-scanner-gantry/ct-scanner-gantry.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cube (slug cube), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cube-1565ea
+- 저장: assets-3d-polyfork cube/cube.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cube House Module (slug cube-house-module), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cube-house-module-a9b8e8
+- 저장: assets-3d-polyfork cube-house-module/cube-house-module.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cueca Handkerchief (slug cueca-handkerchief), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cueca-handkerchief-8a9e28
+- 저장: assets-3d-polyfork cueca-handkerchief/cueca-handkerchief.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cueca Musician (slug cueca-musician), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cueca-musician-d71a2e
+- 저장: assets-3d-polyfork cueca-musician/cueca-musician.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cult Statue of the Goddess of Wisdom (slug cult-statue-of-the-goddess-of-wisdom), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cult-statue-of-the-e6dab1
+- 저장: assets-3d-polyfork cult-statue-of-the-goddess-of-wisdom/cult-statue-of-the-goddess-of-wisdom.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cupcake (slug cupcake), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cupcake-827a79
+- 저장: assets-3d-polyfork cupcake/cupcake.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Curb Strip (slug curb-strip), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curb-strip-28e992
+- 저장: assets-3d-polyfork curb-strip/curb-strip.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Curbside Dining Shed (slug curbside-dining-shed), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curbside-dining-shed-606329
+- 저장: assets-3d-polyfork curbside-dining-shed/curbside-dining-shed.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Curbside Mailbox (slug curbside-mailbox), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curbside-mailbox-0e0736
+- 저장: assets-3d-polyfork curbside-mailbox/curbside-mailbox.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Curtain Panel (slug curtain-panel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curtain-panel-ee2ed9
+- 저장: assets-3d-polyfork curtain-panel/curtain-panel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Curtain Wall Facade Bay (slug curtain-wall-facade-bay), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curtain-wall-facade-bay-37ca55
+- 저장: assets-3d-polyfork curtain-wall-facade-bay/curtain-wall-facade-bay.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Curved Panel (slug curved-panel), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curved-panel-97d28a
+- 저장: assets-3d-polyfork curved-panel/curved-panel.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Curved Track (slug curved-track), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/curved-track-819ec6
+- 저장: assets-3d-polyfork curved-track/curved-track.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cushion (slug cushion), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cushion-121479
+- 저장: assets-3d-polyfork cushion/cushion.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cut Amethyst (slug cut-amethyst), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-amethyst-494337
+- 저장: assets-3d-polyfork cut-amethyst/cut-amethyst.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cut Diamond (slug cut-diamond), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-diamond-1fd38b
+- 저장: assets-3d-polyfork cut-diamond/cut-diamond.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Cut Emerald (slug cut-emerald), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-emerald-74d180
+- 저장: assets-3d-polyfork cut-emerald/cut-emerald.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Singapore HDB Shops with Flats Above (slug singapore-hdb-shops-with-flats-above), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/singapore-hdb-shops-with-018d07
+- 저장: assets-3d-polyfork singapore-hdb-shops-with-flats-above/singapore-hdb-shops-with-flats-above.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 팩: Trastevere House with Trattoria, Rome (slug trastevere-house-with-trattoria-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/trastevere-house-with-trattoria-1234b9
+- 저장: assets-3d-polyfork trastevere-house-with-trattoria-rome/trastevere-house-with-trattoria-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11065→11103, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### A116 자체 제작 등록 (1팩, 2027-01-01 KST)
 
 - 팩: Live2D 관절 인형 3종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객 (slug live2d-rigs), 라이선스: MIT, 제작자: sigco3111 (자체 제작)

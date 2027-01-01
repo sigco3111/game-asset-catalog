@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@74722255b4d6d477b3b43fca4a7bd2ca5181afa0`
+> generated from `catalog.csv@ecd7a450edcb4ad3daa7bd0593e39d55ade4a334`
 
 # 표기가 필요한 에셋 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5910개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5948개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · **11쪽** · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5910개).
+현재 쪽: 400행 (전체 5948개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX 온담시 · 햇살 공동 텃밭](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R18) | 2026-12-29 |
+| [공공AX 온담시 · 햇살 장독대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N16) | 2026-12-29 |
+| [공공AX 온담시 · 햇솔 마을 전력 저장함](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R09) | 2026-12-29 |
+| [공공AX 온담시 · 햇솔 바람발전기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R01) | 2026-12-29 |
+| [공공AX 온담시 · 햇솔 배터리 나눔소](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R06) | 2026-12-29 |
+| [공공AX 온담시 · 햇솔 에너지체험관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R02.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R02) | 2026-12-29 |
+| [공공AX 온담시 · 행사용 이동 앰프와 무선 마이크](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U14.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U14) | 2026-12-29 |
+| [공공AX 온담시 · 행사장 물품 보관대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U09) | 2026-12-29 |
+| [공공AX 온담시 · 행사장 접이식 탁자](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/M02.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, M02) | 2026-12-29 |
+| [공공AX 온담시 · 행성 보행등](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL09) | 2026-12-29 |
+| [공공AX 온담시 · 화면 전환 레버와 4채널 중계 스위처](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X19.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X19) | 2026-12-29 |
+| [공공AX 온담시 · 화장실 방향 안내판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/E01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, E01) | 2026-12-29 |
+| [공공AX 온담시 · 환경미화 손수레](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J23.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J23) | 2026-12-29 |
+| [공공AX 온담시 · 환승 통로 방향판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F13.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F13) | 2026-12-29 |
+| [공공AX 온담시 · 황동 눈금 회전 지구본](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/V18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, V18) | 2026-12-29 |
+| [공공AX 온담시 · 회의록 속기석과 녹음 장비](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X12) | 2026-12-29 |
+| [공공AX 온담시 · 회전 간행물 진열대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C03) | 2026-12-29 |
+| [공공AX 온담시 · 회전 업무 의자](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A22.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A22) | 2026-12-29 |
+| [공공AX 온담시 · 회전 진료 스툴](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D06) | 2026-12-29 |
+| [공공AX 온담시 · 회전 카메라 스마트폴](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H15.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H15) | 2026-12-29 |
+| [공공AX 온담시 · 회전식 주간 식단과 제철 재료 안내판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W23.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W23) | 2026-12-29 |
+| [공공AX 온담시 · 횡단보도 사거리](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H02.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H02) | 2026-12-29 |
+| [Anime Pilot 코드로 만든 아니메 캐릭터 (툰 셰이딩·눈·스프링)](https://github.com/andrewtdiz/anime-pilot) | Andrew DiZenzo | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Andrew DiZenzo) | 2026-12-28 |
+| [Arc de Triomphe, Paris](https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c) | Polyfork | CC-BY 4.0 | Arc de Triomphe, Paris by Polyfork (https://polyfork.dev/asset/arc-de-triomphe-paris-7c4f3c), CC BY 4.0 | 2026-12-28 |
+| [Avenida Paulista Office Tower](https://polyfork.dev/asset/avenida-paulista-office-tower-41edda) | Polyfork | CC-BY 4.0 | Avenida Paulista Office Tower by Polyfork (https://polyfork.dev/asset/avenida-paulista-office-tower-41edda), CC BY 4.0 | 2026-12-28 |
+| [Bay Broadcaster Headquarters with Silver Sphere, Odaiba](https://polyfork.dev/asset/bay-broadcaster-headquarters-with-d926d5) | Polyfork | CC-BY 4.0 | Bay Broadcaster Headquarters with Silver Sphere, Odaiba by Polyfork (https://polyfork.dev/asset/bay-broadcaster-headquarters-with-d926d5), CC BY 4.0 | 2026-12-28 |
+| [Beijing 1990s Point-Block Tower](https://polyfork.dev/asset/beijing-1990s-point-block-ff0f80) | Polyfork | CC-BY 4.0 | Beijing 1990s Point-Block Tower by Polyfork (https://polyfork.dev/asset/beijing-1990s-point-block-ff0f80), CC BY 4.0 | 2026-12-28 |
+| [Beijing Articulated City Bus](https://polyfork.dev/asset/beijing-articulated-city-bus-78dc34) | Polyfork | CC-BY 4.0 | Beijing Articulated City Bus by Polyfork (https://polyfork.dev/asset/beijing-articulated-city-bus-78dc34), CC BY 4.0 | 2026-12-28 |
+| [Beijing Financial Street Office](https://polyfork.dev/asset/beijing-financial-street-office-0adaf4) | Polyfork | CC-BY 4.0 | Beijing Financial Street Office by Polyfork (https://polyfork.dev/asset/beijing-financial-street-office-0adaf4), CC BY 4.0 | 2026-12-28 |
+| [Beijing Hutong Courtyard House](https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162) | Polyfork | CC-BY 4.0 | Beijing Hutong Courtyard House by Polyfork (https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162), CC BY 4.0 | 2026-12-28 |
+| [Beijing neighbourhood volunteer](https://polyfork.dev/asset/beijing-neighbourhood-volunteer-base) | Polyfork | CC-BY 4.0 | Beijing neighbourhood volunteer by Polyfork (https://polyfork.dev/asset/beijing-neighbourhood-volunteer-base), CC BY 4.0 | 2026-12-28 |
+| [Beijing pupil in school tracksuit](https://polyfork.dev/asset/beijing-pupil-in-school-tracksuit-base) | Polyfork | CC-BY 4.0 | Beijing pupil in school tracksuit by Polyfork (https://polyfork.dev/asset/beijing-pupil-in-school-tracksuit-base), CC BY 4.0 | 2026-12-28 |
+| [Beijing Street Name Sign](https://polyfork.dev/asset/beijing-street-name-sign-fe7e1d) | Polyfork | CC-BY 4.0 | Beijing Street Name Sign by Polyfork (https://polyfork.dev/asset/beijing-street-name-sign-fe7e1d), CC BY 4.0 | 2026-12-28 |
+| [Beijing Subway Train Car](https://polyfork.dev/asset/beijing-subway-train-car-dfc958) | Polyfork | CC-BY 4.0 | Beijing Subway Train Car by Polyfork (https://polyfork.dev/asset/beijing-subway-train-car-dfc958), CC BY 4.0 | 2026-12-28 |
+| [Beijing Two-Tone City Taxi](https://polyfork.dev/asset/beijing-two-tone-city-14dca6) | Polyfork | CC-BY 4.0 | Beijing Two-Tone City Taxi by Polyfork (https://polyfork.dev/asset/beijing-two-tone-city-14dca6), CC BY 4.0 | 2026-12-28 |
+| [Berliner Dom, Berlin Cathedral](https://polyfork.dev/asset/berliner-dom-berlin-cathedral-5de94d) | Polyfork | CC-BY 4.0 | Berliner Dom, Berlin Cathedral by Polyfork (https://polyfork.dev/asset/berliner-dom-berlin-cathedral-5de94d), CC BY 4.0 | 2026-12-28 |
+| [Black-and-Yellow Porteno City Taxi](https://polyfork.dev/asset/black-and-yellow-porteno-81ef81) | Polyfork | CC-BY 4.0 | Black-and-Yellow Porteno City Taxi by Polyfork (https://polyfork.dev/asset/black-and-yellow-porteno-81ef81), CC BY 4.0 | 2026-12-28 |
+| [Bolshoi Theatre, Moscow](https://polyfork.dev/asset/bolshoi-theatre-moscow-38e599) | Polyfork | CC-BY 4.0 | Bolshoi Theatre, Moscow by Polyfork (https://polyfork.dev/asset/bolshoi-theatre-moscow-38e599), CC BY 4.0 | 2026-12-28 |
 | [Cairo Metro Station Entrance](https://polyfork.dev/asset/cairo-metro-station-entrance-350a2f) | Polyfork | CC-BY 4.0 | Cairo Metro Station Entrance by Polyfork (https://polyfork.dev/asset/cairo-metro-station-entrance-350a2f), CC BY 4.0 | 2026-12-28 |
 | [Cairo White Microbus](https://polyfork.dev/asset/cairo-white-microbus-d1fd4f) | Polyfork | CC-BY 4.0 | Cairo White Microbus by Polyfork (https://polyfork.dev/asset/cairo-white-microbus-d1fd4f), CC BY 4.0 | 2026-12-28 |
 | [Cairo White Taxi](https://polyfork.dev/asset/cairo-white-taxi-fd99e2) | Polyfork | CC-BY 4.0 | Cairo White Taxi by Polyfork (https://polyfork.dev/asset/cairo-white-taxi-fd99e2), CC BY 4.0 | 2026-12-28 |
@@ -376,41 +414,3 @@
 | [Horothyme Herb](https://opengameart.org/content/horothyme-herb) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/horothyme-herb | 2026-12-26 |
 | [Horse of Spring](https://opengameart.org/content/horse-of-spring-0) | lancelot\_gao | CC-BY 3.0 | required: lancelot\_gao (OpenGameArt) https://opengameart.org/content/horse-of-spring-0 | 2026-12-26 |
 | [House](https://opengameart.org/content/house-1) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/house-1 | 2026-12-26 |
-| [House broken lowpoly](https://opengameart.org/content/house-broken-lowpoly) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-broken-lowpoly | 2026-12-26 |
-| [House lowpoly fbx](https://opengameart.org/content/house-lowpoly-fbx) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-lowpoly-fbx | 2026-12-26 |
-| [hunting bow and arrow](https://opengameart.org/content/hunting-bow-and-arrow) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/hunting-bow-and-arrow | 2026-12-26 |
-| [Hutong Sightseeing Pedicab](https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763) | Polyfork | CC-BY 4.0 | Hutong Sightseeing Pedicab by Polyfork (https://polyfork.dev/asset/hutong-sightseeing-pedicab-f43763), CC BY 4.0 | 2026-12-26 |
-| [Jungle guide](https://polyfork.dev/asset/jungle-guide-base) | Polyfork | CC-BY 4.0 | Jungle guide by Polyfork (https://polyfork.dev/asset/jungle-guide-base), CC BY 4.0 | 2026-12-26 |
-| [kitchen](https://opengameart.org/content/kitchen) | PaoloBalog | CC-BY 3.0 | required: PaoloBalog (OpenGameArt) https://opengameart.org/content/kitchen | 2026-12-26 |
-| [Lionguard Shield](https://opengameart.org/content/lionguard-shield) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/lionguard-shield | 2026-12-26 |
-| [Little Brown Bird](https://opengameart.org/content/little-brown-bird) | Commander\_Corvus | CC-BY 3.0 | required: Commander\_Corvus (OpenGameArt) https://opengameart.org/content/little-brown-bird | 2026-12-26 |
-| [Little House](https://opengameart.org/content/little-house) | Diskette96 | CC-BY 3.0 | required: Diskette96 (OpenGameArt) https://opengameart.org/content/little-house | 2026-12-26 |
-| [Low Poly AKM](https://opengameart.org/content/low-poly-akm) | 8tibGames | CC-BY 3.0 | required: 8tibGames (OpenGameArt) https://opengameart.org/content/low-poly-akm | 2026-12-26 |
-| [Low Poly Cactus](https://opengameart.org/content/low-poly-cactus) | GoldenThumbs | CC-BY 3.0 | required: GoldenThumbs (OpenGameArt) https://opengameart.org/content/low-poly-cactus | 2026-12-26 |
-| [Low Poly House #1 Empty Inside](https://opengameart.org/content/low-poly-house-1-empty-inside) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/low-poly-house-1-empty-inside | 2026-12-26 |
-| [Low Poly Treasure Chest](https://opengameart.org/content/low-poly-treasure-chest) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/low-poly-treasure-chest | 2026-12-26 |
-| [Low Poly Trim Sheet Asset Collection](https://opengameart.org/content/low-poly-trim-sheet-asset-collection) | OivaK | CC-BY 3.0 | required: OivaK (OpenGameArt) https://opengameart.org/content/low-poly-trim-sheet-asset-collection | 2026-12-26 |
-| [Low Spec Buck + Frankie](https://opengameart.org/content/low-spec-buck-frankie) | pistachio | CC-BY 3.0 | required: pistachio (OpenGameArt) https://opengameart.org/content/low-spec-buck-frankie | 2026-12-26 |
-| [Mapocho Pedestrian Footbridge](https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954) | Polyfork | CC-BY 4.0 | Mapocho Pedestrian Footbridge by Polyfork (https://polyfork.dev/asset/mapocho-pedestrian-footbridge-934954), CC BY 4.0 | 2026-12-26 |
-| [Medieval Houses](https://opengameart.org/content/medieval-houses) | Glitch Squirrel | CC-BY 3.0 | required: Glitch Squirrel (OpenGameArt) https://opengameart.org/content/medieval-houses | 2026-12-26 |
-| [Mini Ninja 1](https://opengameart.org/content/mini-ninja-1) | TMPxyz | CC-BY 3.0 | required: TMPxyz (OpenGameArt) https://opengameart.org/content/mini-ninja-1 | 2026-12-26 |
-| [More Spaceships](https://opengameart.org/content/more-spaceships) | Unnamed | CC-BY 3.0 | required: Unnamed (OpenGameArt) https://opengameart.org/content/more-spaceships | 2026-12-26 |
-| [Nailgun](https://opengameart.org/content/nailgun) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/nailgun | 2026-12-26 |
-| [Nine-Headed Hydra](https://polyfork.dev/asset/nine-headed-hydra-def8bf) | Polyfork | CC-BY 4.0 | Nine-Headed Hydra by Polyfork (https://polyfork.dev/asset/nine-headed-hydra-def8bf), CC BY 4.0 | 2026-12-26 |
-| [Old Dungeon Characters](https://opengameart.org/content/old-dungeon-characters) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/old-dungeon-characters | 2026-12-26 |
-| [Old props](https://opengameart.org/content/old-props) | Septh | CC-BY 3.0 | required: Septh (OpenGameArt) https://opengameart.org/content/old-props | 2026-12-26 |
-| [Old Table / Desk](https://opengameart.org/content/old-table-desk) | 3dbabylon | CC-BY 3.0 | required: 3dbabylon (OpenGameArt) https://opengameart.org/content/old-table-desk | 2026-12-26 |
-| [Orcish Helm](https://opengameart.org/content/orcish-helm) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/orcish-helm | 2026-12-26 |
-| [Party-Wall Apartment Block](https://polyfork.dev/asset/party-wall-apartment-block-cafb97) | Polyfork | CC-BY 4.0 | Party-Wall Apartment Block by Polyfork (https://polyfork.dev/asset/party-wall-apartment-block-cafb97), CC BY 4.0 | 2026-12-26 |
-| [Path to the house (road. way. route. driveway.)](https://opengameart.org/content/path-to-the-house-road-way-route-driveway) | twochch | CC-BY 3.0 | required: twochch (OpenGameArt) https://opengameart.org/content/path-to-the-house-road-way-route-driveway | 2026-12-26 |
-| [Phoenix Sword](https://opengameart.org/content/phoenix-sword) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/phoenix-sword | 2026-12-26 |
-| [Pipe Wrench](https://opengameart.org/content/pipe-wrench) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/pipe-wrench | 2026-12-26 |
-| [Pixel futuristic soldier](https://opengameart.org/content/pixel-futuristic-soldier) | Danimal | CC-BY 3.0 | required: Danimal (OpenGameArt) https://opengameart.org/content/pixel-futuristic-soldier | 2026-12-26 |
-| [Queen](https://polyfork.dev/asset/queen-base) | Polyfork | CC-BY 4.0 | Queen by Polyfork (https://polyfork.dev/asset/queen-base), CC BY 4.0 | 2026-12-26 |
-| [Raphsod Wyvern (Spaceship)](https://opengameart.org/content/raphsod-wyvern-spaceship) | sossinay | CC-BY 3.0 | required: sossinay (OpenGameArt) https://opengameart.org/content/raphsod-wyvern-spaceship | 2026-12-26 |
-| [Red King](https://opengameart.org/content/red-king) | Dmitry.Porotnikov | CC-BY 3.0 | required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/red-king | 2026-12-26 |
-| [Rifle-mounted electric shock](https://opengameart.org/content/rifle-mounted-electric-shock) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/rifle-mounted-electric-shock | 2026-12-26 |
-| [Rio City Bus](https://polyfork.dev/asset/rio-city-bus-3b7ebf) | Polyfork | CC-BY 4.0 | Rio City Bus by Polyfork (https://polyfork.dev/asset/rio-city-bus-3b7ebf), CC BY 4.0 | 2026-12-26 |
-| [RoboPK20](https://opengameart.org/content/robopk20) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/robopk20 | 2026-12-26 |
-| [Room and Hallway](https://opengameart.org/content/room-and-hallway) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/room-and-hallway | 2026-12-26 |
-| [Saguaro Cactus Model](https://opengameart.org/content/saguaro-cactus-model) | BJZilberman | CC-BY 3.0 | required: BJZilberman (OpenGameArt) https://opengameart.org/content/saguaro-cactus-model | 2026-12-26 |

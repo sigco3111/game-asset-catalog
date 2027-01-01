@@ -1,22 +1,60 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@74722255b4d6d477b3b43fca4a7bd2ca5181afa0`
+> generated from `catalog.csv@ecd7a450edcb4ad3daa7bd0593e39d55ade4a334`
 
 # 3D 모델 모음 (22쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **8963개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **9001개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · [13쪽](category-model-3d-13.md) · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · **22쪽** · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 8963개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 9001개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Fan 3D Model (Uncomplete)](https://opengameart.org/content/fan-3d-model-uncomplete) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/fan-3d-model-uncomplete/fan-3d-model-uncomplete.zip) | 2026-11-19 |
+| [Fantasy Sword](https://opengameart.org/content/fantasy-sword-0) | `model-3d` | TCCDev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/fantasy-sword-0/fantasy-sword-0.zip) | 2026-11-19 |
+| [Fantasy tombstone](https://opengameart.org/content/fantasy-tombstone) | `model-3d` | DREAM\_SEARCH\_REPEAT | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-fantasy-tombstone/fantasy-tombstone.zip) | 2026-11-19 |
+| [Feminine Humanoid base mesh](https://opengameart.org/content/feminine-humanoid-base-mesh) | `model-3d` | GoldenThumbs | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/feminine-humanoid-base-mesh/feminine-humanoid-base-mesh.zip) | 2026-11-19 |
+| [Flathead Screwdriver](https://opengameart.org/content/flathead-screwdriver) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/flathead-screwdriver/flathead-screwdriver.zip) | 2026-11-19 |
+| [Free Fantasy Medieval Town Props Unity Assets low-poly 3D model](https://opengameart.org/content/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model) | `model-3d` | EmacEArt | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model/free-fantasy-medieval-town-props-unity-assets-low-poly-3d-model.zip) | 2026-11-19 |
+| [Game console](https://opengameart.org/content/game-console) | `model-3d` | Radiance | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/game-console/game-console.zip) | 2026-11-19 |
+| [Gems](https://opengameart.org/content/gems) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/gems/gems.zip) | 2026-11-19 |
+| [Genie](https://opengameart.org/content/genie) | `model-3d` | Teh\_Bucket | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/genie/genie.zip) | 2026-11-19 |
+| [Gnarly Tools](https://opengameart.org/content/gnarly-tools) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/gnarly-tools/gnarly-tools.zip) | 2026-11-19 |
+| [Hammer](https://opengameart.org/content/hammer-5) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/hammer-5/hammer-5.zip) | 2026-11-19 |
+| [Harvester Truck in C&C Tiberian Sun style](https://opengameart.org/content/harvester-truck-in-cc-tiberian-sun-style) | `model-3d` | 32kda | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/harvester-truck-in-cc-tiberian-sun-style/harvester-truck-in-cc-tiberian-sun-style.zip) | 2026-11-19 |
+| [Health and Mana Potion](https://opengameart.org/content/health-and-mana-potion) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/health-and-mana-potion/health-and-mana-potion.zip) | 2026-11-19 |
+| [High Poly Trash Can (Stylise)](https://opengameart.org/content/high-poly-trash-can-stylise) | `model-3d` | pikachufan25 | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/high-poly-trash-can-stylise/high-poly-trash-can-stylise.zip) | 2026-11-19 |
+| [High-rise building model](https://opengameart.org/content/high-rise-building-model) | `model-3d` | Radiance | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/high-rise-building-model/high-rise-building-model.zip) | 2026-11-19 |
+| [Human basaemeshes](https://opengameart.org/content/human-basaemeshes) | `model-3d` | thehumbug | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/human-basaemeshes/human-basaemeshes.zip) | 2026-11-19 |
+| [Laptop](https://opengameart.org/content/laptop-1) | `model-3d` | Klooverice | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/laptop-1/laptop-1.zip) | 2026-11-19 |
+| [Lightning Pump Action Rifle](https://opengameart.org/content/lightning-pump-action-rifle) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-lightning-pump-action-rifle/lightning-pump-action-rifle.zip) | 2026-11-19 |
+| [low poly canon](https://opengameart.org/content/low-poly-canon) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-canon/low-poly-canon.zip) | 2026-11-19 |
+| [Low Poly Chess Set v2](https://opengameart.org/content/low-poly-chess-set-v2) | `model-3d` | gubbins | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-chess-set-v2/low-poly-chess-set-v2.zip) | 2026-11-19 |
+| [Low Poly Chuveiro (Brazilian Electric Shower)](https://opengameart.org/content/low-poly-chuveiro-brazilian-electric-shower) | `model-3d` | cosmac | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-chuveiro-brazilian-electric-shower/low-poly-chuveiro-brazilian-electric-shower.zip) | 2026-11-19 |
+| [Low Poly Honey Bun 3D](https://opengameart.org/content/low-poly-honey-bun-3d) | `model-3d` | WarmHoneyBun | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-honey-bun-3d/low-poly-honey-bun-3d.zip) | 2026-11-19 |
+| [Low Poly Speaker](https://opengameart.org/content/low-poly-speaker) | `model-3d` | cosmac | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-speaker/low-poly-speaker.zip) | 2026-11-19 |
+| [Low-poly Crossbow](https://opengameart.org/content/low-poly-crossbow) | `model-3d` | Lamoot | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-crossbow/low-poly-crossbow.zip) | 2026-11-19 |
+| [Low-Poly Lighthouse Scene](https://opengameart.org/content/low-poly-lighthouse-scene) | `model-3d` | ultr4vis1tor | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-lighthouse-scene/low-poly-lighthouse-scene.zip) | 2026-11-19 |
+| [Low-poly plants](https://opengameart.org/content/low-poly-plants) | `model-3d` | Lamoot | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-plants/low-poly-plants.zip) | 2026-11-19 |
+| [Low-poly trees, stumps, branches](https://opengameart.org/content/low-poly-trees-stumps-branches) | `model-3d` | Lamoot | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/low-poly-trees-stumps-branches/low-poly-trees-stumps-branches.zip) | 2026-11-19 |
+| [Low-res pistol](https://opengameart.org/content/low-res-pistol) | `model-3d` | arcade\_b | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-low-res-pistol/low-res-pistol.zip) | 2026-11-19 |
+| [Lowpoly pixelart Gatling Gun, Tank and Grass Terrain](https://opengameart.org/content/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain) | `model-3d` | soyGus | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain/lowpoly-pixelart-gatling-gun-tank-and-grass-terrain.zip) | 2026-11-19 |
+| [Lowpoly Shoe](https://opengameart.org/content/lowpoly-shoe) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/lowpoly-shoe/lowpoly-shoe.zip) | 2026-11-19 |
+| [Ludo](https://opengameart.org/content/ludo-0) | `model-3d` | Lyricsz | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/ludo-0/ludo-0.zip) | 2026-11-19 |
+| [Medieval Props textured](https://opengameart.org/content/medieval-props-textured) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/medieval-props-textured/medieval-props-textured.zip) | 2026-11-19 |
+| [Mine Cart Set](https://opengameart.org/content/mine-cart-set) | `model-3d` | Clint Bellanger | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/mine-cart-set/mine-cart-set.zip) | 2026-11-19 |
+| [Mk2 Grenade](https://opengameart.org/content/mk2-grenade) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-mk2-grenade/mk2-grenade.zip) | 2026-11-19 |
+| [N64 Lasers](https://opengameart.org/content/n64-lasers) | `model-3d` | n64guy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/n64-lasers/n64-lasers.zip) | 2026-11-19 |
+| [N64 Potions](https://opengameart.org/content/n64-potions) | `model-3d` | n64guy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/n64-potions/n64-potions.zip) | 2026-11-19 |
+| [N64 Sign](https://opengameart.org/content/n64-sign) | `model-3d` | n64guy | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/n64-sign/n64-sign.zip) | 2026-11-19 |
+| [Objects in a house](https://opengameart.org/content/objects-in-a-house) | `model-3d` | TiZeta | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/objects-in-a-house/objects-in-a-house.zip) | 2026-11-19 |
 | [Old Baseball](https://opengameart.org/content/old-baseball) | `model-3d` | LonesomeDucky | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/pack-old-baseball/old-baseball.zip) | 2026-11-19 |
 | [Old book](https://opengameart.org/content/old-book) | `model-3d` | Aare | CC-BY 3.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/old-book/old-book.zip) | 2026-11-19 |
 | [Old canon](https://opengameart.org/content/old-canon) | `model-3d` | tbbk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-2/raw/main/old-canon/old-canon.zip) | 2026-11-19 |
@@ -379,41 +417,3 @@
 | [Pirate Sword (Animated)](https://opengameart.org/content/pirate-sword-animated) | `model-3d` | Drummyfish | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.30/pirate-sword-animated.zip) | 2026-11-04 |
 | [Plastic Barrel Pack](https://opengameart.org/content/plastic-barrel-pack) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/plastic-barrel-pack.zip) | 2026-11-04 |
 | [Potion Bottle](https://opengameart.org/content/potion-bottle-0) | `model-3d` | Grahhhhh | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/potion-bottle-0.zip) | 2026-11-04 |
-| [Potions](https://opengameart.org/content/potions-6) | `model-3d` | inmysights | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.22/potions-6.zip) | 2026-11-04 |
-| [QueChan](https://opengameart.org/content/quechan) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.29/quechan.zip) | 2026-11-04 |
-| [Rabbit](https://opengameart.org/content/rabbit-0) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/rabbit-0.zip) | 2026-11-04 |
-| [Racing Assets v1](https://opengameart.org/content/racing-assets-v1) | `model-3d` | AnthonyMyers | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.15/racing-assets-v1.zip) | 2026-11-04 |
-| [Realtime Rancher's 3D Model Pack](https://opengameart.org/content/realtime-ranchers-3d-model-pack) | `model-3d` | Iconoclast | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.27/realtime-ranchers-3d-model-pack.zip) | 2026-11-04 |
-| [Retro Medieval Kit](https://opengameart.org/content/retro-medieval-kit) | `model-3d` | genderfreak | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.26/retro-medieval-kit.zip) | 2026-11-04 |
-| [Rigged Horse](https://opengameart.org/content/rigged-horse) | `model-3d` | Iconoclast | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.13/rigged-horse.zip) | 2026-11-04 |
-| [Rocks](https://opengameart.org/content/rocks-0) | `model-3d` | 불명 (OGA 계정 삭제됨) | CC0 | X | X | 2개 분할 | 2026-11-04 |
-| [Rocks 02](https://opengameart.org/content/rocks-02) | `model-3d` | vk | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/rocks-02.zip) | 2026-11-04 |
-| [Rocks 03](https://opengameart.org/content/rocks-03) | `model-3d` | Delirius | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/rocks-03.zip) | 2026-11-04 |
-| [Rooster (Animated)](https://opengameart.org/content/rooster-animated) | `model-3d` | abdolama | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/rooster-animated.zip) | 2026-11-04 |
-| [RPG Item collection 1](https://opengameart.org/content/rpg-item-collection-1) | `model-3d` | Lee Davis | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/rpg-item-collection-1.zip) | 2026-11-04 |
-| [RPG Item collection 2](https://opengameart.org/content/rpg-item-collection-2) | `model-3d` | RmateHadi | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.17/rpg-item-collection-2.zip) | 2026-11-04 |
-| [RPG Item collection 3](https://opengameart.org/content/rpg-item-collection-3) | `model-3d` | Starry Skydancer | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.18/rpg-item-collection-3.zip) | 2026-11-04 |
-| [Sci-fi environment pack](https://opengameart.org/content/sci-fi-environment-pack) | `model-3d` | Aspecty | CC0 | X | X | 2개 분할 | 2026-11-04 |
-| [Sci-fi soldier](https://opengameart.org/content/sci-fi-soldier) | `model-3d` | josepharaoh99 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/sci-fi-soldier.zip) | 2026-11-04 |
-| [SciFi Girl](https://opengameart.org/content/scifi-girl) | `model-3d` | DeadDog | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.20/scifi-girl.zip) | 2026-11-04 |
-| [Scrolls](https://opengameart.org/content/scrolls-0) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/scrolls-0.zip) | 2026-11-04 |
-| [SENTRY-2 (Sentry Bot Mark 2)](https://opengameart.org/content/sentry-2-sentry-bot-mark-2) | `model-3d` | bart | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.25/sentry-2-sentry-bot-mark-2.zip) | 2026-11-04 |
-| [Shipyard](https://opengameart.org/content/shipyard) | `model-3d` | farcodev | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.28/shipyard.zip) | 2026-11-04 |
-| [Shipyard v0.4 customizable spaceships](https://opengameart.org/content/shipyard-v04-customizable-spaceships) | `model-3d` | Clint Bellanger | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.21/shipyard-v04-customizable-spaceships.zip) | 2026-11-04 |
-| [Short Sword](https://opengameart.org/content/short-sword-0) | `model-3d` | Bogart VGM | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.29/short-sword-0.zip) | 2026-11-04 |
-| [Simple Cat](https://opengameart.org/content/simple-cat) | `model-3d` | Puffolotti | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.32/simple-cat.zip) | 2026-11-04 |
-| [Skeleton Outlaw 3D Character](https://opengameart.org/content/skeleton-outlaw-3d-character) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.30/skeleton-outlaw-3d-character.zip) | 2026-11-04 |
-| [Skeleton with rig](https://opengameart.org/content/skeleton-with-rig) | `model-3d` | rudy85 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/skeleton-with-rig.zip) | 2026-11-04 |
-| [Skull prop](https://opengameart.org/content/skull-prop) | `model-3d` | Teirdalin Shadowfall | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.29/skull-prop.zip) | 2026-11-04 |
-| [Starship Corvette](https://opengameart.org/content/starship-corvette) | `model-3d` | Sindwiller | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/starship-corvette.zip) | 2026-11-04 |
-| [Stone coffin](https://opengameart.org/content/stone-coffin) | `model-3d` | yd | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.19/stone-coffin.zip) | 2026-11-04 |
-| [Stylish plants](https://opengameart.org/content/stylish-plants) | `model-3d` | Skorpio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/stylish-plants.zip) | 2026-11-04 |
-| [Suburb Asset pt1](https://opengameart.org/content/suburb-asset-pt1) | `model-3d` | asenqualia | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.11/suburb-asset-pt1.zip) | 2026-11-04 |
-| [Superpowers assets 3D stuff](https://opengameart.org/content/superpowers-assets-3d-stuff) | `model-3d` | Snabisch | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/superpowers-assets-3d-stuff.zip) | 2026-11-04 |
-| [Tiby 3D rigged model](https://opengameart.org/content/tiby-3d-rigged-model) | `model-3d` | bambooman | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.23/tiby-3d-rigged-model.zip) | 2026-11-04 |
-| [Tiny weeds](https://opengameart.org/content/tiny-weeds) | `model-3d` | Bonsaiheldin | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.12/tiny-weeds.zip) | 2026-11-04 |
-| [Tiny weeds 2](https://opengameart.org/content/tiny-weeds-2) | `model-3d` | Duion2 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/tiny-weeds-2.zip) | 2026-11-04 |
-| [Tiny weeds 3](https://opengameart.org/content/tiny-weeds-3) | `model-3d` | riidom | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.10/tiny-weeds-3.zip) | 2026-11-04 |
-| [Treasure Chest](https://opengameart.org/content/treasure-chest-3) | `model-3d` | cdoty | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.16/treasure-chest-3.zip) | 2026-11-04 |
-| [Treasure Pack](https://opengameart.org/content/treasure-pack) | `model-3d` | ? | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.19/treasure-pack.zip) | 2026-11-04 |
-| [tree](https://opengameart.org/content/tree-5) | `model-3d` | AnyRPG | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly/releases/download/v8.24/tree-5.zip) | 2026-11-04 |

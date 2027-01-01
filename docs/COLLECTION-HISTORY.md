@@ -1,3 +1,159 @@
+### AUTO-20270102-07 자동 수집 등록 (38팩, 2027-01-02 07:15 KST)
+
+- 팩: Columbus Monument, Barcelona (slug columbus-monument-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/columbus-monument-barcelona-f59245
+- 저장: assets-3d-polyfork columbus-monument-barcelona/columbus-monument-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Combat infantry soldier (slug combat-infantry-soldier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/combat-infantry-soldier-base
+- 저장: assets-3d-polyfork combat-infantry-soldier/combat-infantry-soldier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Contemporary Barcelona Terrain (slug contemporary-barcelona-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-barcelona-terrain-6dfd4e
+- 저장: assets-3d-polyfork contemporary-barcelona-terrain/contemporary-barcelona-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Contemporary Dubai Terrain (slug contemporary-dubai-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-dubai-terrain-1837c3
+- 저장: assets-3d-polyfork contemporary-dubai-terrain/contemporary-dubai-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Contemporary Singapore Terrain (slug contemporary-singapore-terrain), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/contemporary-singapore-terrain-17f2ed
+- 저장: assets-3d-polyfork contemporary-singapore-terrain/contemporary-singapore-terrain.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Counterbalance Forklift (slug counterbalance-forklift), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/counterbalance-forklift-0a64f1
+- 저장: assets-3d-polyfork counterbalance-forklift/counterbalance-forklift.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cut Fir in a Bucket (slug cut-fir-in-a-bucket), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-fir-in-a-21d18a
+- 저장: assets-3d-polyfork cut-fir-in-a-bucket/cut-fir-in-a-bucket.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cut-open drum planter (slug cut-open-drum-planter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-open-drum-planter-7c42e7
+- 저장: assets-3d-polyfork cut-open-drum-planter/cut-open-drum-planter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cut Palm Frond Bundle (slug cut-palm-frond-bundle), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-palm-frond-bundle-175ef3
+- 저장: assets-3d-polyfork cut-palm-frond-bundle/cut-palm-frond-bundle.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cut Ruby (slug cut-ruby), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-ruby-3ded3a
+- 저장: assets-3d-polyfork cut-ruby/cut-ruby.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cut Sapphire (slug cut-sapphire), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cut-sapphire-04ba83
+- 저장: assets-3d-polyfork cut-sapphire/cut-sapphire.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cycad (slug cycad), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cycad-05ad50
+- 저장: assets-3d-polyfork cycad/cycad.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cyclamen (slug cyclamen), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cyclamen-c2b7c7
+- 저장: assets-3d-polyfork cyclamen/cyclamen.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cycle Rack With Bikes (slug cycle-rack-with-bikes), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cycle-rack-with-bikes-7ad796
+- 저장: assets-3d-polyfork cycle-rack-with-bikes/cycle-rack-with-bikes.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cycle Shelter (slug cycle-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cycle-shelter-714b16
+- 저장: assets-3d-polyfork cycle-shelter/cycle-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cyclist (slug cyclist), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cyclist-base
+- 저장: assets-3d-polyfork cyclist/cyclist.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cylinder (slug cylinder), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cylinder-07aa46
+- 저장: assets-3d-polyfork cylinder/cylinder.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Cylindrical Quiver (slug cylindrical-quiver), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cylindrical-quiver-04c344
+- 저장: assets-3d-polyfork cylindrical-quiver/cylindrical-quiver.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Czech Hedgehog (slug czech-hedgehog), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/czech-hedgehog-d77ae5
+- 저장: assets-3d-polyfork czech-hedgehog/czech-hedgehog.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: d10 Ten-Sided Die (slug d10-ten-sided-die), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/d10-ten-sided-die-c3b2d7
+- 저장: assets-3d-polyfork d10-ten-sided-die/d10-ten-sided-die.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: d12 Twelve-Sided Die (slug d12-twelve-sided-die), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/d12-twelve-sided-die-20ae99
+- 저장: assets-3d-polyfork d12-twelve-sided-die/d12-twelve-sided-die.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: d20 Twenty-Sided Die (slug d20-twenty-sided-die), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/d20-twenty-sided-die-038f10
+- 저장: assets-3d-polyfork d20-twenty-sided-die/d20-twenty-sided-die.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: d4 Crystal Shard Die (slug d4-crystal-shard-die), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/d4-crystal-shard-die-860fd9
+- 저장: assets-3d-polyfork d4-crystal-shard-die/d4-crystal-shard-die.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: d4 Pyramid Die (slug d4-pyramid-die), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/d4-pyramid-die-54812c
+- 저장: assets-3d-polyfork d4-pyramid-die/d4-pyramid-die.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: d6 Numeral Die (slug d6-numeral-die), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/d6-numeral-die-315b3a
+- 저장: assets-3d-polyfork d6-numeral-die/d6-numeral-die.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: d8 Eight-Sided Die (slug d8-eight-sided-die), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/d8-eight-sided-die-1901f7
+- 저장: assets-3d-polyfork d8-eight-sided-die/d8-eight-sided-die.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Dai Pai Dong Street Kitchen, Hong Kong (slug dai-pai-dong-street-kitchen-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dai-pai-dong-street-2fe698
+- 저장: assets-3d-polyfork dai-pai-dong-street-kitchen-hong-kong/dai-pai-dong-street-kitchen-hong-kong.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Daihachiguruma Hand Cart (slug daihachiguruma-hand-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/daihachiguruma-hand-cart-c026f3
+- 저장: assets-3d-polyfork daihachiguruma-hand-cart/daihachiguruma-hand-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Daimyo Lord (slug daimyo-lord), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/daimyo-lord-78364a
+- 저장: assets-3d-polyfork daimyo-lord/daimyo-lord.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Damaged Time Core (slug damaged-time-core), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/damaged-time-core-2fbf9b
+- 저장: assets-3d-polyfork damaged-time-core/damaged-time-core.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Dandelion (slug dandelion), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dandelion-ff19ee
+- 저장: assets-3d-polyfork dandelion/dandelion.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Dandelion Seed (slug dandelion-seed), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dandelion-seed-c6a8b7
+- 저장: assets-3d-polyfork dandelion-seed/dandelion-seed.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Dao Scabbard (slug dao-scabbard), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dao-scabbard-56203c
+- 저장: assets-3d-polyfork dao-scabbard/dao-scabbard.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Data Tablet (slug data-tablet), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/data-tablet-cbbc3e
+- 저장: assets-3d-polyfork data-tablet/data-tablet.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Data Tablet (de5ac6) (slug data-tablet-de5ac6), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/data-tablet-de5ac6
+- 저장: assets-3d-polyfork data-tablet-de5ac6/data-tablet-de5ac6.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Dawn Redwood (slug dawn-redwood), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dawn-redwood-001c29
+- 저장: assets-3d-polyfork dawn-redwood/dawn-redwood.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Hong Kong Harbour Ferry Pier (slug hong-kong-harbour-ferry-pier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/hong-kong-harbour-ferry-7a4be2
+- 저장: assets-3d-polyfork hong-kong-harbour-ferry-pier/hong-kong-harbour-ferry-pier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 팩: Venetian Brick Tower, Montjuic, Barcelona (slug venetian-brick-tower-montjuic-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81
+- 저장: assets-3d-polyfork venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11156→11194, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270102-01 자동 수집 등록 (38팩, 2027-01-02 01:07 KST)
 
 - 팩: 1 Queen's Road Central, Hong Kong (slug 1-queen-s-road-central-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork

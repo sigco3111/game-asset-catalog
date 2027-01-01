@@ -1,3 +1,159 @@
+### AUTO-20270102-01 자동 수집 등록 (38팩, 2027-01-02 01:07 KST)
+
+- 팩: 1 Queen's Road Central, Hong Kong (slug 1-queen-s-road-central-hong-kong), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/1-queen-s-road-aab609
+- 저장: assets-3d-polyfork 1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: 63 Building, Seoul (slug 63-building-seoul), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/63-building-seoul-4497cd
+- 저장: assets-3d-polyfork 63-building-seoul/63-building-seoul.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Air Plant (slug air-plant), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/air-plant-1d5814
+- 저장: assets-3d-polyfork air-plant/air-plant.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Amsterdam Canal Bridge (slug amsterdam-canal-bridge), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-canal-bridge-d2420b
+- 저장: assets-3d-polyfork amsterdam-canal-bridge/amsterdam-canal-bridge.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Amsterdam Canal House (slug amsterdam-canal-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-canal-house-13522b
+- 저장: assets-3d-polyfork amsterdam-canal-house/amsterdam-canal-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Amsterdam Houseboat (slug amsterdam-houseboat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/amsterdam-houseboat-da7e4f
+- 저장: assets-3d-polyfork amsterdam-houseboat/amsterdam-houseboat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Anthurium (slug anthurium), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/anthurium-22c586
+- 저장: assets-3d-polyfork anthurium/anthurium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Arc de Triomf, Barcelona (slug arc-de-triomf-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/arc-de-triomf-barcelona-d763f3
+- 저장: assets-3d-polyfork arc-de-triomf-barcelona/arc-de-triomf-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Army cook (slug army-cook), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/army-cook-base
+- 저장: assets-3d-polyfork army-cook/army-cook.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona 1970s Chamfered Corner Flats over Supermarket (slug barcelona-1970s-chamfered-corner-flats-over-supermarket), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-1970s-chamfered-corner-5b6150
+- 저장: assets-3d-polyfork barcelona-1970s-chamfered-corner-flats-over-supermarket/barcelona-1970s-chamfered-corner-flats-over-supermarket.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona Bus Stop Shelter (slug barcelona-bus-stop-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-bus-stop-shelter-8e5eef
+- 저장: assets-3d-polyfork barcelona-bus-stop-shelter/barcelona-bus-stop-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona Corner House with Bodega (slug barcelona-corner-house-with-bodega), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-corner-house-with-bad1b6
+- 저장: assets-3d-polyfork barcelona-corner-house-with-bodega/barcelona-corner-house-with-bodega.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona Eixample House with Shops and Added Storeys (slug barcelona-eixample-house-with-shops-and-added-storeys), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-eixample-house-with-972d93
+- 저장: assets-3d-polyfork barcelona-eixample-house-with-shops-and-added-storeys/barcelona-eixample-house-with-shops-and-added-storeys.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona Marble Street Name Plaque (slug barcelona-marble-street-name-plaque), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-marble-street-name-60160d
+- 저장: assets-3d-polyfork barcelona-marble-street-name-plaque/barcelona-marble-street-name-plaque.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona Metro Entrance (slug barcelona-metro-entrance), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-metro-entrance-eb30f2
+- 저장: assets-3d-polyfork barcelona-metro-entrance/barcelona-metro-entrance.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona Poblenou Innovation District Office (slug barcelona-poblenou-innovation-district-office), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-poblenou-innovation-district-aadbe8
+- 저장: assets-3d-polyfork barcelona-poblenou-innovation-district-office/barcelona-poblenou-innovation-district-office.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Barcelona Street Recycling Container (slug barcelona-street-recycling-container), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/barcelona-street-recycling-container-07bcbc
+- 저장: assets-3d-polyfork barcelona-street-recycling-container/barcelona-street-recycling-container.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Bomb disposal technician (slug bomb-disposal-technician), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bomb-disposal-technician-base
+- 저장: assets-3d-polyfork bomb-disposal-technician/bomb-disposal-technician.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Bondi Icebergs Pool and Club, Sydney (slug bondi-icebergs-pool-and-club-sydney), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/bondi-icebergs-pool-and-a75d44
+- 저장: assets-3d-polyfork bondi-icebergs-pool-and-club-sydney/bondi-icebergs-pool-and-club-sydney.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Boston Fern (slug boston-fern), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/boston-fern-25a4ac
+- 저장: assets-3d-polyfork boston-fern/boston-fern.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Caladium (slug caladium), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/caladium-2807d1
+- 저장: assets-3d-polyfork caladium/caladium.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Cape Sundew (slug cape-sundew), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cape-sundew-db08b1
+- 저장: assets-3d-polyfork cape-sundew/cape-sundew.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Cast net fisherman (slug cast-net-fisherman-n-base), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cast-net-fisherman-base
+- 저장: assets-3d-polyfork cast-net-fisherman-n-base/cast-net-fisherman-n-base.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago Black Steel and Glass Tower (slug chicago-black-steel-and-glass-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-black-steel-and-fbd499
+- 저장: assets-3d-polyfork chicago-black-steel-and-glass-tower/chicago-black-steel-and-glass-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago Brick Two-Flat (slug chicago-brick-two-flat), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-brick-two-flat-fbd83a
+- 저장: assets-3d-polyfork chicago-brick-two-flat/chicago-brick-two-flat.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago Bungalow (slug chicago-bungalow), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-bungalow-da853e
+- 저장: assets-3d-polyfork chicago-bungalow/chicago-bungalow.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago Corner Tavern with Turret Bay (slug chicago-corner-tavern-with-turret-bay), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-corner-tavern-with-c7e5ad
+- 저장: assets-3d-polyfork chicago-corner-tavern-with-turret-bay/chicago-corner-tavern-with-turret-bay.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago Courtyard Apartment Building (slug chicago-courtyard-apartment-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-courtyard-apartment-building-22943f
+- 저장: assets-3d-polyfork chicago-courtyard-apartment-building/chicago-courtyard-apartment-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago CTA Bus Stop Shelter (slug chicago-cta-bus-stop-shelter), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-cta-bus-stop-e23a5f
+- 저장: assets-3d-polyfork chicago-cta-bus-stop-shelter/chicago-cta-bus-stop-shelter.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago Greystone (slug chicago-greystone), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-greystone-7d9a91
+- 저장: assets-3d-polyfork chicago-greystone/chicago-greystone.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago Hot Dog Stand (slug chicago-hot-dog-stand), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-hot-dog-stand-e7740e
+- 저장: assets-3d-polyfork chicago-hot-dog-stand/chicago-hot-dog-stand.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago New-Build Three-Flat Condos (slug chicago-new-build-three-flat-condos), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-new-build-three-883256
+- 저장: assets-3d-polyfork chicago-new-build-three-flat-condos/chicago-new-build-three-flat-condos.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Chicago School Loop Office Building (slug chicago-school-loop-office-building), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-school-loop-office-918af4
+- 저장: assets-3d-polyfork chicago-school-loop-office-building/chicago-school-loop-office-building.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Circus Maximus of Imperial Rome (slug circus-maximus-of-imperial-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/circus-maximus-of-imperial-c9ce2c
+- 저장: assets-3d-polyfork circus-maximus-of-imperial-rome/circus-maximus-of-imperial-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Classic Italian Scooter, 1960s (slug classic-italian-scooter-1960s), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/classic-italian-scooter-1960s-f41fe3
+- 저장: assets-3d-polyfork classic-italian-scooter-1960s/classic-italian-scooter-1960s.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Collserola Communications Tower, Barcelona (slug collserola-communications-tower-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/collserola-communications-tower-barcelona-d0dd09
+- 저장: assets-3d-polyfork collserola-communications-tower-barcelona/collserola-communications-tower-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Ghillie suit sniper (slug ghillie-suit-sniper), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/ghillie-suit-sniper-base
+- 저장: assets-3d-polyfork ghillie-suit-sniper/ghillie-suit-sniper.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 팩: Montjuic Castle, Barcelona (slug montjuic-castle-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/montjuic-castle-barcelona-fbd421
+- 저장: assets-3d-polyfork montjuic-castle-barcelona/montjuic-castle-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11114→11152, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270101-16 자동 수집 등록 (3팩, 2027-01-01 16:40 KST)
 
 - 팩: Dubai Ghaf Tree (slug dubai-ghaf-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork

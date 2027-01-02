@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@1244306f829e2ab0f6426d560169105d2e2aeec5`
+> generated from `catalog.csv@e0101a7930c1b7a55ccd9c4fc516dbcde5cfe7a7`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -58,6 +58,7 @@
 | [일일 스프라이트 데모 · 눈 성직자](https://shapeweld.com/free-vrm-models/eye-cleric) | `sprite-2d` | PolygonalMind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-eye-cleric-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 두꼬리 상인](https://shapeweld.com/free-vrm-models/two-tails) | `sprite-2d` | 0xded150f6c599b08950919cfb0b97516b6235a36b / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-two-tail-trader-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 야행 백작](https://shapeweld.com/free-vrm-models/vladi) | `sprite-2d` | 0xded150f6c599b08950919cfb0b97516b6235a36b / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-night-count-128-64.zip) | 2027-01-02 |
+| [일일 스프라이트 데모 · 여관 주인](https://shapeweld.com/free-vrm-models/eugenia) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-tavern-keeper-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 화염 술사](https://shapeweld.com/free-vrm-models/pyer-sorcerer) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-flame-sorcerer-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 황야 늑대인간](https://shapeweld.com/free-vrm-models/buffedwolf) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-moor-wolf-128-64.zip) | 2027-01-02 |
 | [1 Queen's Road Central, Hong Kong](https://polyfork.dev/asset/1-queen-s-road-aab609) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/1-queen-s-road-central-hong-kong/1-queen-s-road-central-hong-kong.zip) | 2027-01-01 |
@@ -112,4 +113,3 @@
 | [Crystal dragonling](https://polyfork.dev/asset/crystal-dragonling-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-dragonling/crystal-dragonling.zip) | 2027-01-01 |
 | [Crystal Sceptre](https://polyfork.dev/asset/crystal-sceptre-3cd2c1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-sceptre/crystal-sceptre.zip) | 2027-01-01 |
 | [Crystal Shard](https://polyfork.dev/asset/crystal-shard-9e0a83) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-shard/crystal-shard.zip) | 2027-01-01 |
-| [Crystal Spire Tower](https://polyfork.dev/asset/crystal-spire-tower-5da467) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-spire-tower/crystal-spire-tower.zip) | 2027-01-01 |

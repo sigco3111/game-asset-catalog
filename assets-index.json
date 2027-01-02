@@ -1,8 +1,49 @@
 {
   "schema": 1,
-  "generated_from": "catalog.csv@1244306f829e2ab0f6426d560169105d2e2aeec5",
-  "count": 11197,
+  "generated_from": "catalog.csv@e0101a7930c1b7a55ccd9c4fc516dbcde5cfe7a7",
+  "count": 11198,
   "assets": [
+    {
+      "id": "assets-2d-daily-sprites/일일-스프라이트-데모-여관-주인",
+      "name": "일일 스프라이트 데모 · 여관 주인",
+      "repo": "assets-2d-daily-sprites",
+      "file": "daily-sprite-tavern-keeper-128-64.zip",
+      "type": "2D 스프라이트",
+      "category": "sprite-2d",
+      "tags": [
+        "daily sprite demo",
+        "tavern-keeper",
+        "2d",
+        "sprite",
+        "8-direction",
+        "128px",
+        "64px",
+        "픽셀",
+        "캐릭터",
+        "8방향"
+      ],
+      "effect_kind": [],
+      "author": "[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b] / 일일 스프라이트 데모",
+      "source_url": "https://shapeweld.com/free-vrm-models/eugenia",
+      "license": "CC0",
+      "license_note": null,
+      "license_family": "cc0",
+      "attribution": "optional: [VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b]; 모델과 모션 출처는 팩 CREDITS.txt 참고",
+      "attribution_required": false,
+      "ai_generated": false,
+      "added": "2027-01-02",
+      "added_at": "2027-01-02T18:09:12+09:00",
+      "notes": "3D 캐릭터의 8방향 픽셀 렌더. 한 ZIP에 128px 기본판·64px 게임용, 해상도마다 10개 동작 PNG와 메타데이터 JSON, 출처·라이선스 포함. 원본 GLB 없음.",
+      "preview": "daily-sprite-tavern-keeper-preview.png",
+      "download_path": "daily-sprite-tavern-keeper-128-64.zip",
+      "download_url": "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-tavern-keeper-128-64.zip",
+      "download_urls": [
+        "https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-tavern-keeper-128-64.zip"
+      ],
+      "sample": null,
+      "multipart": false,
+      "split_parts": []
+    },
     {
       "id": "assets-2d-daily-sprites/일일-스프라이트-데모-야행-백작",
       "name": "일일 스프라이트 데모 · 야행 백작",

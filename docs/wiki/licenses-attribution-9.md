@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@691f60262f56856b250ddd7e6c15706dab766082`
+> generated from `catalog.csv@b43b9eaef6fa2dba8d42c20d4e074d97c2982bcd`
 
 # 표기가 필요한 에셋 (9쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5948개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5951개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · **9쪽** · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5948개).
+현재 쪽: 400행 (전체 5951개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX Tripo · 스튜디오 H86 밀크티 히메컷](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-190.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-190) | 2026-12-29 |
+| [공공AX Tripo · 스튜디오 H87 자수정 롱 웨이브](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-185.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-185) | 2026-12-29 |
+| [공공AX Tripo · 스튜디오 H88 라일락 브레이드 업두](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-134.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-134) | 2026-12-29 |
 | [공공AX Tripo · 스튜디오 H89 로즈 페탈 롱 보브](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-188.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-188) | 2026-12-29 |
 | [공공AX Tripo · 스튜디오 H90 미드나이트 픽시](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-132.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-132) | 2026-12-29 |
 | [공공AX Tripo · 스튜디오 H91 카라멜 리본 트윈](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-131.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-131) | 2026-12-29 |
@@ -411,6 +414,3 @@
 | [공공AX 온담시 · 바퀴형 현장 발전기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/J17.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, J17) | 2026-12-29 |
 | [공공AX 온담시 · 반납 도서 카트](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C04.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C04) | 2026-12-29 |
 | [공공AX 온담시 · 반달 해상 전망 데크](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O23.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O23) | 2026-12-29 |
-| [공공AX 온담시 · 반려동물 산책 급수대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I16) | 2026-12-29 |
-| [공공AX 온담시 · 발언 마이크와 전자 표결 단말기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X03) | 2026-12-29 |
-| [공공AX 온담시 · 발언 종료를 알리는 탁상 시간계](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/X22.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, X22) | 2026-12-29 |

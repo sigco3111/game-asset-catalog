@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@691f60262f56856b250ddd7e6c15706dab766082`
+> generated from `catalog.csv@b43b9eaef6fa2dba8d42c20d4e074d97c2982bcd`
 
 # 표기가 필요한 에셋 (12쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5948개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5951개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · **12쪽** · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5948개).
+현재 쪽: 400행 (전체 5951개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Horothyme Herb](https://opengameart.org/content/horothyme-herb) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/horothyme-herb | 2026-12-26 |
+| [Horse of Spring](https://opengameart.org/content/horse-of-spring-0) | lancelot\_gao | CC-BY 3.0 | required: lancelot\_gao (OpenGameArt) https://opengameart.org/content/horse-of-spring-0 | 2026-12-26 |
+| [House](https://opengameart.org/content/house-1) | UnkleMikey | CC-BY 3.0 | required: UnkleMikey (OpenGameArt) https://opengameart.org/content/house-1 | 2026-12-26 |
 | [House broken lowpoly](https://opengameart.org/content/house-broken-lowpoly) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-broken-lowpoly | 2026-12-26 |
 | [House lowpoly fbx](https://opengameart.org/content/house-lowpoly-fbx) | knik1985 | CC-BY 3.0 | required: knik1985 (OpenGameArt) https://opengameart.org/content/house-lowpoly-fbx | 2026-12-26 |
 | [hunting bow and arrow](https://opengameart.org/content/hunting-bow-and-arrow) | mute5548 | CC-BY 3.0 | required: mute5548 (OpenGameArt) https://opengameart.org/content/hunting-bow-and-arrow | 2026-12-26 |
@@ -411,6 +414,3 @@
 | [Sakura](https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335) | Víctu | CC-BY 4.0 | Sakura by Víctu (https://sketchfab.com/Victucomacento), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). 원본 모델: https://sketchfab.com/3d-models/sakura-95878b202a624ae88a021fe5ca99b335 | 2026-12-22 |
 | [Small ninja](https://polyfork.dev/asset/small-ninja-base) | Polyfork | CC-BY 4.0 | Small ninja by Polyfork (https://polyfork.dev/asset/small-ninja-base), CC BY 4.0 | 2026-12-22 |
 | [Spiral Relief Urn](https://polyfork.dev/asset/spiral-relief-urn-8a957d) | Polyfork | CC-BY 4.0 | Spiral Relief Urn by Polyfork (https://polyfork.dev/asset/spiral-relief-urn-8a957d), CC BY 4.0 | 2026-12-22 |
-| [Stone Shell Bench](https://polyfork.dev/asset/stone-shell-bench-25a581) | Polyfork | CC-BY 4.0 | Stone Shell Bench by Polyfork (https://polyfork.dev/asset/stone-shell-bench-25a581), CC BY 4.0 | 2026-12-22 |
-| [Strada 도로 소품·자연물 Blender 키트](https://github.com/Leonxlnx/Strada/tree/main/art) | Leonxlnx and Strada contributors | MIT | 원작자 및 MIT 고지 보존 | 2026-12-22 |
-| [WeedsJS 절차적 식생 생성기](https://github.com/maxliebscher/WeedsJS) | maxliebscher | MIT | 원작자 및 MIT 고지 보존 | 2026-12-22 |

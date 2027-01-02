@@ -1,22 +1,25 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@691f60262f56856b250ddd7e6c15706dab766082`
+> generated from `catalog.csv@b43b9eaef6fa2dba8d42c20d4e074d97c2982bcd`
 
 # 3D 모델 모음 (13쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-분류 `model-3d`(3D 모델)에 해당하는 에셋 **9001개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
+분류 `model-3d`(3D 모델)에 해당하는 에셋 **9004개**입니다. 라이브러리에서 보기: [?cat=model-3d](https://sigco3111.github.io/game-asset-catalog/?cat=model-3d)
 
 표 열: 이름(출처 링크) · 분류 · 제작자 · 라이선스 · 표기 필요(O/X) · AI 생성(O/X) · 파일(내려받기 링크 또는 'N개 분할') · 추가일.
 'N개 분할'은 내려받기 주소가 여러 개인 에셋입니다. 모든 주소는 [assets-index.json](../../assets-index.json)의 `download_urls`에 있습니다.
 
 이 목록은 23쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](category-model-3d.md) · [2쪽](category-model-3d-2.md) · [3쪽](category-model-3d-3.md) · [4쪽](category-model-3d-4.md) · [5쪽](category-model-3d-5.md) · [6쪽](category-model-3d-6.md) · [7쪽](category-model-3d-7.md) · [8쪽](category-model-3d-8.md) · [9쪽](category-model-3d-9.md) · [10쪽](category-model-3d-10.md) · [11쪽](category-model-3d-11.md) · [12쪽](category-model-3d-12.md) · **13쪽** · [14쪽](category-model-3d-14.md) · [15쪽](category-model-3d-15.md) · [16쪽](category-model-3d-16.md) · [17쪽](category-model-3d-17.md) · [18쪽](category-model-3d-18.md) · [19쪽](category-model-3d-19.md) · [20쪽](category-model-3d-20.md) · [21쪽](category-model-3d-21.md) · [22쪽](category-model-3d-22.md) · [23쪽](category-model-3d-23.md)
 
-현재 쪽: 400행 (전체 9001개). 정렬: 추가일 내림차순, 같으면 이름순.
+현재 쪽: 400행 (전체 9004개). 정렬: 추가일 내림차순, 같으면 이름순.
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [French bulldog](https://polyfork.dev/asset/french-bulldog-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/french-bulldog/french-bulldog.zip) | 2026-12-22 |
+| [Helicopter](https://opengameart.org/content/helicopter-4) | `model-3d` | z3eus | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-helicopter-4/oga-helicopter-4.zip) | 2026-12-22 |
+| [Jade Pearl Dragon Hoard](https://polyfork.dev/asset/jade-pearl-dragon-hoard-a244e3) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/jade-pearl-dragon-hoard/jade-pearl-dragon-hoard.zip) | 2026-12-22 |
 | [Knight Starter Pack 00](https://opengameart.org/content/knight-starter-pack-00) | `model-3d` | CraftScapeStudio | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/releases/download/oga-knight-starter-pack-00-v1/oga-knight-starter-pack-00.zip) | 2026-12-22 |
 | [Lojenö of Lote (Blender 3.4.1, 3.6, 4.1)](https://opengameart.org/content/lojen%C3%B6-of-lote-blender-341-36-41) | `model-3d` | Djsedj | CC0 | X | X | - | 2026-12-22 |
 | [Low Poly Cart](https://opengameart.org/content/low-poly-cart) | `model-3d` | xTerryx | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-3d-lowpoly-5/raw/main/oga-low-poly-cart/oga-low-poly-cart.zip) | 2026-12-22 |
@@ -414,6 +417,3 @@
 | [A-Frame Cut Tree Rack](https://polyfork.dev/asset/a-frame-cut-tree-7bb743) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/a-frame-cut-tree-rack/a-frame-cut-tree-rack.zip) | 2026-12-18 |
 | [Abandoned Shopping Trolley](https://polyfork.dev/asset/abandoned-shopping-trolley-3de6cb) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/abandoned-shopping-trolley/abandoned-shopping-trolley.zip) | 2026-12-18 |
 | [Above-Ground Pool](https://polyfork.dev/asset/above-ground-pool-95b23e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/above-ground-pool/above-ground-pool.zip) | 2026-12-18 |
-| [Acanthus Clump](https://polyfork.dev/asset/acanthus-clump-822b59) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/acanthus-clump/acanthus-clump.zip) | 2026-12-18 |
-| [Access Control Speedgate](https://polyfork.dev/asset/access-control-speedgate-19705e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/access-control-speedgate/access-control-speedgate.zip) | 2026-12-18 |
-| [Access Ladder](https://polyfork.dev/asset/access-ladder-dcc590) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/access-ladder/access-ladder.zip) | 2026-12-18 |

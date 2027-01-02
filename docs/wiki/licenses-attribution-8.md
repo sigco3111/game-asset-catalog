@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@691f60262f56856b250ddd7e6c15706dab766082`
+> generated from `catalog.csv@b43b9eaef6fa2dba8d42c20d4e074d97c2982bcd`
 
 # 표기가 필요한 에셋 (8쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5948개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5951개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · **8쪽** · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5948개).
+현재 쪽: 400행 (전체 5951개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [NVIDIA SimReady · tireTool\_tire\_changer\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
+| [NVIDIA SimReady · tireTool\_tire\_changer\_b01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
+| [NVIDIA SimReady · tireTool\_tire\_changer\_c01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · toilet\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · tool\_clamp\_c01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
 | [NVIDIA SimReady · tool\_cutting\_hobbyknife\_a01](https://huggingface.co/datasets/nvidia/simready-assets) | NVIDIA SimReady | CC-BY 4.0 | NVIDIA SimReady Assets (CC BY 4.0), GLB 변환·압축 CodePawl/simready-glb (원본 https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-29 |
@@ -411,6 +414,3 @@
 | [공공AX Tripo · 스튜디오 H83 실버 리본 트윈](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-189.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-189) | 2026-12-29 |
 | [공공AX Tripo · 스튜디오 H84 코랄 하트 보브](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-193.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-193) | 2026-12-29 |
 | [공공AX Tripo · 스튜디오 H85 꽃장식 청록 포니](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-191.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-191) | 2026-12-29 |
-| [공공AX Tripo · 스튜디오 H86 밀크티 히메컷](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-190.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-190) | 2026-12-29 |
-| [공공AX Tripo · 스튜디오 H87 자수정 롱 웨이브](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-185.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-185) | 2026-12-29 |
-| [공공AX Tripo · 스튜디오 H88 라일락 브레이드 업두](https://github.com/obundh/public-ax-assets/releases/download/v1.1.0/TRIPO-134.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, TRIPO-134) | 2026-12-29 |

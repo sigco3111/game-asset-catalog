@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@691f60262f56856b250ddd7e6c15706dab766082`
+> generated from `catalog.csv@b43b9eaef6fa2dba8d42c20d4e074d97c2982bcd`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -13,6 +13,9 @@
 
 | 이름 | 분류 | 제작자 | 라이선스 | 표기 필요 | AI 생성 | 파일 | 추가일 |
 |---|---|---|---|---|---|---|---|
+| [Aqueduct Ruin Section, Roman Campagna](https://polyfork.dev/asset/aqueduct-ruin-section-roman-30ac87) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/aqueduct-ruin-section-roman-campagna/aqueduct-ruin-section-roman-campagna.zip) | 2027-01-02 |
+| [Baths of Caracalla, Rome](https://polyfork.dev/asset/baths-of-caracalla-rome-bdfd68) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/baths-of-caracalla-rome/baths-of-caracalla-rome.zip) | 2027-01-02 |
+| [Cathedral of Barcelona](https://polyfork.dev/asset/cathedral-of-barcelona-9bb1ff) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/cathedral-of-barcelona/cathedral-of-barcelona.zip) | 2027-01-02 |
 | [Columbus Monument, Barcelona](https://polyfork.dev/asset/columbus-monument-barcelona-f59245) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/columbus-monument-barcelona/columbus-monument-barcelona.zip) | 2027-01-02 |
 | [Combat infantry soldier](https://polyfork.dev/asset/combat-infantry-soldier-base) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/combat-infantry-soldier/combat-infantry-soldier.zip) | 2027-01-02 |
 | [Contemporary Barcelona Terrain](https://polyfork.dev/asset/contemporary-barcelona-terrain-6dfd4e) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/contemporary-barcelona-terrain/contemporary-barcelona-terrain.zip) | 2027-01-02 |
@@ -110,6 +113,3 @@
 | [Crystal Sceptre](https://polyfork.dev/asset/crystal-sceptre-3cd2c1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-sceptre/crystal-sceptre.zip) | 2027-01-01 |
 | [Crystal Shard](https://polyfork.dev/asset/crystal-shard-9e0a83) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-shard/crystal-shard.zip) | 2027-01-01 |
 | [Crystal Spire Tower](https://polyfork.dev/asset/crystal-spire-tower-5da467) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-spire-tower/crystal-spire-tower.zip) | 2027-01-01 |
-| [Crystal Wall Sconce](https://polyfork.dev/asset/crystal-wall-sconce-f2e5d1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-wall-sconce/crystal-wall-sconce.zip) | 2027-01-01 |
-| [Crystal-Antlered Spectral Stag](https://polyfork.dev/asset/spectral-stag-d19dc1) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-antlered-spectral-stag/crystal-antlered-spectral-stag.zip) | 2027-01-01 |
-| [Crystal-Veined Slab](https://polyfork.dev/asset/crystal-veined-slab-375a56) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/crystal-veined-slab/crystal-veined-slab.zip) | 2027-01-01 |

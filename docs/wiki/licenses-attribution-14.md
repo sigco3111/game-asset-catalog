@@ -1,19 +1,22 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@691f60262f56856b250ddd7e6c15706dab766082`
+> generated from `catalog.csv@b43b9eaef6fa2dba8d42c20d4e074d97c2982bcd`
 
 # 표기가 필요한 에셋 (14쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5948개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5951개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · **14쪽** · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5948개).
+현재 쪽: 400행 (전체 5951개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [Airport Hotel](https://polyfork.dev/asset/airport-hotel-1a1e0a) | Polyfork | CC-BY 4.0 | Airport Hotel by Polyfork (https://polyfork.dev/asset/airport-hotel-1a1e0a), CC BY 4.0 | 2026-12-18 |
+| [Airport Security Officer](https://polyfork.dev/asset/airport-security-officer-8fd38a) | Polyfork | CC-BY 4.0 | Airport Security Officer by Polyfork (https://polyfork.dev/asset/airport-security-officer-8fd38a), CC BY 4.0 | 2026-12-18 |
+| [Airport Terrain](https://polyfork.dev/asset/airport-terrain-0871f3) | Polyfork | CC-BY 4.0 | Airport Terrain by Polyfork (https://polyfork.dev/asset/airport-terrain-0871f3), CC BY 4.0 | 2026-12-18 |
 | [Airside Service Road Tile](https://polyfork.dev/asset/airside-service-road-tile-f644dd) | Polyfork | CC-BY 4.0 | Airside Service Road Tile by Polyfork (https://polyfork.dev/asset/airside-service-road-tile-f644dd), CC BY 4.0 | 2026-12-18 |
 | [Airstairs Truck](https://polyfork.dev/asset/airstairs-truck-de0f4b) | Polyfork | CC-BY 4.0 | Airstairs Truck by Polyfork (https://polyfork.dev/asset/airstairs-truck-de0f4b), CC BY 4.0 | 2026-12-18 |
 | [Aisle Dome Safety Mirror](https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00) | Polyfork | CC-BY 4.0 | Aisle Dome Safety Mirror by Polyfork (https://polyfork.dev/asset/aisle-dome-safety-mirror-cd5f00), CC BY 4.0 | 2026-12-18 |
@@ -411,6 +414,3 @@
 | [Pack Donkey](https://polyfork.dev/asset/pack-donkey-c69029) | Polyfork | CC-BY 4.0 | Pack Donkey by Polyfork (https://polyfork.dev/asset/pack-donkey-c69029), CC BY 4.0 | 2026-11-23 |
 | [Ploughed Snowbank Run](https://polyfork.dev/asset/ploughed-snowbank-run-5d60bd) | Polyfork | CC-BY 4.0 | Ploughed Snowbank Run by Polyfork (https://polyfork.dev/asset/ploughed-snowbank-run-5d60bd), CC BY 4.0 | 2026-11-23 |
 | [Procedural Animals 베이크 샘플 6종 (.animal)](https://github.com/majidmanzarpour/threejs-procedural-animals) | Majid Manzarpour and procedural-animals contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Majid Manzarpour and procedural-animals contributors) | 2026-11-23 |
-| [Procedural Animals 절차적 동물 24종 코드 (three.js)](https://github.com/majidmanzarpour/threejs-procedural-animals) | Majid Manzarpour and procedural-animals contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Majid Manzarpour and procedural-animals contributors) | 2026-11-23 |
-| [Reindeer](https://polyfork.dev/asset/reindeer-base) | Polyfork | CC-BY 4.0 | Reindeer by Polyfork (https://polyfork.dev/asset/reindeer-base), CC BY 4.0 | 2026-11-23 |
-| [Reindeer Stable](https://polyfork.dev/asset/reindeer-stable-ea3fc0) | Polyfork | CC-BY 4.0 | Reindeer Stable by Polyfork (https://polyfork.dev/asset/reindeer-stable-ea3fc0), CC BY 4.0 | 2026-11-23 |

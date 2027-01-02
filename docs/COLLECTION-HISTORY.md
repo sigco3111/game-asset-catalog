@@ -1,3 +1,19 @@
+### AUTO-20270102-11 자동 수집 등록 (3팩, 2027-01-02 11:56 KST)
+
+- 팩: Aqueduct Ruin Section, Roman Campagna (slug aqueduct-ruin-section-roman-campagna), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/aqueduct-ruin-section-roman-30ac87
+- 저장: assets-3d-polyfork aqueduct-ruin-section-roman-campagna/aqueduct-ruin-section-roman-campagna.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11194→11197, 기존 행 불변 확인
+- 팩: Baths of Caracalla, Rome (slug baths-of-caracalla-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/baths-of-caracalla-rome-bdfd68
+- 저장: assets-3d-polyfork baths-of-caracalla-rome/baths-of-caracalla-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11194→11197, 기존 행 불변 확인
+- 팩: Cathedral of Barcelona (slug cathedral-of-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/cathedral-of-barcelona-9bb1ff
+- 저장: assets-3d-polyfork cathedral-of-barcelona/cathedral-of-barcelona.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11194→11197, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270102-07 자동 수집 등록 (38팩, 2027-01-02 07:15 KST)
 
 - 팩: Columbus Monument, Barcelona (slug columbus-monument-barcelona), 라이선스: CC-BY 4.0, 제작자: Polyfork

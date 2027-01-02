@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ecd7a450edcb4ad3daa7bd0593e39d55ade4a334`
+> generated from `catalog.csv@eae5c3d434a323d530861e4413d389f4cc6db797`
 
 # 표기가 필요한 에셋
 
@@ -130,7 +130,7 @@
 | [Dubai Jumeirah Villa](https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59) | Polyfork | CC-BY 4.0 | Dubai Jumeirah Villa by Polyfork (https://polyfork.dev/asset/dubai-jumeirah-villa-97ff59), CC BY 4.0 | 2027-01-01 |
 | [Dubai Karama Low-Rise Flats with Shops](https://polyfork.dev/asset/dubai-karama-low-rise-6325ce) | Polyfork | CC-BY 4.0 | Dubai Karama Low-Rise Flats with Shops by Polyfork (https://polyfork.dev/asset/dubai-karama-low-rise-6325ce), CC BY 4.0 | 2027-01-01 |
 | [Ghillie suit sniper](https://polyfork.dev/asset/ghillie-suit-sniper-base) | Polyfork | CC-BY 4.0 | Ghillie suit sniper by Polyfork (https://polyfork.dev/asset/ghillie-suit-sniper-base), CC BY 4.0 | 2027-01-01 |
-| [Live2D 관절 인형 3종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객](https://github.com/sigco3111/live2d-demo) | sigco3111 (자체 제작) | MIT | 불필요 (MIT). 원본 스킬 mbuild-live2d MIT 고지 유지, 아트·리깅 자체 생성 | 2027-01-01 |
+| [Live2D 관절 인형 4종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객·SF 조종사](https://github.com/sigco3111/live2d-demo) | sigco3111 (자체 제작) | MIT | 불필요 (MIT). 원본 스킬 mbuild-live2d MIT 고지 유지, 아트·리깅 자체 생성 | 2027-01-01 |
 | [Montjuic Castle, Barcelona](https://polyfork.dev/asset/montjuic-castle-barcelona-fbd421) | Polyfork | CC-BY 4.0 | Montjuic Castle, Barcelona by Polyfork (https://polyfork.dev/asset/montjuic-castle-barcelona-fbd421), CC BY 4.0 | 2027-01-01 |
 | [Postwar Intensivo Flats over Shops, Rome](https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60) | Polyfork | CC-BY 4.0 | Postwar Intensivo Flats over Shops, Rome by Polyfork (https://polyfork.dev/asset/postwar-intensivo-flats-over-c00f60), CC BY 4.0 | 2027-01-01 |
 | [Singapore HDB Shops with Flats Above](https://polyfork.dev/asset/singapore-hdb-shops-with-018d07) | Polyfork | CC-BY 4.0 | Singapore HDB Shops with Flats Above by Polyfork (https://polyfork.dev/asset/singapore-hdb-shops-with-018d07), CC BY 4.0 | 2027-01-01 |

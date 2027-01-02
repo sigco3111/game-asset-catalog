@@ -52,7 +52,7 @@
 | [assets-audio](https://github.com/sigco3111/assets-audio) | 효과음, 배경음악 (OGG) | 607 |
 | [assets-2d-portraits](https://github.com/sigco3111/assets-2d-portraits) | 2D 초상화 | 4 |
 | [assets-code](https://github.com/sigco3111/assets-code) | 재사용 코드 모듈 (TypeScript·JavaScript) | 71 |
-| **합계** | | **11,065** |
+| **합계** | | **11,194** |
 
 ## 사이트 사용 방법
 

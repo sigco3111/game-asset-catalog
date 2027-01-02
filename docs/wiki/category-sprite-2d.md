@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@ecd7a450edcb4ad3daa7bd0593e39d55ade4a334`
+> generated from `catalog.csv@eae5c3d434a323d530861e4413d389f4cc6db797`
 
 # 2D 스프라이트 모음
 
@@ -21,7 +21,7 @@
 | [일일 스프라이트 데모 · 야행 백작](https://shapeweld.com/free-vrm-models/vladi) | `sprite-2d` | 0xded150f6c599b08950919cfb0b97516b6235a36b / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-night-count-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 화염 술사](https://shapeweld.com/free-vrm-models/pyer-sorcerer) | `sprite-2d` | Polygonal Mind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-flame-sorcerer-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 황야 늑대인간](https://shapeweld.com/free-vrm-models/buffedwolf) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-moor-wolf-128-64.zip) | 2027-01-02 |
-| [Live2D 관절 인형 3종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객](https://github.com/sigco3111/live2d-demo) | `sprite-2d` | sigco3111 (자체 제작) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-portraits/raw/main/live2d-rigs/live2d-rigs-v2.zip) | 2027-01-01 |
+| [Live2D 관절 인형 4종 · 시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객·SF 조종사](https://github.com/sigco3111/live2d-demo) | `sprite-2d` | sigco3111 (자체 제작) | MIT | O | X | [다운로드](https://github.com/sigco3111/assets-2d-portraits/raw/main/live2d-rigs/live2d-rigs-v3.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 거리 시민](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-street-citizen-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 고블린 여성](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-goblin-forager-128-64.zip) | 2027-01-01 |
 | [일일 스프라이트 데모 · 방패 처녀](https://opengameart.org/content/animated-characters-pack) | `sprite-2d` | Quaternius / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-shield-maiden-128-64.zip) | 2027-01-01 |

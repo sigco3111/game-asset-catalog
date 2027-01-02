@@ -4,11 +4,11 @@
 
 ## 1. 개요
 
-- 원본: `catalog.csv@b43b9eaef6fa2dba8d42c20d4e074d97c2982bcd`
+- 원본: `catalog.csv@1244306f829e2ab0f6426d560169105d2e2aeec5`
 - 데이터 행 수: **11197**
 - CSV 헤더(14열): `name,repo,file,type,tags,author,source_url,license,attribution,added,notes,preview,sample,split`
 - 참고: 기본 11열 외 추가 열 ['preview', 'sample', 'split'] 이 있어 색인에 반영함 (`preview`는 상대경로로 변환, `sample`, `split_parts` 추가).
-- 파일 크기: `assets-index.json` 18,344,449 bytes, `assets-index.min.json` 14,890,213 bytes
+- 파일 크기: `assets-index.json` 18,344,518 bytes, `assets-index.min.json` 14,890,282 bytes
 
 ## 2. 집계
 

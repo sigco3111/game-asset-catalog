@@ -1,3 +1,159 @@
+### AUTO-20270102-19 자동 수집 등록 (38팩, 2027-01-02 19:22 KST)
+
+- 팩: Basilica of Maxentius, Imperial Rome (slug basilica-of-maxentius-imperial-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/basilica-of-maxentius-imperial-c9b5e3
+- 저장: assets-3d-polyfork basilica-of-maxentius-imperial-rome/basilica-of-maxentius-imperial-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Castel Sant'Angelo, Rome (slug castel-sant-angelo-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/castel-sant-angelo-rome-790ed8
+- 저장: assets-3d-polyfork castel-sant-angelo-rome/castel-sant-angelo-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Chicago 'L' Train Car (slug chicago-l-train-car), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-l-train-car-c27b31
+- 저장: assets-3d-polyfork chicago-l-train-car/chicago-l-train-car.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Chicago State Street Twin-Lantern Lamp (slug chicago-state-street-twin-lantern-lamp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-state-street-twin-a454a1
+- 저장: assets-3d-polyfork chicago-state-street-twin-lantern-lamp/chicago-state-street-twin-lantern-lamp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Chicago Storefront with Flats Above (slug chicago-storefront-with-flats-above), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-storefront-with-flats-ab5dfb
+- 저장: assets-3d-polyfork chicago-storefront-with-flats-above/chicago-storefront-with-flats-above.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Chicago Street Name Sign (slug chicago-street-name-sign), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-street-name-sign-2f568b
+- 저장: assets-3d-polyfork chicago-street-name-sign/chicago-street-name-sign.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Chicago woman in a winter parka (slug chicago-woman-in-a-winter-parka), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-woman-in-a-winter-parka-base
+- 저장: assets-3d-polyfork chicago-woman-in-a-winter-parka/chicago-woman-in-a-winter-parka.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Chicago Worker's Cottage (slug chicago-worker-s-cottage), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/chicago-worker-s-cottage-4c2333
+- 저장: assets-3d-polyfork chicago-worker-s-cottage/chicago-worker-s-cottage.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: De Gooyer Windmill, Amsterdam (slug de-gooyer-windmill-amsterdam), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/de-gooyer-windmill-amsterdam-0fe6db
+- 저장: assets-3d-polyfork de-gooyer-windmill-amsterdam/de-gooyer-windmill-amsterdam.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: De-Icing Truck (slug de-icing-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/de-icing-truck-36f09e
+- 저장: assets-3d-polyfork de-icing-truck/de-icing-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: De Pijp Corner Flats over Shops (slug de-pijp-corner-flats-over-shops), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/de-pijp-corner-flats-4cf759
+- 저장: assets-3d-polyfork de-pijp-corner-flats-over-shops/de-pijp-corner-flats-over-shops.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: De Pijp Tenement House (slug de-pijp-tenement-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/de-pijp-tenement-house-f52238
+- 저장: assets-3d-polyfork de-pijp-tenement-house/de-pijp-tenement-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: De Waag, Amsterdam Weigh House (slug de-waag-amsterdam-weigh-house), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/de-waag-amsterdam-weigh-ff22cd
+- 저장: assets-3d-polyfork de-waag-amsterdam-weigh-house/de-waag-amsterdam-weigh-house.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Dead Cottonwood (slug dead-cottonwood), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dead-cottonwood-edbde8
+- 저장: assets-3d-polyfork dead-cottonwood/dead-cottonwood.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Dead Snag (slug dead-snag), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dead-snag-0b1891
+- 저장: assets-3d-polyfork dead-snag/dead-snag.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Dead Tree (slug dead-tree), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/dead-tree-6795fa
+- 저장: assets-3d-polyfork dead-tree/dead-tree.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Deck Cannon (slug deck-cannon), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/deck-cannon-17849e
+- 저장: assets-3d-polyfork deck-cannon/deck-cannon.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Deck Lift Tower (slug deck-lift-tower), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/deck-lift-tower-c84a7c
+- 저장: assets-3d-polyfork deck-lift-tower/deck-lift-tower.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Deck-Safe Clay Cooking Hearth (slug deck-safe-clay-cooking-hearth), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/deck-safe-clay-cooking-c8345b
+- 저장: assets-3d-polyfork deck-safe-clay-cooking-hearth/deck-safe-clay-cooking-hearth.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Deck Stair Flight (slug deck-stair-flight), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/deck-stair-flight-e815d0
+- 저장: assets-3d-polyfork deck-stair-flight/deck-stair-flight.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Decorative Bracelet Clasp (slug decorative-bracelet-clasp), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/decorative-bracelet-clasp-e4cc0a
+- 저장: assets-3d-polyfork decorative-bracelet-clasp/decorative-bracelet-clasp.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Decorative Wire Coil (slug decorative-wire-coil), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/decorative-wire-coil-50561a
+- 저장: assets-3d-polyfork decorative-wire-coil/decorative-wire-coil.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Deep Powder Tile (slug deep-powder-tile), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/deep-powder-tile-1fcec9
+- 저장: assets-3d-polyfork deep-powder-tile/deep-powder-tile.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Deer (slug deer), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/deer-base
+- 저장: assets-3d-polyfork deer/deer.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Defense Turret (slug defense-turret), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/defense-turret-12ba8d
+- 저장: assets-3d-polyfork defense-turret/defense-turret.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Delivery Courier (slug delivery-courier), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/delivery-courier-327e30
+- 저장: assets-3d-polyfork delivery-courier/delivery-courier.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Delivery Hand Cart (slug delivery-hand-cart), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/delivery-hand-cart-4eae15
+- 저장: assets-3d-polyfork delivery-hand-cart/delivery-hand-cart.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Delivery Moped (slug delivery-moped), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/delivery-moped-1aa2ce
+- 저장: assets-3d-polyfork delivery-moped/delivery-moped.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Delivery Truck (slug delivery-truck), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/delivery-truck-a9537e
+- 저장: assets-3d-polyfork delivery-truck/delivery-truck.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Demountable Partition Run (slug demountable-partition-run), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/demountable-partition-run-cc608c
+- 저장: assets-3d-polyfork demountable-partition-run/demountable-partition-run.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Department Store (slug department-store), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/department-store-c5bdd3
+- 저장: assets-3d-polyfork department-store/department-store.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Department Store (ffbd58) (slug department-store-ffbd58), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/department-store-ffbd58
+- 저장: assets-3d-polyfork department-store-ffbd58/department-store-ffbd58.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Departures Board (slug departures-board), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/departures-board-7b85c8
+- 저장: assets-3d-polyfork departures-board/departures-board.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Deployable Turret (slug deployable-turret), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/deployable-turret-5b8110
+- 저장: assets-3d-polyfork deployable-turret/deployable-turret.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Depot Fuel Tank (slug depot-fuel-tank), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/depot-fuel-tank-55a00e
+- 저장: assets-3d-polyfork depot-fuel-tank/depot-fuel-tank.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Palace of Justice, Rome (slug palace-of-justice-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/palace-of-justice-rome-cb1f19
+- 저장: assets-3d-polyfork palace-of-justice-rome/palace-of-justice-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Pyramid of Cestius and Porta San Paolo, Rome (slug pyramid-of-cestius-and-porta-san-paolo-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/pyramid-of-cestius-and-af5b33
+- 저장: assets-3d-polyfork pyramid-of-cestius-and-porta-san-paolo-rome/pyramid-of-cestius-and-porta-san-paolo-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 팩: Trajan's Column, Rome (slug trajan-s-column-rome), 라이선스: CC-BY 4.0, 제작자: Polyfork
+- 출처: https://polyfork.dev/asset/trajan-s-column-rome-e811f2
+- 저장: assets-3d-polyfork trajan-s-column-rome/trajan-s-column-rome.zip (auto-collect 수집)
+- 포털 등록: catalog.csv 11199→11237, 기존 행 불변 확인
+- 규칙 메모: 출처 페이지 License(s) 단일 계열 확인, 복수 라이선스 팩 제외, CREDITS.txt 표기
+
 ### AUTO-20270102-11 자동 수집 등록 (3팩, 2027-01-02 11:56 KST)
 
 - 팩: Aqueduct Ruin Section, Roman Campagna (slug aqueduct-ruin-section-roman-campagna), 라이선스: CC-BY 4.0, 제작자: Polyfork

@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e127c22875952535c231550ed96fd3403da947a3`
+> generated from `catalog.csv@0a7350bed9a1dbe2b97cb8d807937a744baa3ea7`
 
 # 표기가 필요한 에셋 (15쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5951개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5989개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · [11쪽](licenses-attribution-11.md) · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · **15쪽**
 
-현재 쪽: 351행 (전체 5951개).
+현재 쪽: 389행 (전체 5989개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [MilitaryBackPacks](https://opengameart.org/content/militarybackpacks) | Septh | CC-BY 4.0 | 필수: Septh (opengameart.org), CC-BY 4.0 | 2026-11-24 |
+| [Mole Lighthouse](https://polyfork.dev/asset/mole-lighthouse-c690b4) | Polyfork | CC-BY 4.0 | Mole Lighthouse by Polyfork (https://polyfork.dev/asset/mole-lighthouse-c690b4), CC BY 4.0 | 2026-11-24 |
+| [Octopus Drying Line](https://polyfork.dev/asset/octopus-drying-line-750d63) | Polyfork | CC-BY 4.0 | Octopus Drying Line by Polyfork (https://polyfork.dev/asset/octopus-drying-line-750d63), CC BY 4.0 | 2026-11-24 |
+| [Olympian Throne](https://polyfork.dev/asset/olympian-throne-b31426) | Polyfork | CC-BY 4.0 | Olympian Throne by Polyfork (https://polyfork.dev/asset/olympian-throne-b31426), CC BY 4.0 | 2026-11-24 |
+| [Propylon Gateway](https://polyfork.dev/asset/propylon-gateway-8ce9dd) | Polyfork | CC-BY 4.0 | Propylon Gateway by Polyfork (https://polyfork.dev/asset/propylon-gateway-8ce9dd), CC BY 4.0 | 2026-11-24 |
+| [Pulzzles in Faraway Lands (Looping)](https://opengameart.org/content/pulzzles-in-faraway-lands-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-24 |
+| [Raccoon](https://polyfork.dev/asset/raccoon-base) | Polyfork | CC-BY 4.0 | Raccoon by Polyfork (https://polyfork.dev/asset/raccoon-base), CC BY 4.0 | 2026-11-24 |
+| [Santa's Workshop](https://polyfork.dev/asset/santa-s-workshop-58f43b) | Polyfork | CC-BY 4.0 | Santa's Workshop by Polyfork (https://polyfork.dev/asset/santa-s-workshop-58f43b), CC BY 4.0 | 2026-11-24 |
+| [Shells](https://opengameart.org/content/shells) | Guy G. Gamerson | OGA-BY 4.0 | 필수: Guy G. Gamerson (opengameart.org), OGA-BY 4.0 | 2026-11-24 |
+| [Snowy Owl](https://polyfork.dev/asset/snowy-owl-9e83d6) | Polyfork | CC-BY 4.0 | Snowy Owl by Polyfork (https://polyfork.dev/asset/snowy-owl-9e83d6), CC BY 4.0 | 2026-11-24 |
+| [The big fight](https://opengameart.org/content/the-big-fight) | AigarsOz | CC-BY 4.0 | 필수: AigarsOz (opengameart.org), CC-BY 4.0 | 2026-11-24 |
+| [Zeus](https://polyfork.dev/asset/zeus-base) | Polyfork | CC-BY 4.0 | Zeus by Polyfork (https://polyfork.dev/asset/zeus-base), CC BY 4.0 | 2026-11-24 |
+| [00GameDevs 마법 VFX Starter 5종 (Three.js·WebGL2)](https://patch.gg/00vchannel/00gamedevs-vfx-starter) | 00GameDevs (@00vchannel) | MIT | required (MIT): Copyright (c) 2026 00GameDevs (@00vchannel), 저작권·허가 고지 유지 | 2026-11-23 |
+| [AbilityCasting 결투장·생물·소품 3D 모델 5종 (GLB)](https://github.com/achrefelouafi/AbilityCastingThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi). 환경 HDRI만 Poly Haven CC0(귀속 불필요) | 2026-11-23 |
+| [AbilityCasting 상어·드래곤·자이로스코프 모델·환경 텍스처 (권리 미확인)](https://github.com/achrefelouafi/AbilityCastingThreeJS) | mohamedachrefelouafi (서드파티 원권리자 불명) | 알 수 없음 | 권장(미확인): mohamedachrefelouafi (github.com/achrefelouafi/AbilityCastingThreeJS), 항목별 원권리자 확인 필요 | 2026-11-23 |
+| [AbilityCasting 시네마틱 주문 VFX 코드 9종 (Three.js·GLSL)](https://github.com/achrefelouafi/AbilityCastingThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi) | 2026-11-23 |
+| [Baby Pram](https://polyfork.dev/asset/baby-pram-73d9f2) | Polyfork | CC-BY 4.0 | Baby Pram by Polyfork (https://polyfork.dev/asset/baby-pram-73d9f2), CC BY 4.0 | 2026-11-23 |
+| [Breakdown](https://opengameart.org/content/breakdown-0) | Ategon | CC-BY 4.0 | 필수: Ategon (opengameart.org), CC-BY 4.0 | 2026-11-23 |
+| [Christmas Market Stall](https://polyfork.dev/asset/christmas-market-stall-e0ebe9) | Polyfork | CC-BY 4.0 | Christmas Market Stall by Polyfork (https://polyfork.dev/asset/christmas-market-stall-e0ebe9), CC BY 4.0 | 2026-11-23 |
+| [Cyclops](https://polyfork.dev/asset/cyclops-base) | Polyfork | CC-BY 4.0 | Cyclops by Polyfork (https://polyfork.dev/asset/cyclops-base), CC BY 4.0 | 2026-11-23 |
+| [Elemental Sandbox 스킬 VFX 코드 모듈 (Three.js·GLSL)](https://github.com/achrefelouafi/LinearAbilityExtThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi) | 2026-11-23 |
+| [Fuel Technician](https://polyfork.dev/asset/fuel-technician-df4ce0) | Polyfork | CC-BY 4.0 | Fuel Technician by Polyfork (https://polyfork.dev/asset/fuel-technician-df4ce0), CC BY 4.0 | 2026-11-23 |
+| [Galmuri 비트맵 한글 폰트 (Galmuri11·Galmuri14)](https://github.com/quiple/galmuri) | Lee Minseo (quiple) | OFL-1.1 | required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스 | 2026-11-23 |
+| [Geometry Painter 표면 페인팅·절차적 3D 코드](https://github.com/achrefelouafi/GeometryPainterThreeJS) | mohamedachrefelouafi | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 mohamedachrefelouafi) | 2026-11-23 |
+| [Ice Rink Tile](https://polyfork.dev/asset/ice-rink-tile-aceb6a) | Polyfork | CC-BY 4.0 | Ice Rink Tile by Polyfork (https://polyfork.dev/asset/ice-rink-tile-aceb6a), CC BY 4.0 | 2026-11-23 |
+| [Iron-Banded Chest](https://polyfork.dev/asset/iron-banded-chest-64731f) | Polyfork | CC-BY 4.0 | Iron-Banded Chest by Polyfork (https://polyfork.dev/asset/iron-banded-chest-64731f), CC BY 4.0 | 2026-11-23 |
+| [It's Watering Time](https://opengameart.org/content/its-watering-time) | Ategon | CC-BY 4.0 | 필수: Ategon (opengameart.org), CC-BY 4.0 | 2026-11-23 |
+| [Kevin MacLeod - Night Cave & Dark Times](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100446) | Kevin MacLeod | CC-BY 4.0 | required: Kevin MacLeod (incompetech.com), CC-BY 4.0 | 2026-11-23 |
+| [Lowpoly Tree Generator 절차적 나무 생성 코드](https://github.com/pajama-studio/lowpoly-tree-generator) | Rand Monster contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Rand Monster contributors) | 2026-11-23 |
+| [Lowpoly Tree 샘플 모델 6종 (GLB)](https://github.com/pajama-studio/lowpoly-tree-generator) | Rand Monster contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Rand Monster contributors) | 2026-11-23 |
+| [Main Street Pixelville (Looping)](https://opengameart.org/content/main-street-pixelville-looping) | Eric Matyas | CC-BY 3.0 | 필수: Eric Matyas (opengameart.org), CC-BY 3.0 | 2026-11-23 |
+| [Municipal Snowplough Truck](https://polyfork.dev/asset/municipal-snowplough-truck-ab4ef7) | Polyfork | CC-BY 4.0 | Municipal Snowplough Truck by Polyfork (https://polyfork.dev/asset/municipal-snowplough-truck-ab4ef7), CC BY 4.0 | 2026-11-23 |
+| [Orc berserker](https://polyfork.dev/asset/orc-berserker-base) | Polyfork | CC-BY 4.0 | Orc berserker by Polyfork (https://polyfork.dev/asset/orc-berserker-base), CC BY 4.0 | 2026-11-23 |
+| [Ornament Shop](https://polyfork.dev/asset/ornament-shop-de2663) | Polyfork | CC-BY 4.0 | Ornament Shop by Polyfork (https://polyfork.dev/asset/ornament-shop-de2663), CC BY 4.0 | 2026-11-23 |
+| [outerim](https://opengameart.org/content/outerim) | tomcat | CC-BY 4.0 | 필수: tomcat (opengameart.org), CC-BY 4.0 | 2026-11-23 |
+| [Pack Donkey](https://polyfork.dev/asset/pack-donkey-c69029) | Polyfork | CC-BY 4.0 | Pack Donkey by Polyfork (https://polyfork.dev/asset/pack-donkey-c69029), CC BY 4.0 | 2026-11-23 |
+| [Ploughed Snowbank Run](https://polyfork.dev/asset/ploughed-snowbank-run-5d60bd) | Polyfork | CC-BY 4.0 | Ploughed Snowbank Run by Polyfork (https://polyfork.dev/asset/ploughed-snowbank-run-5d60bd), CC BY 4.0 | 2026-11-23 |
+| [Procedural Animals 베이크 샘플 6종 (.animal)](https://github.com/majidmanzarpour/threejs-procedural-animals) | Majid Manzarpour and procedural-animals contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Majid Manzarpour and procedural-animals contributors) | 2026-11-23 |
 | [Procedural Animals 절차적 동물 24종 코드 (three.js)](https://github.com/majidmanzarpour/threejs-procedural-animals) | Majid Manzarpour and procedural-animals contributors | MIT | required (MIT): 재배포 시 저작권 표기와 MIT 라이선스 전문 유지 (Copyright (c) 2026 Majid Manzarpour and procedural-animals contributors) | 2026-11-23 |
 | [Reindeer](https://polyfork.dev/asset/reindeer-base) | Polyfork | CC-BY 4.0 | Reindeer by Polyfork (https://polyfork.dev/asset/reindeer-base), CC BY 4.0 | 2026-11-23 |
 | [Reindeer Stable](https://polyfork.dev/asset/reindeer-stable-ea3fc0) | Polyfork | CC-BY 4.0 | Reindeer Stable by Polyfork (https://polyfork.dev/asset/reindeer-stable-ea3fc0), CC BY 4.0 | 2026-11-23 |

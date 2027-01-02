@@ -1,19 +1,57 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@e127c22875952535c231550ed96fd3403da947a3`
+> generated from `catalog.csv@0a7350bed9a1dbe2b97cb8d807937a744baa3ea7`
 
 # 표기가 필요한 에셋 (11쪽)
 
 [위키 홈](README.md) · [라이선스](licenses.md) · [최근 추가](recent.md) · [사용 장부](usage-ledger.md)
 
-`attribution_required`가 참인 에셋 **5951개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
+`attribution_required`가 참인 에셋 **5989개**입니다(CC-BY·MIT·GPL). '표기 문구'는 색인의 `attribution` 값 그대로입니다. CC0 에셋은 표기가 필수가 아닙니다. 정렬: 추가일 내림차순, 같으면 이름순.
 
 이 목록은 15쪽으로 나뉩니다(쪽당 최대 400행): [1쪽](licenses-attribution.md) · [2쪽](licenses-attribution-2.md) · [3쪽](licenses-attribution-3.md) · [4쪽](licenses-attribution-4.md) · [5쪽](licenses-attribution-5.md) · [6쪽](licenses-attribution-6.md) · [7쪽](licenses-attribution-7.md) · [8쪽](licenses-attribution-8.md) · [9쪽](licenses-attribution-9.md) · [10쪽](licenses-attribution-10.md) · **11쪽** · [12쪽](licenses-attribution-12.md) · [13쪽](licenses-attribution-13.md) · [14쪽](licenses-attribution-14.md) · [15쪽](licenses-attribution-15.md)
 
-현재 쪽: 400행 (전체 5951개).
+현재 쪽: 400행 (전체 5989개).
 
 | 이름 | 제작자 | 라이선스 | 표기 문구 | 추가일 |
 |---|---|---|---|---|
+| [공공AX 온담시 · 통유리 커튼월](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/B05.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, B05) | 2026-12-29 |
+| [공공AX 온담시 · 통학로 감속 구간](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H10) | 2026-12-29 |
+| [공공AX 온담시 · 통합 민원 창구](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/A06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, A06) | 2026-12-29 |
+| [공공AX 온담시 · 투명창 송수 펌프](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q11) | 2026-12-29 |
+| [공공AX 온담시 · 파도 3호 쌍동 여객선](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O01.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O01) | 2026-12-29 |
+| [공공AX 온담시 · 파라솔 원형 쉼터](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/M21.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, M21) | 2026-12-29 |
+| [공공AX 온담시 · 파형 차로 방호울타리](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/H11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, H11) | 2026-12-29 |
+| [공공AX 온담시 · 팔각 연화 석등](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N10) | 2026-12-29 |
+| [공공AX 온담시 · 팔걸이 원목 공원 벤치](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/I11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, I11) | 2026-12-29 |
+| [공공AX 온담시 · 팔꿈치 목발 한 쌍](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/D23.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, D23) | 2026-12-29 |
+| [공공AX 온담시 · 펼친 책 조형 사인](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C24.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C24) | 2026-12-29 |
+| [공공AX 온담시 · 펼친 책과 독서대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/C14.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, C14) | 2026-12-29 |
+| [공공AX 온담시 · 포개는 급식실 의자](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/W02.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, W02) | 2026-12-29 |
+| [공공AX 온담시 · 포개어 넣는 시상대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U12) | 2026-12-29 |
+| [공공AX 온담시 · 포장용 종이테이프 절단기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z07.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z07) | 2026-12-29 |
+| [공공AX 온담시 · 하늘기록 기상관측대](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q04.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q04) | 2026-12-29 |
+| [공공AX 온담시 · 하늘길 숲정거장](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/P10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, P10) | 2026-12-29 |
+| [공공AX 온담시 · 하늘솔 우주왕복선](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T11) | 2026-12-29 |
+| [공공AX 온담시 · 하늘솔 우주항공관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/T14.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, T14) | 2026-12-29 |
+| [공공AX 온담시 · 한 방울의 여행](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q03) | 2026-12-29 |
+| [공공AX 온담시 · 한 층 연결 에스컬레이터](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/F18.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, F18) | 2026-12-29 |
+| [공공AX 온담시 · 한 층씩 열리는 여과 모형](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Q10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Q10) | 2026-12-29 |
+| [공공AX 온담시 · 한결 실내수영장](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K10) | 2026-12-29 |
+| [공공AX 온담시 · 한낮의 해시계](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL13.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL13) | 2026-12-29 |
+| [공공AX 온담시 · 한마당 삼색 큰북](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N13.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N13) | 2026-12-29 |
+| [공공AX 온담시 · 해무리 원형 쉼터](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/BYL11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, BYL11) | 2026-12-29 |
+| [공공AX 온담시 · 해바라기 햇빛추적기](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/R05.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, R05) | 2026-12-29 |
+| [공공AX 온담시 · 해솔 200m 육상 트랙](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L08.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L08) | 2026-12-29 |
+| [공공AX 온담시 · 해솔 경기장 대형 점수판](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U03.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U03) | 2026-12-29 |
+| [공공AX 온담시 · 해솔 공공임대주택 101동](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K11) | 2026-12-29 |
+| [공공AX 온담시 · 해솔 노인복지관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K14.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K14) | 2026-12-29 |
+| [공공AX 온담시 · 해솔 다목적 실내체육관](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U16) | 2026-12-29 |
+| [공공AX 온담시 · 해솔 연안 순찰정](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O11.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O11) | 2026-12-29 |
+| [공공AX 온담시 · 해솔 작은 농구 코트](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/L02.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, L02) | 2026-12-29 |
+| [공공AX 온담시 · 해솔경기장 중계기록실](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U24.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U24) | 2026-12-29 |
+| [공공AX 온담시 · 해솔공원 공중화장실](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/K16.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, K16) | 2026-12-29 |
+| [공공AX 온담시 · 해솔공원 매표소](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U06.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U06) | 2026-12-29 |
+| [공공AX 온담시 · 해솔에서 온 항공편지](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/Z10.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, Z10) | 2026-12-29 |
 | [공공AX 온담시 · 해솔체육공원 남문](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/U05.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, U05) | 2026-12-29 |
 | [공공AX 온담시 · 해원 삼층석탑](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/N09.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, N09) | 2026-12-29 |
 | [공공AX 온담시 · 해찬호 소형 어선](https://github.com/obundh/public-ax-assets/releases/download/v1.0.0/O12.zip) | obundh (공공AX 모델링 시리즈) | CC-BY 4.0 | 공공AX 모델링 시리즈 - 에셋 / obundh / CC BY 4.0 (원본 https://obundh.github.io/public-ax-assets/, O12) | 2026-12-29 |
@@ -376,41 +414,3 @@
 | [Cleared Stone Path Tile](https://polyfork.dev/asset/cleared-stone-path-tile-7e92bc) | Polyfork | CC-BY 4.0 | Cleared Stone Path Tile by Polyfork (https://polyfork.dev/asset/cleared-stone-path-tile-7e92bc), CC BY 4.0 | 2026-12-26 |
 | [Cliff Perch Ledge](https://polyfork.dev/asset/cliff-perch-ledge-afb065) | Polyfork | CC-BY 4.0 | Cliff Perch Ledge by Polyfork (https://polyfork.dev/asset/cliff-perch-ledge-afb065), CC BY 4.0 | 2026-12-26 |
 | [Climbable Stone Wall](https://polyfork.dev/asset/climbable-stone-wall-0052e0) | Polyfork | CC-BY 4.0 | Climbable Stone Wall by Polyfork (https://polyfork.dev/asset/climbable-stone-wall-0052e0), CC BY 4.0 | 2026-12-26 |
-| [Climbing Frame](https://polyfork.dev/asset/climbing-frame-e917d5) | Polyfork | CC-BY 4.0 | Climbing Frame by Polyfork (https://polyfork.dev/asset/climbing-frame-e917d5), CC BY 4.0 | 2026-12-26 |
-| [Climbing Rope](https://polyfork.dev/asset/climbing-rope-d383e1) | Polyfork | CC-BY 4.0 | Climbing Rope by Polyfork (https://polyfork.dev/asset/climbing-rope-d383e1), CC BY 4.0 | 2026-12-26 |
-| [Clinic Annexe](https://polyfork.dev/asset/clinic-annexe-0f56d1) | Polyfork | CC-BY 4.0 | Clinic Annexe by Polyfork (https://polyfork.dev/asset/clinic-annexe-0f56d1), CC BY 4.0 | 2026-12-26 |
-| [Clinical Vinyl Floor Tile](https://polyfork.dev/asset/clinical-vinyl-floor-tile-d5e53e) | Polyfork | CC-BY 4.0 | Clinical Vinyl Floor Tile by Polyfork (https://polyfork.dev/asset/clinical-vinyl-floor-tile-d5e53e), CC BY 4.0 | 2026-12-26 |
-| [Clinical Wall Module](https://polyfork.dev/asset/clinical-wall-module-935f50) | Polyfork | CC-BY 4.0 | Clinical Wall Module by Polyfork (https://polyfork.dev/asset/clinical-wall-module-935f50), CC BY 4.0 | 2026-12-26 |
-| [Clinical Waste Bin](https://polyfork.dev/asset/clinical-waste-bin-471ff3) | Polyfork | CC-BY 4.0 | Clinical Waste Bin by Polyfork (https://polyfork.dev/asset/clinical-waste-bin-471ff3), CC BY 4.0 | 2026-12-26 |
-| [Clipped Boundary Hedge Run](https://polyfork.dev/asset/clipped-boundary-hedge-run-c9027b) | Polyfork | CC-BY 4.0 | Clipped Boundary Hedge Run by Polyfork (https://polyfork.dev/asset/clipped-boundary-hedge-run-c9027b), CC BY 4.0 | 2026-12-26 |
-| [Clipped Hedge Run](https://polyfork.dev/asset/clipped-hedge-run-6b1e58) | Polyfork | CC-BY 4.0 | Clipped Hedge Run by Polyfork (https://polyfork.dev/asset/clipped-hedge-run-6b1e58), CC BY 4.0 | 2026-12-26 |
-| [Clipped Hedge Section](https://polyfork.dev/asset/clipped-hedge-section-11a067) | Polyfork | CC-BY 4.0 | Clipped Hedge Section by Polyfork (https://polyfork.dev/asset/clipped-hedge-section-11a067), CC BY 4.0 | 2026-12-26 |
-| [Clipped Indian Laurel Street Tree](https://polyfork.dev/asset/clipped-indian-laurel-street-7a029b) | Polyfork | CC-BY 4.0 | Clipped Indian Laurel Street Tree by Polyfork (https://polyfork.dev/asset/clipped-indian-laurel-street-7a029b), CC BY 4.0 | 2026-12-26 |
-| [Clock Tower](https://polyfork.dev/asset/clock-tower-752081) | Polyfork | CC-BY 4.0 | Clock Tower by Polyfork (https://polyfork.dev/asset/clock-tower-752081), CC BY 4.0 | 2026-12-26 |
-| [Clockwork Back Plate](https://polyfork.dev/asset/clockwork-back-plate-92537f) | Polyfork | CC-BY 4.0 | Clockwork Back Plate by Polyfork (https://polyfork.dev/asset/clockwork-back-plate-92537f), CC BY 4.0 | 2026-12-26 |
-| [Clockwork Cuff Bracelet](https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f) | Polyfork | CC-BY 4.0 | Clockwork Cuff Bracelet by Polyfork (https://polyfork.dev/asset/clockwork-cuff-bracelet-e6123f), CC BY 4.0 | 2026-12-26 |
-| [Clockwork Finger Set](https://polyfork.dev/asset/small-pipe-joint-e037a0) | Polyfork | CC-BY 4.0 | Clockwork Finger Set by Polyfork (https://polyfork.dev/asset/small-pipe-joint-e037a0), CC BY 4.0 | 2026-12-26 |
-| [Clockwork Hand Adornments Loadout](https://polyfork.dev/asset/clockwork-hand-adornments-loadout-f66238) | Polyfork | CC-BY 4.0 | Clockwork Hand Adornments Loadout by Polyfork (https://polyfork.dev/asset/clockwork-hand-adornments-loadout-f66238), CC BY 4.0 | 2026-12-26 |
-| [Clockwork Index Finger](https://polyfork.dev/asset/clockwork-index-finger-29f445) | Polyfork | CC-BY 4.0 | Clockwork Index Finger by Polyfork (https://polyfork.dev/asset/clockwork-index-finger-29f445), CC BY 4.0 | 2026-12-26 |
-| [Clockwork Palm](https://polyfork.dev/asset/riveted-grip-pad-1c0abc) | Polyfork | CC-BY 4.0 | Clockwork Palm by Polyfork (https://polyfork.dev/asset/riveted-grip-pad-1c0abc), CC BY 4.0 | 2026-12-26 |
-| [Closed-Fist Sculpture](https://polyfork.dev/asset/closed-fist-sculpture-69e6f3) | Polyfork | CC-BY 4.0 | Closed-Fist Sculpture by Polyfork (https://polyfork.dev/asset/closed-fist-sculpture-69e6f3), CC BY 4.0 | 2026-12-26 |
-| [Clothes Line](https://polyfork.dev/asset/clothes-line-ee47e4) | Polyfork | CC-BY 4.0 | Clothes Line by Polyfork (https://polyfork.dev/asset/clothes-line-ee47e4), CC BY 4.0 | 2026-12-26 |
-| [Clownfish](https://polyfork.dev/asset/clownfish-base) | Polyfork | CC-BY 4.0 | Clownfish by Polyfork (https://polyfork.dev/asset/clownfish-base), CC BY 4.0 | 2026-12-26 |
-| [Club and Mace](https://polyfork.dev/asset/club-and-mace-34b88c) | Polyfork | CC-BY 4.0 | Club and Mace by Polyfork (https://polyfork.dev/asset/club-and-mace-34b88c), CC BY 4.0 | 2026-12-26 |
-| [Club-Moss Mat](https://polyfork.dev/asset/club-moss-mat-edcb1b) | Polyfork | CC-BY 4.0 | Club-Moss Mat by Polyfork (https://polyfork.dev/asset/club-moss-mat-edcb1b), CC BY 4.0 | 2026-12-26 |
-| [Crocodile Bone Statue](https://opengameart.org/content/crocodile-bone-statue) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/crocodile-bone-statue | 2026-12-26 |
-| [Dirt Bike](https://opengameart.org/content/dirt-bike) | KhanInvader | CC-BY 3.0 | required: KhanInvader (OpenGameArt) https://opengameart.org/content/dirt-bike | 2026-12-26 |
-| [Dirty couch](https://opengameart.org/content/dirty-couch) | AnthonyMyers | CC-BY 3.0 | required: AnthonyMyers (OpenGameArt) https://opengameart.org/content/dirty-couch | 2026-12-26 |
-| [Doors](https://opengameart.org/content/doors-1) | Ivan R. | CC-BY 3.0 | required: Ivan R. (OpenGameArt) https://opengameart.org/content/doors-1 | 2026-12-26 |
-| [Edgar Degas Painting 1](https://opengameart.org/content/edgar-degas-painting-1) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/edgar-degas-painting-1 | 2026-12-26 |
-| [Entangled Roots with Animations](https://opengameart.org/content/entangled-roots-with-animations) | mysterymagination | CC-BY 3.0 | required: mysterymagination (OpenGameArt) https://opengameart.org/content/entangled-roots-with-animations | 2026-12-26 |
-| [fidget spinner 3d](https://opengameart.org/content/fidget-spinner-3d) | JoshAS | CC-BY 3.0 | required: JoshAS (OpenGameArt) https://opengameart.org/content/fidget-spinner-3d | 2026-12-26 |
-| [Firebreather Matchbox](https://opengameart.org/content/firebreather-matchbox) | the\_mazander\_man | CC-BY 3.0 | required: the\_mazander\_man (OpenGameArt) https://opengameart.org/content/firebreather-matchbox | 2026-12-26 |
-| [Floppy Disk](https://opengameart.org/content/floppy-disk-0) | Kutejnikov | CC-BY 3.0 | required: Kutejnikov (OpenGameArt) https://opengameart.org/content/floppy-disk-0 | 2026-12-26 |
-| [Generic low poly human](https://opengameart.org/content/generic-low-poly-human) | HippoDevelopment | CC-BY 3.0 | required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/generic-low-poly-human | 2026-12-26 |
-| [Godot low poly scene](https://opengameart.org/content/godot-low-poly-scene) | aztecsensei | CC-BY 3.0 | required: aztecsensei (OpenGameArt) https://opengameart.org/content/godot-low-poly-scene | 2026-12-26 |
-| [Green Pesero Microbus](https://polyfork.dev/asset/green-pesero-microbus-7cf991) | Polyfork | CC-BY 4.0 | Green Pesero Microbus by Polyfork (https://polyfork.dev/asset/green-pesero-microbus-7cf991), CC BY 4.0 | 2026-12-26 |
-| [Hand Painted Low Poly Weapon Pack](https://opengameart.org/content/hand-painted-low-poly-weapon-pack) | OivaK | CC-BY 3.0 | required: OivaK (OpenGameArt) https://opengameart.org/content/hand-painted-low-poly-weapon-pack | 2026-12-26 |
-| [Hardsuit explorer](https://polyfork.dev/asset/hardsuit-explorer-base) | Polyfork | CC-BY 4.0 | Hardsuit explorer by Polyfork (https://polyfork.dev/asset/hardsuit-explorer-base), CC BY 4.0 | 2026-12-26 |
-| [HCK Low Poly House #2](https://opengameart.org/content/hck-low-poly-house-2) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-2 | 2026-12-26 |
-| [HCK Low Poly House #3](https://opengameart.org/content/hck-low-poly-house-3) | hernandack | CC-BY 3.0 | required: hernandack (OpenGameArt) https://opengameart.org/content/hck-low-poly-house-3 | 2026-12-26 |

@@ -1,6 +1,6 @@
 > 이 문서는 tools/build_wiki.py가 assets-index.json에서 자동 생성합니다. 직접 고치지 마세요.
 
-> generated from `catalog.csv@0a7350bed9a1dbe2b97cb8d807937a744baa3ea7`
+> generated from `catalog.csv@6dfc0b3aa2cf76d2fd59afe5019f03e31d6c39ba`
 
 # 최근 추가된 에셋 (최신 100개)
 
@@ -93,6 +93,7 @@
 | [Trajan's Column, Rome](https://polyfork.dev/asset/trajan-s-column-rome-e811f2) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/trajan-s-column-rome/trajan-s-column-rome.zip) | 2027-01-02 |
 | [Venetian Brick Tower, Montjuic, Barcelona](https://polyfork.dev/asset/venetian-brick-tower-montjuic-052d81) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/venetian-brick-tower-montjuic-barcelona/venetian-brick-tower-montjuic-barcelona.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 가면 중개인](https://shapeweld.com/free-vrm-models/crowley) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-masked-broker-128-64.zip) | 2027-01-02 |
+| [일일 스프라이트 데모 · 골목 고양이](https://shapeweld.com/free-vrm-models/weird-cat) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-alley-cat-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 눈 성직자](https://shapeweld.com/free-vrm-models/eye-cleric) | `sprite-2d` | PolygonalMind / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-eye-cleric-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 두꼬리 상인](https://shapeweld.com/free-vrm-models/two-tails) | `sprite-2d` | 0xded150f6c599b08950919cfb0b97516b6235a36b / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-two-tail-trader-128-64.zip) | 2027-01-02 |
 | [일일 스프라이트 데모 · 들개 정찰병](https://shapeweld.com/free-vrm-models/kiba) | `sprite-2d` | \[VIPEDeployer / 0xded150f6c599b08950919cfb0b97516b6235a36b\] / 일일 스프라이트 데모 | CC0 | X | X | [다운로드](https://github.com/sigco3111/assets-2d-daily-sprites/raw/main/daily-sprite-stray-hound-128-64.zip) | 2027-01-02 |
@@ -112,4 +113,3 @@
 | [Barcelona 1970s Chamfered Corner Flats over Supermarket](https://polyfork.dev/asset/barcelona-1970s-chamfered-corner-5b6150) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-1970s-chamfered-corner-flats-over-supermarket/barcelona-1970s-chamfered-corner-flats-over-supermarket.zip) | 2027-01-01 |
 | [Barcelona Bus Stop Shelter](https://polyfork.dev/asset/barcelona-bus-stop-shelter-8e5eef) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-bus-stop-shelter/barcelona-bus-stop-shelter.zip) | 2027-01-01 |
 | [Barcelona Corner House with Bodega](https://polyfork.dev/asset/barcelona-corner-house-with-bad1b6) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-corner-house-with-bodega/barcelona-corner-house-with-bodega.zip) | 2027-01-01 |
-| [Barcelona Eixample House with Shops and Added Storeys](https://polyfork.dev/asset/barcelona-eixample-house-with-972d93) | `model-3d` | Polyfork | CC-BY 4.0 | O | X | [다운로드](https://github.com/sigco3111/assets-3d-polyfork/raw/main/barcelona-eixample-house-with-shops-and-added-storeys/barcelona-eixample-house-with-shops-and-added-storeys.zip) | 2027-01-01 |
